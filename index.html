@@ -52,8 +52,8 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 
 <section class="wrap sec" id="orgaos">
 <h2>Por onde você quer começar?</h2>
-<p class="sub">Escolha um órgão. Os números se atualizam sozinhos todos os dias.</p>
-<div class="cards">
+<p class="sub">Escolha um órgão ou um acompanhamento. Os números se atualizam sozinhos todos os dias.</p>
+<div class="cards cards-4">
 
 <a class="card" href="prefeitura.html">
 <div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M4 10h16"/><path d="M12 3 4 8v2h16V8z"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8"/></svg></div>
@@ -87,6 +87,18 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <span class="entrar">Entrar →</span>
 </a>
 
+
+</div>
+<h3 class="h3-cards">Acompanhamento</h3>
+<div class="cards cards-2">
+<a class="card" href="licitacoes.html">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h5"/></svg></div>
+<div class="card-h"><strong>Licitações</strong><span class="selo">No ar</span></div>
+<p>O que a Prefeitura está comprando, quem ganhou, documentos e contratos.</p>
+<div class="num"><b id="num-lic">—</b><small>licitações em <span id="ano-lic">2026</span></small></div>
+<span class="entrar">Entrar →</span>
+</a>
+
 <a class="card" href="#orgaos">
 <div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.4-4.4"/></svg></div>
 <div class="card-h"><strong>Casos</strong><span class="selo breve">Em breve</span></div>
@@ -94,7 +106,6 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="num"><b>3</b><small>casos em análise</small></div>
 <span class="entrar">Entrar →</span>
 </a>
-
 </div>
 </section>
 
@@ -151,6 +162,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 fetch('dados/prefeitura.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
 var v=d.gastos.total.empenhado;document.getElementById('num-pref').textContent='R$ '+(v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mi';
 document.getElementById('ano-pref').textContent=d.ano;}).catch(function(){});
+fetch('dados/licitacoes-prefeitura-anos.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(ix){var a=Math.max.apply(null,ix.anos);return fetch('dados/licitacoes-prefeitura-'+a+'.json',{cache:'no-cache'}).then(function(r){return r.json()})}).then(function(d){document.getElementById('num-lic').textContent=d.licitacoes.length;document.getElementById('ano-lic').textContent=d.ano;}).catch(function(){});
 </script>
 <script>
 (function(){var b=document.getElementById('copiar-email');if(!b)return;

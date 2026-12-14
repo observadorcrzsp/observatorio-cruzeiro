@@ -212,3 +212,8 @@ a.card:hover{border-color:var(--verde)}
 .botoes-obs{display:flex;flex-direction:column;gap:10px}
 .botoes-obs .btn{text-align:center}
 .btn-claro{background:#fff!important;color:var(--verde)!important;border:2px solid var(--verde)}
+.cards-4{grid-template-columns:repeat(4,1fr)}
+.cards-2{grid-template-columns:repeat(2,1fr)}
+.h3-cards{font-size:20px;margin:28px 0 14px}
+@media (max-width:900px){.cards-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.cards-4,.cards-2{grid-template-columns:1fr}}
