@@ -217,3 +217,5 @@ a.card:hover{border-color:var(--verde)}
 .h3-cards{font-size:20px;margin:28px 0 14px}
 @media (max-width:900px){.cards-4{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.cards-4,.cards-2{grid-template-columns:1fr}}
+.aviso-oficial{background:#FFF4CC;color:#3D3000;border-left:5px solid #C9A100;border-radius:8px;padding:16px 20px;font-size:15px;line-height:1.6;margin-bottom:24px}
+.aviso-oficial a{color:#5A4500;font-weight:600}
