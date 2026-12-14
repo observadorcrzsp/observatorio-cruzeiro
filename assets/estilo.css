@@ -209,3 +209,6 @@ a.card:hover{border-color:var(--verde)}
 /* Logo sem círculo nos painéis, como na página inicial */
 .hero-logo{width:auto;height:auto;border-radius:0;background:none;box-shadow:none}
 .hero .hero-logo img{width:150px;height:auto}
+.botoes-obs{display:flex;flex-direction:column;gap:10px}
+.botoes-obs .btn{text-align:center}
+.btn-claro{background:#fff!important;color:var(--verde)!important;border:2px solid var(--verde)}
