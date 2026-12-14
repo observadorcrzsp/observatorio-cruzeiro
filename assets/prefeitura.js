@@ -69,6 +69,48 @@
     });
   }
 
+  // Cores categóricas em ordem fixa (paleta validada para daltonismo); "Outras" sempre cinza.
+  var CORES = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#6a4ce2'];
+  var CINZA = '#B8B3AE';
+  function pizza(sel, itens, titulo, maxFatias) {
+    var box = $(sel); box.innerHTML = '';
+    var lista = itens.filter(function (i) { return i.empenhado > 0; }).sort(function (a, b) { return b.empenhado - a.empenhado; });
+    var total = lista.reduce(function (a, i) { return a + i.empenhado; }, 0);
+    if (!total) return;
+    var fatias = lista.slice(0, maxFatias);
+    var resto = lista.slice(maxFatias);
+    if (resto.length === 1) { fatias.push(resto[0]); resto = []; }
+    var dados = fatias.map(function (i, k) { return { nome: i.nome, valor: i.empenhado, pago: i.pago, cor: CORES[k % CORES.length], itens: null }; });
+    if (resto.length) dados.push({ nome: 'Outras (' + resto.length + ')', valor: resto.reduce(function (a, i) { return a + i.empenhado; }, 0),
+      pago: resto.reduce(function (a, i) { return a + i.pago; }, 0), cor: CINZA, itens: resto.map(function (i) { return i.nome; }) });
+    var R = 110, r = 68, cx = 120, cy = 120, ang = -Math.PI / 2;
+    var svg = '<svg viewBox="0 0 240 240" class="pizza-svg" role="img" aria-label="' + esc(titulo + ': ' + dados.map(function (x) { return x.nome + ' ' + pct(x.valor) ; }).join(', ')) + '">';
+    function pct(v) { var p = 100 * v / total; return (p < 1 ? p.toLocaleString('pt-BR', { maximumFractionDigits: 1 }) : Math.round(p)) + '%'; }
+    dados.forEach(function (x, k) {
+      var a0 = ang, a1 = ang + 2 * Math.PI * x.valor / total; ang = a1;
+      var large = a1 - a0 > Math.PI ? 1 : 0;
+      var p = function (rad, a) { return (cx + rad * Math.cos(a)).toFixed(2) + ' ' + (cy + rad * Math.sin(a)).toFixed(2); };
+      var d = (a1 - a0 >= 2 * Math.PI - 1e-6)
+        ? 'M ' + p(R, 0) + ' A ' + R + ' ' + R + ' 0 1 1 ' + p(R, Math.PI) + ' A ' + R + ' ' + R + ' 0 1 1 ' + p(R, 0) + ' M ' + p(r, 0) + ' A ' + r + ' ' + r + ' 0 1 0 ' + p(r, Math.PI) + ' A ' + r + ' ' + r + ' 0 1 0 ' + p(r, 0) + ' Z'
+        : 'M ' + p(R, a0) + ' A ' + R + ' ' + R + ' 0 ' + large + ' 1 ' + p(R, a1) + ' L ' + p(r, a1) + ' A ' + r + ' ' + r + ' 0 ' + large + ' 0 ' + p(r, a0) + ' Z';
+      svg += '<path d="' + d + '" fill="' + x.cor + '" stroke="#fff" stroke-width="2" data-k="' + k + '" tabindex="0"></path>';
+    });
+    svg += '<text x="120" y="114" text-anchor="middle" class="pz-total">' + esc(curto(total)) + '</text><text x="120" y="136" text-anchor="middle" class="pz-rot">empenhados</text></svg>';
+    var leg = '<ul class="pizza-leg">' + dados.map(function (x, k) {
+      return '<li data-k="' + k + '"><i style="background:' + x.cor + '"></i><span class="pl-nome">' + esc(x.nome) + '</span><b>' + pct(x.valor) + '</b><small>' + curto(x.valor) + '</small></li>';
+    }).join('') + '</ul>';
+    box.innerHTML = '<div class="pizza-wrap">' + svg + leg + '</div>';
+    dados.forEach(function (x, k) {
+      var html = '<strong>' + esc(x.nome) + '</strong><br>' + pct(x.valor) + ' do total<br>Empenhado: ' + brl.format(x.valor) + '<br>Pago: ' + brl.format(x.pago) +
+        (x.itens ? '<br><span style="opacity:.8">' + x.itens.map(esc).join('<br>') + '</span>' : '');
+      box.querySelectorAll('[data-k="' + k + '"]').forEach(function (el) {
+        ligarTip(el, html);
+        el.addEventListener('mouseenter', function () { box.classList.add('foco'); box.querySelectorAll('[data-k="' + k + '"]').forEach(function (e) { e.classList.add('ativo'); }); });
+        el.addEventListener('mouseleave', function () { box.classList.remove('foco'); box.querySelectorAll('.ativo').forEach(function (e) { e.classList.remove('ativo'); }); });
+      });
+    });
+  }
+
   function barrasOrc(sel, itens, total, comDesc) {
     var cont = $(sel); cont.innerHTML = '';
     var lista = itens.filter(function (i) { return i.empenhado > 0 || i.pago > 0; });
@@ -128,9 +170,10 @@
       $('#sem-orc-box').hidden = false;
       $('#sem-orc').textContent = 'De onde veio e onde foi aplicado o dinheiro: o portal só traz esse detalhamento a partir de 2018.';
     } else {
+      pizza('#pizza-fonte', orc.por_fonte, 'Origem do dinheiro', 6);
       barrasOrc('#fontes', orc.por_fonte, orc.total.empenhado, true);
       var modo = 'por_area';
-      function desenharAreas() { barrasOrc('#areas', orc[modo], orc.total.empenhado, false); }
+      function desenharAreas() { pizza('#pizza-area', orc[modo], 'Onde foi aplicado', 6); barrasOrc('#areas', orc[modo], orc.total.empenhado, false); }
       document.querySelectorAll('.abas button').forEach(function (b) {
         b.addEventListener('click', function () {
           modo = b.getAttribute('data-modo');
