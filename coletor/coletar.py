@@ -222,6 +222,64 @@ def coletar_gastos(id_ent, ano, cnpj_proprio):
     }
 
 
+FONTES = [  # código da fonte -> grupo em linguagem simples
+    (("01",), "Recursos livres do município", "impostos municipais e repasses sem destino fixo, como a parte do ICMS e o FPM"),
+    (("02", "92"), "Repasses do Estado", "transferências e convênios estaduais com destino certo"),
+    (("05", "95"), "Repasses da União", "transferências e convênios federais com destino certo"),
+    (("08", "98"), "Emendas de vereadores", "emendas impositivas da Câmara Municipal"),
+    (("07", "97"), "Empréstimos", "operações de crédito"),
+    (("03", "93"), "Fundos especiais", "receitas próprias de fundos municipais"),
+]
+
+
+def coletar_orcamento(id_ent, ano):
+    """Execução do orçamento por fonte, por área (função) e por secretaria. None se o portal não tiver o ano."""
+    out = {}
+    for tipo, chave in (("fr", "por_fonte"), ("fs", "por_area"), ("uo", "por_secretaria")):
+        try:
+            d = get("execucao/despesas_acao/despesas_acao", {
+                "id_entidade": id_ent, "tipo_despesa": tipo,
+                "data_inicial": f"{ano}-01-01", "data_final": f"{ano}-12-31"})
+        except Exception as e:  # noqa: BLE001
+            print(f"aviso: orçamento {tipo} {ano}: {e}", file=sys.stderr)
+            return None
+        linhas = [x for x in (d or {}).get("despesas_acao") or [] if str(x.get("nivel")) == "1"]
+        if not linhas:
+            return None
+        itens = []
+        for x in linhas:
+            cod, _, nome = (x.get("descricao") or "").partition(" - ")
+            itens.append({
+                "codigo": cod.strip(), "nome": nome.strip() or cod.strip(),
+                "previsto": round(float(x.get("vl_previsto") or 0), 2),
+                "empenhado": round(float(x.get("vl_empenhado_per") or 0), 2),
+                "liquidado": round(float(x.get("vl_liquidado_per") or 0), 2),
+                "pago": round(float(x.get("vl_pago_per") or 0), 2),
+            })
+        if tipo == "fr":
+            grupos = []
+            usados = set()
+            for cods, nome, desc in FONTES:
+                sel = [i for i in itens if i["codigo"] in cods]
+                usados.update(i["codigo"] for i in sel)
+                if sel:
+                    grupos.append({"nome": nome, "descricao": desc, "codigos": [f"{i['codigo']} - {i['nome']}" for i in sel],
+                                   **{k: round(sum(i[k] for i in sel), 2) for k in ("previsto", "empenhado", "liquidado", "pago")}})
+            resto = [i for i in itens if i["codigo"] not in usados]
+            if resto:
+                grupos.append({"nome": "Outras fontes", "descricao": "", "codigos": [f"{i['codigo']} - {i['nome']}" for i in resto],
+                               **{k: round(sum(i[k] for i in resto), 2) for k in ("previsto", "empenhado", "liquidado", "pago")}})
+            itens = grupos
+        else:
+            for i in itens:
+                n = i["nome"]
+                i["nome"] = n if not n.isupper() else n.title().replace(" De ", " de ").replace(" Da ", " da ").replace(" Do ", " do ").replace(" E ", " e ").replace(" Das ", " das ").replace(" Dos ", " dos ")
+        itens.sort(key=lambda i: -i["empenhado"])
+        out[chave] = itens
+    out["total"] = {k: round(sum(i[k] for i in out["por_area"]), 2) for k in ("previsto", "empenhado", "liquidado", "pago")}
+    return out
+
+
 def indice(chave):
     """Junta o resumo de todos os anos já coletados em dados/<chave>-anos.json."""
     anos = []
@@ -257,6 +315,19 @@ def main():
     else:
         anos = [int(arg)]
     os.makedirs(SAIDA, exist_ok=True)
+    if os.environ.get("SO_ORCAMENTO"):
+        for ano in anos:
+            for chave, ent in ENTIDADES.items():
+                caminho = os.path.join(SAIDA, f"{chave}-{ano}.json")
+                if not os.path.exists(caminho):
+                    continue
+                with open(caminho, encoding="utf-8") as fh:
+                    d = json.load(fh)
+                d["orcamento"] = coletar_orcamento(ent["id"], ano)
+                with open(caminho, "w", encoding="utf-8") as fh:
+                    json.dump(d, fh, ensure_ascii=False, separators=(",", ":"))
+                print(ano, "orçamento", "ok" if d["orcamento"] else "indisponível")
+        return
     for ano in anos:
         try:
             coletar_ano(ano)
@@ -277,12 +348,14 @@ def coletar_ano(ano):
         oficial = reais((gastos["total"]["conferencia_portal"] or {}).get("total_empenhado_per"))
         if oficial and abs(oficial - gastos["total"]["empenhado"]) > 1:
             raise SystemExit(f"Soma não confere com o portal: {gastos['total']['empenhado']} x {oficial}")
+        orcamento = coletar_orcamento(ent["id"], ano)
         dados = {
             "entidade": chave, "ano": ano,
             "atualizado_em": datetime.now(BRT).strftime("%Y-%m-%dT%H:%M:%S-03:00"),
             "fonte": PORTAL,
             "contratos": contratos,
             "gastos": gastos,
+            "orcamento": orcamento,
         }
         caminho = os.path.join(SAIDA, f"{chave}-{ano}.json")
         with open(caminho, "w", encoding="utf-8") as fh:

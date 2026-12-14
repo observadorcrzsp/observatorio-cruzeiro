@@ -139,3 +139,8 @@ a.card:hover{border-color:var(--verde)}
 .colunas-anos .col.atual span{color:var(--tinta);font-weight:700}
 .colunas-anos .col:hover .col-barra,.colunas-anos .col:focus .col-barra{background:var(--verde-esc)}
 .aviso{background:#FFF4CC;color:#3D3000;border-radius:10px;padding:14px 18px;font-size:15px;line-height:1.55;margin:0 0 18px}
+.abas{display:inline-flex;background:#fff;border:1px solid var(--borda);border-radius:10px;padding:4px;gap:4px;margin-bottom:14px}
+.abas button{border:0;background:transparent;padding:9px 16px;border-radius:7px;font:inherit;font-size:15px;font-weight:600;color:var(--muted);cursor:pointer}
+.abas button[aria-selected="true"]{background:var(--verde);color:#fff}
+.aviso-orc{margin:0;background:#FFF4CC;color:#3D3000;border-radius:10px;padding:14px 18px;font-size:15px}
+[hidden]{display:none!important}

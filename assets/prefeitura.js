@@ -69,6 +69,24 @@
     });
   }
 
+  function barrasOrc(sel, itens, total, comDesc) {
+    var cont = $(sel); cont.innerHTML = '';
+    var lista = itens.filter(function (i) { return i.empenhado > 0 || i.pago > 0; });
+    var max = Math.max.apply(null, lista.map(function (i) { return Math.max(i.empenhado, i.pago); }).concat([1]));
+    var semPago = cont.closest('.painel-box').querySelector('.lg-pago');
+    lista.forEach(function (i) {
+      var row = document.createElement('div'); row.className = 'barra'; row.tabIndex = 0;
+      var sub = comDesc ? i.descricao : '';
+      row.innerHTML = '<div class="barra-rot"><strong>' + esc(i.nome) + '</strong>' + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</div>' +
+        '<div class="barra-trilho"><div class="b-emp" style="width:' + (100 * i.empenhado / max) + '%"></div><div class="b-pago" style="width:' + (100 * i.pago / max) + '%"></div></div>' +
+        '<div class="barra-val"><b>' + curto(i.empenhado) + '</b><small>' + (total ? Math.round(1000 * i.empenhado / total) / 10 : 0).toLocaleString('pt-BR') + '% do total</small></div>';
+      ligarTip(row, '<strong>' + esc(i.nome) + '</strong><br>Previsto no orçamento: ' + brl.format(i.previsto) + '<br>Empenhado: ' + brl.format(i.empenhado) +
+        '<br>Liquidado: ' + brl.format(i.liquidado) + '<br>Pago: ' + brl.format(i.pago) +
+        (i.codigos ? '<br><span style="opacity:.8">' + i.codigos.map(esc).join('<br>') + '</span>' : ''));
+      cont.appendChild(row);
+    });
+  }
+
   function montar(d, notas) {
     var g = d.gastos, t = g.total;
     var qual = g.qualidade || { pagamentos_completos: true, modalidade_confiavel: true };
@@ -102,6 +120,29 @@
     $('#kpis').innerHTML = kpis.map(function (k) {
       return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>';
     }).join('');
+
+    // Orçamento: fonte e destino
+    var orc = d.orcamento;
+    if (!orc) {
+      $('#sec-fonte').hidden = true; $('#sec-area').hidden = true;
+      $('#sem-orc-box').hidden = false;
+      $('#sem-orc').textContent = 'De onde veio e onde foi aplicado o dinheiro: o portal só traz esse detalhamento a partir de 2018.';
+    } else {
+      barrasOrc('#fontes', orc.por_fonte, orc.total.empenhado, true);
+      var modo = 'por_area';
+      function desenharAreas() { barrasOrc('#areas', orc[modo], orc.total.empenhado, false); }
+      document.querySelectorAll('.abas button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          modo = b.getAttribute('data-modo');
+          document.querySelectorAll('.abas button').forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+          desenharAreas();
+        });
+      });
+      desenharAreas();
+      var dif = Math.abs(orc.total.empenhado - t.empenhado) > 1000;
+      $('#nota-orc').textContent = 'Fonte: relatório "Despesas por fonte, função e unidade" do Portal da Transparência.' +
+        (dif ? ' Em anos já encerrados, esse relatório e a lista de empenhos usam bases diferentes, por isso o total aqui (' + curto(orc.total.empenhado) + ') não é igual ao do resumo (' + curto(t.empenhado) + ').' : '');
+    }
 
     // Grupos
     var gr = g.grupos;

@@ -54,6 +54,31 @@
 <div class="painel-box"><div id="serie" class="colunas colunas-anos" role="group" aria-label="Empenhado por ano"></div></div>
 </section>
 
+<section class="wrap sec" aria-labelledby="t-fonte" id="sec-fonte">
+<h2 id="t-fonte">De onde vem o dinheiro</h2>
+<p class="sub">A origem de cada real empenhado no ano: recursos livres do município, repasses do Estado e da União, emendas e empréstimos. Dinheiro de repasse normalmente já chega com destino certo.</p>
+<div class="painel-box">
+<div class="legenda" aria-hidden="true"><span><i class="lg lg-emp"></i>Empenhado</span><span><i class="lg lg-pago"></i>Pago</span></div>
+<div id="fontes" class="barras"></div>
+</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-area" id="sec-area">
+<h2 id="t-area">Onde foi aplicado</h2>
+<p class="sub">O mesmo dinheiro, agora pelo destino. Veja por área (saúde, educação, urbanismo…) ou por secretaria.</p>
+<div class="abas" role="tablist" aria-label="Agrupar por">
+<button type="button" role="tab" aria-selected="true" data-modo="por_area">Por área</button>
+<button type="button" role="tab" aria-selected="false" data-modo="por_secretaria">Por secretaria</button>
+</div>
+<div class="painel-box">
+<div class="legenda" aria-hidden="true"><span><i class="lg lg-emp"></i>Empenhado</span><span><i class="lg lg-pago"></i>Pago</span></div>
+<div id="areas" class="barras"></div>
+</div>
+<p class="nota-mini" id="nota-orc"></p>
+</section>
+
+<div class="wrap sec" id="sem-orc-box" hidden><p class="aviso-orc" id="sem-orc"></p></div>
+
 <section class="wrap sec" aria-labelledby="t-grupos">
 <h2 id="t-grupos">Quem recebe</h2>
 <p class="sub">Todo o dinheiro empenhado no ano, dividido em quatro grupos.</p>
