@@ -98,18 +98,20 @@
   }
 
   // Cores categóricas em ordem fixa (paleta validada para daltonismo); "Outras" sempre cinza.
-  var CORES = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#6a4ce2', '#008a17'];
+  var CORES = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#6a4ce2', '#008a17', '#ec4647'];
   var CINZA = '#B8B3AE';
   function pizza(sel, itens, titulo, maxFatias, opt) {
     opt = opt || {};
     var box = $(sel); box.innerHTML = '';
-    var lista = itens.filter(function (i) { return i.empenhado > 0; }).sort(function (a, b) { return b.empenhado - a.empenhado; });
+    var lista = itens.filter(function (i) { return i.empenhado > 0; }).sort(function (a, b) { return (a.fim ? 1 : 0) - (b.fim ? 1 : 0) || b.empenhado - a.empenhado; });
     var total = lista.reduce(function (a, i) { return a + i.empenhado; }, 0);
     if (!total) return;
     var fatias = lista.slice(0, maxFatias);
     var resto = lista.slice(maxFatias);
     if (resto.length === 1) { fatias.push(resto[0]); resto = []; }
-    var dados = fatias.map(function (i, k) { return { nome: i.nome, valor: i.empenhado, pago: i.pago, desc: i.desc, cor: i.cor || CORES[k % CORES.length], itens: null }; });
+    var usadas = fatias.map(function (i) { return i.cor; }).filter(Boolean);
+    var livres = CORES.filter(function (c) { return usadas.indexOf(c) < 0; }), li = 0;
+    var dados = fatias.map(function (i) { return { nome: i.nome, valor: i.empenhado, pago: i.pago, desc: i.desc, cor: i.cor || livres[li++ % livres.length], itens: null }; });
     if (resto.length) dados.push({ nome: 'Outras (' + resto.length + ')', valor: resto.reduce(function (a, i) { return a + i.empenhado; }, 0),
       pago: resto.reduce(function (a, i) { return a + i.pago; }, 0), cor: CINZA, itens: resto.map(function (i) { return i.nome; }) });
     var R = 110, r = 68, cx = 120, cy = 120, ang = -Math.PI / 2;
@@ -202,14 +204,14 @@
         '<div class="dest-num"><b>' + curto(rec.total) + '</b><span>arrecadados em ' + d.ano + (d.ano >= new Date().getFullYear() ? ' até agora' : '') + '</span></div>';
       var transfListadas = ['fpm', 'icms', 'ipva', 'fundeb', 'sus', 'royalties'].reduce(function (a, k) { return a + (it[k] || 0); }, 0);
       var fat = [
-        { nome: 'Impostos e taxas da cidade', empenhado: rec.propria, desc: 'IPTU, ISS, ITBI, Imposto de Renda retido, taxas e outras receitas próprias', cor: '#008a17' },
-        { nome: 'FPM', empenhado: it.fpm, desc: 'Fundo de Participação dos Municípios, repasse da União' },
-        { nome: 'ICMS', empenhado: it.icms, desc: 'parte do ICMS que o Estado repassa ao município' },
-        { nome: 'SUS', empenhado: it.sus, desc: 'repasses da União e do Estado para a saúde' },
-        { nome: 'FUNDEB', empenhado: it.fundeb, desc: 'fundo da educação básica' },
-        { nome: 'IPVA', empenhado: it.ipva, desc: 'metade do IPVA dos carros emplacados na cidade' },
-        { nome: 'Royalties de petróleo', empenhado: it.royalties, desc: 'compensação pela exploração de petróleo e gás' },
-        { nome: 'Outros repasses', empenhado: Math.max(0, rec.transferencias - transfListadas), desc: 'convênios, FNDE, assistência social e outras transferências', cor: CINZA }
+        { nome: 'Impostos e taxas da cidade', empenhado: rec.propria, desc: 'IPTU, ISS, ITBI, Imposto de Renda retido, taxas e outras receitas próprias', cor: '#257de0' },
+        { nome: 'FPM', empenhado: it.fpm, desc: 'Fundo de Participação dos Municípios, repasse da União', cor: '#f47230' },
+        { nome: 'ICMS', empenhado: it.icms, desc: 'parte do ICMS que o Estado repassa ao município', cor: '#00b894' },
+        { nome: 'SUS', empenhado: it.sus, desc: 'repasses da União e do Estado para a saúde', cor: '#f2a600' },
+        { nome: 'FUNDEB', empenhado: it.fundeb, desc: 'fundo da educação básica', cor: '#ee7fac' },
+        { nome: 'IPVA', empenhado: it.ipva, desc: 'metade do IPVA dos carros emplacados na cidade', cor: '#008a17' },
+        { nome: 'Royalties de petróleo', empenhado: it.royalties, desc: 'compensação pela exploração de petróleo e gás', cor: '#6a4ce2' },
+        { nome: 'Outros repasses', empenhado: Math.max(0, rec.transferencias - transfListadas), desc: 'convênios, FNDE, assistência social e outras transferências', cor: CINZA, fim: true }
       ].filter(function (f) { return f.empenhado > 0; });
       pizza('#pizza-rec', fat, 'Arrecadação', 99, { rotulo: 'arrecadados' });
       var props = [
