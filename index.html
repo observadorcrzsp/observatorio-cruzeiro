@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Observatório Cidadão de Cruzeiro</title>
+<meta name="description" content="O que a Prefeitura, o SAAE e a Câmara de Cruzeiro-SP contratam, pagam e decidem. Tudo com fonte oficial.">
+<link rel="icon" type="image/png" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#237A16;--verde-esc:#1A5C10;--azul:#8AD4FF;--azul-claro:#DDF1FC;--tinta:#151515;--muted:#4A4A4A;--borda:#DCD8D5;--fundo:#EFEEEC;--tint:#E8F3E4}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--tinta);background:var(--fundo)}
+a{color:var(--verde)}a:hover{color:var(--verde-esc)}
+h1,h2,h3,.gro{font-family:'Space Grotesk',sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
+header{background:#fff;border-bottom:1px solid var(--borda)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tinta)}
+.marca img{width:52px;height:50px;object-fit:contain}
+.marca span{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;line-height:1.15}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:18px;font-size:15px;font-weight:500}
+nav a{color:var(--tinta);text-decoration:none}
+.btn{display:inline-block;background:var(--verde);color:#fff!important;padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:600;border:0;font:inherit;cursor:pointer}
+.hero{background:var(--verde);color:#fff}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:40px;padding-top:64px;padding-bottom:56px}
+.hero-txt{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.hero h1{margin:0;font-size:clamp(36px,5.5vw,64px);line-height:1.04}
+.hero mark{background:var(--azul);color:var(--tinta);padding:0 10px}
+.hero p{margin:0;font-size:19px;line-height:1.55;max-width:660px;color:#EEF7EB}
+.hero img{flex:1 1 220px;max-width:320px;width:100%;height:auto}
+.busca{display:flex;flex-wrap:wrap;gap:10px;max-width:660px;margin-top:6px}
+.busca label{flex:1 1 300px;display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.busca input{padding:15px 16px;border-radius:8px;border:0;font:inherit;font-size:17px;font-weight:400}
+.busca button{align-self:flex-end;background:var(--azul);color:var(--tinta);border:0;padding:15px 24px;border-radius:8px;font:inherit;font-weight:700;cursor:not-allowed}
+.sec{padding-top:56px;padding-bottom:24px}
+.sec h2{margin:0 0 8px;font-size:34px}
+.sub{margin:0 0 28px;font-size:17px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:24px;text-decoration:none;color:var(--tinta);display:flex;flex-direction:column;gap:12px}
+.ico{width:52px;height:52px;border-radius:12px;background:var(--tint);color:var(--verde);display:flex;align-items:center;justify-content:center}
+.card-h{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.card-h strong{font-family:'Space Grotesk',sans-serif;font-size:22px}
+.selo{font-size:12px;font-weight:700;padding:4px 8px;border-radius:4px;background:var(--tint);color:var(--verde-esc)}
+.selo.breve{background:#FFF4CC;color:#6B5300}
+.card p{margin:0;font-size:15px;line-height:1.5;color:var(--muted);flex-grow:1}
+.num{border-top:1px solid #E8E5E2;padding-top:12px}
+.num b{display:block;font-family:'Space Grotesk',sans-serif;font-size:22px}
+.num small{font-size:13px;color:var(--muted)}
+.entrar{font-weight:600;font-size:15px;color:var(--verde)}
+.obs{background:var(--azul-claro);border-radius:14px;padding:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px}
+.obs .eyebrow{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--verde-esc)}
+.obs h2{margin:12px 0;font-size:38px;line-height:1.1}
+.obs p,.obs li{font-size:16px;line-height:1.65;color:#3A3A3A}
+.obs ul{margin:0;padding-left:20px}
+.obs .cta{display:flex;flex-direction:column;justify-content:center;gap:14px}
+.obs .cta .btn{text-align:center;padding:16px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;padding-top:24px;padding-bottom:56px}
+.box{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.box h2{margin:0;font-size:26px}
+.box p{margin:0;font-size:16px;line-height:1.6;color:var(--muted)}
+footer{border-top:1px solid var(--borda);background:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:28px;padding-bottom:28px;font-size:14px;color:var(--muted)}
+footer img{width:200px;height:auto;margin-bottom:8px}
+footer .col{display:flex;flex-direction:column;gap:4px}
+footer .links{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap top">
+<a class="marca" href="./"><img src="assets/icone.png" alt=""><span>Observatório Cidadão<br>de Cruzeiro</span></a>
+<nav aria-label="Principal">
+<a href="#orgaos">Prefeitura</a>
+<a href="#orgaos">SAAE</a>
+<a href="#orgaos">Câmara</a>
+<a href="#orgaos">ESC</a>
+<a href="#orgaos">Casos</a>
+<a class="btn" href="#observador">Seja um observador</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="wrap">
+<div class="hero-txt">
+<h1>O dinheiro é público.<br>A informação <mark>também</mark>.</h1>
+<p>Aqui você vê o que a Prefeitura, o SAAE e a Câmara de Cruzeiro contratam, pagam e decidem. Tudo vem de fonte oficial, com link para conferir.</p>
+<form class="busca" role="search" onsubmit="return false">
+<label>O que tem na sua rua?
+<input type="search" placeholder="Busca por bairro — em breve" disabled></label>
+<button type="button" disabled>Buscar</button>
+</form>
+</div>
+<img src="assets/icone.png" alt="">
+</div>
+</section>
+
+<section class="wrap sec" id="orgaos">
+<h2>Por onde você quer começar?</h2>
+<p class="sub">Escolha um órgão. Os números se atualizam sozinhos todos os dias.</p>
+<div class="cards">
+
+<a class="card" href="#orgaos">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M4 10h16"/><path d="M12 3 4 8v2h16V8z"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8"/></svg></div>
+<div class="card-h"><strong>Prefeitura</strong><span class="selo breve">Em breve</span></div>
+<p>Licitações, contratos, aditivos e pagamentos.</p>
+<div class="num"><b>R$ —</b><small>contratados em 2026</small></div>
+<span class="entrar">Entrar →</span>
+</a>
+
+<a class="card" href="#orgaos">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div>
+<div class="card-h"><strong>SAAE</strong><span class="selo breve">Em breve</span></div>
+<p>Água e esgoto: quanto entra e quanto sai.</p>
+<div class="num"><b>R$ —</b><small>em despesas em 2026</small></div>
+<span class="entrar">Entrar →</span>
+</a>
+
+<a class="card" href="#orgaos">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M14 14.3c.6-.2 1.3-.3 2-.3 3.3 0 6 2.7 6 6"/></svg></div>
+<div class="card-h"><strong>Câmara</strong><span class="selo breve">Em breve</span></div>
+<p>O que cada vereador faz e quanto a Câmara gasta.</p>
+<div class="num"><b>—</b><small>proposituras em 2026</small></div>
+<span class="entrar">Entrar →</span>
+</a>
+
+<a class="card" href="#orgaos">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></div>
+<div class="card-h"><strong>ESC</strong><span class="selo breve">Em breve</span></div>
+<p>A faculdade municipal que foi fechada.</p>
+<div class="num"><b>—</b><small>último ano de funcionamento</small></div>
+<span class="entrar">Entrar →</span>
+</a>
+
+<a class="card" href="#orgaos">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.4-4.4"/></svg></div>
+<div class="card-h"><strong>Casos</strong><span class="selo breve">Em breve</span></div>
+<p>Processos que estamos analisando a fundo.</p>
+<div class="num"><b>3</b><small>casos em análise</small></div>
+<span class="entrar">Entrar →</span>
+</a>
+
+</div>
+</section>
+
+<section class="wrap sec" id="observador">
+<div class="obs">
+<div>
+<div class="eyebrow">Colabore</div>
+<h2>Seja você também um observador.</h2>
+<p>Quanto mais gente de olho, menos coisa passa despercebida. Você pode ajudar do jeito que der:</p>
+<ul>
+<li>fotografar obras e serviços do seu bairro;</li>
+<li>acompanhar as sessões da Câmara;</li>
+<li>ler editais e contratos com a gente;</li>
+<li>fazer pedidos pela Lei de Acesso à Informação.</li>
+</ul>
+</div>
+<div class="cta">
+<a class="btn" href="mailto:observatoriocruzeiro@gmail.com?subject=Quero%20ser%20observador&body=Nome%3A%0ABairro%3A%0AComo%20quero%20ajudar%3A">Quero ser observador</a>
+<p style="margin:0;font-size:13px;color:#4A4A4A">Seus dados não são publicados nem compartilhados.</p>
+</div>
+</div>
+</section>
+
+<section class="wrap duo" id="contato">
+<div class="box">
+<h2>Achou um erro?</h2>
+<p>Compare com a ficha oficial — todo número tem link para ela. Se não bater, avise. Corrigimos rápido e a correção fica registrada, com data.</p>
+<a href="mailto:observatoriocruzeiro@gmail.com?subject=Erro%20no%20site" style="font-weight:600">Avisar sobre um erro →</a>
+</div>
+<div class="box">
+<h2>Fale com o Observatório</h2>
+<p>Viu algo estranho? Mande o documento, o número do processo ou a foto. Sua identidade fica protegida.</p>
+<a href="mailto:observatoriocruzeiro@gmail.com" style="font-weight:600">observatoriocruzeiro@gmail.com →</a>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div class="col">
+<img src="assets/logo.png" alt="Observatório Cidadão de Cruzeiro">
+<span>Iniciativa cidadã independente. Sem vínculo com a Prefeitura nem com a Câmara.</span>
+<span>Versão de teste — dados ainda não coletados.</span>
+</div>
+<div class="links">
+<a href="#orgaos">De onde vêm os números</a>
+<a href="https://instagram.com/observatoriocruzeiro" rel="noopener">Instagram</a>
+</div>
+</div>
+</footer>
+
+</body>
+</html>
