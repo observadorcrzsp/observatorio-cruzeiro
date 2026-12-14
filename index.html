@@ -120,7 +120,9 @@
 <div class="box">
 <h2>Fale com o Observatório</h2>
 <p>Viu algo estranho? Mande o documento, o número do processo ou a foto. Sua identidade fica protegida.</p>
-<a href="mailto:observatoriocruzeiro@gmail.com" style="font-weight:600">observatoriocruzeiro@gmail.com →</a>
+<div class="contato-email"><span>observatoriocruzeiro@gmail.com</span>
+<button type="button" class="btn-sec" id="copiar-email">Copiar e-mail</button></div>
+<a class="btn" href="https://ig.me/m/observatoriocruzeiro" rel="noopener" style="align-self:flex-start">Mandar mensagem no Instagram</a>
 </div>
 </section>
 
@@ -142,6 +144,12 @@
 fetch('dados/prefeitura.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
 var v=d.gastos.total.empenhado;document.getElementById('num-pref').textContent='R$ '+(v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mi';
 document.getElementById('ano-pref').textContent=d.ano;}).catch(function(){});
+</script>
+<script>
+(function(){var b=document.getElementById('copiar-email');if(!b)return;
+b.addEventListener('click',function(){var e='observatoriocruzeiro@gmail.com';
+function ok(){b.textContent='Copiado!';setTimeout(function(){b.textContent='Copiar e-mail'},2500)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(e).then(ok,function(){prompt('Copie o e-mail:',e)})}else{prompt('Copie o e-mail:',e)}});})();
 </script>
 </body>
 </html>

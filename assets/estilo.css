@@ -192,3 +192,7 @@ a.card:hover{border-color:var(--verde)}
 .filtros label{min-width:0}
 .filtros input,.filtros select{width:100%;max-width:100%;box-sizing:border-box}
 @media (max-width:640px){.abas{display:flex;flex-wrap:wrap}.abas button{flex:1 1 auto;padding:8px 10px;font-size:14px}}
+.contato-email{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#F3F1EF;border-radius:8px;padding:10px 12px}
+.contato-email span{font-weight:600;font-size:15px;word-break:break-all}
+.btn-sec{background:#fff;border:1px solid var(--verde);color:var(--verde);padding:8px 14px;border-radius:6px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+#contato .box{display:flex;flex-direction:column;gap:12px}
