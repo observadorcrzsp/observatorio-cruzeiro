@@ -48,9 +48,37 @@
   ]).then(function (res) { montar(res[0], res[1] || {}); montarAnos(res[2], res[0].ano); })
     .catch(function () { $('#atualizado').textContent = 'Não foi possível carregar os dados desse ano. Tente de novo em instantes.'; });
 
+  function multiplos(ix, anoAtual) {
+    var box = $('#rec-anos'); if (!box) return;
+    var anos = ix.anos.filter(function (a) { return a.receitas; }).sort(function (a, b) { return a.ano - b.ano; });
+    if (!anos.length) { box.hidden = true; return; }
+    var series = [
+      { k: 'iptu', n: 'IPTU' }, { k: 'iss', n: 'ISS' }, { k: 'itbi', n: 'ITBI' }, { k: 'propria', n: 'Arrecadação própria (total)' },
+      { k: 'fpm', n: 'FPM' }, { k: 'icms', n: 'ICMS' }
+    ];
+    box.innerHTML = '';
+    series.forEach(function (sr) {
+      var max = Math.max.apply(null, anos.map(function (a) { return a.receitas[sr.k] || 0; }));
+      var ult = anos[anos.length - 1];
+      var card = document.createElement('div'); card.className = 'mult';
+      card.innerHTML = '<div class="mult-h"><strong>' + esc(sr.n) + '</strong><span>' + curto(anos.filter(function (a) { return a.ano === anoAtual; })[0] ? anos.filter(function (a) { return a.ano === anoAtual; })[0].receitas[sr.k] : ult.receitas[sr.k]) + ' em ' + anoAtual + '</span></div><div class="mult-cols"></div><div class="mult-eixo"><span>' + anos[0].ano + '</span><span>' + ult.ano + '</span></div>';
+      var cols = card.querySelector('.mult-cols');
+      anos.forEach(function (a) {
+        var v = a.receitas[sr.k] || 0;
+        var c = document.createElement('a'); c.href = '?ano=' + a.ano; c.className = 'mc' + (a.ano === anoAtual ? ' atual' : '');
+        c.setAttribute('aria-label', sr.n + ' ' + a.ano + ': ' + brl.format(v));
+        c.innerHTML = '<i style="height:' + (max ? 100 * v / max : 0) + '%"></i>';
+        ligarTip(c, '<strong>' + esc(sr.n) + ' · ' + a.ano + '</strong><br>' + brl.format(v));
+        cols.appendChild(c);
+      });
+      box.appendChild(card);
+    });
+  }
+
   function montarAnos(ix, anoAtual) {
     var sel = $('#sel-ano');
     if (!ix || !ix.anos.length) { $('#anos').hidden = true; sel.parentNode.hidden = true; return; }
+    multiplos(ix, anoAtual);
     var anos = ix.anos.slice().sort(function (a, b) { return a.ano - b.ano; });
     sel.innerHTML = anos.slice().reverse().map(function (a) {
       return '<option value="' + a.ano + '"' + (a.ano === anoAtual ? ' selected' : '') + '>' + a.ano + '</option>';
@@ -70,9 +98,10 @@
   }
 
   // Cores categóricas em ordem fixa (paleta validada para daltonismo); "Outras" sempre cinza.
-  var CORES = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#6a4ce2'];
+  var CORES = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#6a4ce2', '#008a17'];
   var CINZA = '#B8B3AE';
-  function pizza(sel, itens, titulo, maxFatias) {
+  function pizza(sel, itens, titulo, maxFatias, opt) {
+    opt = opt || {};
     var box = $(sel); box.innerHTML = '';
     var lista = itens.filter(function (i) { return i.empenhado > 0; }).sort(function (a, b) { return b.empenhado - a.empenhado; });
     var total = lista.reduce(function (a, i) { return a + i.empenhado; }, 0);
@@ -80,7 +109,7 @@
     var fatias = lista.slice(0, maxFatias);
     var resto = lista.slice(maxFatias);
     if (resto.length === 1) { fatias.push(resto[0]); resto = []; }
-    var dados = fatias.map(function (i, k) { return { nome: i.nome, valor: i.empenhado, pago: i.pago, cor: CORES[k % CORES.length], itens: null }; });
+    var dados = fatias.map(function (i, k) { return { nome: i.nome, valor: i.empenhado, pago: i.pago, desc: i.desc, cor: i.cor || CORES[k % CORES.length], itens: null }; });
     if (resto.length) dados.push({ nome: 'Outras (' + resto.length + ')', valor: resto.reduce(function (a, i) { return a + i.empenhado; }, 0),
       pago: resto.reduce(function (a, i) { return a + i.pago; }, 0), cor: CINZA, itens: resto.map(function (i) { return i.nome; }) });
     var R = 110, r = 68, cx = 120, cy = 120, ang = -Math.PI / 2;
@@ -95,13 +124,14 @@
         : 'M ' + p(R, a0) + ' A ' + R + ' ' + R + ' 0 ' + large + ' 1 ' + p(R, a1) + ' L ' + p(r, a1) + ' A ' + r + ' ' + r + ' 0 ' + large + ' 0 ' + p(r, a0) + ' Z';
       svg += '<path d="' + d + '" fill="' + x.cor + '" stroke="#fff" stroke-width="2" data-k="' + k + '" tabindex="0"></path>';
     });
-    svg += '<text x="120" y="114" text-anchor="middle" class="pz-total">' + esc(curto(total)) + '</text><text x="120" y="136" text-anchor="middle" class="pz-rot">empenhados</text></svg>';
+    svg += '<text x="120" y="114" text-anchor="middle" class="pz-total">' + esc(curto(total)) + '</text><text x="120" y="136" text-anchor="middle" class="pz-rot">' + esc(opt.rotulo || 'empenhados') + '</text></svg>';
     var leg = '<ul class="pizza-leg">' + dados.map(function (x, k) {
       return '<li data-k="' + k + '"><i style="background:' + x.cor + '"></i><span class="pl-nome">' + esc(x.nome) + '</span><b>' + pct(x.valor) + '</b><small>' + curto(x.valor) + '</small></li>';
     }).join('') + '</ul>';
     box.innerHTML = '<div class="pizza-wrap">' + svg + leg + '</div>';
     dados.forEach(function (x, k) {
-      var html = '<strong>' + esc(x.nome) + '</strong><br>' + pct(x.valor) + ' do total<br>Empenhado: ' + brl.format(x.valor) + '<br>Pago: ' + brl.format(x.pago) +
+      var html = '<strong>' + esc(x.nome) + '</strong><br>' + pct(x.valor) + ' do total<br>' + (opt.rotulo ? 'Valor: ' + brl.format(x.valor) : 'Empenhado: ' + brl.format(x.valor) + '<br>Pago: ' + brl.format(x.pago)) +
+        (x.desc ? '<br>' + esc(x.desc) : '') +
         (x.itens ? '<br><span style="opacity:.8">' + x.itens.map(esc).join('<br>') + '</span>' : '');
       box.querySelectorAll('[data-k="' + k + '"]').forEach(function (el) {
         ligarTip(el, html);
@@ -162,6 +192,49 @@
     $('#kpis').innerHTML = kpis.map(function (k) {
       return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>';
     }).join('');
+
+    // Receitas
+    var rec = d.receitas;
+    if (!rec) { $('#sec-rec').hidden = true; } else {
+      var it = {}; rec.itens.forEach(function (i) { it[i.chave] = i.valor; });
+      var cem = Math.round(100 * rec.propria / rec.total);
+      $('#rec-destaque').innerHTML = '<p>De cada <b>R$ 100</b> que entraram em ' + d.ano + ', <b>R$ ' + cem + '</b> foram arrecadados pela própria cidade. O resto veio da União e do Estado.</p>' +
+        '<div class="dest-num"><b>' + curto(rec.total) + '</b><span>arrecadados em ' + d.ano + (d.ano >= new Date().getFullYear() ? ' até agora' : '') + '</span></div>';
+      var transfListadas = ['fpm', 'icms', 'ipva', 'fundeb', 'sus', 'royalties'].reduce(function (a, k) { return a + (it[k] || 0); }, 0);
+      var fat = [
+        { nome: 'Impostos e taxas da cidade', empenhado: rec.propria, desc: 'IPTU, ISS, ITBI, Imposto de Renda retido, taxas e outras receitas próprias', cor: '#008a17' },
+        { nome: 'FPM', empenhado: it.fpm, desc: 'Fundo de Participação dos Municípios, repasse da União' },
+        { nome: 'ICMS', empenhado: it.icms, desc: 'parte do ICMS que o Estado repassa ao município' },
+        { nome: 'SUS', empenhado: it.sus, desc: 'repasses da União e do Estado para a saúde' },
+        { nome: 'FUNDEB', empenhado: it.fundeb, desc: 'fundo da educação básica' },
+        { nome: 'IPVA', empenhado: it.ipva, desc: 'metade do IPVA dos carros emplacados na cidade' },
+        { nome: 'Royalties de petróleo', empenhado: it.royalties, desc: 'compensação pela exploração de petróleo e gás' },
+        { nome: 'Outros repasses', empenhado: Math.max(0, rec.transferencias - transfListadas), desc: 'convênios, FNDE, assistência social e outras transferências', cor: CINZA }
+      ].filter(function (f) { return f.empenhado > 0; });
+      pizza('#pizza-rec', fat, 'Arrecadação', 99, { rotulo: 'arrecadados' });
+      var props = [
+        { k: 'iptu', n: 'IPTU', s: 'imposto sobre casas e terrenos' },
+        { k: 'iss', n: 'ISS', s: 'imposto sobre serviços' },
+        { k: 'ir', n: 'Imposto de Renda retido', s: 'IR descontado de servidores e fornecedores, que fica com o município' },
+        { k: 'iluminacao', n: 'Contribuição de iluminação pública', s: 'cobrada na conta de luz' },
+        { k: 'itbi', n: 'ITBI', s: 'imposto na compra e venda de imóveis' },
+        { k: 'taxas', n: 'Taxas', s: 'alvarás, licenças, fiscalização e serviços' },
+        { k: '_outras', n: 'Outras receitas próprias', s: 'rendimentos de aplicações, multas, aluguéis e serviços' }
+      ];
+      it._outras = rec.outras_proprias;
+      var maxP = Math.max.apply(null, props.map(function (p) { return it[p.k] || 0; }));
+      var cp = $('#rec-proprias'); cp.innerHTML = '';
+      props.forEach(function (p) {
+        var v = it[p.k] || 0; if (v <= 0) return;
+        var row = document.createElement('div'); row.className = 'barra'; row.tabIndex = 0;
+        row.innerHTML = '<div class="barra-rot"><strong>' + esc(p.n) + '</strong><small>' + esc(p.s) + '</small></div>' +
+          '<div class="barra-trilho"><div class="b-pago" style="top:6px;height:16px;width:' + (100 * v / maxP) + '%"></div></div>' +
+          '<div class="barra-val"><b>' + curto(v) + '</b><small>' + (Math.round(1000 * v / rec.propria) / 10).toLocaleString('pt-BR') + '% do que a cidade arrecada</small></div>';
+        ligarTip(row, '<strong>' + esc(p.n) + '</strong><br>' + brl.format(v));
+        cp.appendChild(row);
+      });
+      $('#nota-rec').textContent = 'Fonte: relatório de receitas do Portal da Transparência. Até 2017 o portal mostrava à parte o dinheiro que sai do FPM, do ICMS e do IPVA para o FUNDEB; aqui ele já está descontado em todos os anos, para dar para comparar.';
+    }
 
     // Orçamento: fonte e destino
     var orc = d.orcamento;

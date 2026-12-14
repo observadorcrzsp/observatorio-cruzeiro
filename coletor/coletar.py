@@ -280,6 +280,79 @@ def coletar_orcamento(id_ent, ano):
     return out
 
 
+# Receitas: cada linha do plano de contas cai na primeira categoria cujo nome bate.
+# Funciona nos dois planos de contas do portal (até 2017 e de 2018 em diante).
+CATEGORIAS_RECEITA = [
+    ("iptu", "IPTU", r"Propriedade Predial"),
+    ("itbi", "ITBI", r"Transmiss[aã]o .{0,3}Inter Vivos|Trasmiss[aã]o .{0,3}Inter Vivos"),
+    ("iss", "ISS", r"Impostos? sobre Servi[cç]os"),
+    ("ir", "Imposto de Renda retido", r"Imposto sobre a Renda"),
+    ("iluminacao", "Contribuição de iluminação pública", r"Ilumina[cç][aã]o P[uú]blica"),
+    ("taxas", "Taxas", r"^Taxas$"),
+    ("fpm", "FPM", r"Fundo de Participa[cç][aã]o dos Munic"),
+    ("icms", "ICMS (cota do município)", r"Cota.Parte do ICMS"),
+    ("ipva", "IPVA (cota do município)", r"Cota.Parte do IPVA"),
+    ("fundeb", "FUNDEB", r"^Transfer[eê]ncias? de Recursos do (Fundo de Manut|FUNDEB)"),
+    ("sus", "SUS", r"^Transf.{0,40}(Sistema [UÚ]nico de Sa[uú]de|\bSUS\b)"),
+    ("royalties", "Royalties de petróleo", r"Petr[oó]leo|Compensa[cç](ões|ão) Financeira"),
+]
+
+
+def coletar_receitas(id_ent, ano):
+    try:
+        d = get("execucao/receitas/proprias/receitas_proprias",
+                {"ano": ano, "id_entidade": id_ent, "dias": 0, "layout": "", "conta": ""})
+    except Exception as e:  # noqa: BLE001
+        print(f"aviso: receitas {ano}: {e}", file=sys.stderr)
+        return None
+    linhas = (d or {}).get("receitas_proprias") or []
+    if not linhas:
+        return None
+    val = lambda x: float(x.get("vl_periodo_f") or 0)  # noqa: E731
+    niv = lambda x: int(x.get("nivel") or 0)  # noqa: E731
+    total = sum(val(x) for x in linhas if niv(x) == 1 and not x["cd_plano_conta_rel"].startswith("9"))
+    deducoes = sum(val(x) for x in linhas if niv(x) == 1 and x["cd_plano_conta_rel"].startswith("9"))
+    propria = sum(val(x) for x in linhas if niv(x) == 2 and x["cd_plano_conta_rel"].startswith("1")
+                  and not x["cd_plano_conta_rel"].startswith("1.7"))
+    cats = {k: 0.0 for k, _, _ in CATEGORIAS_RECEITA}
+    comp = [(k, re.compile(rx, re.I)) for k, _, rx in CATEGORIAS_RECEITA]
+    nivel_marcado = None
+    for x in linhas:
+        n = niv(x)
+        if nivel_marcado is not None and n > nivel_marcado:
+            continue  # já contado pela conta-mãe
+        nivel_marcado = None
+        if x["cd_plano_conta_rel"].startswith("9"):
+            continue
+        nome = (x.get("ds_plano_conta") or "").strip()
+        for k, rx in comp:
+            if rx.search(nome):
+                cats[k] += val(x)
+                nivel_marcado = n
+                break
+    # Até 2017 o portal lista a parte que vai para o FUNDEB como "dedução" separada;
+    # de 2018 em diante os valores já vêm líquidos. Para os anos ficarem comparáveis, descontamos aqui.
+    for x in linhas:
+        if not x["cd_plano_conta_rel"].startswith("9"):
+            continue
+        m = re.search(r"FUNDEB\s*-\s*(FPM|ICMS|IPVA)\s*$", (x.get("ds_plano_conta") or "").strip(), re.I)
+        if m:
+            cats[m.group(1).lower()] += val(x)  # valor já é negativo
+    total += deducoes
+    itens = [{"chave": k, "nome": nome, "valor": round(cats[k], 2)} for k, nome, _ in CATEGORIAS_RECEITA]
+    soma = sum(i["valor"] for i in itens)
+    propria_listada = sum(cats[k] for k in ("iptu", "itbi", "iss", "ir", "iluminacao", "taxas"))
+    return {
+        "total": round(total, 2),
+        "propria": round(propria, 2),
+        "transferencias": round(total - propria, 2),
+        "outras_proprias": round(propria - propria_listada, 2),
+        "outras": round(total - soma - (propria - propria_listada), 2),
+        "deducoes_fundeb": round(deducoes, 2),  # até 2017: já descontadas do total e de FPM/ICMS/IPVA
+        "itens": itens,
+    }
+
+
 def indice(chave):
     """Junta o resumo de todos os anos já coletados em dados/<chave>-anos.json."""
     anos = []
@@ -297,6 +370,9 @@ def indice(chave):
             "contratos_sem_licitacao": sum(1 for c in d["contratos"] if c["sem_licitacao"] is True),
             "contratos_modalidade_informada": sum(1 for c in d["contratos"] if c["sem_licitacao"] is not None),
             "pagamentos_completos": d["gastos"].get("qualidade", {}).get("pagamentos_completos", True),
+            "receitas": None if not d.get("receitas") else {
+                "total": d["receitas"]["total"], "propria": d["receitas"]["propria"],
+                **{i["chave"]: i["valor"] for i in d["receitas"]["itens"]}},
             "atualizado_em": d["atualizado_em"],
         })
     with open(os.path.join(SAIDA, f"{chave}-anos.json"), "w", encoding="utf-8") as fh:
@@ -323,10 +399,14 @@ def main():
                     continue
                 with open(caminho, encoding="utf-8") as fh:
                     d = json.load(fh)
-                d["orcamento"] = coletar_orcamento(ent["id"], ano)
+                if os.environ.get("SO_ORCAMENTO") != "receitas":
+                    d["orcamento"] = coletar_orcamento(ent["id"], ano)
+                d["receitas"] = coletar_receitas(ent["id"], ano)
                 with open(caminho, "w", encoding="utf-8") as fh:
                     json.dump(d, fh, ensure_ascii=False, separators=(",", ":"))
-                print(ano, "orçamento", "ok" if d["orcamento"] else "indisponível")
+                print(ano, "orçamento", "ok" if d.get("orcamento") else "-", "receitas", "ok" if d.get("receitas") else "-")
+        for chave in ENTIDADES:
+            indice(chave)
         return
     for ano in anos:
         try:
@@ -349,6 +429,7 @@ def coletar_ano(ano):
         if oficial and abs(oficial - gastos["total"]["empenhado"]) > 1:
             raise SystemExit(f"Soma não confere com o portal: {gastos['total']['empenhado']} x {oficial}")
         orcamento = coletar_orcamento(ent["id"], ano)
+        receitas = coletar_receitas(ent["id"], ano)
         dados = {
             "entidade": chave, "ano": ano,
             "atualizado_em": datetime.now(BRT).strftime("%Y-%m-%dT%H:%M:%S-03:00"),
@@ -356,6 +437,7 @@ def coletar_ano(ano):
             "contratos": contratos,
             "gastos": gastos,
             "orcamento": orcamento,
+            "receitas": receitas,
         }
         caminho = os.path.join(SAIDA, f"{chave}-{ano}.json")
         with open(caminho, "w", encoding="utf-8") as fh:
