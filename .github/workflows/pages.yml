@@ -62,6 +62,7 @@ jobs:
           # Carimba a versão nos links de CSS/JS: o navegador nunca fica com a versão velha.
           V=$(git rev-parse --short HEAD)-$(date +%s)
           sed -i "s/__V__/$V/g" _site/*.html
+          echo "$V" > _site/versao.txt
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
