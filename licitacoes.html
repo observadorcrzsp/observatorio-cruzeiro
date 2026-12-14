@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Licitações · Observatório Cidadão de Cruzeiro</title>
+<meta name="description" content="Todas as licitações da Prefeitura de Cruzeiro-SP: o que está aberto, quem venceu, documentos e contratos. Dados oficiais, atualizados todo dia.">
+<link rel="icon" type="image/png" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css?v=__V__">
+</head>
+<body>
+
+<header>
+<div class="wrap top">
+<a class="marca" href="./"><img src="assets/icone.png" alt=""><span>Observatório Cidadão<br>de Cruzeiro</span></a>
+<nav aria-label="Principal">
+<a href="prefeitura.html">Prefeitura</a>
+<a href="licitacoes.html" aria-current="page">Licitações</a>
+<a href="./#orgaos">SAAE</a>
+<a href="./#orgaos">Câmara</a>
+<a href="./#orgaos">ESC</a>
+<a href="./#orgaos">Casos</a>
+<a class="btn" href="./#observador">Seja um observador</a>
+</nav>
+</div>
+</header>
+
+<section class="hero hero-painel">
+<div class="wrap">
+<div class="hero-txt">
+<p class="eyebrow-claro">Painel · Licitações da Prefeitura</p>
+<h1>O que a Prefeitura está comprando, e quem ganhou</h1>
+<p>Todas as licitações do ano em um lugar só: o que está aberto agora, o que já foi decidido, quem venceu, por quanto, e os documentos oficiais de cada uma.</p>
+<div class="ano-sel"><label for="sel-ano">Ano</label><select id="sel-ano"></select></div>
+<p class="atualizado" id="atualizado">Carregando dados…</p>
+</div>
+</div>
+</section>
+
+<main>
+<section class="wrap sec" aria-labelledby="t-resumo">
+<h2 id="t-resumo" class="vh">Resumo</h2>
+<div class="kpis" id="kpis"></div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-lista" id="lista">
+<h2 id="t-lista">Licitações de <span data-ano></span></h2>
+<p class="sub">Primeiro as que ainda recebem propostas, pela data mais próxima. Depois as que já passaram do prazo e esperam resultado. Por fim, as já decididas, das mais recentes para as mais antigas.</p>
+<div class="abas" role="tablist" aria-label="Situação" id="abas-sit">
+<button type="button" role="tab" aria-selected="true" data-sit="">Todas</button>
+<button type="button" role="tab" aria-selected="false" data-sit="Em andamento">Em andamento</button>
+<button type="button" role="tab" aria-selected="false" data-sit="Homologada">Homologadas</button>
+<button type="button" role="tab" aria-selected="false" data-sit="_fim">Revogadas ou canceladas</button>
+</div>
+<div class="filtros">
+<label>Buscar
+<input type="search" id="busca" placeholder="Objeto, empresa ou nº do edital"></label>
+<label>Secretaria
+<select id="f-sec"><option value="">Todas</option></select></label>
+<label>Tipo
+<select id="f-tipo"><option value="">Todos</option></select></label>
+<label>Ordenar
+<select id="f-ord">
+<option value="andamento">Pela ordem do processo</option>
+<option value="recentes">Mais recentes primeiro</option>
+<option value="valor">Maior valor primeiro</option>
+</select></label>
+</div>
+<p class="contagem" id="contagem" aria-live="polite"></p>
+<div id="lista-lic" class="lista-contr"></div>
+<button type="button" class="mais" id="mais">Ver mais</button>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-glos" id="glossario">
+<h2 id="t-glos">Como ler esta página</h2>
+<div class="glossario">
+<div><h3>Em andamento</h3><p>O edital está publicado e a disputa ainda não terminou. A data mostrada é o prazo para as empresas mandarem propostas.</p></div>
+<div><h3>Homologada</h3><p>A Prefeitura confirmou o resultado. A partir daqui pode assinar o contrato ou a ata com o vencedor.</p></div>
+<div><h3>Revogada ou cancelada</h3><p>A licitação foi desfeita antes do fim. A lei permite, mas exige justificativa, que fica no processo.</p></div>
+<div><h3>Registro de preço</h3><p>A Prefeitura não compra na hora: deixa um preço combinado por até um ano e vai comprando conforme precisa. Por isso o valor estimado é um teto, não uma compra certa. Esse tipo gera uma ata, não um contrato, e por isso muitas licitações homologadas aparecem sem contrato ligado.</p></div>
+<div><h3>Adesão</h3><p>A Prefeitura usa uma licitação feita por outro órgão (de outra cidade ou estado) em vez de fazer a sua.</p></div>
+<div><h3>Desconto</h3><p>Diferença entre o valor que a Prefeitura estimou e o valor pelo qual a licitação foi fechada.</p></div>
+</div>
+</section>
+
+<section class="wrap duo" id="fonte">
+<div class="box">
+<h2>De onde vêm os números</h2>
+<p>Tudo vem do <a href="https://pmcruzeiro.geosiap.net.br/portal-transparencia/home" rel="noopener">Portal da Transparência da Prefeitura de Cruzeiro</a>, seção Licitações. Um robô consulta o portal todo dia. Os documentos abrem direto do portal oficial. O portal só tem as licitações a partir de 2019.</p>
+<p>CPF nunca aparece aqui.</p>
+</div>
+<div class="box">
+<h2>Achou um erro?</h2>
+<p>Compare com o portal oficial. Se não bater, avise. Corrigimos rápido e a correção fica registrada, com data.</p>
+<a href="mailto:observatoriocruzeiro@gmail.com?subject=Erro%20no%20painel%20de%20licita%C3%A7%C3%B5es" style="font-weight:600">Avisar sobre um erro →</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="col">
+<img src="assets/logo.png" alt="Observatório Cidadão de Cruzeiro">
+<span>Iniciativa cidadã independente. Sem vínculo com a Prefeitura nem com a Câmara.</span>
+</div>
+<div class="links">
+<a href="#fonte">De onde vêm os números</a>
+<a href="https://instagram.com/observatoriocruzeiro" rel="noopener">Instagram</a>
+</div>
+</div>
+</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="assets/licitacoes.js?v=__V__"></script>
+</body>
+</html>

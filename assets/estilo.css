@@ -178,3 +178,17 @@ a.card:hover{border-color:var(--verde)}
 .mc.atual i{background:var(--verde)}
 .mc:hover i,.mc:focus i{background:var(--verde-esc)}
 .mult-eixo{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:4px}
+.selo-and{background:var(--azul-claro);color:#14466B}
+.tempo{list-style:none;display:flex;flex-wrap:wrap;gap:0;margin:16px 0 8px;padding:0;counter-reset:p}
+.tempo li{flex:1 1 140px;position:relative;padding:22px 10px 0 0;font-size:13px;color:var(--muted)}
+.tempo li::before{content:"";position:absolute;top:6px;left:0;right:0;height:3px;background:#E3DFDB}
+.tempo li::after{content:"";position:absolute;top:0;left:0;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid #D6D1CC;box-sizing:border-box}
+.tempo li.feito::before,.tempo li.feito::after{background:var(--verde);border-color:var(--verde)}
+.tempo li.agendado::after{border-color:#3A8FD6}
+.tempo li.parou::after{background:#C9A100;border-color:#C9A100}
+.tempo li span{display:block}.tempo li b{display:block;color:var(--tinta);font-size:14px;margin-top:2px}
+.docs{margin:0;padding-left:18px;columns:2;column-gap:28px}.docs li{margin-bottom:6px;break-inside:avoid}.docs small{color:var(--muted)}
+@media (max-width:640px){.docs{columns:1}.tempo li{flex-basis:45%;margin-bottom:10px}}
+.filtros label{min-width:0}
+.filtros input,.filtros select{width:100%;max-width:100%;box-sizing:border-box}
+@media (max-width:640px){.abas{display:flex;flex-wrap:wrap}.abas button{flex:1 1 auto;padding:8px 10px;font-size:14px}}

@@ -353,6 +353,137 @@ def coletar_receitas(id_ent, ano):
     }
 
 
+def _cnpj(doc):
+    d = digitos(doc)
+    if len(d) == 14:
+        return f"{d[:2]}.{d[2:5]}.{d[5:8]}/{d[8:12]}-{d[12:]}"
+    return None  # CPF nunca é publicado
+
+
+def situacao_simples(s):
+    s = (s or "").strip().lower()
+    if s.startswith("homolog"):
+        return "Homologada"
+    if s.startswith("revog"):
+        return "Revogada"
+    if s.startswith("cancel"):
+        return "Cancelada"
+    if s.startswith("desert"):
+        return "Deserta"
+    if s.startswith("fracass"):
+        return "Fracassada"
+    if s.startswith("suspen"):
+        return "Suspensa"
+    if s.startswith("aberto") or s.startswith("em andamento"):
+        return "Em andamento"
+    return (s[:1].upper() + s[1:]) if s else "Não informada"
+
+
+def coletar_licitacoes(id_ent, ano):
+    from concurrent.futures import ThreadPoolExecutor
+    try:
+        lista = get("licitacoes/licitacoes/index", {"ano": ano_js(ano), "id_entidade": id_ent}).get("licitacoes") or []
+    except Exception as e:  # noqa: BLE001
+        print(f"aviso: licitações {ano}: {e}", file=sys.stderr)
+        return None
+    if not lista:
+        return None
+
+    def detalhe(x):
+        idp = x["id_processo_compra"]
+        out = {}
+        for nome, caminho, params in (
+            ("processo", f"licitacoes/processo/{idp}", {}),
+            ("datas", "sup_processo_compra", {"id_processo_compra": idp}),
+            ("vencedores", "sup_itens", {"id_processo_compra": idp}),
+            ("anexos", "licitacoes/licitacoes/anexos.json", {"id_processo_compra": idp}),
+        ):
+            try:
+                out[nome] = get(caminho, params, tentativas=3, timeout=60)
+            except Exception as e:  # noqa: BLE001
+                print(f"aviso: {nome} {idp}: {e}", file=sys.stderr)
+                out[nome] = None
+        return x, out
+
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        res = list(ex.map(detalhe, lista))
+
+    itens = []
+    for x, det in res:
+        idp = x["id_processo_compra"]
+        proc = ((det.get("processo") or {}).get("processo")) or {}
+        datas = (((det.get("datas") or {}).get("processo_compra")) or [{}])[0] or {}
+        venc = {}
+        for v in det.get("vencedores") or []:
+            nome = (v.get("razao_social") or "").strip()
+            k = (nome, digitos(v.get("documento")))
+            venc.setdefault(k, 0.0)
+            venc[k] += reais(v.get("valor_total"))
+        vencedores = sorted(({"nome": k[0], "cnpj": _cnpj(k[1]), "pessoa_fisica": len(k[1]) == 11, "valor": round(val, 2)}
+                             for k, val in venc.items()), key=lambda z: -z["valor"])
+        anexos = [{"nome": (a.get("ds_licitacao_anexo") or a.get("nome_arquivo") or "Documento").strip(),
+                   "data": a.get("dt_inclusao"),
+                   "url": f"{API}/licitacoes/licitacoes/anexos.anexo?id_anexo={a['id_anexo']}&&id_processo_compra={idp}"}
+                  for a in (det.get("anexos") or []) if a.get("id_anexo")]
+        dt_proc = (datas.get("dt_processo_compra") or "")[:10] or None
+        hom = x.get("dt_homologacao")
+        if hom and "/" in hom:
+            dd, mm, aa = hom.split("/")
+            hom = f"{aa}-{mm}-{dd}"
+        unid = (x.get("ds_unidade_adm") or "").strip()
+        varias = unid.count("|") >= 1
+        itens.append({
+            "id": idp,
+            "edital": x.get("nr_edital") or x.get("nr_modalidade"),
+            "processo": f"{x.get('nr_processo_compra')}/{dt_proc[:4] if dt_proc else x.get('ano_modalidade')}",
+            "modalidade": x.get("ds_modalidade"),
+            "tipo": x.get("ds_tp_aquisicao"),
+            "lei": x.get("lei"),
+            "secretaria": "Várias secretarias" if varias else (unid.title().replace(" De ", " de ").replace(" Da ", " da ").replace(" Do ", " do ").replace(" E ", " e ") if unid and unid != "-" else "Não informada"),
+            "objeto": re.sub(r"\s+", " ", x.get("objeto") or "").strip(),
+            "situacao": situacao_simples(x.get("ds_st_processo_compra")),
+            "situacao_detalhe": re.sub(r"\s+", " ", x.get("ds_st_processo_compra") or "").strip(),
+            "valor_estimado": reais(x.get("vl_estimado")),
+            "valor_homologado": float(proc.get("vl_total_homologado") or 0) or None,
+            "datas": {
+                "processo": dt_proc,
+                "propostas_ate": (proc.get("data_encerramento_proposta") or "")[:16] or None,
+                "julgamento": (datas.get("dt_julgamento") or "")[:16] or None,
+                "homologacao": hom or (datas.get("dt_homologacao") or None),
+            },
+            "modo_disputa": proc.get("modo_disputa"),
+            "pncp": proc.get("situacao_pncp"),
+            "vencedores": vencedores,
+            "anexos": anexos,
+        })
+    return itens
+
+
+def salvar_licitacoes(chave, id_ent, ano):
+    itens = coletar_licitacoes(id_ent, ano)
+    if itens is None:
+        return False
+    # Liga cada licitação aos contratos assinados com o mesmo número de processo.
+    contratos = {}
+    for nome in os.listdir(SAIDA):
+        if re.fullmatch(rf"{chave}-\d{{4}}\.json", nome):
+            with open(os.path.join(SAIDA, nome), encoding="utf-8") as fh:
+                for c in json.load(fh).get("contratos", []):
+                    k = re.sub(r"\s+", "", c.get("processo") or "")
+                    if k:
+                        contratos.setdefault(k, []).append({k2: c[k2] for k2 in ("numero", "contratado", "valor_total", "assinatura", "pdf")})
+    for i in itens:
+        i["contratos"] = contratos.get(i["processo"], [])
+    with open(os.path.join(SAIDA, f"licitacoes-{chave}-{ano}.json"), "w", encoding="utf-8") as fh:
+        json.dump({"entidade": chave, "ano": ano, "atualizado_em": datetime.now(BRT).strftime("%Y-%m-%dT%H:%M:%S-03:00"),
+                   "fonte": PORTAL, "licitacoes": itens}, fh, ensure_ascii=False, separators=(",", ":"))
+    anos = sorted(int(m.group(1)) for n in os.listdir(SAIDA) if (m := re.fullmatch(rf"licitacoes-{chave}-(\d{{4}})\.json", n)))
+    with open(os.path.join(SAIDA, f"licitacoes-{chave}-anos.json"), "w", encoding="utf-8") as fh:
+        json.dump({"anos": anos}, fh)
+    print(f"OK licitações {chave} {ano}: {len(itens)}")
+    return True
+
+
 def indice(chave):
     """Junta o resumo de todos os anos já coletados em dados/<chave>-anos.json."""
     anos = []
@@ -391,6 +522,11 @@ def main():
     else:
         anos = [int(arg)]
     os.makedirs(SAIDA, exist_ok=True)
+    if os.environ.get("SO_LICITACOES"):
+        for ano in anos:
+            for chave, ent in ENTIDADES.items():
+                salvar_licitacoes(chave, ent["id"], ano)
+        return
     if os.environ.get("SO_ORCAMENTO"):
         for ano in anos:
             for chave, ent in ENTIDADES.items():
@@ -417,6 +553,13 @@ def main():
             print(f"ERRO {ano}: {e}", file=sys.stderr)
     for chave in ENTIDADES:
         indice(chave)
+    if len(anos) == 1:
+        for chave, ent in ENTIDADES.items():
+            for a_ in (anos[0] - 1, anos[0]):
+                try:
+                    salvar_licitacoes(chave, ent["id"], a_)
+                except Exception as e:  # noqa: BLE001
+                    print(f"ERRO licitações {a_}: {e}", file=sys.stderr)
 
 
 def coletar_ano(ano):
