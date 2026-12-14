@@ -1,12 +1,15 @@
-name: Publicar site
+name: Coletar dados e publicar site
 
 on:
   push:
     branches: [main]
+  schedule:
+    # Todo dia às 5h17 (horário de Brasília) = 8h17 UTC
+    - cron: "17 8 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -15,19 +18,47 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  coletar:
+    # No push, só publica. No horário agendado ou no botão, coleta antes.
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar Portal da Transparência
+        run: python3 coletor/coletar.py
+      - name: Guardar dados novos
+        run: |
+          git config user.name "Robô do Observatório"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/
+          if git diff --cached --quiet; then
+            echo "Sem mudanças nos dados."
+          else
+            git commit -m "Dados atualizados em $(TZ=America/Sao_Paulo date +'%d/%m/%Y %H:%M')"
+            git push
+          fi
+
+  publicar:
+    needs: coletar
+    # Publica mesmo se a coleta falhar: o site continua com os últimos dados bons.
+    if: always()
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/configure-pages@v5
       - name: Montar pasta do site
         run: |
           mkdir -p _site
-          cp index.html _site/
-          cp -r assets _site/
+          cp index.html prefeitura.html _site/
+          cp -r assets dados _site/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

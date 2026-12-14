@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""Robô do Observatório Cidadão de Cruzeiro.
+
+Coleta dados do Portal da Transparência (GeoSiap) e grava um JSON já
+processado para o site. Nenhum CPF é gravado: pessoas físicas entram só
+como total agregado nos gastos e, nos contratos, só com o nome.
+
+Uso: python3 coletor/coletar.py [ano]   (padrão: ano corrente)
+Só usa a biblioteca padrão do Python.
+"""
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from collections import defaultdict
+from datetime import datetime, timezone, timedelta
+
+API = "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api"
+PORTAL = "https://pmcruzeiro.geosiap.net.br/portal-transparencia"
+BRT = timezone(timedelta(hours=-3))
+SAIDA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dados")
+
+ENTIDADES = {"prefeitura": {"id": 2, "cnpj_proprio": "46.668.596/0001-01"}}
+
+# Órgãos públicos, tributos e encargos: não entram no ranking de fornecedores.
+ORGAO_PUBLICO = re.compile(
+    r"MINISTERIO|MINISTÉRIO|INSS|INSTITUTO NACIONAL DO SEGURO|TRIBUNAL|DESENVOLVE SP|"
+    r"SECRETARIA D[EA]|FUNDO MUNICIPAL|PREFEITURA|^MUNICIPIO|^MUNICÍPIO|^ESTADO DE|"
+    r"DEPARTAMENTO|DEPART\.|DETRAN|PRODESP|SERPRO|CORREIOS|CAIXA ECONOMICA|"
+    r"BANCO DO BRASIL|CONSELHO REGIONAL|RECEITA FEDERAL|PASEP|CAMARA MUNICIPAL|"
+    r"SERVI[CÇ]O AUT[OÔ]NOMO DE [AÁ]GUA",
+    re.I,
+)
+
+
+def get(caminho, params, tentativas=4, timeout=180):
+    url = f"{API}/{caminho}?{urllib.parse.urlencode(params)}"
+    req = urllib.request.Request(url, headers={
+        "Accept": "application/json",
+        "User-Agent": "ObservatorioCidadaoCruzeiro/1.0 (+https://observatoriocruzeiro.github.io)",
+    })
+    for i in range(tentativas):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except Exception as e:  # noqa: BLE001
+            if i == tentativas - 1:
+                raise RuntimeError(f"falha em {url}: {e}") from e
+            time.sleep(5 * (i + 1))
+
+
+def ano_js(ano):
+    # O portal espera o ano no formato de data do JavaScript.
+    return f"Thu Dec 31 {ano} 00:00:00 GMT-0300 (Horário Padrão de Brasília)"
+
+
+def reais(s):
+    """'R$ 1.234,56' / '- 0.00' / '-' / '905505.6' -> float"""
+    if s is None:
+        return 0.0
+    s = str(s).replace("R$", "").strip()
+    neg = s.startswith("-")
+    s = s.lstrip("- ").strip()
+    if not s:
+        return 0.0
+    f = float(s.replace(".", "").replace(",", ".")) if "," in s else float(s)
+    return -f if neg else f
+
+
+def digitos(s):
+    return re.sub(r"\D", "", s or "")
+
+
+def sem_licitacao(modalidade):
+    m = (modalidade or "").lower()
+    return "dispensa" in m or "inexigibilidade" in m
+
+
+def natureza(objeto):
+    # O objeto do empenho começa com a natureza da despesa: "Vencimentos e Salários : ..."
+    return (objeto or "").split(" : ")[0].split(":")[0].strip() or "Não informado"
+
+
+def coletar_contratos(id_ent, ano):
+    brutos = get("licitacoes/contratos/contratos", {"ano": ano_js(ano), "id_entidade": id_ent})["contratos"]
+    contratos = []
+    for c in brutos:
+        pf = len(digitos(c.get("cnpj"))) == 11
+        ajustes = []
+        if c.get("ajustes"):
+            for a in get("licitacoes/contratos/ajustes", {"id_contrato": c["id_contrato"]}).get("ajustes") or []:
+                ajustes.append({
+                    "tipo": a.get("tipo_ajuste"),
+                    "numero": a.get("nr_aditivo"),
+                    "data": a.get("dt_aditivo"),
+                    "fim_vigencia": a.get("dt_fim_vigencia"),
+                    "movimento": a.get("tipo_movimento"),
+                    "valor": reais(a.get("valor")),
+                    "objeto": (a.get("objeto") or "").strip(),
+                })
+        pdf = None
+        try:
+            anexos = get("licitacoes/contratos/anexos", {"id_contrato": c["id_contrato"]}) or []
+            principais = [a for a in anexos if re.match(r"\s*CONTRATO", a.get("ds_anexo") or "", re.I)]
+            escolhido = (principais or anexos or [None])[0]
+            if escolhido and escolhido.get("download"):
+                pdf = f"{API}/licitacoes/contratos/anexos.anexo?id_anexo={escolhido['download'][0]['id_anexo']}"
+        except Exception as e:  # noqa: BLE001
+            print("aviso: anexos", c["id_contrato"], e, file=sys.stderr)
+        contratos.append({
+            "id": c["id_contrato"],
+            "numero": re.sub(r"\s+", "", c["contrato"]),
+            "objeto": re.sub(r"\s+", " ", c.get("objeto") or "").strip(),
+            "contratado": c.get("nome_razao"),
+            "cnpj": None if pf else c.get("cnpj"),  # CPF nunca sai daqui
+            "pessoa_fisica": pf,
+            "secretaria": (c.get("ds_unidade") or "").title().replace(" De ", " de ").replace(" Da ", " da ").replace(" E ", " e ").replace(" Do ", " do "),
+            "modalidade": c.get("modalidade"),
+            "sem_licitacao": sem_licitacao(c.get("modalidade")),
+            "processo": c.get("processo"),
+            "assinatura": c.get("dt_assinatura"),
+            "inicio": c.get("dt_inicio_contrato"),
+            "fim": c.get("dt_termino_contrato"),
+            "situacao": c.get("situacao"),
+            "valor_inicial": reais(c.get("vl_inicial_f")),
+            "valor_total": reais(c.get("vl_total_f")),
+            "ajustes": ajustes,
+            "pdf": pdf,
+        })
+    contratos.sort(key=lambda x: -x["valor_total"])
+    return contratos
+
+
+def coletar_gastos(id_ent, ano, cnpj_proprio):
+    d = get("execucao/empenhos/empenhos",
+            {"ano": ano, "id_entidade": id_ent, "dt_inicio_mes": "", "dt_final_mes": ""}, timeout=300)
+    emp = d["empenhos"]
+    grupos = {k: {"empenhado": 0.0, "liquidado": 0.0, "pago": 0.0, "empenhos": 0}
+              for k in ("folha", "orgaos", "empresas", "pessoas")}
+    forn = defaultdict(lambda: {"empenhado": 0.0, "liquidado": 0.0, "pago": 0.0, "empenhos": 0,
+                                "sem_licitacao": 0.0, "naturezas": defaultdict(float)})
+    nat = defaultdict(lambda: {"empenhado": 0.0, "pago": 0.0})
+    mes = defaultdict(float)
+    mod = defaultdict(lambda: {"empenhado": 0.0, "empenhos": 0})
+    pessoas = set()
+    for x in emp:
+        ve, vl, vp = reais(x["vl_empenhado_per"]), reais(x["vl_liquidado_per"]), reais(x["vl_pago_per"])
+        doc = x.get("documento_formatado") or ""
+        nome = (x.get("nome_razao") or "").strip()
+        if doc == cnpj_proprio:
+            g = "folha"
+        elif len(digitos(doc)) == 11:
+            g = "pessoas"
+            pessoas.add(digitos(doc))
+        elif ORGAO_PUBLICO.search(nome):
+            g = "orgaos"
+        else:
+            g = "empresas"
+        for k, v in (("empenhado", ve), ("liquidado", vl), ("pago", vp)):
+            grupos[g][k] += v
+        grupos[g]["empenhos"] += 1
+        n = natureza(x.get("objeto"))
+        nat[n]["empenhado"] += ve
+        nat[n]["pago"] += vp
+        mes[(x.get("dt_empenho") or "")[:7]] += ve
+        m = x.get("ds_tp_modalidade") or "Não informado"
+        mod[m]["empenhado"] += ve
+        mod[m]["empenhos"] += 1
+        if g == "empresas":
+            f = forn[(nome, doc)]
+            f["empenhado"] += ve
+            f["liquidado"] += vl
+            f["pago"] += vp
+            f["empenhos"] += 1
+            f["naturezas"][n] += ve
+            if sem_licitacao(m):
+                f["sem_licitacao"] += ve
+    fornecedores = []
+    for (nome, doc), f in forn.items():
+        principal = max(f["naturezas"].items(), key=lambda kv: kv[1])[0] if f["naturezas"] else ""
+        fornecedores.append({
+            "nome": nome, "cnpj": doc,
+            "empenhado": round(f["empenhado"], 2), "liquidado": round(f["liquidado"], 2),
+            "pago": round(f["pago"], 2), "empenhos": f["empenhos"],
+            "sem_licitacao": round(f["sem_licitacao"], 2), "principal": principal,
+        })
+    fornecedores.sort(key=lambda x: -x["empenhado"])
+    r2 = lambda dct: {k: round(v, 2) if isinstance(v, float) else v for k, v in dct.items()}  # noqa: E731
+    grupos["pessoas"]["quantidade"] = len(pessoas)
+    return {
+        "total": {
+            "empenhado": round(sum(g["empenhado"] for g in grupos.values()), 2),
+            "liquidado": round(sum(g["liquidado"] for g in grupos.values()), 2),
+            "pago": round(sum(g["pago"] for g in grupos.values()), 2),
+            "empenhos": len(emp),
+            "conferencia_portal": d.get("totais"),
+        },
+        "grupos": {k: r2(v) for k, v in grupos.items()},
+        "por_mes": [{"mes": k, "empenhado": round(v, 2)} for k, v in sorted(mes.items()) if k],
+        "por_natureza": sorted(({"natureza": k, **r2(v)} for k, v in nat.items()), key=lambda x: -x["empenhado"])[:15],
+        "por_modalidade": sorted(({"modalidade": k, **r2(v)} for k, v in mod.items()), key=lambda x: -x["empenhado"]),
+        "fornecedores": fornecedores,
+    }
+
+
+def main():
+    ano = int(sys.argv[1]) if len(sys.argv) > 1 else datetime.now(BRT).year
+    os.makedirs(SAIDA, exist_ok=True)
+    for chave, ent in ENTIDADES.items():
+        print(f"Coletando {chave} {ano}…")
+        contratos = coletar_contratos(ent["id"], ano)
+        gastos = coletar_gastos(ent["id"], ano, ent["cnpj_proprio"])
+        # Conferência: o total somado tem de bater com o total do próprio portal.
+        oficial = reais((gastos["total"]["conferencia_portal"] or {}).get("total_empenhado_per"))
+        if oficial and abs(oficial - gastos["total"]["empenhado"]) > 1:
+            raise SystemExit(f"Soma não confere com o portal: {gastos['total']['empenhado']} x {oficial}")
+        dados = {
+            "entidade": chave, "ano": ano,
+            "atualizado_em": datetime.now(BRT).strftime("%Y-%m-%dT%H:%M:%S-03:00"),
+            "fonte": PORTAL,
+            "contratos": contratos,
+            "gastos": gastos,
+        }
+        caminho = os.path.join(SAIDA, f"{chave}-{ano}.json")
+        with open(caminho, "w", encoding="utf-8") as fh:
+            json.dump(dados, fh, ensure_ascii=False, separators=(",", ":"))
+        if ano == datetime.now(BRT).year:  # cópia "atual", que o site abre
+            with open(os.path.join(SAIDA, f"{chave}.json"), "w", encoding="utf-8") as fh:
+                json.dump(dados, fh, ensure_ascii=False, separators=(",", ":"))
+        print(f"OK {caminho}: {len(contratos)} contratos, {gastos['total']['empenhos']} empenhos, "
+              f"{len(gastos['fornecedores'])} fornecedores")
+
+
+if __name__ == "__main__":
+    main()

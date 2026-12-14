@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prefeitura · Observatório Cidadão de Cruzeiro</title>
+<meta name="description" content="Quanto a Prefeitura de Cruzeiro-SP comprometeu, pagou e contratou. Dados oficiais do Portal da Transparência, atualizados todo dia.">
+<link rel="icon" type="image/png" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+
+<header>
+<div class="wrap top">
+<a class="marca" href="./"><img src="assets/icone.png" alt=""><span>Observatório Cidadão<br>de Cruzeiro</span></a>
+<nav aria-label="Principal">
+<a href="prefeitura.html" aria-current="page">Prefeitura</a>
+<a href="./#orgaos">SAAE</a>
+<a href="./#orgaos">Câmara</a>
+<a href="./#orgaos">ESC</a>
+<a href="./#orgaos">Casos</a>
+<a class="btn" href="./#observador">Seja um observador</a>
+</nav>
+</div>
+</header>
+
+<section class="hero hero-painel">
+<div class="wrap">
+<div class="hero-txt">
+<p class="eyebrow-claro">Painel · Prefeitura Municipal</p>
+<h1>Para onde foi o dinheiro da Prefeitura em <span data-ano>2026</span>?</h1>
+<p>Quanto a Prefeitura de Cruzeiro comprometeu, pagou e contratou no ano. Os números vêm do Portal da Transparência e se atualizam sozinhos todo dia.</p>
+<p class="atualizado" id="atualizado">Carregando dados…</p>
+</div>
+</div>
+</section>
+
+<main>
+
+<section class="wrap sec" aria-labelledby="t-resumo">
+<h2 id="t-resumo" class="vh">Resumo</h2>
+<div class="kpis" id="kpis"></div>
+<p class="nota-mini">Empenho, liquidação e pagamento são as três etapas de toda despesa pública. <a href="#glossario">Entenda cada uma</a>.</p>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-grupos">
+<h2 id="t-grupos">Quem recebe</h2>
+<p class="sub">Todo o dinheiro empenhado no ano, dividido em quatro grupos.</p>
+<div class="painel-box">
+<div class="legenda" aria-hidden="true"><span><i class="lg lg-emp"></i>Empenhado</span><span><i class="lg lg-pago"></i>Pago</span></div>
+<div id="grupos" class="barras"></div>
+</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-mes">
+<h2 id="t-mes">Mês a mês</h2>
+<p class="sub">Valor empenhado em cada mês. Janeiro costuma ser alto porque muitos contratos do ano inteiro são empenhados de uma vez.</p>
+<div class="painel-box"><div id="meses" class="colunas" role="img"></div></div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-forn" id="fornecedores">
+<h2 id="t-forn">Empresas e entidades que mais receberam</h2>
+<p class="sub">Fornecedores, prestadores de serviço e entidades conveniadas. Ficam de fora a folha de pagamento, os órgãos públicos e as pessoas físicas.</p>
+<div class="filtros">
+<label>Buscar empresa ou CNPJ
+<input type="search" id="busca-forn" placeholder="Ex.: terraplenagem, 34.534.371"></label>
+</div>
+<div class="painel-box tabela-box">
+<table class="tabela" id="tab-forn">
+<thead><tr><th scope="col">Empresa ou entidade</th><th scope="col" class="r">Empenhado</th><th scope="col" class="r">Pago</th><th scope="col" class="r">Sem licitação</th></tr></thead>
+<tbody></tbody>
+</table>
+<button type="button" class="mais" id="mais-forn">Ver mais</button>
+</div>
+<p class="nota-mini">Para conferir os empenhos de uma empresa: abra <a id="link-empenhos" href="#" rel="noopener">Empenhos no Portal da Transparência</a>, escolha o ano e busque pelo nome.</p>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-contr" id="contratos">
+<h2 id="t-contr">Contratos assinados em <span data-ano>2026</span></h2>
+<p class="sub">Cada contrato tem link para o documento assinado, direto do portal oficial.</p>
+<div class="filtros">
+<label>Buscar
+<input type="search" id="busca-contr" placeholder="Empresa, objeto ou número"></label>
+<label>Como foi contratado
+<select id="filtro-mod">
+<option value="">Todos</option>
+<option value="com">Com licitação</option>
+<option value="sem">Sem licitação (dispensa ou inexigibilidade)</option>
+</select></label>
+<label>Secretaria
+<select id="filtro-sec"><option value="">Todas</option></select></label>
+</div>
+<p class="contagem" id="contagem-contr" aria-live="polite"></p>
+<div id="lista-contr" class="lista-contr"></div>
+<button type="button" class="mais" id="mais-contr">Ver mais contratos</button>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-glos" id="glossario">
+<h2 id="t-glos">Como ler este painel</h2>
+<div class="glossario">
+<div><h3>Empenhado</h3><p>A Prefeitura reservou o dinheiro no orçamento para uma despesa. É o compromisso de pagar, ainda sem entrega.</p></div>
+<div><h3>Liquidado</h3><p>A entrega foi conferida: o serviço foi prestado ou o material chegou, e a Prefeitura atestou.</p></div>
+<div><h3>Pago</h3><p>O dinheiro saiu da conta da Prefeitura para quem forneceu.</p></div>
+<div><h3>Sem licitação</h3><p>Contratação por dispensa ou inexigibilidade. A lei permite esses caminhos em casos específicos, como convênios com hospitais, valores baixos ou serviço que só uma empresa presta. Não quer dizer irregularidade: quer dizer que vale ler a justificativa no processo.</p></div>
+<div><h3>Aditivo</h3><p>Mudança num contrato já assinado: mais prazo, mais valor, menos valor ou rescisão.</p></div>
+<div><h3>Valor do contrato</h3><p>É o valor registrado no portal. Em alguns contratos ele é só uma estimativa (por exemplo, honorários que só são pagos em caso de êxito). Quando sabemos disso, avisamos no próprio contrato.</p></div>
+</div>
+</section>
+
+<section class="wrap duo" id="fonte">
+<div class="box">
+<h2>De onde vêm os números</h2>
+<p>Tudo vem do <a id="link-portal" href="https://pmcruzeiro.geosiap.net.br/portal-transparencia/home" rel="noopener">Portal da Transparência da Prefeitura de Cruzeiro</a>. Um robô consulta o portal todo dia, soma os valores e confere se o total bate com o total que o próprio portal mostra. Nada é digitado à mão, exceto as notas explicativas, que dizem de onde tiraram a informação.</p>
+<p>CPF nunca aparece aqui. Pagamentos a pessoas físicas entram só no total.</p>
+</div>
+<div class="box">
+<h2>Achou um erro?</h2>
+<p>Compare com o portal oficial. Se não bater, avise. Corrigimos rápido e a correção fica registrada, com data.</p>
+<a href="mailto:observatoriocruzeiro@gmail.com?subject=Erro%20no%20painel%20da%20Prefeitura" style="font-weight:600">Avisar sobre um erro →</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<div class="col">
+<img src="assets/logo.png" alt="Observatório Cidadão de Cruzeiro">
+<span>Iniciativa cidadã independente. Sem vínculo com a Prefeitura nem com a Câmara.</span>
+</div>
+<div class="links">
+<a href="#fonte">De onde vêm os números</a>
+<a href="https://instagram.com/observatoriocruzeiro" rel="noopener">Instagram</a>
+</div>
+</div>
+</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="assets/prefeitura.js"></script>
+</body>
+</html>

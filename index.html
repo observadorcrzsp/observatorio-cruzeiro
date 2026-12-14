@@ -9,64 +9,7 @@
 <link rel="icon" type="image/png" href="assets/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<style>
-:root{--verde:#237A16;--verde-esc:#1A5C10;--azul:#8AD4FF;--azul-claro:#DDF1FC;--tinta:#151515;--muted:#4A4A4A;--borda:#DCD8D5;--fundo:#EFEEEC;--tint:#E8F3E4}
-*{box-sizing:border-box}
-body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--tinta);background:var(--fundo)}
-a{color:var(--verde)}a:hover{color:var(--verde-esc)}
-h1,h2,h3,.gro{font-family:'Space Grotesk',sans-serif}
-.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
-header{background:#fff;border-bottom:1px solid var(--borda)}
-.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
-.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tinta)}
-.marca img{width:52px;height:50px;object-fit:contain}
-.marca span{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;line-height:1.15}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:18px;font-size:15px;font-weight:500}
-nav a{color:var(--tinta);text-decoration:none}
-.btn{display:inline-block;background:var(--verde);color:#fff!important;padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:600;border:0;font:inherit;cursor:pointer}
-.hero{background:var(--verde);color:#fff}
-.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:40px;padding-top:64px;padding-bottom:56px}
-.hero-txt{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:20px}
-.hero h1{margin:0;font-size:clamp(36px,5.5vw,64px);line-height:1.04}
-.hero mark{background:var(--azul);color:var(--tinta);padding:0 10px}
-.hero p{margin:0;font-size:19px;line-height:1.55;max-width:660px;color:#EEF7EB}
-.hero img{flex:1 1 220px;max-width:320px;width:100%;height:auto}
-.busca{display:flex;flex-wrap:wrap;gap:10px;max-width:660px;margin-top:6px}
-.busca label{flex:1 1 300px;display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
-.busca input{padding:15px 16px;border-radius:8px;border:0;font:inherit;font-size:17px;font-weight:400}
-.busca button{align-self:flex-end;background:var(--azul);color:var(--tinta);border:0;padding:15px 24px;border-radius:8px;font:inherit;font-weight:700;cursor:not-allowed}
-.sec{padding-top:56px;padding-bottom:24px}
-.sec h2{margin:0 0 8px;font-size:34px}
-.sub{margin:0 0 28px;font-size:17px;color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:24px;text-decoration:none;color:var(--tinta);display:flex;flex-direction:column;gap:12px}
-.ico{width:52px;height:52px;border-radius:12px;background:var(--tint);color:var(--verde);display:flex;align-items:center;justify-content:center}
-.card-h{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.card-h strong{font-family:'Space Grotesk',sans-serif;font-size:22px}
-.selo{font-size:12px;font-weight:700;padding:4px 8px;border-radius:4px;background:var(--tint);color:var(--verde-esc)}
-.selo.breve{background:#FFF4CC;color:#6B5300}
-.card p{margin:0;font-size:15px;line-height:1.5;color:var(--muted);flex-grow:1}
-.num{border-top:1px solid #E8E5E2;padding-top:12px}
-.num b{display:block;font-family:'Space Grotesk',sans-serif;font-size:22px}
-.num small{font-size:13px;color:var(--muted)}
-.entrar{font-weight:600;font-size:15px;color:var(--verde)}
-.obs{background:var(--azul-claro);border-radius:14px;padding:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px}
-.obs .eyebrow{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--verde-esc)}
-.obs h2{margin:12px 0;font-size:38px;line-height:1.1}
-.obs p,.obs li{font-size:16px;line-height:1.65;color:#3A3A3A}
-.obs ul{margin:0;padding-left:20px}
-.obs .cta{display:flex;flex-direction:column;justify-content:center;gap:14px}
-.obs .cta .btn{text-align:center;padding:16px}
-.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;padding-top:24px;padding-bottom:56px}
-.box{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:12px}
-.box h2{margin:0;font-size:26px}
-.box p{margin:0;font-size:16px;line-height:1.6;color:var(--muted)}
-footer{border-top:1px solid var(--borda);background:#fff}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:28px;padding-bottom:28px;font-size:14px;color:var(--muted)}
-footer img{width:200px;height:auto;margin-bottom:8px}
-footer .col{display:flex;flex-direction:column;gap:4px}
-footer .links{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
-</style>
+<link rel="stylesheet" href="assets/estilo.css">
 </head>
 <body>
 
@@ -74,7 +17,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
 <div class="wrap top">
 <a class="marca" href="./"><img src="assets/icone.png" alt=""><span>Observatório Cidadão<br>de Cruzeiro</span></a>
 <nav aria-label="Principal">
-<a href="#orgaos">Prefeitura</a>
+<a href="prefeitura.html">Prefeitura</a>
 <a href="#orgaos">SAAE</a>
 <a href="#orgaos">Câmara</a>
 <a href="#orgaos">ESC</a>
@@ -104,11 +47,11 @@ footer .links{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
 <p class="sub">Escolha um órgão. Os números se atualizam sozinhos todos os dias.</p>
 <div class="cards">
 
-<a class="card" href="#orgaos">
+<a class="card" href="prefeitura.html">
 <div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M4 10h16"/><path d="M12 3 4 8v2h16V8z"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8"/></svg></div>
-<div class="card-h"><strong>Prefeitura</strong><span class="selo breve">Em breve</span></div>
-<p>Licitações, contratos, aditivos e pagamentos.</p>
-<div class="num"><b>R$ —</b><small>contratados em 2026</small></div>
+<div class="card-h"><strong>Prefeitura</strong><span class="selo">No ar</span></div>
+<p>Contratos, aditivos, pagamentos e quem mais recebe.</p>
+<div class="num"><b id="num-pref">R$ —</b><small>empenhados em <span id="ano-pref">2026</span></small></div>
 <span class="entrar">Entrar →</span>
 </a>
 
@@ -185,7 +128,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
 <div class="col">
 <img src="assets/logo.png" alt="Observatório Cidadão de Cruzeiro">
 <span>Iniciativa cidadã independente. Sem vínculo com a Prefeitura nem com a Câmara.</span>
-<span>Versão de teste — dados ainda não coletados.</span>
+<span>Versão de teste.</span>
 </div>
 <div class="links">
 <a href="#orgaos">De onde vêm os números</a>
@@ -194,5 +137,10 @@ footer .links{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
 </div>
 </footer>
 
+<script>
+fetch('dados/prefeitura.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
+var v=d.gastos.total.empenhado;document.getElementById('num-pref').textContent='R$ '+(v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mi';
+document.getElementById('ano-pref').textContent=d.ano;}).catch(function(){});
+</script>
 </body>
 </html>
