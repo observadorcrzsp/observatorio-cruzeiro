@@ -196,3 +196,13 @@ a.card:hover{border-color:var(--verde)}
 .contato-email span{font-weight:600;font-size:15px;word-break:break-all}
 .btn-sec{background:#fff;border:1px solid var(--verde);color:var(--verde);padding:8px 14px;border-radius:6px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 #contato .box{display:flex;flex-direction:column;gap:12px}
+/* Faixa verde compacta nos painéis, com o logo */
+.hero-painel .wrap{padding-top:28px;padding-bottom:26px;gap:24px;flex-wrap:nowrap}
+.hero-painel .hero-txt{gap:10px}
+.hero-painel h1{font-size:clamp(26px,3vw,38px);line-height:1.1}
+.hero-painel .hero-txt>p:not(.eyebrow-claro){font-size:16px;max-width:820px}
+.hero-linha{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:4px}
+.hero-linha .atualizado{margin:0}
+.hero-logo{flex:0 0 auto;width:112px;height:112px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.hero .hero-logo img{width:84px;height:84px;max-width:none;flex:none}
+@media (max-width:760px){.hero-logo{display:none}.hero-painel .wrap{flex-wrap:wrap}}
