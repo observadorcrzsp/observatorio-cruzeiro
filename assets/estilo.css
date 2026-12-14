@@ -131,3 +131,11 @@ a.card:hover{border-color:var(--verde)}
 .tabela th,.tabela td{padding:12px 10px}
 .c-corpo dl{grid-template-columns:1fr}.c-corpo dt{margin-top:6px}
 }
+.ano-sel{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600}
+.ano-sel select{padding:8px 12px;border-radius:8px;border:0;font:inherit;font-weight:600;background:#fff;color:var(--tinta)}
+.colunas-anos .col{text-decoration:none}
+.colunas-anos .col-barra{background:#8FC384}
+.colunas-anos .col.atual .col-barra{background:var(--verde)}
+.colunas-anos .col.atual span{color:var(--tinta);font-weight:700}
+.colunas-anos .col:hover .col-barra,.colunas-anos .col:focus .col-barra{background:var(--verde-esc)}
+.aviso{background:#FFF4CC;color:#3D3000;border-radius:10px;padding:14px 18px;font-size:15px;line-height:1.55;margin:0 0 18px}

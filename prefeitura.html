@@ -33,6 +33,7 @@
 <p class="eyebrow-claro">Painel · Prefeitura Municipal</p>
 <h1>Para onde foi o dinheiro da Prefeitura em <span data-ano>2026</span>?</h1>
 <p>Quanto a Prefeitura de Cruzeiro comprometeu, pagou e contratou no ano. Os números vêm do Portal da Transparência e se atualizam sozinhos todo dia.</p>
+<div class="ano-sel"><label for="sel-ano">Ver outro ano</label><select id="sel-ano"><option>2026</option></select></div>
 <p class="atualizado" id="atualizado">Carregando dados…</p>
 </div>
 </div>
@@ -42,8 +43,15 @@
 
 <section class="wrap sec" aria-labelledby="t-resumo">
 <h2 id="t-resumo" class="vh">Resumo</h2>
+<p class="aviso" id="aviso" hidden></p>
 <div class="kpis" id="kpis"></div>
 <p class="nota-mini">Empenho, liquidação e pagamento são as três etapas de toda despesa pública. <a href="#glossario">Entenda cada uma</a>.</p>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-anos" id="anos">
+<h2 id="t-anos">Ano a ano</h2>
+<p class="sub">Quanto a Prefeitura empenhou em cada ano desde 2008. Clique num ano para ver o painel dele. Valores da época, sem correção pela inflação. O ano corrente ainda está em andamento.</p>
+<div class="painel-box"><div id="serie" class="colunas colunas-anos" role="group" aria-label="Empenhado por ano"></div></div>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-grupos">

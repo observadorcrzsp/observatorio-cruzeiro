@@ -31,7 +31,7 @@ ORGAO_PUBLICO = re.compile(
     r"SECRETARIA D[EA]|FUNDO MUNICIPAL|PREFEITURA|^MUNICIPIO|^MUNICÍPIO|^ESTADO DE|"
     r"DEPARTAMENTO|DEPART\.|DETRAN|PRODESP|SERPRO|CORREIOS|CAIXA ECONOMICA|"
     r"BANCO DO BRASIL|CONSELHO REGIONAL|RECEITA FEDERAL|PASEP|CAMARA MUNICIPAL|"
-    r"SERVI[CÇ]O AUT[OÔ]NOMO DE [AÁ]GUA",
+    r"SERVI[CÇ]O AUT[OÔ]NOMO DE [AÁ]GUA|FGTS|FUNDO DE GARANTIA",
     re.I,
 )
 
@@ -75,7 +75,10 @@ def digitos(s):
 
 
 def sem_licitacao(modalidade):
-    m = (modalidade or "").lower()
+    """True/False; None quando o portal não informa a modalidade."""
+    m = (modalidade or "").strip().lower()
+    if not m or m == "-":
+        return None
     return "dispensa" in m or "inexigibilidade" in m
 
 
@@ -150,9 +153,10 @@ def coletar_gastos(id_ent, ano, cnpj_proprio):
         ve, vl, vp = reais(x["vl_empenhado_per"]), reais(x["vl_liquidado_per"]), reais(x["vl_pago_per"])
         doc = x.get("documento_formatado") or ""
         nome = (x.get("nome_razao") or "").strip()
-        if doc == cnpj_proprio:
+        nd = len(digitos(doc))
+        if doc == cnpj_proprio or (nd not in (11, 14) and "FOLHA" in nome.upper()):
             g = "folha"
-        elif len(digitos(doc)) == 11:
+        elif nd == 11:
             g = "pessoas"
             pessoas.add(digitos(doc))
         elif ORGAO_PUBLICO.search(nome):
@@ -176,13 +180,13 @@ def coletar_gastos(id_ent, ano, cnpj_proprio):
             f["pago"] += vp
             f["empenhos"] += 1
             f["naturezas"][n] += ve
-            if sem_licitacao(m):
+            if sem_licitacao(m) is True:
                 f["sem_licitacao"] += ve
     fornecedores = []
     for (nome, doc), f in forn.items():
         principal = max(f["naturezas"].items(), key=lambda kv: kv[1])[0] if f["naturezas"] else ""
         fornecedores.append({
-            "nome": nome, "cnpj": doc,
+            "nome": nome, "cnpj": doc if len(digitos(doc)) == 14 else None,
             "empenhado": round(f["empenhado"], 2), "liquidado": round(f["liquidado"], 2),
             "pago": round(f["pago"], 2), "empenhos": f["empenhos"],
             "sem_licitacao": round(f["sem_licitacao"], 2), "principal": principal,
@@ -190,6 +194,13 @@ def coletar_gastos(id_ent, ano, cnpj_proprio):
     fornecedores.sort(key=lambda x: -x["empenhado"])
     r2 = lambda dct: {k: round(v, 2) if isinstance(v, float) else v for k, v in dct.items()}  # noqa: E731
     grupos["pessoas"]["quantidade"] = len(pessoas)
+    # Em anos antigos o portal marca até a folha como "dispensa"; aí a modalidade do empenho não serve.
+    folha_disp = sum(reais(x["vl_empenhado_per"]) for x in emp
+                     if (x.get("documento_formatado") == cnpj_proprio or "FOLHA" in (x.get("nome_razao") or "").upper())
+                     and sem_licitacao(x.get("ds_tp_modalidade")))
+    folha_tot = grupos["folha"]["empenhado"] or 1
+    tot_emp = sum(g["empenhado"] for g in grupos.values()) or 1
+    tot_pago = sum(g["pago"] for g in grupos.values())
     return {
         "total": {
             "empenhado": round(sum(g["empenhado"] for g in grupos.values()), 2),
@@ -197,6 +208,11 @@ def coletar_gastos(id_ent, ano, cnpj_proprio):
             "pago": round(sum(g["pago"] for g in grupos.values()), 2),
             "empenhos": len(emp),
             "conferencia_portal": d.get("totais"),
+        },
+        "qualidade": {
+            # Antes de ~2018 o portal não traz os pagamentos completos.
+            "pagamentos_completos": tot_pago / tot_emp > 0.5,
+            "modalidade_confiavel": folha_disp / folha_tot < 0.05,
         },
         "grupos": {k: r2(v) for k, v in grupos.items()},
         "por_mes": [{"mes": k, "empenhado": round(v, 2)} for k, v in sorted(mes.items()) if k],
@@ -206,9 +222,53 @@ def coletar_gastos(id_ent, ano, cnpj_proprio):
     }
 
 
+def indice(chave):
+    """Junta o resumo de todos os anos já coletados em dados/<chave>-anos.json."""
+    anos = []
+    for nome in sorted(os.listdir(SAIDA)):
+        m = re.fullmatch(rf"{chave}-(\d{{4}})\.json", nome)
+        if not m:
+            continue
+        with open(os.path.join(SAIDA, nome), encoding="utf-8") as fh:
+            d = json.load(fh)
+        t = d["gastos"]["total"]
+        anos.append({
+            "ano": d["ano"], "empenhado": t["empenhado"], "pago": t["pago"],
+            "folha": d["gastos"]["grupos"]["folha"]["empenhado"],
+            "contratos": len(d["contratos"]),
+            "contratos_sem_licitacao": sum(1 for c in d["contratos"] if c["sem_licitacao"] is True),
+            "contratos_modalidade_informada": sum(1 for c in d["contratos"] if c["sem_licitacao"] is not None),
+            "pagamentos_completos": d["gastos"].get("qualidade", {}).get("pagamentos_completos", True),
+            "atualizado_em": d["atualizado_em"],
+        })
+    with open(os.path.join(SAIDA, f"{chave}-anos.json"), "w", encoding="utf-8") as fh:
+        json.dump({"entidade": chave, "anos": anos}, fh, ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
-    ano = int(sys.argv[1]) if len(sys.argv) > 1 else datetime.now(BRT).year
+    # Uso: coletar.py            -> ano corrente
+    #      coletar.py 2024       -> um ano
+    #      coletar.py 2008-2025  -> vários anos (carga histórica, feita uma vez)
+    atual = datetime.now(BRT).year
+    arg = sys.argv[1] if len(sys.argv) > 1 else str(atual)
+    if "-" in arg:
+        a, b = arg.split("-")
+        anos = list(range(int(a), int(b) + 1))
+    else:
+        anos = [int(arg)]
     os.makedirs(SAIDA, exist_ok=True)
+    for ano in anos:
+        try:
+            coletar_ano(ano)
+        except (SystemExit, Exception) as e:  # noqa: BLE001
+            if len(anos) == 1:
+                raise
+            print(f"ERRO {ano}: {e}", file=sys.stderr)
+    for chave in ENTIDADES:
+        indice(chave)
+
+
+def coletar_ano(ano):
     for chave, ent in ENTIDADES.items():
         print(f"Coletando {chave} {ano}…")
         contratos = coletar_contratos(ent["id"], ano)

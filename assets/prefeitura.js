@@ -38,30 +38,66 @@
     el.addEventListener('blur', esconderTip);
   }
 
+  var params = new URLSearchParams(location.search);
+  var anoPedido = /^\d{4}$/.test(params.get('ano') || '') ? params.get('ano') : null;
+  function json(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
   Promise.all([
-    fetch('dados/prefeitura.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
-    fetch('dados/notas.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
-  ]).then(function (res) { montar(res[0], res[1] || {}); })
-    .catch(function () { $('#atualizado').textContent = 'Não foi possível carregar os dados agora. Tente de novo em instantes.'; });
+    json(anoPedido ? 'dados/prefeitura-' + anoPedido + '.json' : 'dados/prefeitura.json'),
+    json('dados/notas.json').catch(function () { return {}; }),
+    json('dados/prefeitura-anos.json').catch(function () { return null; })
+  ]).then(function (res) { montar(res[0], res[1] || {}); montarAnos(res[2], res[0].ano); })
+    .catch(function () { $('#atualizado').textContent = 'Não foi possível carregar os dados desse ano. Tente de novo em instantes.'; });
+
+  function montarAnos(ix, anoAtual) {
+    var sel = $('#sel-ano');
+    if (!ix || !ix.anos.length) { $('#anos').hidden = true; sel.parentNode.hidden = true; return; }
+    var anos = ix.anos.slice().sort(function (a, b) { return a.ano - b.ano; });
+    sel.innerHTML = anos.slice().reverse().map(function (a) {
+      return '<option value="' + a.ano + '"' + (a.ano === anoAtual ? ' selected' : '') + '>' + a.ano + '</option>';
+    }).join('');
+    sel.addEventListener('change', function () { location.search = '?ano=' + sel.value; });
+    var max = Math.max.apply(null, anos.map(function (a) { return a.empenhado; }));
+    var box = $('#serie'); box.innerHTML = '';
+    anos.forEach(function (a) {
+      var col = document.createElement('a'); col.className = 'col' + (a.ano === anoAtual ? ' atual' : '');
+      col.href = '?ano=' + a.ano;
+      col.setAttribute('aria-label', a.ano + ': ' + brl.format(a.empenhado) + ' empenhados');
+      col.innerHTML = '<div class="col-area"><div class="col-barra" style="height:' + (100 * a.empenhado / max) + '%"></div></div><span>' + String(a.ano).slice(2) + '</span>';
+      ligarTip(col, '<strong>' + a.ano + '</strong><br>Empenhado: ' + brl.format(a.empenhado) + '<br>Pago: ' + brl.format(a.pago) +
+        '<br>Folha: ' + brl.format(a.folha) + '<br>' + a.contratos + ' contratos assinados (' + a.contratos_sem_licitacao + ' sem licitação)');
+      box.appendChild(col);
+    });
+  }
 
   function montar(d, notas) {
     var g = d.gastos, t = g.total;
+    var qual = g.qualidade || { pagamentos_completos: true, modalidade_confiavel: true };
+    var avisos = [];
+    if (!qual.pagamentos_completos) avisos.push('O portal não tem os pagamentos deste ano completos, só os empenhos. Por isso o painel mostra apenas o valor empenhado.');
+    if (!qual.modalidade_confiavel) avisos.push('Neste ano o portal marcou quase tudo, até a folha, como "dispensa de licitação". Por isso não mostramos a porcentagem sem licitação por empresa.');
+    if (avisos.length) { $('#aviso').innerHTML = '<b>Atenção aos dados de ' + d.ano + ':</b> ' + avisos.map(esc).join(' '); $('#aviso').hidden = false; }
+    if (!qual.pagamentos_completos) document.querySelectorAll('.lg-pago').forEach(function (el) { el.parentNode.hidden = true; });
     document.querySelectorAll('[data-ano]').forEach(function (el) { el.textContent = d.ano; });
     var at = new Date(d.atualizado_em);
     $('#atualizado').textContent = 'Atualizado em ' + at.toLocaleDateString('pt-BR') + ' às ' +
       at.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', timeZone: 'America/Sao_Paulo' }) + '.';
     $('#link-empenhos').href = PORTAL + '/execucao/empenhos';
+    document.title = 'Prefeitura ' + d.ano + ' · Observatório Cidadão de Cruzeiro';
+    if (d.ano < new Date().getFullYear()) $('#atualizado').textContent += ' Ano encerrado: estes números não mudam mais.';
 
     // KPIs
     var contr = d.contratos, somaContr = contr.reduce(function (a, c) { return a + c.valor_total; }, 0);
-    var semLic = contr.filter(function (c) { return c.sem_licitacao; }).length;
+    var semLic = contr.filter(function (c) { return c.sem_licitacao === true; }).length;
+    var comMod = contr.filter(function (c) { return c.sem_licitacao !== null && c.sem_licitacao !== undefined; }).length;
     var ncK = (notas && notas.contratos) || {};
     var estimado = contr.filter(function (c) { return ncK[c.id]; }).reduce(function (a, c) { return a + c.valor_total; }, 0);
     var kpis = [
       { v: curto(t.empenhado), l: 'empenhados', s: 'reservados no orçamento em ' + d.ano },
-      { v: curto(t.pago), l: 'pagos', s: Math.round(100 * t.pago / t.empenhado) + '% do empenhado já saiu da conta' },
+      qual.pagamentos_completos ? { v: curto(t.pago), l: 'pagos', s: Math.round(100 * t.pago / t.empenhado) + '% do empenhado já saiu da conta' }
+        : { v: '—', l: 'pagos', s: 'o portal não traz os pagamentos deste ano' },
       { v: num.format(contr.length), l: 'contratos assinados', s: 'somando ' + curto(somaContr) + (estimado ? ', dos quais ' + curto(estimado) + ' são valores estimados' : ' em valor registrado') },
-      { v: semLic + ' de ' + contr.length, l: 'contratos sem licitação', s: 'por dispensa ou inexigibilidade' }
+      comMod ? { v: semLic + ' de ' + comMod, l: 'contratos sem licitação', s: 'por dispensa ou inexigibilidade' + (comMod < contr.length ? ' (' + (contr.length - comMod) + ' sem modalidade informada)' : '') }
+        : { v: '—', l: 'contratos sem licitação', s: 'o portal não informa a modalidade neste ano' }
     ];
     $('#kpis').innerHTML = kpis.map(function (k) {
       return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>';
@@ -81,7 +117,7 @@
       var v = gr[x.k], pe = 100 * v.empenhado / maxG, pp = 100 * v.pago / maxG;
       var row = document.createElement('div'); row.className = 'barra'; row.tabIndex = 0;
       row.innerHTML = '<div class="barra-rot"><strong>' + esc(x.n) + '</strong><small>' + esc(x.s) + '</small></div>' +
-        '<div class="barra-trilho"><div class="b-emp" style="width:' + pe + '%"></div><div class="b-pago" style="width:' + pp + '%"></div></div>' +
+        '<div class="barra-trilho"><div class="b-emp" style="width:' + pe + '%"></div>' + (qual.pagamentos_completos ? '<div class="b-pago" style="width:' + pp + '%"></div>' : '') + '</div>' +
         '<div class="barra-val"><b>' + curto(v.empenhado) + '</b><small>' + Math.round(100 * v.empenhado / t.empenhado) + '% do total</small></div>';
       ligarTip(row, '<strong>' + esc(x.n) + '</strong><br>Empenhado: ' + brl.format(v.empenhado) + '<br>Liquidado: ' + brl.format(v.liquidado) + '<br>Pago: ' + brl.format(v.pago) + '<br>' + num.format(v.empenhos) + ' empenhos');
       cont.appendChild(row);
@@ -106,14 +142,14 @@
       var q = semAcento($('#busca-forn').value).trim(), qd = q.replace(/\D/g, '');
       var lista = forn.filter(function (f) {
         if (!q) return true;
-        return semAcento(f.nome).indexOf(q) >= 0 || (qd.length >= 4 && f.cnpj.replace(/\D/g, '').indexOf(qd) >= 0);
+        return semAcento(f.nome).indexOf(q) >= 0 || (qd.length >= 4 && (f.cnpj || '').replace(/\D/g, '').indexOf(qd) >= 0);
       });
       var vis = lista.slice(0, q ? 50 : mostrando);
       $('#tab-forn tbody').innerHTML = vis.length ? vis.map(function (f) {
         var pct = f.empenhado > 0 ? Math.round(100 * f.sem_licitacao / f.empenhado) : 0;
-        return '<tr><td><div class="f-nome">' + esc(f.nome) + '</div><div class="f-meta">CNPJ ' + esc(f.cnpj) + ' · ' + esc(f.principal) + '</div>' +
+        return '<tr><td><div class="f-nome">' + esc(f.nome) + '</div><div class="f-meta">' + (f.cnpj ? 'CNPJ ' + esc(f.cnpj) : 'sem CNPJ no portal') + ' · ' + esc(f.principal) + '</div>' +
           '<div class="mini-trilho" aria-hidden="true"><div style="width:' + (100 * f.empenhado / maxF) + '%"></div></div></td>' +
-          '<td class="r">' + curto(f.empenhado) + '</td><td class="r">' + curto(f.pago) + '</td><td class="r">' + (f.sem_licitacao > 0 ? (pct < 1 ? 'menos de 1%' : pct + '%') : '—') + '</td></tr>';
+          '<td class="r">' + curto(f.empenhado) + '</td><td class="r">' + (qual.pagamentos_completos ? curto(f.pago) : '—') + '</td><td class="r">' + (!qual.modalidade_confiavel ? '—' : f.sem_licitacao > 0 ? (pct < 1 ? 'menos de 1%' : pct + '%') : '—') + '</td></tr>';
       }).join('') : '<tr><td colspan="4">Nenhuma empresa encontrada com esse nome.</td></tr>';
       var btn = $('#mais-forn');
       btn.hidden = !!q || mostrando >= lista.length;
@@ -131,8 +167,8 @@
     function desenharContr() {
       var q = semAcento($('#busca-contr').value).trim(), mod = $('#filtro-mod').value, sec = $('#filtro-sec').value;
       var lista = contr.filter(function (c) {
-        if (mod === 'sem' && !c.sem_licitacao) return false;
-        if (mod === 'com' && c.sem_licitacao) return false;
+        if (mod === 'sem' && c.sem_licitacao !== true) return false;
+        if (mod === 'com' && c.sem_licitacao !== false) return false;
         if (sec && c.secretaria !== sec) return false;
         if (q && semAcento([c.contratado, c.objeto, c.numero, c.cnpj].join(' ')).indexOf(q) < 0) return false;
         return true;
@@ -145,7 +181,7 @@
       $('#lista-contr').innerHTML = lista.slice(0, mostrandoC).map(function (c) {
         var aditivos = c.ajustes.length;
         var mudou = Math.abs(c.valor_total - c.valor_inicial) > 0.5;
-        var selos = '<span class="selo ' + (c.sem_licitacao ? 'selo-sem' : '') + '">' + (c.sem_licitacao ? 'Sem licitação' : 'Com licitação') + '</span>' +
+        var selos = (c.sem_licitacao === true ? '<span class="selo selo-sem">Sem licitação</span>' : c.sem_licitacao === false ? '<span class="selo">Com licitação</span>' : '<span class="selo selo-neutro">Modalidade não informada</span>') +
           (aditivos ? '<span class="selo selo-neutro">' + aditivos + (aditivos === 1 ? ' aditivo' : ' aditivos') + '</span>' : '') +
           (c.situacao && c.situacao !== 'Em andamento' ? '<span class="selo selo-neutro">' + esc(c.situacao) + '</span>' : '') +
           (nc[c.id] ? '<span class="selo selo-nota">Valor estimado</span>' : '');
