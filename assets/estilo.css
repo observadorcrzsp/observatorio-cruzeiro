@@ -219,3 +219,9 @@ a.card:hover{border-color:var(--verde)}
 @media (max-width:520px){.cards-4,.cards-2{grid-template-columns:1fr}}
 .aviso-oficial{background:#FFF4CC;color:#3D3000;border-left:5px solid #C9A100;border-radius:8px;padding:16px 20px;font-size:15px;line-height:1.6;margin-bottom:24px}
 .aviso-oficial a{color:#5A4500;font-weight:600}
+.social{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none}
+.siga{background:#fff;border-bottom:1px solid var(--borda)}
+.siga .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-top:14px;padding-bottom:14px;font-size:15px}
+.siga .wrap>span{color:var(--muted)}
+.siga .social{color:var(--verde);border:1px solid var(--borda);border-radius:999px;padding:8px 14px}
+.siga .social:hover{border-color:var(--verde)}
