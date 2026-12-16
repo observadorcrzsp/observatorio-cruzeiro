@@ -510,6 +510,65 @@ def indice(chave):
         json.dump({"entidade": chave, "anos": anos}, fh, ensure_ascii=False, separators=(",", ":"))
 
 
+# ---------------------------------------------------------------- Dívida (Tesouro Nacional / Siconfi)
+SICONFI = "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf"
+IBGE_CRUZEIRO = 3513405
+CONTAS_DIVIDA = {
+    "dc": "DÍVIDA CONSOLIDADA - DC (I)",
+    "prev": "De Contribuições Previdenciárias",
+    "fgts": "Do FGTS",
+    "prec": "Precatórios Posteriores",
+    "fin": "Financiamentos",
+    "caixa": "Disponibilidade de Caixa Bruta",
+    "rpp": "(-) Restos a Pagar Processados",
+    "dcl": "DÍVIDA CONSOLIDADA LÍQUIDA",
+    "rcl": "RECEITA CORRENTE LÍQUIDA - RCL",
+}
+
+
+def _rgf(ano, quad):
+    q = urllib.parse.urlencode({"an_exercicio": ano, "in_periodicidade": "Q", "nr_periodo": quad,
+                                "co_tipo_demonstrativo": "RGF", "co_poder": "E", "id_ente": IBGE_CRUZEIRO,
+                                "no_anexo": "RGF-Anexo 02"})
+    req = urllib.request.Request(SICONFI + "?" + q, headers={"User-Agent": "ObservatorioCruzeiro/1.0"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        itens = json.load(r).get("items") or []
+    col = f"Até o {quad}º Quadrimestre"
+    linha = {}
+    for k, nome in CONTAS_DIVIDA.items():
+        achado = next((i for i in itens if i.get("coluna") == col and (i.get("conta") or "").startswith(nome)), None)
+        linha[k] = round(float(achado["valor"]), 2) if achado and achado.get("valor") is not None else None
+    return linha if linha.get("dc") is not None else None
+
+
+def coletar_divida():
+    """Dívida da Prefeitura declarada ao Tesouro (RGF, Anexo 2). Falha sem derrubar a coleta."""
+    caminho = os.path.join(SAIDA, "divida-prefeitura.json")
+    try:
+        with open(caminho, encoding="utf-8") as fh:
+            dados = json.load(fh)
+    except Exception:  # noqa: BLE001
+        dados = {"anos": []}
+    por_ano = {a["ano"]: a for a in dados.get("anos", [])}
+    atual = datetime.now(BRT).year
+    for ano in range(2018, atual + 1):
+        if ano in por_ano and por_ano[ano].get("q") == 3 and ano < atual - 1:
+            continue  # ano fechado e já coletado
+        for quad in (3, 2, 1):
+            try:
+                linha = _rgf(ano, quad)
+            except Exception as e:  # noqa: BLE001
+                print(f"Dívida {ano}/{quad}: {e}", file=sys.stderr)
+                linha = None
+            if linha:
+                por_ano[ano] = {"ano": ano, "q": quad, **linha}
+                break
+    dados["anos"] = [por_ano[a] for a in sorted(por_ano)]
+    with open(caminho, "w", encoding="utf-8") as fh:
+        json.dump(dados, fh, ensure_ascii=False, indent=1)
+    print("Dívida:", ", ".join(f"{a['ano']}/{a['q']}Q" for a in dados["anos"]))
+
+
 def main():
     # Uso: coletar.py            -> ano corrente
     #      coletar.py 2024       -> um ano
@@ -554,6 +613,10 @@ def main():
     for chave in ENTIDADES:
         indice(chave)
     if len(anos) == 1:
+        try:
+            coletar_divida()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO dívida: {e}", file=sys.stderr)
         for chave, ent in ENTIDADES.items():
             for a_ in (anos[0] - 1, anos[0]):
                 try:

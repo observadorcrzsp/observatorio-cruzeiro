@@ -59,8 +59,10 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 
 <section class="wrap sec" aria-labelledby="t-anos" id="anos">
 <h2 id="t-anos">Ano a ano</h2>
-<p class="sub">Quanto a Prefeitura empenhou em cada ano desde 2008. Clique num ano para ver o painel dele. Valores da época, sem correção pela inflação. O ano corrente ainda está em andamento.</p>
-<div class="painel-box"><div id="serie" class="colunas colunas-anos" role="group" aria-label="Empenhado por ano"></div></div>
+<p class="sub">Quanto a Prefeitura empenhou em cada ano desde 2008 e, na linha laranja, quanto ela devia no fim de cada ano. Clique num ano para ver o painel dele. Valores da época, sem correção pela inflação. O ano corrente ainda está em andamento.</p>
+<div class="painel-box"><div id="serie" class="colunas colunas-anos" role="group" aria-label="Empenhado e dívida por ano"></div>
+<div class="legenda-anos"><span><i class="lg-barra"></i>Empenhado no ano</span><span><i class="lg-linha"></i>Dívida (parcelamentos de previdência e FGTS, precatórios e financiamentos)</span></div>
+<p class="nota-fonte">Dívida: Relatório de Gestão Fiscal declarado pela Prefeitura ao Tesouro Nacional (Siconfi), a partir de 2018. Antes disso as declarações têm valores inconsistentes. Em 2026, posição até agosto.</p></div>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-rec" id="sec-rec">

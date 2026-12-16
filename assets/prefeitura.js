@@ -44,8 +44,9 @@
   Promise.all([
     json(anoPedido ? 'dados/prefeitura-' + anoPedido + '.json' : 'dados/prefeitura.json'),
     json('dados/notas.json').catch(function () { return {}; }),
-    json('dados/prefeitura-anos.json').catch(function () { return null; })
-  ]).then(function (res) { montar(res[0], res[1] || {}); montarAnos(res[2], res[0].ano); })
+    json('dados/prefeitura-anos.json').catch(function () { return null; }),
+    json('dados/divida-prefeitura.json').catch(function () { return null; })
+  ]).then(function (res) { montar(res[0], res[1] || {}); montarAnos(res[2], res[0].ano, res[3]); })
     .catch(function () { $('#atualizado').textContent = 'Não foi possível carregar os dados desse ano. Tente de novo em instantes.'; });
 
   function multiplos(ix, anoAtual) {
@@ -75,7 +76,7 @@
     });
   }
 
-  function montarAnos(ix, anoAtual) {
+  function montarAnos(ix, anoAtual, div) {
     var sel = $('#sel-ano');
     if (!ix || !ix.anos.length) { $('#anos').hidden = true; sel.parentNode.hidden = true; return; }
     multiplos(ix, anoAtual);
@@ -84,16 +85,55 @@
       return '<option value="' + a.ano + '"' + (a.ano === anoAtual ? ' selected' : '') + '>' + a.ano + '</option>';
     }).join('');
     sel.addEventListener('change', function () { location.search = '?ano=' + sel.value; });
-    var max = Math.max.apply(null, anos.map(function (a) { return a.empenhado; }));
+    var dv = {};
+    ((div && div.anos) || []).forEach(function (d) { if (d.dc != null) dv[d.ano] = d; });
+    var max = Math.max.apply(null, anos.map(function (a) { return Math.max(a.empenhado, dv[a.ano] ? dv[a.ano].dc : 0); }));
     var box = $('#serie'); box.innerHTML = '';
+    var pontos = [];
     anos.forEach(function (a) {
       var col = document.createElement('a'); col.className = 'col' + (a.ano === anoAtual ? ' atual' : '');
       col.href = '?ano=' + a.ano;
       col.setAttribute('aria-label', a.ano + ': ' + brl.format(a.empenhado) + ' empenhados');
       col.innerHTML = '<div class="col-area"><div class="col-barra" style="height:' + (100 * a.empenhado / max) + '%"></div></div><span>' + String(a.ano).slice(2) + '</span>';
       ligarTip(col, '<strong>' + a.ano + '</strong><br>Empenhado: ' + brl.format(a.empenhado) + '<br>Pago: ' + brl.format(a.pago) +
-        '<br>Folha: ' + brl.format(a.folha) + '<br>' + a.contratos + ' contratos assinados (' + a.contratos_sem_licitacao + ' sem licitação)');
+        '<br>Folha: ' + brl.format(a.folha) + '<br>' + a.contratos + ' contratos assinados (' + a.contratos_sem_licitacao + ' sem licitação)' + textoDivida(dv[a.ano]));
       box.appendChild(col);
+      pontos.push(dv[a.ano] ? 100 * dv[a.ano].dc / max : null);
+    });
+    linhaDivida(box, pontos);
+  }
+
+  function textoDivida(d) {
+    if (!d) return '';
+    var quando = d.q === 3 ? 'no fim do ano' : 'até o ' + d.q + 'º quadrimestre';
+    return '<br><span class="tip-div">Dívida ' + quando + ': <strong>' + brl.format(d.dc) + '</strong></span>' +
+      (d.prev ? '<br>· parcelamento previdenciário: ' + brl.format(d.prev) : '') +
+      (d.fgts ? '<br>· parcelamento do FGTS: ' + brl.format(d.fgts) : '') +
+      (d.prec ? '<br>· precatórios: ' + brl.format(d.prec) : '') +
+      (d.fin ? '<br>· financiamentos: ' + brl.format(d.fin) : '') +
+      (d.rpp ? '<br>Contas a pagar de serviço já entregue: ' + brl.format(d.rpp) : '');
+  }
+
+  // Linha laranja da dívida, desenhada sobre as barras na mesma escala (um único eixo, em reais).
+  function linhaDivida(box, pontos) {
+    if (!pontos.some(function (p) { return p != null; })) return;
+    var n = pontos.length, ns = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('class', 'linha-divida'); svg.setAttribute('viewBox', '0 0 ' + n + ' 100');
+    svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('aria-hidden', 'true');
+    var d = '', aberto = false;
+    pontos.forEach(function (p, i) {
+      if (p == null) { aberto = false; return; }
+      d += (aberto ? ' L' : ' M') + (i + 0.5) + ' ' + (100 - p); aberto = true;
+    });
+    var path = document.createElementNS(ns, 'path');
+    path.setAttribute('d', d); path.setAttribute('vector-effect', 'non-scaling-stroke');
+    svg.appendChild(path); box.appendChild(svg);
+    var cols = box.querySelectorAll('.col');
+    pontos.forEach(function (p, i) {
+      if (p == null) return;
+      var m = document.createElement('i'); m.className = 'ponto-divida'; m.style.bottom = p + '%';
+      cols[i].querySelector('.col-area').appendChild(m);
     });
   }
 
