@@ -1,0 +1,208 @@
+(function () {
+  'use strict';
+  var $ = function (s) { return document.querySelector(s); };
+  var esc = function (s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  };
+  var brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function curto(v) {
+    var a = Math.abs(v);
+    if (a >= 1e6) return 'R$ ' + (v / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' mi';
+    if (a >= 1e4) return 'R$ ' + (v / 1e3).toLocaleString('pt-BR', { maximumFractionDigits: 0 }) + ' mil';
+    return brl.format(v);
+  }
+  function pctf(v) { return v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 2 }) + '%'; }
+  var MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  var MESES_LONGOS = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  function semAcento(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  function cnpj(d) { return d && d.length === 14 ? d.replace(/(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})/, '$1.$2.$3/$4-$5') : ''; }
+
+  // Tooltip
+  var tip = $('#tip');
+  function mostrarTip(ev, html) {
+    tip.innerHTML = html; tip.hidden = false;
+    var r = tip.getBoundingClientRect();
+    var x = Math.min(ev.clientX + 14, window.innerWidth - r.width - 8);
+    var y = ev.clientY - r.height - 12; if (y < 8) y = ev.clientY + 18;
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  }
+  function esconderTip() { tip.hidden = true; }
+  function ligarTip(el, html) {
+    el.addEventListener('mousemove', function (ev) { mostrarTip(ev, html); });
+    el.addEventListener('mouseleave', esconderTip);
+    el.addEventListener('focus', function () { var r = el.getBoundingClientRect(); mostrarTip({ clientX: r.left + r.width / 2, clientY: r.top }, html); });
+    el.addEventListener('blur', esconderTip);
+  }
+
+  // Cores fixas por categoria (paleta validada para daltonismo); "Outras" sempre cinza.
+  var CINZA = '#B8B3AE';
+  var COR = {
+    'FUNDEB': '#257de0', 'Recursos próprios do município': '#f47230', 'Salário-educação (federal)': '#00b894',
+    'Outros repasses federais': '#f2a600', 'Repasses do Estado': '#ee7fac', 'Emendas parlamentares': '#6a4ce2', 'Outras fontes': CINZA,
+    'Folha de pagamento': '#257de0', 'Merenda': '#f47230', 'Auxílios dos servidores (alimentação e transporte)': '#00b894',
+    'Transporte escolar': '#f2a600', 'Material de consumo': '#ee7fac', 'Serviços contratados': '#6a4ce2',
+    'Obras, reformas e manutenção de prédios': '#008a17', 'Equipamentos e mobiliário': '#ec4647', 'Repasses a entidades': '#8a6d3b', 'Outras despesas': CINZA,
+    'Profissionais do magistério': '#257de0', 'Demais despesas': '#f47230'
+  };
+
+  function pizza(sel, itens, titulo) {
+    var box = $(sel); box.innerHTML = '';
+    var lista = itens.filter(function (i) { return i.empenhado > 0.5; });
+    var total = lista.reduce(function (a, i) { return a + i.empenhado; }, 0);
+    if (!total) return;
+    var R = 110, r = 68, cx = 120, cy = 120, ang = -Math.PI / 2;
+    function pct(v) { var p = 100 * v / total; return (p < 1 ? p.toLocaleString('pt-BR', { maximumFractionDigits: 1 }) : Math.round(p)) + '%'; }
+    var svg = '<svg viewBox="0 0 240 240" class="pizza-svg" role="img" aria-label="' + esc(titulo + ': ' + lista.map(function (x) { return x.nome + ' ' + pct(x.empenhado); }).join(', ')) + '">';
+    lista.forEach(function (x, k) {
+      var a0 = ang, a1 = ang + 2 * Math.PI * x.empenhado / total; ang = a1;
+      var large = a1 - a0 > Math.PI ? 1 : 0;
+      var p = function (rad, a) { return (cx + rad * Math.cos(a)).toFixed(2) + ' ' + (cy + rad * Math.sin(a)).toFixed(2); };
+      var d = (a1 - a0 >= 2 * Math.PI - 1e-6)
+        ? 'M ' + p(R, 0) + ' A ' + R + ' ' + R + ' 0 1 1 ' + p(R, Math.PI) + ' A ' + R + ' ' + R + ' 0 1 1 ' + p(R, 0) + ' M ' + p(r, 0) + ' A ' + r + ' ' + r + ' 0 1 0 ' + p(r, Math.PI) + ' A ' + r + ' ' + r + ' 0 1 0 ' + p(r, 0) + ' Z'
+        : 'M ' + p(R, a0) + ' A ' + R + ' ' + R + ' 0 ' + large + ' 1 ' + p(R, a1) + ' L ' + p(r, a1) + ' A ' + r + ' ' + r + ' 0 ' + large + ' 0 ' + p(r, a0) + ' Z';
+      svg += '<path d="' + d + '" fill="' + (COR[x.nome] || CINZA) + '" stroke="#fff" stroke-width="2" data-k="' + k + '" tabindex="0"></path>';
+    });
+    svg += '<text x="120" y="114" text-anchor="middle" class="pz-total">' + esc(curto(total)) + '</text><text x="120" y="136" text-anchor="middle" class="pz-rot">empenhados</text></svg>';
+    var leg = '<ul class="pizza-leg">' + lista.map(function (x, k) {
+      return '<li data-k="' + k + '"><i style="background:' + (COR[x.nome] || CINZA) + '"></i><span class="pl-nome">' + esc(x.nome) + '</span><b>' + pct(x.empenhado) + '</b><small>' + curto(x.empenhado) + '</small></li>';
+    }).join('') + '</ul>';
+    box.innerHTML = '<div class="pizza-wrap">' + svg + leg + '</div>';
+    lista.forEach(function (x, k) {
+      var html = '<strong>' + esc(x.nome) + '</strong><br>' + pct(x.empenhado) + ' do total<br>Empenhado: ' + brl.format(x.empenhado) + '<br>Liquidado: ' + brl.format(x.liquidado) + '<br>Pago: ' + brl.format(x.pago);
+      box.querySelectorAll('[data-k="' + k + '"]').forEach(function (el) {
+        ligarTip(el, html);
+        el.addEventListener('mouseenter', function () { box.classList.add('foco'); box.querySelectorAll('[data-k="' + k + '"]').forEach(function (e) { e.classList.add('ativo'); }); });
+        el.addEventListener('mouseleave', function () { box.classList.remove('foco'); box.querySelectorAll('.ativo').forEach(function (e) { e.classList.remove('ativo'); }); });
+      });
+    });
+  }
+
+  function barras(sel, itens, total, semPago) {
+    var cont = $(sel); cont.innerHTML = '';
+    var lista = itens.filter(function (i) { return i.empenhado > 0.5 || i.pago > 0.5; });
+    var max = Math.max.apply(null, lista.map(function (i) { return Math.max(i.empenhado, i.pago || 0); }).concat([1]));
+    lista.forEach(function (i) {
+      var row = document.createElement('div'); row.className = 'barra'; row.tabIndex = 0;
+      row.innerHTML = '<div class="barra-rot"><strong>' + esc(i.nome) + '</strong></div>' +
+        '<div class="barra-trilho"><div class="b-emp" style="width:' + (100 * i.empenhado / max) + '%"></div>' +
+        (semPago ? '' : '<div class="b-pago" style="width:' + (100 * i.pago / max) + '%"></div>') + '</div>' +
+        '<div class="barra-val"><b>' + curto(i.empenhado) + '</b><small>' + (total ? Math.round(1000 * i.empenhado / total) / 10 : 0).toLocaleString('pt-BR') + '% do total</small></div>';
+      ligarTip(row, '<strong>' + esc(i.nome) + '</strong><br>Empenhado: ' + brl.format(i.empenhado) +
+        (semPago ? '' : '<br>Liquidado: ' + brl.format(i.liquidado) + '<br>Pago: ' + brl.format(i.pago)));
+      cont.appendChild(row);
+    });
+  }
+
+  // Índices oficiais do TCE (relatórios de instrução). Atualizados à mão, com a fonte.
+  var TCE = {
+    2026: {
+      mes: 'outubro de 2026', doc: 'https://audesp.tce.sp.gov.br/instrucoes/19988051.pdf',
+      itens: [
+        { v: '25,65%', l: 'no ensino (liquidado)', s: 'mínimo de 25%. Abaixo do mínimo nos alertas de janeiro a julho' },
+        { v: '23,98%', l: 'no ensino (pago)', s: 'pelo que de fato saiu da conta, ainda abaixo de 25%' },
+        { v: '75,09%', l: 'do FUNDEB nos profissionais', s: 'mínimo de 70%' }
+      ]
+    }
+  };
+
+  var params = new URLSearchParams(location.search);
+  var anoPedido = /^\d{4}$/.test(params.get('ano') || '') ? params.get('ano') : null;
+  function json(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  json('dados/educacao-anos.json').then(function (ix) {
+    var anos = ix.anos.map(function (a) { return a.ano; }).sort();
+    var ano = anoPedido && anos.indexOf(+anoPedido) >= 0 ? +anoPedido : anos[anos.length - 1];
+    var sel = $('#sel-ano');
+    sel.innerHTML = anos.slice().reverse().map(function (a) { return '<option value="' + a + '"' + (a === ano ? ' selected' : '') + '>' + a + '</option>'; }).join('');
+    sel.addEventListener('change', function () { location.search = '?ano=' + sel.value; });
+    return json('dados/educacao-' + ano + '.json');
+  }).then(montar).catch(function () { $('#atualizado').textContent = 'Não foi possível carregar os dados. Tente de novo em instantes.'; });
+
+  function montar(d) {
+    document.querySelectorAll('[data-ano]').forEach(function (el) { el.textContent = d.ano; });
+    var parcial = d.ate_mes < 12;
+    $('#atualizado').textContent = 'Dados de janeiro a ' + MESES_LONGOS[d.ate_mes - 1] + ' de ' + d.ano + (parcial ? ' (o TCE publica com cerca de um mês de atraso)' : '') + '.';
+    var t = d.total, f = d.fundeb;
+
+    $('#kpis').innerHTML = [
+      { v: curto(t.empenhado), l: 'empenhados na educação', s: 'reservados no orçamento' + (parcial ? ' até ' + MESES_LONGOS[d.ate_mes - 1] : ' em ' + d.ano) },
+      { v: curto(t.pago), l: 'pagos', s: Math.round(100 * t.pago / t.empenhado) + '% do empenhado já saiu da conta' },
+      { v: curto(f.recebido), l: 'recebidos do FUNDEB', s: 'a maior fonte da educação municipal' },
+      { v: f.magisterio_liquidado_pct != null ? pctf(f.magisterio_liquidado_pct) : '—', l: 'do FUNDEB nos profissionais', s: 'mínimo de 70%, pela despesa liquidada' }
+    ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+
+    pizza('#pizza-origem', d.origem, 'Origem do dinheiro da educação');
+    pizza('#pizza-tipo', d.tipologia, 'Gasto da educação por tipo');
+    barras('#barras-tipo', d.tipologia, t.empenhado);
+    barras('#barras-etapa', d.etapa, t.empenhado);
+    barras('#barras-modal', d.modalidade.map(function (m) { return /^Outros/.test(m.nome) ? Object.assign({}, m, { nome: 'Não se aplica (salários, encargos, repasses)' }) : m; }), t.empenhado, true);
+
+    // FUNDEB
+    var folha = (f.tipologia.filter(function (i) { return i.nome === 'Folha de pagamento'; })[0] || { empenhado: 0 }).empenhado;
+    var totF = f.tipologia.reduce(function (a, i) { return a + i.empenhado; }, 0);
+    var cem = totF ? Math.round(100 * folha / totF) : 0;
+    $('#fundeb-destaque').innerHTML = '<p>De cada <b>R$ 100</b> do FUNDEB empenhados em ' + d.ano + ', <b>R$ ' + cem + '</b> foram para salários e encargos dos profissionais da educação.</p>' +
+      '<div class="dest-num"><b>' + esc(curto(f.recebido)) + '</b><span>recebidos do FUNDEB' + (parcial ? ' até ' + MESES[d.ate_mes - 1] : ' no ano') + '</span></div>';
+    pizza('#pizza-fundeb', f.aplicacao, 'FUNDEB por destino');
+    var fm = f.meses, maxF = Math.max.apply(null, fm.map(function (m) { return Math.max(m.recebido, m.pago); }).concat([1]));
+    var box = $('#fundeb-meses'); box.innerHTML = '';
+    fm.forEach(function (m) {
+      var col = document.createElement('div'); col.className = 'col'; col.tabIndex = 0;
+      col.innerHTML = '<div class="col-area col-par"><div class="col-barra cb-rec" style="height:' + (100 * m.recebido / maxF) + '%"></div><div class="col-barra cb-pago" style="height:' + (100 * m.pago / maxF) + '%"></div></div><span>' + MESES[m.mes - 1] + '</span>';
+      ligarTip(col, '<strong>' + MESES_LONGOS[m.mes - 1] + '/' + d.ano + '</strong><br>Recebido do FUNDEB: ' + brl.format(m.recebido) + '<br>Liquidado no FUNDEB: ' + brl.format(m.liquidado) + '<br>Pago com FUNDEB: ' + brl.format(m.pago));
+      box.appendChild(col);
+    });
+    var liqF = f.aplicacao.reduce(function (a, i) { return a + i.liquidado; }, 0);
+    var pagoF = f.aplicacao.reduce(function (a, i) { return a + i.pago; }, 0);
+    $('#nota-fundeb').innerHTML = 'No período: recebido ' + brl.format(f.recebido) + ' · despesa liquidada no FUNDEB ' + brl.format(liqF) + ' · pago ' + brl.format(pagoF) + '.' +
+      (liqF > f.recebido + 1 ? ' <b>A despesa já atestada no FUNDEB supera o que o fundo recebeu em ' + brl.format(liqF - f.recebido) + '.</b> A diferença precisa ser coberta por outras fontes ou pelo FUNDEB dos próximos meses.' : '') +
+      ' O percentual dos 70% aqui é calculado por nós (despesa liquidada com profissionais ÷ FUNDEB recebido). O cálculo oficial é o do TCE, na seção "Os índices oficiais".';
+
+    // Mês a mês (pago)
+    var ms = d.meses, maxM = Math.max.apply(null, ms.map(function (m) { return m.pago; }).concat([1]));
+    var mc = $('#meses'); mc.innerHTML = '';
+    mc.setAttribute('aria-label', 'Pago por mês: ' + ms.map(function (m) { return MESES[m.mes - 1] + ' ' + curto(m.pago); }).join(', '));
+    ms.forEach(function (m) {
+      var col = document.createElement('div'); col.className = 'col'; col.tabIndex = 0;
+      col.innerHTML = '<div class="col-area"><div class="col-barra" style="height:' + (100 * m.pago / maxM) + '%"></div></div><span>' + MESES[m.mes - 1] + '</span>';
+      ligarTip(col, '<strong>' + MESES_LONGOS[m.mes - 1] + '/' + d.ano + '</strong><br>Pago: ' + brl.format(m.pago) + '<br>Empenhado: ' + brl.format(m.empenhado) + '<br>Liquidado: ' + brl.format(m.liquidado));
+      mc.appendChild(col);
+    });
+
+    // Fornecedores (sem a folha)
+    var pf = d.pessoas_fisicas;
+    $('#pf-resumo').textContent = pf.quantidade + ' pessoas, ' + brl.format(pf.empenhado) + ' empenhados';
+    var forn = d.fornecedores.filter(function (x) { return x.tipo !== 'Folha de pagamento' && x.empenhado > 0.5; });
+    var tipos = []; forn.forEach(function (x) { if (tipos.indexOf(x.tipo) < 0) tipos.push(x.tipo); });
+    $('#filtro-tipo').innerHTML = '<option value="">Todos</option>' + tipos.sort().map(function (x) { return '<option>' + esc(x) + '</option>'; }).join('');
+    var mostrando = 15, maxV = forn.length ? forn[0].empenhado : 1;
+    function desenhar() {
+      var q = semAcento($('#busca-forn').value).replace(/[.\/-]/g, ''), tp = $('#filtro-tipo').value;
+      var lista = forn.filter(function (x) {
+        return (!tp || x.tipo === tp) && (!q || semAcento(x.nome).indexOf(q) >= 0 || x.cnpj.indexOf(q) >= 0);
+      });
+      $('#tab-forn tbody').innerHTML = lista.slice(0, mostrando).map(function (x) {
+        return '<tr><td><div class="f-nome">' + esc(x.nome) + '</div><div class="f-meta">' + esc(cnpj(x.cnpj)) + ' · ' + esc(x.tipo) + ' · ' + esc(x.modalidade) +
+          (x.fundeb > 0.5 ? ' · ' + curto(x.fundeb) + ' do FUNDEB' : '') + '</div>' +
+          '<div class="mini-trilho"><div style="width:' + (100 * x.empenhado / maxV) + '%"></div></div></td>' +
+          '<td class="r">' + brl.format(x.empenhado) + '</td><td class="r">' + brl.format(x.pago) + '</td></tr>';
+      }).join('') || '<tr><td colspan="3">Nenhuma empresa encontrada.</td></tr>';
+      $('#mais-forn').hidden = lista.length <= mostrando;
+    }
+    $('#busca-forn').addEventListener('input', function () { mostrando = 15; desenhar(); });
+    $('#filtro-tipo').addEventListener('change', function () { mostrando = 15; desenhar(); });
+    $('#mais-forn').addEventListener('click', function () { mostrando += 25; desenhar(); });
+    desenhar();
+
+    // Índices oficiais
+    var ix = TCE[d.ano];
+    if (ix) {
+      $('#kpis-tce').innerHTML = ix.itens.map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+      $('#nota-tce').innerHTML = 'Fonte: relatório de instrução do TCE-SP sobre a Prefeitura, posição de ' + esc(ix.mes) + '. <a href="' + ix.doc + '" rel="noopener">Ver documento</a>.';
+    } else {
+      $('#kpis-tce').hidden = true;
+      $('#nota-tce').textContent = 'Ainda não incluímos os índices oficiais do TCE para ' + d.ano + '.';
+    }
+  }
+})();

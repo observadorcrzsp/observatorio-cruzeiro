@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Educação · Observatório Cidadão de Cruzeiro</title>
+<meta name="description" content="Quanto a Prefeitura de Cruzeiro-SP gasta com educação, de onde vem o dinheiro, o uso do FUNDEB e o que é comprado. Dados oficiais do TCE-SP.">
+<link rel="icon" type="image/png" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css?v=__V__">
+<script>
+/* Se o navegador mostrar uma versão guardada do site, recarrega com a nova. */
+(function(){var v='__V__';if(v.indexOf('__')===0)return;
+fetch('versao.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(n){n=n.trim();
+if(n&&n!==v&&sessionStorage.getItem('rec')!==n){try{sessionStorage.setItem('rec',n)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toString());}}).catch(function(){});})();
+</script>
+</head>
+<body>
+
+<header>
+<div class="wrap top">
+<a class="marca" href="./"><img src="assets/icone.png" alt=""><span>Observatório Cidadão<br>de Cruzeiro</span></a>
+<nav aria-label="Principal">
+<a href="prefeitura.html">Prefeitura</a>
+<a href="educacao.html" aria-current="page">Educação</a>
+<a href="./#orgaos">SAAE</a>
+<a href="./#orgaos">Câmara</a>
+<a href="./#orgaos">ESC</a>
+<a href="licitacoes.html">Licitações</a>
+<a href="casos.html">Casos</a>
+<a class="btn" href="./#observador">Seja um observador</a>
+</nav>
+</div>
+</header>
+
+<section class="hero hero-painel">
+<div class="wrap">
+<div class="hero-txt">
+<p class="eyebrow-claro">Painel · Educação</p>
+<h1>Quanto Cruzeiro gasta com educação em <span data-ano>2026</span>?</h1>
+<p>De onde vem o dinheiro das escolas municipais, como o FUNDEB é usado e o que a Prefeitura compra para a educação. Os números vêm dos dados oficiais que a Prefeitura entrega ao Tribunal de Contas do Estado.</p>
+<div class="hero-linha"><div class="ano-sel"><label for="sel-ano">Ver outro ano</label><select id="sel-ano"><option>2026</option></select></div>
+<p class="atualizado" id="atualizado">Carregando dados…</p></div>
+</div>
+<a class="hero-logo" href="./" aria-label="Início"><img src="assets/icone.png" alt=""></a>
+</div>
+</section>
+
+
+<main>
+
+<section class="wrap sec" aria-labelledby="t-resumo">
+<h2 id="t-resumo" class="vh">Resumo</h2>
+<p class="aviso" id="aviso" hidden></p>
+<div class="kpis" id="kpis"></div>
+<p class="nota-mini">Empenho, liquidação e pagamento são as três etapas de toda despesa pública. <a href="#glossario">Entenda cada uma</a>.</p>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-origem">
+<h2 id="t-origem">De onde vem o dinheiro</h2>
+<p class="sub">A educação municipal é paga com o FUNDEB (fundo formado por impostos do Estado e dos municípios, redistribuído pelo número de alunos), com recursos próprios da Prefeitura e com repasses federais, como o salário-educação e a merenda.</p>
+<div class="painel-box pizza-box" id="pizza-origem"></div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-tipo">
+<h2 id="t-tipo">No que foi gasto</h2>
+<p class="sub">Todo o gasto com educação, separado pelo tipo de despesa: salários, merenda, transporte escolar, material, serviços, obras e equipamentos.</p>
+<div class="painel-box pizza-box" id="pizza-tipo"></div>
+<details class="detalhe"><summary>Ver em barras, com o valor pago</summary>
+<div class="painel-box">
+<div class="legenda" aria-hidden="true"><span><i class="lg lg-emp"></i>Empenhado</span><span><i class="lg lg-pago"></i>Pago</span></div>
+<div id="barras-tipo" class="barras"></div>
+</div>
+</details>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-etapa">
+<h2 id="t-etapa">Por etapa de ensino</h2>
+<p class="sub">Quanto foi para a educação infantil (creche e pré-escola), o ensino fundamental, a educação especial e a administração da Secretaria.</p>
+<div class="painel-box">
+<div class="legenda" aria-hidden="true"><span><i class="lg lg-emp"></i>Empenhado</span><span><i class="lg lg-pago"></i>Pago</span></div>
+<div id="barras-etapa" class="barras"></div>
+</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-fundeb" id="fundeb">
+<h2 id="t-fundeb">FUNDEB</h2>
+<p class="sub">O FUNDEB é a maior fonte da educação municipal. A lei exige que pelo menos <b>70%</b> do que o município recebe no ano vá para a remuneração dos profissionais da educação básica em efetivo exercício.</p>
+<div class="destaque" id="fundeb-destaque"></div>
+<p class="sub">Como o FUNDEB empenhado se divide. Atenção: o mínimo de 70% é calculado sobre o que o município <b>recebe</b> do fundo, não sobre o que gasta. Esse cálculo está no indicador do topo da página e nos índices oficiais do TCE.</p>
+<div class="painel-box pizza-box" id="pizza-fundeb"></div>
+<h3 class="h3-painel">Mês a mês: quanto entrou e quanto saiu</h3>
+<p class="sub">Barras verdes: FUNDEB recebido no mês. Barras azuis: pago com dinheiro do FUNDEB no mesmo mês.</p>
+<div class="painel-box">
+<div class="legenda" aria-hidden="true"><span><i class="lg" style="background:#8FC384"></i>Recebido</span><span><i class="lg" style="background:#257de0"></i>Pago</span></div>
+<div id="fundeb-meses" class="colunas colunas-duplas" role="img"></div>
+</div>
+<p class="nota-mini" id="nota-fundeb"></p>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-mes">
+<h2 id="t-mes">Mês a mês</h2>
+<p class="sub">Todo o gasto com educação pago em cada mês.</p>
+<div class="painel-box"><div id="meses" class="colunas" role="img"></div></div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-compra">
+<h2 id="t-compra">Como foi comprado</h2>
+<p class="sub">Modalidade de contratação das despesas da educação. Salários e encargos não passam por licitação e aparecem como "não se aplica".</p>
+<div class="painel-box"><div id="barras-modal" class="barras"></div></div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-forn" id="fornecedores">
+<h2 id="t-forn">Quem fornece para a educação</h2>
+<p class="sub">Empresas que receberam empenhos da educação no ano, sem a folha de pagamento. Pagamentos a pessoas físicas aparecem só somados: <span id="pf-resumo"></span>.</p>
+<div class="filtros">
+<label>Buscar empresa ou CNPJ<input type="search" id="busca-forn" placeholder="Ex.: alimentos, transporte, 12.345.678"></label>
+<label>Tipo de despesa<select id="filtro-tipo"><option value="">Todos</option></select></label>
+</div>
+<div class="painel-box tabela-box"><table class="tabela" id="tab-forn">
+<thead><tr><th>Empresa</th><th class="r">Empenhado</th><th class="r">Pago</th></tr></thead>
+<tbody></tbody></table></div>
+<button type="button" class="mais" id="mais-forn">Ver mais empresas</button>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-indices" id="indices">
+<h2 id="t-indices">Os índices oficiais</h2>
+<p class="sub">O Tribunal de Contas acompanha mês a mês se a Prefeitura cumpre os mínimos da Constituição. Estes são os números do próprio TCE.</p>
+<div class="kpis" id="kpis-tce"></div>
+<p class="nota-mini" id="nota-tce"></p>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-ideb">
+<h2 id="t-ideb">Aprendizagem: IDEB e escolas</h2>
+<div class="box em-breve">
+<p><b>Em preparação.</b> Vamos juntar aqui o IDEB de cada escola municipal (o índice do Ministério da Educação que combina aprendizagem e aprovação), as metas e o que melhorou ou piorou. Depois, o gasto e os profissionais por escola, para ver se o investimento chega onde precisa.</p>
+<p>Trabalha na educação e tem sugestões? <a href="https://forms.gle/jzcTe2mh9qr9KGqn6" rel="noopener">Mande a sua observação</a>.</p>
+</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-glos" id="glossario">
+<h2 id="t-glos">Como ler este painel</h2>
+<div class="glossario">
+<div><h3>Empenhado</h3><p>A Prefeitura reservou o dinheiro no orçamento para uma despesa. É o compromisso de pagar, ainda sem entrega.</p></div>
+<div><h3>Liquidado</h3><p>A entrega foi conferida: o serviço foi prestado ou o material chegou, e a Prefeitura atestou.</p></div>
+<div><h3>Pago</h3><p>O dinheiro saiu da conta da Prefeitura para quem forneceu.</p></div>
+<div><h3>FUNDEB</h3><p>Fundo de Manutenção e Desenvolvimento da Educação Básica. Junta parte dos impostos do Estado e dos municípios e redistribui pelo número de alunos matriculados. Só pode ser usado na educação básica pública.</p></div>
+<div><h3>Mínimo de 25%</h3><p>A Constituição obriga o município a aplicar pelo menos 25% da receita de impostos na manutenção e desenvolvimento do ensino.</p></div>
+<div><h3>Tipo de despesa</h3><p>Classificamos cada gasto pelo elemento de despesa da contabilidade pública e, quando preciso, pela descrição do empenho (por exemplo, para separar o transporte escolar). A regra está publicada no código do site.</p></div>
+</div>
+</section>
+
+<section class="wrap duo" id="fonte">
+<div class="box">
+<h2>De onde vêm os números</h2>
+<p>Dos arquivos "Despesa Detalhada" e "Receita Detalhada" do <a href="https://transparencia.tce.sp.gov.br/municipio/cruzeiro" rel="noopener">Portal da Transparência Municipal do TCE-SP</a>, que a própria Prefeitura alimenta todo mês. Consideramos só a função Educação da Prefeitura. Os índices oficiais vêm dos relatórios de instrução do TCE.</p>
+<p>CPF e nome de pessoa física nunca aparecem aqui. Pagamentos a pessoas físicas entram só no total.</p>
+</div>
+<div class="box">
+<h2>Achou um erro?</h2>
+<p>Compare com o portal oficial. Se não bater, avise pelo e-mail <b>observatoriocruzeiro@gmail.com</b> ou pelo direct do Instagram. Corrigimos rápido e a correção fica registrada, com data.</p>
+<a href="https://ig.me/m/observatoriocruzeiro" rel="noopener" style="font-weight:600">Mandar mensagem no Instagram →</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<div class="col">
+<img src="assets/logo.png" alt="Observatório Cidadão de Cruzeiro">
+<span>Iniciativa cidadã independente. Sem vínculo com a Prefeitura nem com a Câmara.</span>
+</div>
+<div class="links">
+<a href="#fonte">De onde vêm os números</a>
+<a class="social" href="https://instagram.com/observatoriocruzeiro" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>@observatoriocruzeiro</span></a>
+</div>
+</div>
+</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="assets/educacao.js?v=__V__"></script>
+<script>window.goatcounter={path:function(){return location.pathname}};</script>
+<script data-goatcounter="https://observatoriocruzeiro.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

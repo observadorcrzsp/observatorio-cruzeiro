@@ -214,9 +214,11 @@ a.card:hover{border-color:var(--verde)}
 .btn-claro{background:#fff!important;color:var(--verde)!important;border:2px solid var(--verde)}
 .cards-4{grid-template-columns:repeat(4,1fr)}
 .cards-2{grid-template-columns:repeat(2,1fr)}
+.cards-3{grid-template-columns:repeat(3,1fr)}
 .h3-cards{font-size:20px;margin:28px 0 14px}
 @media (max-width:900px){.cards-4{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:520px){.cards-4,.cards-2{grid-template-columns:1fr}}
+@media (max-width:900px){.cards-3{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.cards-4,.cards-3,.cards-2{grid-template-columns:1fr}}
 .aviso-oficial{background:#FFF4CC;color:#3D3000;border-left:5px solid #C9A100;border-radius:8px;padding:16px 20px;font-size:15px;line-height:1.6;margin-bottom:24px}
 .aviso-oficial a{color:#5A4500;font-weight:600}
 .social{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none}
@@ -239,3 +241,12 @@ a.card:hover{border-color:var(--verde)}
 .legenda-anos .lg-linha::after{content:"";position:absolute;left:6px;top:-4px;width:10px;height:10px;border-radius:50%;background:#f47230}
 .tip-div{color:#f9a36b}
 .nota-fonte{font-size:12px;color:var(--muted);margin:8px 0 0}
+/* Painel de Educação */
+.col-par{gap:3px;justify-content:center}
+.col-par .col-barra{max-width:24px;margin:0}
+.cb-rec{background:#8FC384}
+.cb-pago{background:#257de0}
+.colunas-duplas .col:hover .cb-rec{background:#6fae62}
+.colunas-duplas .col:hover .cb-pago{background:#1a5fae}
+.em-breve{background:#fff;border:1px dashed var(--borda);border-radius:12px;padding:20px 24px}
+.em-breve p{margin:0 0 10px}
