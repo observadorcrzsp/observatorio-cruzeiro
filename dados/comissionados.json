@@ -1,0 +1,390 @@
+{
+"fonte": "Portal da Transparência da Prefeitura de Cruzeiro (servidores ativos, mês a mês)",
+"atualizado": "2026-11",
+"meses": [
+{
+"m": "2021-01",
+"comissionados": 101,
+"servidores": 2332
+},
+{
+"m": "2021-02",
+"comissionados": 105,
+"servidores": 2330
+},
+{
+"m": "2021-03",
+"comissionados": 106,
+"servidores": 2327
+},
+{
+"m": "2021-04",
+"comissionados": 107,
+"servidores": 2365
+},
+{
+"m": "2021-05",
+"comissionados": 108,
+"servidores": 2387
+},
+{
+"m": "2021-06",
+"comissionados": 108,
+"servidores": 2397
+},
+{
+"m": "2021-07",
+"comissionados": 108,
+"servidores": 2407
+},
+{
+"m": "2021-08",
+"comissionados": 105,
+"servidores": 2422
+},
+{
+"m": "2021-09",
+"comissionados": 106,
+"servidores": 2425
+},
+{
+"m": "2021-10",
+"comissionados": 107,
+"servidores": 2425
+},
+{
+"m": "2021-11",
+"comissionados": 107,
+"servidores": 2420
+},
+{
+"m": "2021-12",
+"comissionados": 107,
+"servidores": 2277
+},
+{
+"m": "2022-01",
+"comissionados": 106,
+"servidores": 2273
+},
+{
+"m": "2022-02",
+"comissionados": 107,
+"servidores": 2349
+},
+{
+"m": "2022-03",
+"comissionados": 107,
+"servidores": 2412
+},
+{
+"m": "2022-04",
+"comissionados": 108,
+"servidores": 2457
+},
+{
+"m": "2022-05",
+"comissionados": 109,
+"servidores": 2508
+},
+{
+"m": "2022-06",
+"comissionados": 109,
+"servidores": 2523
+},
+{
+"m": "2022-07",
+"comissionados": 107,
+"servidores": 2444
+},
+{
+"m": "2022-08",
+"comissionados": 107,
+"servidores": 2464
+},
+{
+"m": "2022-09",
+"comissionados": 107,
+"servidores": 2504
+},
+{
+"m": "2022-10",
+"comissionados": 105,
+"servidores": 2515
+},
+{
+"m": "2022-11",
+"comissionados": 107,
+"servidores": 2516
+},
+{
+"m": "2022-12",
+"comissionados": 107,
+"servidores": 2287
+},
+{
+"m": "2023-01",
+"comissionados": 108,
+"servidores": 2277
+},
+{
+"m": "2023-02",
+"comissionados": 109,
+"servidores": 2483
+},
+{
+"m": "2023-03",
+"comissionados": 106,
+"servidores": 2519
+},
+{
+"m": "2023-04",
+"comissionados": 113,
+"servidores": 2530
+},
+{
+"m": "2023-05",
+"comissionados": 108,
+"servidores": 2611
+},
+{
+"m": "2023-06",
+"comissionados": 107,
+"servidores": 2607
+},
+{
+"m": "2023-07",
+"comissionados": 107,
+"servidores": 2697
+},
+{
+"m": "2023-08",
+"comissionados": 110,
+"servidores": 2677
+},
+{
+"m": "2023-09",
+"comissionados": 144,
+"servidores": 2679
+},
+{
+"m": "2023-10",
+"comissionados": 143,
+"servidores": 2675
+},
+{
+"m": "2023-11",
+"comissionados": 146,
+"servidores": 2674
+},
+{
+"m": "2023-12",
+"comissionados": 146,
+"servidores": 2428
+},
+{
+"m": "2024-01",
+"comissionados": 145,
+"servidores": 2420
+},
+{
+"m": "2024-02",
+"comissionados": 148,
+"servidores": 2555
+},
+{
+"m": "2024-03",
+"comissionados": 148,
+"servidores": 2594
+},
+{
+"m": "2024-04",
+"comissionados": 146,
+"servidores": 2646
+},
+{
+"m": "2024-05",
+"comissionados": 146,
+"servidores": 2653
+},
+{
+"m": "2024-06",
+"comissionados": 147,
+"servidores": 2655
+},
+{
+"m": "2024-07",
+"comissionados": 148,
+"servidores": 2648
+},
+{
+"m": "2024-08",
+"comissionados": 146,
+"servidores": 2689
+},
+{
+"m": "2024-09",
+"comissionados": 146,
+"servidores": 2701
+},
+{
+"m": "2024-10",
+"comissionados": 148,
+"servidores": 2708
+},
+{
+"m": "2024-11",
+"comissionados": 147,
+"servidores": 2706
+},
+{
+"m": "2024-12",
+"comissionados": 146,
+"servidores": 2463
+},
+{
+"m": "2025-01",
+"comissionados": 155,
+"servidores": 2464
+},
+{
+"m": "2025-02",
+"comissionados": 177,
+"servidores": 2696
+},
+{
+"m": "2025-03",
+"comissionados": 182,
+"servidores": 2692
+},
+{
+"m": "2025-04",
+"comissionados": 185,
+"servidores": 2688
+},
+{
+"m": "2025-05",
+"comissionados": 183,
+"servidores": 2683
+},
+{
+"m": "2025-06",
+"comissionados": 186,
+"servidores": 2682
+},
+{
+"m": "2025-07",
+"comissionados": 187,
+"servidores": 2678
+},
+{
+"m": "2025-08",
+"comissionados": 189,
+"servidores": 2691
+},
+{
+"m": "2025-09",
+"comissionados": 191,
+"servidores": 2713
+},
+{
+"m": "2025-10",
+"comissionados": 190,
+"servidores": 2706
+},
+{
+"m": "2025-11",
+"comissionados": 190,
+"servidores": 2670
+},
+{
+"m": "2025-12",
+"comissionados": 190,
+"servidores": 2439
+},
+{
+"m": "2026-01",
+"comissionados": 188,
+"servidores": 2462
+},
+{
+"m": "2026-02",
+"comissionados": 190,
+"servidores": 2524
+},
+{
+"m": "2026-03",
+"comissionados": 189,
+"servidores": 2553
+},
+{
+"m": "2026-04",
+"comissionados": 193,
+"servidores": 2597
+},
+{
+"m": "2026-05",
+"comissionados": 192,
+"servidores": 2641
+},
+{
+"m": "2026-06",
+"comissionados": 193,
+"servidores": 2667
+},
+{
+"m": "2026-07",
+"comissionados": 192,
+"servidores": 2661
+},
+{
+"m": "2026-08",
+"comissionados": 190,
+"servidores": 2673
+},
+{
+"m": "2026-09",
+"comissionados": 190,
+"servidores": 2683
+},
+{
+"m": "2026-10",
+"comissionados": 188,
+"servidores": 2684
+},
+{
+"m": "2026-11",
+"comissionados": 189,
+"servidores": 2685
+}
+],
+"atual": {
+"DIRETOR": 70,
+"ASSESSOR DE SECRETARIO": 77,
+"SUBSECRETARIO": 18,
+"ASSESSOR DE CONTROLADORIA": 1,
+"OUVIDOR": 2,
+"CONTROLADOR INTERNO": 1,
+"SECRETARIO": 17,
+"CHEFE GABINETE": 1,
+"ASSESSOR DE RELACOES INSTITUCIONAIS": 1,
+"CHEFE DE GABINETE VICE PREFEITO": 1
+},
+"lei": [
+{
+"cargo": "Assessor de Secretário",
+"vagas": 69,
+"portal": 77
+},
+{
+"cargo": "Diretor de Departamento",
+"vagas": 72,
+"portal": 70
+},
+{
+"cargo": "Subsecretário",
+"vagas": 19,
+"portal": 18
+}
+]
+}

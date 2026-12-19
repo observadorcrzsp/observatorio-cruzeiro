@@ -157,6 +157,19 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <button type="button" class="mais" id="mais-contr">Ver mais contratos</button>
 </section>
 
+<section class="wrap sec" aria-labelledby="t-com" id="comissionados">
+<h2 id="t-com">Cargos em comissão <span class="selo-ano">não muda com o seletor</span></h2>
+<p class="sub">Cargos de livre nomeação: a pessoa entra e sai por decisão do prefeito, sem concurso. Pela Constituição (art. 37, V), servem só para direção, chefia e assessoramento. Contamos, mês a mês, os servidores ativos nos cargos que a lei define como em comissão.</p>
+<div class="kpis" id="kpis-com"></div>
+<h3 class="h3-painel">Quantos comissionados, mês a mês</h3>
+<div id="graf-com" class="graf-com"></div>
+<h3 class="h3-painel">Vagas criadas por lei × ocupadas no portal</h3>
+<div class="tabela-box"><table class="tabela"><thead><tr><th>Cargo</th><th class="r">Lei</th><th class="r">Portal</th><th class="r">Dif.</th></tr></thead><tbody id="tab-com"></tbody></table></div>
+<p class="nota-fonte">Vagas: Lei 5.448/2024 (Anexos IV e VIII) e Lei 5.519/2025, que criou mais 3 diretores na Educação. Encontramos 77 Assessores de Secretário no portal para 69 vagas previstas. Pode haver lei posterior que não localizamos; se houver, corrigimos. O Observatório vai pedir a explicação à Prefeitura pela Lei de Acesso à Informação.</p>
+<div class="explica"><b>A trava que durou dois meses.</b> A Lei 5.448, de 27/12/2024, dizia que gratificação de função de confiança não seria incorporada ao salário nem poderia ser acumulada com outra função ou cargo em comissão (art. 64, §6º). A Lei 5.467, de 27/02/2025, revogou esse parágrafo.</div>
+<div class="explica"><b>Quinquênio para comissionados.</b> Em dezembro de 2024, a Promotoria expediu recomendação à Prefeitura sobre possíveis irregularidades no pagamento de adicional por tempo de serviço (quinquênio) a 49 servidores ocupantes apenas de cargo em comissão. <a href="controle.html#mp">Ver a recomendação</a>.</div>
+</section>
+
 <section class="wrap sec" aria-labelledby="t-glos" id="glossario">
 <h2 id="t-glos">Como ler este painel</h2>
 <div class="glossario">
@@ -199,6 +212,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 
 <div class="tip" id="tip" role="tooltip" hidden></div>
 <script src="assets/prefeitura.js?v=__V__"></script>
+<script src="assets/comissionados.js?v=__V__"></script>
 <script>window.goatcounter={path:function(){return location.pathname}};</script>
 <script data-goatcounter="https://observatoriocruzeiro.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
