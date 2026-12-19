@@ -319,6 +319,8 @@
       { v: (r.alunos / r.turmas).toLocaleString('pt-BR', { maximumFractionDigits: 1 }), l: 'alunos por turma, em média', s: nf(r.turmas) + ' turmas em ' + r.unidades + ' unidades' },
       { v: nf(r.integral), l: 'alunos em tempo integral', s: Math.round(100 * r.integral / r.alunos) + '% da rede · ' + nf(r.especial) + ' alunos da educação especial' }
     ]);
+    var da = r.diretor_acesso || {}, totD = Object.keys(da).reduce(function (a, k) { return a + da[k]; }, 0);
+    if (totD) $('#nota-diretores').innerHTML = '<b>Como os diretores foram escolhidos:</b> ' + Object.keys(da).sort(function (a, b) { return da[b] - da[a]; }).map(function (k) { return esc(k.toLowerCase()) + ' em ' + da[k]; }).join(', ') + ' das ' + totD + ' unidades, segundo o Censo Escolar. A lei do FUNDEB (Lei 14.113/2020, art. 14) exige, para o município receber a complementação ligada a resultados (VAAR), que o diretor seja escolhido por critérios técnicos de mérito e desempenho, ou pela comunidade entre candidatos aprovados nesses critérios.';
     if (c && $('#kpis-cobertura')) {
       var meta = Math.ceil(c.pop_0_3 / 2), falta = Math.max(0, meta - c.creche_total);
       $('#cobertura-txt').textContent = 'O Plano Nacional de Educação tem como meta que pelo menos metade das crianças de 0 a 3 anos esteja em creche, somando rede pública e particular. Na pré-escola (4 e 5 anos), o atendimento é obrigatório para todas.';

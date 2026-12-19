@@ -1,5 +1,5 @@
 {
- "fonte": "INEP — Censo Escolar 2025 (microdados: tabelas de escola, matrícula, turma e docente)",
+ "fonte": "INEP — Censo Escolar 2025 (microdados: tabelas de escola, matrícula, turma, docente e gestor escolar)",
  "ano": 2025,
  "rede": {
   "alunos": 6673,
@@ -14,7 +14,12 @@
   "professores_censo": 549,
   "salas": 256,
   "unidades": 29,
-  "creches": 11
+  "creches": 11,
+  "diretor_acesso": {
+   "Processo seletivo": 3,
+   "Concurso para o cargo": 9,
+   "Indicação": 17
+  }
  },
  "escolas": [
   {
@@ -78,7 +83,8 @@
      "Inspetores de alunos": 4
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Processo seletivo"
   },
   {
    "codigo": "35564242",
@@ -135,7 +141,8 @@
      "Administrativo": 2
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Concurso para o cargo"
   },
   {
    "codigo": "35089497",
@@ -199,7 +206,8 @@
      "Merenda": 1
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35056561",
@@ -257,7 +265,8 @@
      "Administrativo": 2
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35084025",
@@ -320,7 +329,8 @@
      "Limpeza, manutenção e vigilância": 2
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35093208",
@@ -378,7 +388,8 @@
      "Outros": 1
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Processo seletivo"
   },
   {
    "codigo": "35089473",
@@ -444,7 +455,8 @@
      "Merenda": 1
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35429545",
@@ -502,7 +514,8 @@
      "Merenda": 1
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35429600",
@@ -565,7 +578,8 @@
      "Inspetores de alunos": 3
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Concurso para o cargo"
   },
   {
    "codigo": "35429594",
@@ -622,7 +636,8 @@
      "Limpeza, manutenção e vigilância": 2
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35089503",
@@ -679,7 +694,8 @@
      "Administrativo": 1
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Concurso para o cargo"
   },
   {
    "codigo": "35096573",
@@ -743,7 +759,8 @@
      "Inspetores de alunos": 1
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35089527",
@@ -800,7 +817,8 @@
      "Inspetores de alunos": 1
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35208073",
@@ -851,7 +869,8 @@
     }
    },
    "pessoal": null,
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35094377",
@@ -909,7 +928,8 @@
      "Merenda": 1
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Concurso para o cargo"
   },
   {
    "codigo": "35565192",
@@ -960,7 +980,8 @@
      "Administrativo": 1
     }
    },
-   "fila_creche": 26
+   "fila_creche": 26,
+   "diretor_acesso": "Processo seletivo"
   },
   {
    "codigo": "35067829",
@@ -1019,7 +1040,8 @@
      "Merenda": 1
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Concurso para o cargo"
   },
   {
    "codigo": "35243206",
@@ -1070,7 +1092,8 @@
      "Administrativo": 1
     }
    },
-   "fila_creche": 5
+   "fila_creche": 5,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35271834",
@@ -1121,7 +1144,8 @@
      "Administrativo": 1
     }
    },
-   "fila_creche": 2
+   "fila_creche": 2,
+   "diretor_acesso": "Concurso para o cargo"
   },
   {
    "codigo": "35585415",
@@ -1168,7 +1192,8 @@
      "Professores efetivos": 4
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35089515",
@@ -1224,7 +1249,8 @@
      "Limpeza, manutenção e vigilância": 2
     }
    },
-   "fila_creche": null
+   "fila_creche": null,
+   "diretor_acesso": "Concurso para o cargo"
   },
   {
    "codigo": "35290622",
@@ -1275,7 +1301,8 @@
      "Limpeza, manutenção e vigilância": 1
     }
    },
-   "fila_creche": 3
+   "fila_creche": 3,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35271846",
@@ -1326,7 +1353,8 @@
      "Atendentes de creche": 1
     }
    },
-   "fila_creche": 1
+   "fila_creche": 1,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35009894",
@@ -1375,7 +1403,8 @@
      "Administrativo": 3
     }
    },
-   "fila_creche": 1
+   "fila_creche": 1,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35662458",
@@ -1425,7 +1454,8 @@
      "Atendentes de creche": 2
     }
    },
-   "fila_creche": 1
+   "fila_creche": 1,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35584873",
@@ -1475,7 +1505,8 @@
      "Administrativo": 1
     }
    },
-   "fila_creche": 2
+   "fila_creche": 2,
+   "diretor_acesso": "Concurso para o cargo"
   },
   {
    "codigo": "35565209",
@@ -1526,7 +1557,8 @@
      "Merenda": 2
     }
    },
-   "fila_creche": 1
+   "fila_creche": 1,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35096581",
@@ -1589,7 +1621,8 @@
      "Administrativo": 1
     }
    },
-   "fila_creche": 3
+   "fila_creche": 3,
+   "diretor_acesso": "Indicação"
   },
   {
    "codigo": "35479056",
@@ -1639,7 +1672,8 @@
      "Outros": 1
     }
    },
-   "fila_creche": 8
+   "fila_creche": 8,
+   "diretor_acesso": "Concurso para o cargo"
   }
  ],
  "cobertura": {
