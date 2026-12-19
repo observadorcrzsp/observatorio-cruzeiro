@@ -23,15 +23,10 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <header>
 <div class="wrap top">
 <a class="marca" href="./"><img src="assets/icone.png" alt=""><span>Observatório Cidadão<br>de Cruzeiro</span></a>
-<nav aria-label="Principal">
-<a href="prefeitura.html">Prefeitura</a>
-<a href="educacao.html" aria-current="page">Educação</a>
-<a href="./#orgaos">SAAE</a>
-<a href="./#orgaos">Câmara</a>
-<a href="./#orgaos">ESC</a>
-<a href="licitacoes.html">Licitações</a>
-<a href="casos.html">Casos</a>
-<a class="btn" href="./#observador">Seja um observador</a>
+<nav aria-label="Principal" class="nav-grupos">
+<div class="ng"><span class="ng-rot">Órgãos</span><a href="prefeitura.html">Prefeitura</a><a href="index.html#orgaos">SAAE</a><a href="index.html#orgaos">Câmara</a><a href="index.html#orgaos">ESC</a></div>
+<div class="ng"><span class="ng-rot">Temas</span><a href="educacao.html" aria-current="page">Educação</a><span class="ng-breve" title="Em breve">Saúde</span><span class="ng-breve" title="Em breve">Obras</span></div>
+<div class="ng"><span class="ng-rot">Acompanhamento</span><a href="licitacoes.html">Licitações</a><a href="casos.html">Casos</a><a class="btn" href="index.html#observador">Seja um observador</a></div>
 </nav>
 </div>
 </header>
@@ -57,6 +52,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <p class="aviso" id="aviso" hidden></p>
 <div class="kpis" id="kpis"></div>
 <p class="nota-mini">Empenho, liquidação e pagamento são as três etapas de toda despesa pública. <a href="#glossario">Entenda cada uma</a>.</p>
+<p class="legenda-cores"><span class="lc-item"><i class="lc lc-alerta"></i>Vermelho: abaixo do mínimo da lei ou da meta oficial</span><span class="lc-item"><i class="lc lc-atencao"></i>Laranja: ponto de atenção</span></p>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-origem">
@@ -217,11 +213,11 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="filtros">
 <label>Buscar escola<input type="search" id="busca-escola" placeholder="Nome da escola ou creche"></label>
 <label>Tipo<select id="filtro-escola"><option value="">Todas</option><option>Escola</option><option>Creche</option></select></label>
-<label>Ordenar por<select id="ordem-escola"><option value="alunos">Mais alunos</option><option value="alunos_professor">Mais alunos por professor</option><option value="alunos_sala">Mais alunos por sala</option><option value="alunos_turma">Mais alunos por turma</option><option value="nome">Nome</option></select></label>
+<label>Ordenar por<select id="ordem-escola"><option value="alunos">Mais alunos</option><option value="alunos_professor">Mais alunos por professor</option><option value="alunos_turma">Mais alunos por turma</option><option value="nome">Nome</option></select></label>
 </div>
 <div class="painel-box tabela-box"><table class="tabela" id="tab-escola-censo">
-<thead><tr><th>Escola</th><th class="r">Alunos</th><th class="r">Turmas</th><th class="r">Professores</th><th class="r">Alunos por professor</th><th class="r">Salas</th><th class="r">Alunos por sala</th></tr></thead><tbody></tbody></table></div>
-<p class="nota-mini">"Professores" é o número de docentes informado pela escola ao Censo Escolar (maio de 2025). "Alunos por sala" considera todos os turnos juntos: escolas com manhã e tarde usam a mesma sala duas vezes. Os servidores mostrados na ficha vêm do cadastro de pessoal da Prefeitura e podem não bater com o Censo.</p>
+<thead><tr><th>Escola</th><th class="r">Alunos</th><th class="r">Turmas</th><th class="r">Alunos por turma</th><th class="r">Professores</th><th class="r">Alunos por professor</th><th class="r">Salas</th></tr></thead><tbody></tbody></table></div>
+<p class="nota-mini">"Professores" é o número de docentes informado pela escola ao Censo Escolar (maio de 2025). Alunos por turma em <span class="cel-atencao">laranja</span>: acima da referência de qualidade do Conselho Nacional de Educação (Parecer CNE/CEB 8/2010: creche 13, pré-escola 22, anos iniciais 24, anos finais 30); em <span class="cel-alerta">vermelho</span>: mais de 15% acima. "Alunos por professor" é uma conta simples, por escola: não considera jornada, professores de educação física, arte e inglês que atendem várias turmas, nem afastamentos. Por isso não mostramos a média geral da rede. Os servidores mostrados na ficha vêm do cadastro de pessoal da Prefeitura e podem não bater com o Censo.</p>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-ideb" id="ideb">
@@ -257,6 +253,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <h2>De onde vêm os números</h2>
 <p>Dos arquivos "Despesa Detalhada" e "Receita Detalhada" do <a href="https://transparencia.tce.sp.gov.br/municipio/cruzeiro" rel="noopener">Portal da Transparência Municipal do TCE-SP</a>, que a própria Prefeitura alimenta todo mês. Consideramos só a função Educação da Prefeitura. Os índices oficiais vêm dos relatórios de instrução do TCE.</p>
 <p>CPF e nome de pessoa física nunca aparecem aqui. Pagamentos a pessoas físicas entram só no total.</p>
+<p><b>Notas do Observatório.</b> Não alteramos nenhum dado oficial. Quando professores, famílias ou servidores mostram que um dado público está desatualizado ou foi informado errado, colocamos uma nota explicativa ao lado dele, com data.</p>
 </div>
 <div class="box">
 <h2>Achou um erro?</h2>

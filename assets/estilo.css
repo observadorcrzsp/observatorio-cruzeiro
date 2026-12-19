@@ -280,3 +280,31 @@ a.card:hover{border-color:var(--verde)}
 .ficha h4{margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .ficha ul{margin:0;padding:0;list-style:none}.ficha li{margin:2px 0}
 .ficha .sim::before{content:"✓ ";color:#1f6b12;font-weight:700}.ficha .nao{color:#9a948e}.ficha .nao::before{content:"✗ ";color:#b42318}
+.kpi-atencao{border-color:#f47230;background:#fff4ec}.kpi-atencao b{color:#b4501a}
+.kpi-alerta,.kpi-atencao{border-width:2px}
+td.cel-alerta,span.cel-alerta{background:#fdecea;color:#b42318;font-weight:700}
+td.cel-atencao,span.cel-atencao{background:#fff1e6;color:#a8470f;font-weight:700}
+span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
+.legenda-cores{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:6px 0 0}
+.lc{display:inline-block;width:14px;height:14px;border-radius:4px;border:2px solid}.lc-alerta{background:#fdecea;border-color:#d9534f}.lc-atencao{background:#fff4ec;border-color:#f47230;margin-left:10px}
+.nota-escola{margin:4px 2px 10px;padding:10px 12px;border-left:4px solid #f2a600;background:#fffaf0;font-size:14px}
+/* Cabeçalho em grupos: Órgãos · Temas · Acompanhamento */
+.nav-grupos{display:flex;flex-wrap:wrap;column-gap:34px;row-gap:10px;align-items:center}
+.nav-grupos .ng{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
+.nav-grupos .ng:nth-child(3){flex-basis:100%}
+.ng-rot{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:-4px}
+.ng-breve{color:#B8B3AE;font-weight:500;cursor:default}
+.ng-breve::after{content:" · em breve";font-size:11px}
+@media (max-width:760px){
+ .nav-grupos .ng{flex-basis:100%;gap:4px 16px}
+ .nav-grupos{row-gap:8px}
+ .ng-rot{flex-basis:100%;margin:0}
+ .ng-breve::after{content:""}
+}
+.lc-item{display:inline-flex;align-items:center;gap:6px;margin-right:14px}.lc-item .lc{margin:0;flex:none}
+@media (max-width:640px){
+ #tab-escola-censo th:nth-child(3),#tab-escola-censo tr.esc td:nth-child(3),
+ #tab-escola-censo th:nth-child(5),#tab-escola-censo tr.esc td:nth-child(5),
+ #tab-escola-censo th:nth-child(7),#tab-escola-censo tr.esc td:nth-child(7){display:none}
+ #tab-escola-censo td,#tab-escola-censo th{padding:10px 8px;font-size:14px}
+}

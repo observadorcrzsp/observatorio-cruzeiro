@@ -13,6 +13,11 @@
     if (a >= 1e4) return 'R$ ' + (v / 1e3).toLocaleString('pt-BR', { maximumFractionDigits: 0 }) + ' mil';
     return brl.format(v);
   }
+  // Cartão de número. nivel: 'alerta' (vermelho: abaixo do mínimo legal ou da meta) ou 'atencao' (laranja: ponto de atenção).
+  function kh(k) {
+    var cls = k.nivel === 'alerta' || k.alerta ? ' kpi-alerta' : (k.nivel === 'atencao' ? ' kpi-atencao' : '');
+    return '<div class="kpi' + cls + '"><b>' + (k.html ? k.v : esc(k.v)) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>';
+  }
   function pctf(v) { return v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 2 }) + '%'; }
   var MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
   var MESES_LONGOS = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
@@ -113,7 +118,7 @@
         { v: pctf(ix.ens_liq), l: 'no ensino (liquidado)', s: ok(ix.ens_liq, 25), alerta: ix.ens_liq < 25 },
         { v: pctf(ix.ens_pago), l: 'no ensino (pago)', s: 'quanto de fato saiu da conta' + (ix.ens_pago < 25 ? ': abaixo de 25%. O mínimo legal é medido pelo liquidado, mas o restante fica como dívida para o ano seguinte' : ''), alerta: ix.ens_pago < 25 },
         { v: pctf(ix.fundeb), l: 'do FUNDEB nos profissionais', s: ok(ix.fundeb, 70), alerta: ix.fundeb < 70 }
-      ].map(function (k) { return '<div class="kpi' + (k.alerta ? ' kpi-alerta' : '') + '"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+      ].map(kh).join('');
       $('#nota-tce').innerHTML = (ix.nota ? '<b>' + esc(ix.nota) + '</b> ' : '') + 'Fonte: relatório de instrução do TCE-SP sobre a Prefeitura, posição de ' + esc(ix.mes) + '. <a href="' + ix.doc + '" rel="noopener">Ver documento</a>.';
     } else {
       $('#kpis-tce').hidden = true;
@@ -154,11 +159,11 @@
       var acimaPub = comNota.filter(function (x) { return x.ideb[U] >= REF[e].publica; });
       var mm = media(mun), me = media(est), r1 = function (v) { return Math.round(v * 10) / 10; };
       $('#kpis-ideb').innerHTML = [
-        { v: mm != null ? fmt(r1(mm)) : '—', l: 'IDEB médio das escolas municipais (' + U + ')', s: 'Brasil, rede pública: ' + fmt(REF[e].publica) + ' · Brasil, todas as redes: ' + fmt(REF[e].brasil) + (me != null ? ' · estaduais da cidade: ' + fmt(r1(me)) : '') },
+        { nivel: mm != null && mm < REF[e].publica ? 'alerta' : '', v: mm != null ? fmt(r1(mm)) : '—', l: 'IDEB médio das escolas municipais (' + U + ')', s: 'Brasil, rede pública: ' + fmt(REF[e].publica) + ' · Brasil, todas as redes: ' + fmt(REF[e].brasil) + (me != null ? ' · estaduais da cidade: ' + fmt(r1(me)) : '') },
         { v: acimaPub.length + ' de ' + comNota.length, l: 'escolas no nível da rede pública do Brasil ou acima', s: 'IDEB de ' + fmt(REF[e].publica) + ' ou mais em ' + U },
         { v: naMeta.length + ' de ' + comNota.length, l: 'escolas na meta nacional', s: 'meta do PNE: ' + fmt(REF[e].meta) },
-        { v: String(aten.length), l: 'escolas precisam de atenção', s: 'IDEB abaixo de 5,5 ou em queda desde ' + PP }
-      ].map(function (k) { return '<div class="kpi"><b>' + k.v + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+        { nivel: aten.length ? 'atencao' : '', v: String(aten.length), l: 'escolas precisam de atenção', s: 'IDEB abaixo de 5,5 ou em queda desde ' + PP }
+      ].map(function (k) { k.html = true; return kh(k); }).join('');
       mun.sort(function (a, b) { return (b.ideb[U] || 0) - (a.ideb[U] || 0); });
       $('#tab-ideb').innerHTML = '<thead><tr><th>Escola</th><th class="r">' + A3 + '</th><th class="r">' + PP + '</th><th class="r">' + P + '</th><th class="r">' + U + '</th><th class="r">Meta 2021</th><th class="r">Português<br><small>SAEB ' + U + '</small></th><th class="r">Matemática<br><small>SAEB ' + U + '</small></th><th>Situação</th></tr></thead><tbody>' +
         mun.map(function (x) {
@@ -195,9 +200,9 @@
     $('#kpis-pessoas').innerHTML = [
       { v: p.total.toLocaleString('pt-BR'), l: 'servidores na educação', s: 'em ' + p.escolas.length + ' unidades (escolas, creches e Secretaria)' },
       { v: nProf.toLocaleString('pt-BR'), l: 'professores', s: 'mais ' + nTde + ' TDEs, que têm equivalência a professor: ' + (nProf + nTde) + ' no total' },
-      { v: Math.round(100 * nProfT / nProf) + '%', l: 'dos professores são temporários ou substitutos', s: nProfT + ' de ' + nProf + ' · TDEs: ' + tde.temporarios + ' de ' + nTde },
+      { v: Math.round(100 * nProfT / nProf) + '%', l: 'dos professores são temporários ou substitutos', s: nProfT + ' de ' + nProf + ' · TDEs: ' + tde.temporarios + ' de ' + nTde, nivel: nProfT / nProf > 0.2 ? 'atencao' : '' },
       { v: Math.round(100 * p.temporarios / p.total) + '%', l: 'de todos os servidores são temporários', s: p.temporarios + ' de ' + p.total }
-    ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+    ].map(kh).join('');
     var cont = $('#barras-pessoas'); cont.innerHTML = '';
     var max = Math.max.apply(null, p.tipos.map(function (x) { return x.total; }));
     p.tipos.forEach(function (x) {
@@ -289,10 +294,10 @@
     var top = Object.keys(p.por_escola)[0];
     var nome = function (s) { return s.replace(/^C\.M\. (CRECHE )?/, '').toLowerCase().replace(/(^|\s)\S/g, function (c) { return c.toUpperCase(); }).replace(/\b(De|Da|Do|Dos|Das)\b/g, function (w) { return w.toLowerCase(); }); };
     $('#kpis-fila').innerHTML = [
-      { v: String(p.aguardando), l: 'crianças esperando vaga', s: 'para ' + ano + (p.prioridade ? ' · ' + p.prioridade + ' com prioridade' : '') },
+      { nivel: p.aguardando > 0 ? 'atencao' : '', v: String(p.aguardando), l: 'crianças esperando vaga', s: 'para ' + ano + (p.prioridade ? ' · ' + p.prioridade + ' com prioridade' : '') },
       { v: p.espera_media_dias != null ? p.espera_media_dias + ' dias' : '—', l: 'de espera em média', s: p.espera_max_dias != null ? 'a mais antiga espera há ' + p.espera_max_dias + ' dias' : '' },
       { v: top ? String(p.por_escola[top]) : '—', l: 'na fila da ' + (top ? nome(top) : ''), s: top ? Math.round(100 * p.por_escola[top] / p.aguardando) + '% de toda a fila' : '' }
-    ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+    ].map(kh).join('');
     function contagem(sel, obj, max, fmt) {
       var cont = $(sel); cont.innerHTML = ''; cont.classList.add('barras-curtas');
       var ks = Object.keys(obj).slice(0, max || 99), m = Math.max.apply(null, ks.map(function (k) { return obj[k]; }).concat([1]));
@@ -312,10 +317,10 @@
 
   function escolas(d) {
     var r = d.rede, c = d.cobertura, nf = function (v) { return v.toLocaleString('pt-BR'); };
-    var k = function (l) { return l.map(function (x) { return '<div class="kpi"><b>' + esc(x.v) + '</b><span>' + esc(x.l) + '</span><small>' + esc(x.s) + '</small></div>'; }).join(''); };
+    var k = function (l) { return l.map(kh).join(''); };
     $('#kpis-rede').innerHTML = k([
       { v: nf(r.alunos), l: 'alunos na rede municipal', s: 'creche ' + nf(r.creche) + ' · pré-escola ' + nf(r.pre) + ' · anos iniciais ' + nf(r.ai) + ' · anos finais ' + nf(r.af) + (r.eja ? ' · EJA ' + nf(r.eja) : '') },
-      { v: (r.alunos / r.professores_censo).toLocaleString('pt-BR', { maximumFractionDigits: 1 }), l: 'alunos por professor', s: nf(r.professores_censo) + ' professores no Censo' },
+      { v: nf(r.unidades), l: 'escolas e creches municipais', s: (r.unidades - r.creches) + ' escolas e ' + r.creches + ' creches' },
       { v: (r.alunos / r.turmas).toLocaleString('pt-BR', { maximumFractionDigits: 1 }), l: 'alunos por turma, em média', s: nf(r.turmas) + ' turmas em ' + r.unidades + ' unidades' },
       { v: nf(r.integral), l: 'alunos em tempo integral', s: Math.round(100 * r.integral / r.alunos) + '% da rede · ' + nf(r.especial) + ' alunos da educação especial' }
     ]);
@@ -326,8 +331,8 @@
       $('#cobertura-txt').textContent = 'O Plano Nacional de Educação tem como meta que pelo menos metade das crianças de 0 a 3 anos esteja em creche, somando rede pública e particular. Na pré-escola (4 e 5 anos), o atendimento é obrigatório para todas.';
       $('#kpis-cobertura').innerHTML = k([
         { v: nf(c.pop_0_3), l: 'crianças de 0 a 3 anos', s: 'na cidade, pelo Censo do IBGE de ' + c.pop_ano },
-        { v: Math.round(100 * c.creche_total / c.pop_0_3) + '%', l: 'estão em creche', s: nf(c.creche_total) + ' matrículas: ' + nf(c.creche_municipal) + ' na rede municipal e ' + nf(c.creche_privada) + ' em particulares' },
-        { v: falta ? nf(falta) : '0', l: 'vagas faltam para a meta de 50%', s: 'seriam ' + nf(meta) + ' crianças em creche' },
+        { nivel: c.creche_total / c.pop_0_3 < 0.5 ? 'atencao' : '', v: Math.round(100 * c.creche_total / c.pop_0_3) + '%', l: 'estão em creche', s: nf(c.creche_total) + ' matrículas: ' + nf(c.creche_municipal) + ' na rede municipal e ' + nf(c.creche_privada) + ' em particulares' },
+        { v: falta ? nf(falta) : '0', l: 'vagas faltam para a meta de 50%', s: 'seriam ' + nf(meta) + ' crianças em creche', nivel: falta ? 'alerta' : '' },
         { v: Math.round(100 * Math.min(c.pre_total, c.pop_4_5) / c.pop_4_5) + '%', l: 'das crianças de 4 e 5 anos na pré-escola', s: nf(c.pre_total) + ' matrículas para ' + nf(c.pop_4_5) + ' crianças' }
       ]);
     }
@@ -335,6 +340,11 @@
       return s.replace(/^(ESCOLA|CRECHE) MUNICIPAL /, '').replace(/ CRECHE MUNICIPAL$/, '').toLowerCase().replace(/(^|\s)\S/g, function (m) { return m.toUpperCase(); }).replace(/\b(De|Da|Do|Dos|Das|E)\b/g, function (w) { return w.toLowerCase(); });
     };
     var fmt1 = function (v) { return v == null ? '—' : v.toLocaleString('pt-BR', { maximumFractionDigits: 1 }); };
+    var NOTAS = (window.__notasEdu && window.__notasEdu.escolas) || {};
+    function notasDe(x) {
+      var n = NOTAS[x.codigo] || [];
+      return n.length ? '<div class="nota-escola"><b>Nota do Observatório:</b> ' + n.map(function (t) { return esc(t.texto) + ' <small>(' + esc(t.data) + ')</small>'; }).join('<br>') + '</div>' : '';
+    }
     function ficha(x) {
       var et = [['Creche', x.creche], ['Pré-escola', x.pre], ['Anos iniciais', x.ai], ['Anos finais', x.af], ['EJA', x.eja]].filter(function (e) { return e[1]; });
       var inf = Object.keys(x.infra).map(function (k) { return '<li class="' + (x.infra[k] ? 'sim' : 'nao') + '">' + esc(k) + '</li>'; }).join('');
@@ -342,15 +352,18 @@
       var ib = Object.keys(x.ideb || {}).map(function (e) { var i = x.ideb[e]; return '<li>' + (e === 'iniciais' ? 'Anos iniciais' : 'Anos finais') + ': <b>' + fmt1(i['2025']) + '</b> em 2025 (' + fmt1(i['2023']) + ' em 2023)</li>'; }).join('') || '<li>Sem IDEB (creche, pré-escola ou poucos alunos avaliados).</li>';
       return '<div class="ficha"><div><h4>Alunos</h4><ul>' + et.map(function (e) { return '<li>' + e[0] + ': <b>' + e[1] + '</b></li>'; }).join('') +
         '<li>Tempo integral: <b>' + x.integral + '</b></li><li>Educação especial: <b>' + x.especial + '</b></li><li>Alunos por turma: <b>' + fmt1(x.alunos_turma) + '</b></li>' + (x.fila_creche ? '<li>Na fila de espera: <b>' + x.fila_creche + '</b></li>' : '') + '</ul></div>' +
-        '<div><h4>Servidores (cadastro da Prefeitura)</h4><ul>' + pes + '</ul></div><div><h4>Aprendizagem</h4><ul>' + ib + '</ul></div><div><h4>Estrutura</h4><ul>' + inf + '</ul></div></div>';
+        '<div><h4>Servidores (cadastro da Prefeitura)</h4><ul>' + pes + '</ul></div><div><h4>Aprendizagem</h4><ul>' + ib + '</ul></div><div><h4>Estrutura <small>(informada pela escola ao Censo)</small></h4><ul>' + inf + '</ul></div></div>' + notasDe(x);
     }
+    // Referência de alunos por turma: Custo Aluno-Qualidade inicial (Parecer CNE/CEB 8/2010): creche 13, pré-escola 22, anos iniciais 24, anos finais 30.
+    function refTurma(x) { return x.tipo === 'Creche' ? 13 : (x.af > x.ai ? 30 : (x.pre > x.ai ? 22 : 24)); }
+    function nivelTurma(x) { var v = x.alunos_turma, r = refTurma(x); return v == null ? '' : (v > r * 1.15 ? 'cel-alerta' : (v > r ? 'cel-atencao' : '')); }
     function desenhar() {
       var q = semAcento($('#busca-escola').value), tp = $('#filtro-escola').value, o = $('#ordem-escola').value;
       var l = d.escolas.filter(function (x) { return (!tp || x.tipo === tp) && (!q || semAcento(x.nome).indexOf(q) >= 0); });
       l.sort(function (a, b) { return o === 'nome' ? nome(a.nome).localeCompare(nome(b.nome)) : (b[o] || 0) - (a[o] || 0); });
       var tb = $('#tab-escola-censo tbody');
       tb.innerHTML = l.map(function (x, i) {
-        return '<tr class="esc" data-i="' + i + '" tabindex="0"><td><div class="f-nome">' + esc(nome(x.nome)) + '</div><div class="f-meta">' + x.tipo + (x.integral === x.alunos && x.alunos ? ' · tempo integral' : '') + '</div></td><td class="r">' + x.alunos + '</td><td class="r">' + x.turmas + '</td><td class="r">' + x.professores_censo + '</td><td class="r">' + fmt1(x.alunos_professor) + '</td><td class="r">' + x.salas + '</td><td class="r">' + fmt1(x.alunos_sala) + '</td></tr>' +
+        return '<tr class="esc" data-i="' + i + '" tabindex="0"><td><div class="f-nome">' + esc(nome(x.nome)) + ((NOTAS[x.codigo] || []).length ? ' <span class="tag">nota</span>' : '') + '</div><div class="f-meta">' + x.tipo + (x.integral === x.alunos && x.alunos ? ' · tempo integral' : '') + '</div></td><td class="r">' + x.alunos + '</td><td class="r">' + x.turmas + '</td><td class="r ' + nivelTurma(x) + '">' + fmt1(x.alunos_turma) + '</td><td class="r">' + x.professores_censo + '</td><td class="r">' + fmt1(x.alunos_professor) + '</td><td class="r">' + x.salas + '</td></tr>' +
           '<tr class="esc-det" data-d="' + i + '" hidden><td colspan="7">' + ficha(x) + '</td></tr>';
       }).join('') || '<tr><td colspan="7">Nenhuma escola encontrada.</td></tr>';
       tb.querySelectorAll('tr.esc').forEach(function (tr) {
@@ -385,8 +398,8 @@
       { v: curto(t.empenhado), l: 'empenhados na educação', s: 'reservados no orçamento' + (parcial ? ' até ' + MESES_LONGOS[d.ate_mes - 1] : ' em ' + d.ano) },
       { v: curto(t.pago), l: 'pagos', s: Math.round(100 * t.pago / t.empenhado) + '% do empenhado já saiu da conta' },
       { v: curto(f.recebido), l: 'recebidos do FUNDEB', s: 'a maior fonte da educação municipal' },
-      { v: f.magisterio_liquidado_pct != null ? pctf(f.magisterio_liquidado_pct) : '—', l: 'do FUNDEB nos profissionais', s: 'mínimo de 70%, pela despesa liquidada' }
-    ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+      { v: f.magisterio_liquidado_pct != null ? pctf(f.magisterio_liquidado_pct) : '—', l: 'do FUNDEB nos profissionais', s: 'mínimo de 70%, pela despesa liquidada', nivel: f.magisterio_liquidado_pct != null && f.magisterio_liquidado_pct < 70 ? 'alerta' : '' }
+    ].map(kh).join('');
 
     pizza('#pizza-origem', d.origem, 'Origem do dinheiro da educação');
     function porEtapa(e) {
@@ -410,8 +423,8 @@
     $('#kpis-valor').innerHTML = [
       { v: curto(totFol), l: 'em salários e encargos', s: Math.round(100 * totFol / t.empenhado) + '% de todo o gasto com educação' },
       { v: curto(tempo.empenhado), l: 'em gratificação por tempo de serviço', s: 'a principal gratificação paga na educação' },
-      { v: curto(form.empenhado), l: 'em formação de professores', s: (totFol ? 'R$ ' + (100 * form.empenhado / totFol).toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + ' para cada R$ 100 de folha · ' : '') + 'material didático: ' + curto(didat.empenhado) + ' · software: ' + curto(soft.empenhado) }
-    ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+      { nivel: totFol && form.empenhado / totFol < 0.005 ? 'atencao' : '', v: curto(form.empenhado), l: 'em formação de professores', s: (totFol ? 'R$ ' + (100 * form.empenhado / totFol).toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + ' para cada R$ 100 de folha · ' : '') + 'material didático: ' + curto(didat.empenhado) + ' · software: ' + curto(soft.empenhado) }
+    ].map(kh).join('');
     barras('#barras-folha', fol, totFol);
     $('#nota-formacao').innerHTML = 'Nos dados de ' + d.ano + ', encontramos <b>' + brl.format(form.empenhado) + '</b> em despesas da educação descritas como cursos, capacitação, treinamento, palestras ou assessoria pedagógica, além de ' + brl.format(didat.empenhado) + ' em material didático, apostilas e livros e ' + brl.format(soft.empenhado) + ' em software e plataformas. ' +
       'Formações oferecidas de graça pelo MEC ou pelo Estado não aparecem nos gastos da Prefeitura. Se a rede tem um contrato de formação que não aparece aqui, ele pode estar descrito de outro jeito: <a href="https://forms.gle/jzcTe2mh9qr9KGqn6" rel="noopener">avise a gente</a>.';
@@ -487,7 +500,7 @@
     indices(d.ano);
     json('dados/educacao-ideb.json').then(ideb).catch(function () { $('#ideb').hidden = true; });
     Promise.all([json('dados/educacao-pessoal-historico.json'), json('dados/educacao-anos.json')]).then(function (r) { historico(r[0], r[1]); }).catch(function () {});
-    json('dados/educacao-escolas.json').then(escolas).catch(function () { $('#escolas').hidden = true; });
+    json('dados/notas-educacao.json').catch(function () { return {}; }).then(function (n) { window.__notasEdu = n; return json('dados/educacao-escolas.json'); }).then(escolas).catch(function () { $('#escolas').hidden = true; });
     json('dados/creches-fila.json').then(fila).catch(function () { $('#creches').hidden = true; });
     json('dados/educacao-pessoal.json').then(pessoas).catch(function () { $('#pessoas').hidden = true; });
   }

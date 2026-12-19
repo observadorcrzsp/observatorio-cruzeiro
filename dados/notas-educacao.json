@@ -1,0 +1,15 @@
+{
+ "_como_usar": "Notas explicativas do Observatório. Não alteram o dado oficial: aparecem ao lado dele. Por escola, use o código INEP (CO_ENTIDADE).",
+ "escolas": {
+  "35208073": [
+   {
+    "texto": "O Censo registra 'acessibilidade inexistente', mas o prédio (projeto modular de João Filgueiras Lima, o Lelé) é todo em nível único; só o auditório é rebaixado. O que deve faltar é piso tátil. A escola também marcou que não tem energia renovável, embora tenha usina fotovoltaica. Os dois campos podem ser corrigidos pela escola no próximo Censo.",
+    "data": "19/12/2026"
+   },
+   {
+    "texto": "É a única escola de tempo integral da rede.",
+    "data": "19/12/2026"
+   }
+  ]
+ }
+}
