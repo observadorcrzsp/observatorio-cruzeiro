@@ -209,21 +209,64 @@ def processar_ano(pasta, ano):
     }
 
 
-def main():
-    pasta = sys.argv[1]
+TCE = "https://transparencia.tce.sp.gov.br/sites/default/files/csv/{tipo}-cruzeiro-{ano}.zip"
+
+
+def baixar(pasta, anos):
+    """Baixa e descompacta os arquivos de despesa e receita do TCE. Devolve os anos baixados."""
+    import io
+    import urllib.request
+    import zipfile
+    ok = []
+    for ano in anos:
+        try:
+            for tipo in ("despesas", "receitas"):
+                req = urllib.request.Request(TCE.format(tipo=tipo, ano=ano), headers={"User-Agent": "ObservatorioCruzeiro/1.0"})
+                with urllib.request.urlopen(req, timeout=300) as r:
+                    z = zipfile.ZipFile(io.BytesIO(r.read()))
+                nome = next(n for n in z.namelist() if n.lower().endswith(".csv"))
+                with open(os.path.join(pasta, f"{tipo}-cruzeiro-{ano}.csv"), "wb") as fh:
+                    fh.write(z.read(nome))
+            ok.append(ano)
+        except Exception as e:  # noqa: BLE001
+            print(f"TCE {ano}: {e}", file=sys.stderr)
+    return ok
+
+
+def atualizar(anos):
+    """Usado pelo robô diário: baixa do TCE e regera os arquivos do painel."""
+    import tempfile
+    with tempfile.TemporaryDirectory() as pasta:
+        if baixar(pasta, anos):
+            processar_pasta(pasta)
+
+
+def processar_pasta(pasta):
     anos = sorted({int(m.group(1)) for n in os.listdir(pasta) for m in [re.match(r"despesas-cruzeiro-(\d{4})\.csv$", n)] if m})
-    resumo = []
+    try:
+        with open(os.path.join(SAIDA, "educacao-anos.json"), encoding="utf-8") as fh:
+            resumo_por_ano = {a["ano"]: a for a in json.load(fh)["anos"]}
+    except Exception:  # noqa: BLE001
+        resumo_por_ano = {}
     for ano in anos:
         d = processar_ano(pasta, ano)
         if not d:
             continue
         with open(os.path.join(SAIDA, f"educacao-{ano}.json"), "w", encoding="utf-8") as fh:
             json.dump(d, fh, ensure_ascii=False, separators=(",", ":"))
-        resumo.append({"ano": ano, "ate_mes": d["ate_mes"], **d["total"], "fundeb_recebido": d["fundeb"]["recebido"]})
+        resumo_por_ano[ano] = ({"ano": ano, "ate_mes": d["ate_mes"], **d["total"], "fundeb_recebido": d["fundeb"]["recebido"]})
         print(ano, d["ate_mes_nome"], {k: round(v / 1e6, 1) for k, v in d["total"].items()}, "FUNDEB", round(d["fundeb"]["recebido"] / 1e6, 1),
               "mag%", d["fundeb"]["magisterio_liquidado_pct"])
     with open(os.path.join(SAIDA, "educacao-anos.json"), "w", encoding="utf-8") as fh:
-        json.dump({"anos": resumo}, fh, ensure_ascii=False, indent=1)
+        json.dump({"anos": [resumo_por_ano[a] for a in sorted(resumo_por_ano)]}, fh, ensure_ascii=False, indent=1)
+
+
+def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "--baixar":
+        anos = [int(a) for a in sys.argv[2:]]
+        atualizar(anos)
+    else:
+        processar_pasta(sys.argv[1])
 
 
 if __name__ == "__main__":

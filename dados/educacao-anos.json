@@ -1,6 +1,30 @@
 {
  "anos": [
   {
+   "ano": 2021,
+   "ate_mes": 12,
+   "empenhado": 60192482.31,
+   "liquidado": 59597204.87,
+   "pago": 54450788.19,
+   "fundeb_recebido": 39930968.49
+  },
+  {
+   "ano": 2022,
+   "ate_mes": 12,
+   "empenhado": 75539057.47,
+   "liquidado": 74745581.23,
+   "pago": 67781903.65,
+   "fundeb_recebido": 45414019.22
+  },
+  {
+   "ano": 2023,
+   "ate_mes": 12,
+   "empenhado": 100822589.25,
+   "liquidado": 100244598.42,
+   "pago": 79593897.94,
+   "fundeb_recebido": 43120719.74
+  },
+  {
    "ano": 2024,
    "ate_mes": 12,
    "empenhado": 98343776.18,

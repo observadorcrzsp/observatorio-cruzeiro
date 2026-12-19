@@ -617,6 +617,12 @@ def main():
             coletar_divida()
         except Exception as e:  # noqa: BLE001
             print(f"ERRO dívida: {e}", file=sys.stderr)
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import educacao_tce
+            educacao_tce.atualizar([anos[0] - 1, anos[0]])
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO educação (TCE): {e}", file=sys.stderr)
         for chave, ent in ENTIDADES.items():
             for a_ in (anos[0] - 1, anos[0]):
                 try:

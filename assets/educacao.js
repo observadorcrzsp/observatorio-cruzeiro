@@ -95,17 +95,35 @@
     });
   }
 
-  // Índices oficiais do TCE (relatórios de instrução). Atualizados à mão, com a fonte.
+  // Índices oficiais do TCE (relatórios de instrução de dezembro, ou o mais recente do ano). Atualizados à mão, com a fonte.
   var TCE = {
-    2026: {
-      mes: 'outubro de 2026', doc: 'https://audesp.tce.sp.gov.br/instrucoes/19988051.pdf',
-      itens: [
-        { v: '25,65%', l: 'no ensino (liquidado)', s: 'mínimo de 25%. Abaixo do mínimo nos alertas de janeiro a julho' },
-        { v: '23,98%', l: 'no ensino (pago)', s: 'pelo que de fato saiu da conta, ainda abaixo de 25%' },
-        { v: '75,09%', l: 'do FUNDEB nos profissionais', s: 'mínimo de 70%' }
-      ]
-    }
+    2023: { mes: 'dezembro de 2023', doc: 'https://audesp.tce.sp.gov.br/instrucoes/15554735.pdf', ens_liq: 35.4859, ens_pago: 28.7464, fundeb: 86.5829, sau_liq: 37.7985 },
+    2024: { mes: 'dezembro de 2024', doc: 'https://audesp.tce.sp.gov.br/instrucoes/17113226.pdf', ens_liq: 30.1826, ens_pago: 24.9559, fundeb: 72.4506, sau_liq: 31.6814 },
+    2025: { mes: 'dezembro de 2025', doc: 'https://audesp.tce.sp.gov.br/instrucoes/18905608.pdf', ens_liq: 28.3217, ens_pago: 24.3010, fundeb: 69.1211, sau_liq: 31.6107,
+      nota: 'O TCE registrou que o município não atendeu ao art. 26 da Lei 14.113/2020 (mínimo de 70% do FUNDEB nos profissionais da educação).' },
+    2026: { mes: 'outubro de 2026', doc: 'https://audesp.tce.sp.gov.br/instrucoes/19988051.pdf', ens_liq: 25.65, ens_pago: 23.98, fundeb: 75.09, sau_liq: 35.3, parcial: true,
+      nota: 'Nos alertas de janeiro a julho de 2026, o TCE apontou aplicação no ensino abaixo de 25%.' }
   };
+  function indices(ano) {
+    var ix = TCE[ano];
+    if (ix) {
+      var ok = function (v, m) { return v >= m ? 'cumpre o mínimo de ' + m + '%' : 'abaixo do mínimo de ' + m + '%'; };
+      $('#kpis-tce').innerHTML = [
+        { v: pctf(ix.ens_liq), l: 'no ensino (liquidado)', s: ok(ix.ens_liq, 25), alerta: ix.ens_liq < 25 },
+        { v: pctf(ix.ens_pago), l: 'no ensino (pago)', s: 'quanto de fato saiu da conta' + (ix.ens_pago < 25 ? ': abaixo de 25%. O mínimo legal é medido pelo liquidado, mas o restante fica como dívida para o ano seguinte' : ''), alerta: ix.ens_pago < 25 },
+        { v: pctf(ix.fundeb), l: 'do FUNDEB nos profissionais', s: ok(ix.fundeb, 70), alerta: ix.fundeb < 70 }
+      ].map(function (k) { return '<div class="kpi' + (k.alerta ? ' kpi-alerta' : '') + '"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+      $('#nota-tce').innerHTML = (ix.nota ? '<b>' + esc(ix.nota) + '</b> ' : '') + 'Fonte: relatório de instrução do TCE-SP sobre a Prefeitura, posição de ' + esc(ix.mes) + '. <a href="' + ix.doc + '" rel="noopener">Ver documento</a>.';
+    } else {
+      $('#kpis-tce').hidden = true;
+      $('#nota-tce').textContent = 'Ainda não incluímos os índices oficiais do TCE para ' + ano + '.';
+    }
+    var anos = Object.keys(TCE).sort();
+    var cel = function (v, m) { return '<td class="r' + (v < m ? ' abaixo' : '') + '">' + pctf(v) + '</td>'; };
+    $('#tab-tce').innerHTML = '<thead><tr><th>Ano</th><th class="r">Ensino, liquidado<br><small>mín. 25%</small></th><th class="r">Ensino, pago<br><small>mín. 25%</small></th><th class="r">FUNDEB nos profissionais<br><small>mín. 70%</small></th><th class="r">Saúde, liquidado<br><small>mín. 15%</small></th></tr></thead><tbody>' +
+      anos.map(function (a) { var x = TCE[a]; return '<tr><td><a href="' + x.doc + '" rel="noopener">' + a + (x.parcial ? '*' : '') + '</a></td>' + cel(x.ens_liq, 25) + cel(x.ens_pago, 25) + cel(x.fundeb, 70) + cel(x.sau_liq, 15) + '</tr>'; }).join('') +
+      '</tbody>';
+  }
 
   var params = new URLSearchParams(location.search);
   var anoPedido = /^\d{4}$/.test(params.get('ano') || '') ? params.get('ano') : null;
@@ -195,14 +213,6 @@
     $('#mais-forn').addEventListener('click', function () { mostrando += 25; desenhar(); });
     desenhar();
 
-    // Índices oficiais
-    var ix = TCE[d.ano];
-    if (ix) {
-      $('#kpis-tce').innerHTML = ix.itens.map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
-      $('#nota-tce').innerHTML = 'Fonte: relatório de instrução do TCE-SP sobre a Prefeitura, posição de ' + esc(ix.mes) + '. <a href="' + ix.doc + '" rel="noopener">Ver documento</a>.';
-    } else {
-      $('#kpis-tce').hidden = true;
-      $('#nota-tce').textContent = 'Ainda não incluímos os índices oficiais do TCE para ' + d.ano + '.';
-    }
+    indices(d.ano);
   }
 })();

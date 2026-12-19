@@ -250,3 +250,8 @@ a.card:hover{border-color:var(--verde)}
 .colunas-duplas .col:hover .cb-pago{background:#1a5fae}
 .em-breve{background:#fff;border:1px dashed var(--borda);border-radius:12px;padding:20px 24px}
 .em-breve p{margin:0 0 10px}
+.kpi-alerta{border-color:#d9534f;background:#fff6f5}.kpi-alerta b{color:#b42318}
+.tabela-indices td.abaixo{color:#b42318;font-weight:700}
+.tabela-indices th small{font-weight:400}
+.kpis-3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:700px){.kpis-3{grid-template-columns:1fr}}
