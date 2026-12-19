@@ -255,3 +255,7 @@ a.card:hover{border-color:var(--verde)}
 .tabela-indices th small{font-weight:400}
 .kpis-3{grid-template-columns:repeat(3,1fr)}
 @media (max-width:700px){.kpis-3{grid-template-columns:1fr}}
+.explica{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:20px 24px;margin-top:18px}
+.explica h3{margin:0 0 8px;font-size:18px}.explica p{margin:0 0 10px}
+.esc-det td{background:#FAF8F6;font-size:14px;color:var(--muted)}
+#tab-escolas tbody tr.esc{cursor:pointer}

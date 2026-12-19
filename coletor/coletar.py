@@ -569,6 +569,75 @@ def coletar_divida():
     print("Dívida:", ", ".join(f"{a['ano']}/{a['q']}Q" for a in dados["anos"]))
 
 
+# ---------------------------------------------------------------- Pessoal da educação (portal de RH)
+LOTACAO_EDUCACAO = re.compile(r"EDUCA|ESCOLA|EMEF|EMEI|CRECHE|CEIC|ENSINO", re.I)
+TIPOS_CARGO = [
+    ("Professores efetivos", r"^PROFESSOR(?!.*(SUBST|TEMP|- T$))"),
+    ("Professores substitutos e temporários", r"^PROFESSOR"),
+    ("Direção e coordenação pedagógica", r"DIRETOR|COORDENADOR|VICE"),
+    ("Apoio escolar (TDE, atendentes, inspetores)", r"DESENVOLVIMENTO ESCOLAR|ATENDENTE|INSPETOR|CUIDADOR|MONITOR|AUXILIAR DE CLASSE"),
+    ("Merenda", r"MERENDEIR|COZINH|NUTRICION"),
+    ("Limpeza, manutenção e vigilância", r"SERVENTE|AJUDANTE|ZELADOR|VIGIA|VIGILANTE|PORTEIRO|JARDINEIRO|PEDREIRO|ELETRICISTA"),
+    ("Cargos de confiança", r"ASSESSOR|CHEFE|SECRETARIO MUNICIPAL"),
+    ("Administrativo", r"ORGANIZACAO ESCOLAR|SECRETARIO|ESCRITURARIO|AGENTE ADMIN|AUXILIAR ADMIN|ASSISTENTE ADMIN|TECNICO ADMIN"),
+    ("Motoristas", r"MOTORISTA"),
+]
+TEMPORARIO = re.compile(r"SUBST|TEMP|- T$", re.I)
+
+
+def tipo_cargo(cargo):
+    c = (cargo or "").upper()
+    for nome, rx in TIPOS_CARGO:
+        if re.search(rx, c):
+            return nome
+    return "Outros"
+
+
+def coletar_pessoal_educacao():
+    """Servidores ativos lotados na educação, contados por tipo e por escola. Sem nomes."""
+    hoje = datetime.now(BRT)
+    lista, comp = None, None
+    for atras in range(0, 3):
+        m, a = hoje.month - atras, hoje.year
+        while m < 1:
+            m, a = m + 12, a - 1
+        comp = f"{m:02d}/{a}"
+        try:
+            lista = get("rh/servidores/servidores_ativos", {"competencia": comp, "id_entidade": 2}).get("servidores_ativos") or []
+        except Exception as e:  # noqa: BLE001
+            print(f"Pessoal {comp}: {e}", file=sys.stderr)
+            lista = []
+        if lista:
+            break
+    if not lista:
+        return
+    tipos, escolas, cargos = defaultdict(lambda: [0, 0]), {}, defaultdict(int)
+    total = [0, 0]
+    for r in lista:
+        lot = (r.get("lotacao") or "").strip()
+        if not LOTACAO_EDUCACAO.search(lot):
+            continue
+        t = tipo_cargo(r.get("cargo"))
+        temp = 1 if TEMPORARIO.search(r.get("cargo") or "") else 0
+        tipos[t][temp] += 1
+        total[temp] += 1
+        cargos[(r.get("cargo") or "").strip()] += 1
+        e = escolas.setdefault(lot, {"nome": lot, "total": 0, "temporarios": 0, "tipos": defaultdict(int)})
+        e["total"] += 1
+        e["temporarios"] += temp
+        e["tipos"][t] += 1
+    saida = {
+        "competencia": comp, "fonte": "Portal da Transparência da Prefeitura — Recursos Humanos, servidores ativos",
+        "total": sum(total), "temporarios": total[1],
+        "tipos": sorted(({"nome": k, "efetivos": v[0], "temporarios": v[1], "total": v[0] + v[1]} for k, v in tipos.items()), key=lambda x: -x["total"]),
+        "escolas": sorted(({**e, "tipos": dict(e["tipos"])} for e in escolas.values()), key=lambda x: -x["total"]),
+        "cargos": sorted(({"cargo": k, "total": v} for k, v in cargos.items()), key=lambda x: -x["total"]),
+    }
+    with open(os.path.join(SAIDA, "educacao-pessoal.json"), "w", encoding="utf-8") as fh:
+        json.dump(saida, fh, ensure_ascii=False, indent=1)
+    print(f"Pessoal da educação ({comp}): {saida['total']} servidores, {len(escolas)} lotações")
+
+
 def main():
     # Uso: coletar.py            -> ano corrente
     #      coletar.py 2024       -> um ano
@@ -617,6 +686,10 @@ def main():
             coletar_divida()
         except Exception as e:  # noqa: BLE001
             print(f"ERRO dívida: {e}", file=sys.stderr)
+        try:
+            coletar_pessoal_educacao()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO pessoal da educação: {e}", file=sys.stderr)
         try:
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import educacao_tce

@@ -67,7 +67,12 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 
 <section class="wrap sec" aria-labelledby="t-tipo">
 <h2 id="t-tipo">No que foi gasto</h2>
-<p class="sub">Todo o gasto com educação, separado pelo tipo de despesa: salários, merenda, transporte escolar, material, serviços, obras e equipamentos.</p>
+<p class="sub">Todo o gasto com educação, separado pelo tipo de despesa: salários, merenda, transporte escolar, material, serviços, obras e equipamentos. Veja o total ou só a educação infantil (creche e pré-escola) ou o ensino fundamental.</p>
+<div class="abas" role="tablist" aria-label="Etapa" id="abas-etapa">
+<button type="button" role="tab" aria-selected="true" data-etapa="">Total</button>
+<button type="button" role="tab" aria-selected="false" data-etapa="infantil">Educação infantil</button>
+<button type="button" role="tab" aria-selected="false" data-etapa="fundamental">Ensino fundamental</button>
+</div>
 <div class="painel-box pizza-box" id="pizza-tipo"></div>
 <details class="detalhe"><summary>Ver em barras, com o valor pago</summary>
 <div class="painel-box">
@@ -75,6 +80,22 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div id="barras-tipo" class="barras"></div>
 </div>
 </details>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-valor" id="valorizacao">
+<h2 id="t-valor">Valorização dos professores</h2>
+<p class="sub">Quanto a Prefeitura gasta com quem trabalha na educação, e com o quê. A maior parte é salário. Abaixo, como a folha da educação se divide e quanto foi para formação dos professores.</p>
+<div class="kpis kpis-3" id="kpis-valor"></div>
+<h3 class="h3-painel">Como se divide a folha da educação</h3>
+<div class="painel-box">
+<div class="legenda" aria-hidden="true"><span><i class="lg lg-emp"></i>Empenhado</span><span><i class="lg lg-pago"></i>Pago</span></div>
+<div id="barras-folha" class="barras"></div>
+</div>
+<div class="box explica">
+<h3>Para que serve o HTPC</h3>
+<p>O HTPC (Horário de Trabalho Pedagógico Coletivo) faz parte da jornada paga do professor. A Lei do Piso (Lei 11.738/2008) garante que pelo menos um terço da jornada seja fora da sala de aula, para planejar aulas, corrigir atividades, estudar e se formar em grupo. É o momento previsto para a formação continuada na própria escola. Por isso vale perguntar: qual é o plano de formação da rede, quem define os temas e como isso se liga às dificuldades dos alunos?</p>
+<p id="nota-formacao"></p>
+</div>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-etapa">
@@ -99,6 +120,27 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div id="fundeb-meses" class="colunas colunas-duplas" role="img"></div>
 </div>
 <p class="nota-mini" id="nota-fundeb"></p>
+<div class="box explica">
+<h3>E se não chegar a 70%?</h3>
+<p>Todo o FUNDEB tem que ser gasto na educação básica no mesmo ano (até 10% pode ficar para os primeiros quatro meses do ano seguinte). Desse total, pelo menos 70% é para a remuneração dos profissionais em efetivo exercício. Quando a conta não chega a 70%, o dinheiro não "sobra": ele foi gasto em outras despesas da educação, quando deveria ter ido para os profissionais.</p>
+<p>Para não ficar abaixo, muitos municípios pagam no fim do ano um <b>abono</b> (o "rateio") aos profissionais, com a diferença. Esse pagamento precisa de lei municipal que o autorize. Ficar abaixo de 70% é descumprimento da lei do FUNDEB (art. 26 da Lei 14.113/2020) e é apontado pelo Tribunal de Contas no julgamento das contas do prefeito.</p>
+<p id="falta-70"></p>
+</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-pessoas" id="pessoas">
+<h2 id="t-pessoas">Quem trabalha na educação</h2>
+<p class="sub">Servidores ativos lotados na Secretaria de Educação, nas escolas e nas creches, contados por tipo de cargo. Nomes não aparecem. <span id="pessoas-comp"></span></p>
+<div class="kpis" id="kpis-pessoas"></div>
+<div class="painel-box">
+<div class="legenda" aria-hidden="true"><span><i class="lg lg-emp"></i>Total</span><span><i class="lg" style="background:#f47230"></i>Temporários e substitutos</span></div>
+<div id="barras-pessoas" class="barras"></div>
+</div>
+<h3 class="h3-painel">Por escola e creche</h3>
+<p class="sub">Quantas pessoas trabalham em cada unidade. Toque numa linha para ver por tipo de cargo.</p>
+<div class="painel-box tabela-box"><table class="tabela" id="tab-escolas">
+<thead><tr><th>Unidade</th><th class="r">Total</th><th class="r">Professores</th><th class="r">Apoio escolar</th><th class="r">Temporários</th></tr></thead><tbody></tbody></table></div>
+<p class="nota-mini">Mostra onde cada servidor está lotado no cadastro da Prefeitura, que pode não refletir onde ele trabalha no dia a dia. Merenda e limpeza também são feitas por empresas contratadas, que não aparecem aqui.</p>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-mes">

@@ -58,6 +58,9 @@ TRANSPORTE = re.compile(r"TRANSPORTE ESCOLAR|TRANSP\.? ?ESCOLAR|TRANSPORTE DE AL
 PREDIAL = re.compile(r"MANUTEN[ÇC][ÃA]O PREDIAL|REFORMA|OBRA:|CONSERVA[ÇC][ÃA]O DE (BENS )?IM[ÓO]VE", re.I)
 
 
+FORMACAO = re.compile(r"CURSO|CAPACITA|FORMA[ÇC][ÃA]O CONTINUADA|FORMA[ÇC][ÃA]O DE PROF|TREINAMENTO|ASSESSORIA PEDAG|PALESTRA|SEMIN[ÁA]RIO|SISTEMA DE ENSINO|APOSTILA|MATERIAL DID[ÁA]TICO|MATERIAL PEDAG|LIVRO", re.I)
+
+
 def tipologia(elemento, historico, subfuncao):
     cod = (elemento or "")[:8]
     g = cod[:4]
@@ -77,6 +80,8 @@ def tipologia(elemento, historico, subfuncao):
         return "Equipamentos e mobiliário"
     if g == "3350":
         return "Repasses a entidades"
+    if g != "3190" and FORMACAO.search(h):
+        return "Formação de professores e material pedagógico"
     if cod[:6] == "339030":
         return "Material de consumo"
     if cod[:6] in ("339039", "339040", "339037", "339036", "339035"):
@@ -87,6 +92,29 @@ def tipologia(elemento, historico, subfuncao):
 def etapa(sub):
     s = (sub or "").title()
     return {"Administração Geral": "Administração da Secretaria", "Alimentação E Nutrição": "Alimentação escolar"}.get(s, s.replace(" De ", " de ").replace(" E ", " e "))
+
+
+def grupo_etapa(sub):
+    s = (sub or "").upper()
+    if "INFANTIL" in s:
+        return "infantil"
+    if "FUNDAMENTAL" in s:
+        return "fundamental"
+    return None
+
+
+FOLHA = [("Salários dos efetivos", ("31901101",)), ("Salários dos temporários e substitutos", ("319004",)),
+         ("Gratificação por tempo de serviço", ("31901137",)),
+         ("13º salário", ("31901143", "31900413")), ("Férias", ("31901145", "31901146")),
+         ("Outras gratificações e adicionais", ("319011",)),
+         ("Encargos (INSS e outros)", ("319013", "319113", "319016"))]
+
+
+def parcela_folha(cod):
+    for nome, prefs in FOLHA:
+        if any(cod.startswith(p) for p in prefs):
+            return nome
+    return "Outros pagamentos de pessoal"
 
 
 def fornecedor(ident, nome):
@@ -107,6 +135,8 @@ def processar_ano(pasta, ano):
     T = lambda: {"empenhado": 0.0, "liquidado": 0.0, "pago": 0.0}  # noqa: E731
     total = T()
     por = {k: defaultdict(T) for k in ("origem", "tipologia", "etapa")}
+    por_etapa = {g: {"total": T(), "tipologia": defaultdict(T), "origem": defaultdict(T), "folha": defaultdict(T)} for g in ("infantil", "fundamental")}
+    folha = defaultdict(T)
     meses = defaultdict(T)
     fund = {"aplicacao": defaultdict(T), "meses": defaultdict(lambda: {"recebido": 0.0, "pago": 0.0, "liquidado": 0.0}),
             "tipologia": defaultdict(T), "recebido": 0.0}
@@ -139,6 +169,17 @@ def processar_ano(pasta, ano):
         por["tipologia"][t][campo] += v
         por["etapa"][e][campo] += v
         meses[mes][campo] += v
+        ge = grupo_etapa(r["ds_subfuncao_governo"])
+        cod_el = (r["ds_elemento"] or "")[:8]
+        if ge:
+            por_etapa[ge]["total"][campo] += v
+            por_etapa[ge]["tipologia"][t][campo] += v
+            por_etapa[ge]["origem"][o][campo] += v
+        if cod_el[:4] in ("3190", "3191"):
+            pf_ = parcela_folha(cod_el)
+            folha[pf_][campo] += v
+            if ge:
+                por_etapa[ge]["folha"][pf_][campo] += v
         if campo == "empenhado":
             modal[(r.get("ds_modalidade_lic") or "").strip().capitalize() or "Não informada"][campo] += v
         if o == "FUNDEB":
@@ -196,6 +237,9 @@ def processar_ano(pasta, ano):
         "total": {k: round(v, 2) for k, v in total.items()},
         "origem": lista(por["origem"]), "tipologia": lista(por["tipologia"]), "etapa": lista(por["etapa"]),
         "modalidade": lista(modal),
+        "folha": lista(folha),
+        "por_etapa": {g: {"total": {k: round(v, 2) for k, v in x["total"].items()}, "tipologia": lista(x["tipologia"]),
+                          "origem": lista(x["origem"]), "folha": lista(x["folha"])} for g, x in por_etapa.items()},
         "meses": [{"mes": m, **{k: round(v, 2) for k, v in meses[m].items()}} for m in range(1, 13) if m in meses],
         "fundeb": {
             "recebido": round(rec_f, 2),

@@ -1,0 +1,735 @@
+{
+ "competencia": "12/2026",
+ "fonte": "Portal da Transparência da Prefeitura — Recursos Humanos, servidores ativos",
+ "total": 1095,
+ "temporarios": 240,
+ "tipos": [
+  {
+   "nome": "Professores efetivos",
+   "efetivos": 400,
+   "temporarios": 0,
+   "total": 400
+  },
+  {
+   "nome": "Apoio escolar (TDE, atendentes, inspetores)",
+   "efetivos": 179,
+   "temporarios": 97,
+   "total": 276
+  },
+  {
+   "nome": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 143,
+   "total": 143
+  },
+  {
+   "nome": "Limpeza, manutenção e vigilância",
+   "efetivos": 84,
+   "temporarios": 0,
+   "total": 84
+  },
+  {
+   "nome": "Direção e coordenação pedagógica",
+   "efetivos": 64,
+   "temporarios": 0,
+   "total": 64
+  },
+  {
+   "nome": "Administrativo",
+   "efetivos": 61,
+   "temporarios": 0,
+   "total": 61
+  },
+  {
+   "nome": "Merenda",
+   "efetivos": 39,
+   "temporarios": 0,
+   "total": 39
+  },
+  {
+   "nome": "Outros",
+   "efetivos": 12,
+   "temporarios": 0,
+   "total": 12
+  },
+  {
+   "nome": "Motoristas",
+   "efetivos": 10,
+   "temporarios": 0,
+   "total": 10
+  },
+  {
+   "nome": "Cargos de confiança",
+   "efetivos": 6,
+   "temporarios": 0,
+   "total": 6
+  }
+ ],
+ "escolas": [
+  {
+   "nome": "SECRETARIA MUNICIPAL DE EDUCACAO",
+   "total": 103,
+   "temporarios": 5,
+   "tipos": {
+    "Limpeza, manutenção e vigilância": 4,
+    "Outros": 3,
+    "Professores efetivos": 14,
+    "Direção e coordenação pedagógica": 56,
+    "Apoio escolar (TDE, atendentes, inspetores)": 6,
+    "Motoristas": 7,
+    "Administrativo": 8,
+    "Cargos de confiança": 2,
+    "Merenda": 2,
+    "Professores substitutos e temporários": 1
+   }
+  },
+  {
+   "nome": "EMEIEF PROF MARIA LEONOR COSTA",
+   "total": 68,
+   "temporarios": 14,
+   "tipos": {
+    "Professores efetivos": 35,
+    "Professores substitutos e temporários": 9,
+    "Administrativo": 4,
+    "Apoio escolar (TDE, atendentes, inspetores)": 15,
+    "Limpeza, manutenção e vigilância": 5
+   }
+  },
+  {
+   "nome": "EMEIEF LIONS - KM 4",
+   "total": 54,
+   "temporarios": 19,
+   "tipos": {
+    "Apoio escolar (TDE, atendentes, inspetores)": 14,
+    "Professores substitutos e temporários": 13,
+    "Limpeza, manutenção e vigilância": 6,
+    "Professores efetivos": 15,
+    "Direção e coordenação pedagógica": 1,
+    "Administrativo": 3,
+    "Outros": 1,
+    "Merenda": 1
+   }
+  },
+  {
+   "nome": "EMEI PROF MARCINIO PEREIRA DE CASTRO",
+   "total": 51,
+   "temporarios": 21,
+   "tipos": {
+    "Professores substitutos e temporários": 15,
+    "Professores efetivos": 17,
+    "Limpeza, manutenção e vigilância": 3,
+    "Apoio escolar (TDE, atendentes, inspetores)": 12,
+    "Administrativo": 3,
+    "Merenda": 1
+   }
+  },
+  {
+   "nome": "Creche Dom Bosco - I Retiro",
+   "total": 49,
+   "temporarios": 7,
+   "tipos": {
+    "Professores substitutos e temporários": 4,
+    "Apoio escolar (TDE, atendentes, inspetores)": 17,
+    "Professores efetivos": 21,
+    "Merenda": 3,
+    "Limpeza, manutenção e vigilância": 3,
+    "Administrativo": 1
+   }
+  },
+  {
+   "nome": "EMEI PADRE MAURILIO B TOMANIK",
+   "total": 48,
+   "temporarios": 10,
+   "tipos": {
+    "Apoio escolar (TDE, atendentes, inspetores)": 13,
+    "Professores efetivos": 21,
+    "Professores substitutos e temporários": 5,
+    "Limpeza, manutenção e vigilância": 6,
+    "Outros": 1,
+    "Administrativo": 2
+   }
+  },
+  {
+   "nome": "Creche Dona Heloiza Quintanilha de Barros - Vl Romana",
+   "total": 45,
+   "temporarios": 12,
+   "tipos": {
+    "Apoio escolar (TDE, atendentes, inspetores)": 19,
+    "Professores substitutos e temporários": 7,
+    "Professores efetivos": 12,
+    "Merenda": 3,
+    "Limpeza, manutenção e vigilância": 3,
+    "Administrativo": 1
+   }
+  },
+  {
+   "nome": "EMEIF Profº Antonio Vicente",
+   "total": 44,
+   "temporarios": 11,
+   "tipos": {
+    "Professores substitutos e temporários": 6,
+    "Limpeza, manutenção e vigilância": 4,
+    "Apoio escolar (TDE, atendentes, inspetores)": 9,
+    "Professores efetivos": 23,
+    "Administrativo": 2
+   }
+  },
+  {
+   "nome": "Creche Santa Luzia",
+   "total": 43,
+   "temporarios": 10,
+   "tipos": {
+    "Professores efetivos": 15,
+    "Apoio escolar (TDE, atendentes, inspetores)": 16,
+    "Limpeza, manutenção e vigilância": 3,
+    "Professores substitutos e temporários": 7,
+    "Merenda": 1,
+    "Administrativo": 1
+   }
+  },
+  {
+   "nome": "EMEF Prof Joaquim Rebouças de Carvalho",
+   "total": 42,
+   "temporarios": 9,
+   "tipos": {
+    "Professores substitutos e temporários": 2,
+    "Professores efetivos": 21,
+    "Apoio escolar (TDE, atendentes, inspetores)": 13,
+    "Administrativo": 3,
+    "Merenda": 1,
+    "Limpeza, manutenção e vigilância": 2
+   }
+  },
+  {
+   "nome": "CRECHE OLIVIA CARUSO VILA SUELY",
+   "total": 39,
+   "temporarios": 3,
+   "tipos": {
+    "Professores efetivos": 17,
+    "Merenda": 3,
+    "Limpeza, manutenção e vigilância": 4,
+    "Apoio escolar (TDE, atendentes, inspetores)": 12,
+    "Professores substitutos e temporários": 2,
+    "Administrativo": 1
+   }
+  },
+  {
+   "nome": "EMEF Padre Francisco de Assis Carvalho",
+   "total": 36,
+   "temporarios": 7,
+   "tipos": {
+    "Professores substitutos e temporários": 4,
+    "Limpeza, manutenção e vigilância": 3,
+    "Professores efetivos": 17,
+    "Apoio escolar (TDE, atendentes, inspetores)": 8,
+    "Administrativo": 4
+   }
+  },
+  {
+   "nome": "DONA LILI ESCOLA MUNICIPAL",
+   "total": 34,
+   "temporarios": 6,
+   "tipos": {
+    "Apoio escolar (TDE, atendentes, inspetores)": 11,
+    "Merenda": 2,
+    "Professores efetivos": 13,
+    "Administrativo": 3,
+    "Professores substitutos e temporários": 4,
+    "Limpeza, manutenção e vigilância": 1
+   }
+  },
+  {
+   "nome": "EMEIEF PROF JOAQUIM P GUIMARAES",
+   "total": 33,
+   "temporarios": 8,
+   "tipos": {
+    "Professores efetivos": 14,
+    "Apoio escolar (TDE, atendentes, inspetores)": 11,
+    "Professores substitutos e temporários": 4,
+    "Administrativo": 2,
+    "Limpeza, manutenção e vigilância": 2
+   }
+  },
+  {
+   "nome": "EMEIEF PROF MARIA GERALDINA R GOSLING",
+   "total": 33,
+   "temporarios": 8,
+   "tipos": {
+    "Professores efetivos": 14,
+    "Limpeza, manutenção e vigilância": 4,
+    "Apoio escolar (TDE, atendentes, inspetores)": 7,
+    "Professores substitutos e temporários": 5,
+    "Administrativo": 2,
+    "Outros": 1
+   }
+  },
+  {
+   "nome": "EMEIEF PROF GIRLENE C A MARTINOLLI",
+   "total": 30,
+   "temporarios": 5,
+   "tipos": {
+    "Professores efetivos": 15,
+    "Professores substitutos e temporários": 2,
+    "Limpeza, manutenção e vigilância": 5,
+    "Apoio escolar (TDE, atendentes, inspetores)": 7,
+    "Administrativo": 1
+   }
+  },
+  {
+   "nome": "Ita Fortes PROF ESCOLA MUNICIPAL",
+   "total": 30,
+   "temporarios": 8,
+   "tipos": {
+    "Limpeza, manutenção e vigilância": 4,
+    "Professores substitutos e temporários": 6,
+    "Professores efetivos": 13,
+    "Apoio escolar (TDE, atendentes, inspetores)": 5,
+    "Administrativo": 1,
+    "Merenda": 1
+   }
+  },
+  {
+   "nome": "CRECHE JAYRA DA CRUZ PAYAO PELEGRINI",
+   "total": 29,
+   "temporarios": 7,
+   "tipos": {
+    "Professores efetivos": 9,
+    "Professores substitutos e temporários": 2,
+    "Apoio escolar (TDE, atendentes, inspetores)": 11,
+    "Merenda": 4,
+    "Administrativo": 3
+   }
+  },
+  {
+   "nome": "JOSE RIBEIRO DA SILVA - ESCOLA MUNICIPAL",
+   "total": 28,
+   "temporarios": 11,
+   "tipos": {
+    "Professores efetivos": 9,
+    "Limpeza, manutenção e vigilância": 3,
+    "Professores substitutos e temporários": 7,
+    "Administrativo": 2,
+    "Apoio escolar (TDE, atendentes, inspetores)": 7
+   }
+  },
+  {
+   "nome": "ANTONIO XAVIER ESCOLA MUNICIPAL",
+   "total": 27,
+   "temporarios": 3,
+   "tipos": {
+    "Professores efetivos": 13,
+    "Apoio escolar (TDE, atendentes, inspetores)": 6,
+    "Limpeza, manutenção e vigilância": 3,
+    "Administrativo": 2,
+    "Outros": 1,
+    "Professores substitutos e temporários": 1,
+    "Merenda": 1
+   }
+  },
+  {
+   "nome": "EMEIEF PROF JOAO PIRES DE LIMA",
+   "total": 27,
+   "temporarios": 3,
+   "tipos": {
+    "Professores substitutos e temporários": 2,
+    "Apoio escolar (TDE, atendentes, inspetores)": 6,
+    "Administrativo": 2,
+    "Limpeza, manutenção e vigilância": 3,
+    "Professores efetivos": 13,
+    "Merenda": 1
+   }
+  },
+  {
+   "nome": "EMEIF Profª Luciene Glória",
+   "total": 26,
+   "temporarios": 3,
+   "tipos": {
+    "Professores efetivos": 10,
+    "Apoio escolar (TDE, atendentes, inspetores)": 11,
+    "Administrativo": 1,
+    "Outros": 1,
+    "Limpeza, manutenção e vigilância": 1,
+    "Merenda": 2
+   }
+  },
+  {
+   "nome": "Creche Foresta Massei Cabral - Itagaçaba",
+   "total": 25,
+   "temporarios": 7,
+   "tipos": {
+    "Professores efetivos": 7,
+    "Apoio escolar (TDE, atendentes, inspetores)": 8,
+    "Professores substitutos e temporários": 5,
+    "Merenda": 4,
+    "Limpeza, manutenção e vigilância": 1
+   }
+  },
+  {
+   "nome": "Creche Padre Hamilton Guedes",
+   "total": 25,
+   "temporarios": 10,
+   "tipos": {
+    "Merenda": 3,
+    "Apoio escolar (TDE, atendentes, inspetores)": 4,
+    "Professores efetivos": 6,
+    "Professores substitutos e temporários": 9,
+    "Limpeza, manutenção e vigilância": 2,
+    "Administrativo": 1
+   }
+  },
+  {
+   "nome": "EMEIEF PROF DALILA FILGUERAS PINTO",
+   "total": 25,
+   "temporarios": 7,
+   "tipos": {
+    "Professores efetivos": 12,
+    "Apoio escolar (TDE, atendentes, inspetores)": 6,
+    "Limpeza, manutenção e vigilância": 1,
+    "Direção e coordenação pedagógica": 1,
+    "Professores substitutos e temporários": 3,
+    "Administrativo": 2
+   }
+  },
+  {
+   "nome": "Departamento Educação",
+   "total": 24,
+   "temporarios": 6,
+   "tipos": {
+    "Cargos de confiança": 4,
+    "Professores substitutos e temporários": 6,
+    "Motoristas": 3,
+    "Direção e coordenação pedagógica": 6,
+    "Administrativo": 1,
+    "Professores efetivos": 2,
+    "Apoio escolar (TDE, atendentes, inspetores)": 1,
+    "Outros": 1
+   }
+  },
+  {
+   "nome": "MANOELA MAGALHAES L ESCOB - CRECHE",
+   "total": 19,
+   "temporarios": 7,
+   "tipos": {
+    "Merenda": 3,
+    "Professores efetivos": 3,
+    "Apoio escolar (TDE, atendentes, inspetores)": 8,
+    "Professores substitutos e temporários": 3,
+    "Limpeza, manutenção e vigilância": 1,
+    "Administrativo": 1
+   }
+  },
+  {
+   "nome": "EMEI PROF ITAMAR GIL MOELER",
+   "total": 15,
+   "temporarios": 3,
+   "tipos": {
+    "Apoio escolar (TDE, atendentes, inspetores)": 2,
+    "Professores efetivos": 7,
+    "Administrativo": 2,
+    "Professores substitutos e temporários": 2,
+    "Limpeza, manutenção e vigilância": 2
+   }
+  },
+  {
+   "nome": "Creche Maria Rodrigues",
+   "total": 11,
+   "temporarios": 2,
+   "tipos": {
+    "Apoio escolar (TDE, atendentes, inspetores)": 3,
+    "Professores efetivos": 2,
+    "Administrativo": 1,
+    "Limpeza, manutenção e vigilância": 2,
+    "Professores substitutos e temporários": 2,
+    "Outros": 1
+   }
+  },
+  {
+   "nome": "JOAO BASTOS SOARES ESCOLA MUNICIPAL",
+   "total": 11,
+   "temporarios": 6,
+   "tipos": {
+    "Professores substitutos e temporários": 4,
+    "Apoio escolar (TDE, atendentes, inspetores)": 3,
+    "Professores efetivos": 4
+   }
+  },
+  {
+   "nome": "MARIA RODRIGUES CRECHE",
+   "total": 11,
+   "temporarios": 1,
+   "tipos": {
+    "Professores efetivos": 4,
+    "Merenda": 2,
+    "Apoio escolar (TDE, atendentes, inspetores)": 4,
+    "Limpeza, manutenção e vigilância": 1
+   }
+  },
+  {
+   "nome": "CEIC",
+   "total": 7,
+   "temporarios": 1,
+   "tipos": {
+    "Limpeza, manutenção e vigilância": 1,
+    "Professores efetivos": 2,
+    "Merenda": 1,
+    "Professores substitutos e temporários": 1,
+    "Administrativo": 1,
+    "Outros": 1
+   }
+  },
+  {
+   "nome": "Arnolfo Azevedo Dr. ESCOLA MUNICIPAL",
+   "total": 1,
+   "temporarios": 0,
+   "tipos": {
+    "Limpeza, manutenção e vigilância": 1
+   }
+  },
+  {
+   "nome": "Educação Infantil",
+   "total": 1,
+   "temporarios": 0,
+   "tipos": {
+    "Apoio escolar (TDE, atendentes, inspetores)": 1
+   }
+  },
+  {
+   "nome": "Escola de Música",
+   "total": 1,
+   "temporarios": 0,
+   "tipos": {
+    "Outros": 1
+   }
+  }
+ ],
+ "cargos": [
+  {
+   "cargo": "PROFESSOR PEB I",
+   "total": 270
+  },
+  {
+   "cargo": "TECNICO EM DESENVOLVIMENTO ESCOLAR - TDE",
+   "total": 131
+  },
+  {
+   "cargo": "TECNICO EM DESENVOLVIMENTO ESCOLAR-TEMP",
+   "total": 97
+  },
+  {
+   "cargo": "PROFESSOR PEB I - SUBSTITUTO",
+   "total": 79
+  },
+  {
+   "cargo": "TECNICO DE ORGANIZACAO ESCOLAR",
+   "total": 49
+  },
+  {
+   "cargo": "SERVENTE",
+   "total": 42
+  },
+  {
+   "cargo": "AJUDANTE GERAL",
+   "total": 41
+  },
+  {
+   "cargo": "PROFESSOR PEB I - TEMPORARIO",
+   "total": 40
+  },
+  {
+   "cargo": "COORDENADOR PEDAGÓGICO - 40 HORAS",
+   "total": 29
+  },
+  {
+   "cargo": "DIRETOR ESCOLAR",
+   "total": 29
+  },
+  {
+   "cargo": "INSPETOR DE ALUNOS",
+   "total": 27
+  },
+  {
+   "cargo": "PROFESSOR PEB II - EDUCAÇÃO FISICA",
+   "total": 22
+  },
+  {
+   "cargo": "ATENDENTE CRECHE",
+   "total": 21
+  },
+  {
+   "cargo": "PROFESSOR PEB II - ARTES",
+   "total": 20
+  },
+  {
+   "cargo": "PROFESSOR PEB II - MATEMATICA",
+   "total": 19
+  },
+  {
+   "cargo": "MERENDEIRA COZINHEIRA",
+   "total": 18
+  },
+  {
+   "cargo": "PROFESSOR PEB II - LINGUA PORTUGUESA",
+   "total": 17
+  },
+  {
+   "cargo": "MERENDEIRA",
+   "total": 16
+  },
+  {
+   "cargo": "PROFESSOR DE EDUCACAO ESPECIAL",
+   "total": 14
+  },
+  {
+   "cargo": "PROFESSOR PEB II - GEOGRAFIA",
+   "total": 8
+  },
+  {
+   "cargo": "MOTORISTA - D",
+   "total": 7
+  },
+  {
+   "cargo": "PROFESSOR PEB II - CIENCIAS",
+   "total": 7
+  },
+  {
+   "cargo": "PROFESSOR PEB II - HISTORIA",
+   "total": 7
+  },
+  {
+   "cargo": "ASSESSOR DE SECRETARIO",
+   "total": 6
+  },
+  {
+   "cargo": "DIRETOR",
+   "total": 6
+  },
+  {
+   "cargo": "PROFESSOR PEB II - LINGUA PORTUGUESA - T",
+   "total": 6
+  },
+  {
+   "cargo": "PROFESSOR PEB II",
+   "total": 5
+  },
+  {
+   "cargo": "SECRETARIO DE ESCOLA",
+   "total": 5
+  },
+  {
+   "cargo": "PROFESSOR PEB II - INGLES",
+   "total": 5
+  },
+  {
+   "cargo": "ESCRITURARIO",
+   "total": 5
+  },
+  {
+   "cargo": "PROFESSOR DE LIBRAS",
+   "total": 5
+  },
+  {
+   "cargo": "PROFESSOR PEB II - ARTES - TEMPORARIO",
+   "total": 5
+  },
+  {
+   "cargo": "PROFESSOR PEB II-FORMACAO ESPECIAL TEMP",
+   "total": 4
+  },
+  {
+   "cargo": "COZINHEIRO",
+   "total": 3
+  },
+  {
+   "cargo": "PROFESSOR PEB II - EDUCAÇÃO FISICA -TEMP",
+   "total": 3
+  },
+  {
+   "cargo": "PROFESSOR PEB II - MATEMATICA - TEMP",
+   "total": 2
+  },
+  {
+   "cargo": "PROFESSOR PEB II - HISTORIA - TEMPORARIO",
+   "total": 2
+  },
+  {
+   "cargo": "PINTOR DE PAREDE",
+   "total": 2
+  },
+  {
+   "cargo": "MOTORISTA - D - 40 HORAS",
+   "total": 2
+  },
+  {
+   "cargo": "NUTRICIONISTA",
+   "total": 2
+  },
+  {
+   "cargo": "PADEIRO",
+   "total": 1
+  },
+  {
+   "cargo": "INSTRUTOR ARTESANATO",
+   "total": 1
+  },
+  {
+   "cargo": "ENCARREGADO EQUIPE",
+   "total": 1
+  },
+  {
+   "cargo": "PROFESSOR LIBRAS - TEMP",
+   "total": 1
+  },
+  {
+   "cargo": "MOTORISTA",
+   "total": 1
+  },
+  {
+   "cargo": "CONTADOR",
+   "total": 1
+  },
+  {
+   "cargo": "COLETOR LIXO",
+   "total": 1
+  },
+  {
+   "cargo": "PROFESSOR PEB II - GEOGRAFIA -TEMPORARIO",
+   "total": 1
+  },
+  {
+   "cargo": "CADASTRADOR",
+   "total": 1
+  },
+  {
+   "cargo": "PADEIRO/CONFEITEIRO",
+   "total": 1
+  },
+  {
+   "cargo": "PROFESSOR PEB III - MUSICA",
+   "total": 1
+  },
+  {
+   "cargo": "TECNICO ENFERMAGEM",
+   "total": 1
+  },
+  {
+   "cargo": "PEDREIRO",
+   "total": 1
+  },
+  {
+   "cargo": "CARPINTEIRO",
+   "total": 1
+  },
+  {
+   "cargo": "ESCRITURARIO (40 HORAS)",
+   "total": 1
+  },
+  {
+   "cargo": "FONOAUDIOLOGO",
+   "total": 1
+  },
+  {
+   "cargo": "SUBSECRETARIO",
+   "total": 1
+  }
+ ]
+}

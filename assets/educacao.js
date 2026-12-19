@@ -43,7 +43,7 @@
     'Outros repasses federais': '#f2a600', 'Repasses do Estado': '#ee7fac', 'Emendas parlamentares': '#6a4ce2', 'Outras fontes': CINZA,
     'Folha de pagamento': '#257de0', 'Merenda': '#f47230', 'Auxílios dos servidores (alimentação e transporte)': '#00b894',
     'Transporte escolar': '#f2a600', 'Material de consumo': '#ee7fac', 'Serviços contratados': '#6a4ce2',
-    'Obras, reformas e manutenção de prédios': '#008a17', 'Equipamentos e mobiliário': '#ec4647', 'Repasses a entidades': '#8a6d3b', 'Outras despesas': CINZA,
+    'Obras, reformas e manutenção de prédios': '#008a17', 'Equipamentos e mobiliário': '#ec4647', 'Repasses a entidades': '#8a6d3b', 'Formação de professores e material pedagógico': '#1d1d1b', 'Outras despesas': CINZA,
     'Profissionais do magistério': '#257de0', 'Demais despesas': '#f47230'
   };
 
@@ -100,7 +100,8 @@
     2023: { mes: 'dezembro de 2023', doc: 'https://audesp.tce.sp.gov.br/instrucoes/15554735.pdf', ens_liq: 35.4859, ens_pago: 28.7464, fundeb: 86.5829, sau_liq: 37.7985 },
     2024: { mes: 'dezembro de 2024', doc: 'https://audesp.tce.sp.gov.br/instrucoes/17113226.pdf', ens_liq: 30.1826, ens_pago: 24.9559, fundeb: 72.4506, sau_liq: 31.6814 },
     2025: { mes: 'dezembro de 2025', doc: 'https://audesp.tce.sp.gov.br/instrucoes/18905608.pdf', ens_liq: 28.3217, ens_pago: 24.3010, fundeb: 69.1211, sau_liq: 31.6107,
-      nota: 'O TCE registrou que o município não atendeu ao art. 26 da Lei 14.113/2020 (mínimo de 70% do FUNDEB nos profissionais da educação).' },
+      nota: 'O TCE registrou que o município não atendeu ao art. 26 da Lei 14.113/2020 (mínimo de 70% do FUNDEB nos profissionais da educação).',
+      fundeb_receita: 52842911.39, fundeb_prof: 36525577.38 },
     2026: { mes: 'outubro de 2026', doc: 'https://audesp.tce.sp.gov.br/instrucoes/19988051.pdf', ens_liq: 25.65, ens_pago: 23.98, fundeb: 75.09, sau_liq: 35.3, parcial: true,
       nota: 'Nos alertas de janeiro a julho de 2026, o TCE apontou aplicação no ensino abaixo de 25%.' }
   };
@@ -123,6 +124,43 @@
     $('#tab-tce').innerHTML = '<thead><tr><th>Ano</th><th class="r">Ensino, liquidado<br><small>mín. 25%</small></th><th class="r">Ensino, pago<br><small>mín. 25%</small></th><th class="r">FUNDEB nos profissionais<br><small>mín. 70%</small></th><th class="r">Saúde, liquidado<br><small>mín. 15%</small></th></tr></thead><tbody>' +
       anos.map(function (a) { var x = TCE[a]; return '<tr><td><a href="' + x.doc + '" rel="noopener">' + a + (x.parcial ? '*' : '') + '</a></td>' + cel(x.ens_liq, 25) + cel(x.ens_pago, 25) + cel(x.fundeb, 70) + cel(x.sau_liq, 15) + '</tr>'; }).join('') +
       '</tbody>';
+  }
+
+  function pessoas(p) {
+    var MESC = p.competencia.split('/');
+    $('#pessoas-comp').textContent = 'Posição de ' + MESES_LONGOS[+MESC[0] - 1] + ' de ' + MESC[1] + '.';
+    var prof = p.tipos.filter(function (x) { return /^Professores/.test(x.nome); });
+    var nProf = prof.reduce(function (a, x) { return a + x.total; }, 0);
+    var nProfT = prof.reduce(function (a, x) { return a + x.temporarios; }, 0);
+    $('#kpis-pessoas').innerHTML = [
+      { v: p.total.toLocaleString('pt-BR'), l: 'servidores na educação', s: 'em ' + p.escolas.length + ' unidades (escolas, creches e Secretaria)' },
+      { v: nProf.toLocaleString('pt-BR'), l: 'professores', s: Math.round(100 * nProf / p.total) + '% dos servidores da educação' },
+      { v: Math.round(100 * nProfT / nProf) + '%', l: 'dos professores são temporários ou substitutos', s: nProfT + ' de ' + nProf },
+      { v: Math.round(100 * p.temporarios / p.total) + '%', l: 'de todos os servidores são temporários', s: p.temporarios + ' de ' + p.total }
+    ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+    var cont = $('#barras-pessoas'); cont.innerHTML = '';
+    var max = Math.max.apply(null, p.tipos.map(function (x) { return x.total; }));
+    p.tipos.forEach(function (x) {
+      var row = document.createElement('div'); row.className = 'barra'; row.tabIndex = 0;
+      row.innerHTML = '<div class="barra-rot"><strong>' + esc(x.nome) + '</strong></div><div class="barra-trilho"><div class="b-emp" style="width:' + (100 * x.total / max) + '%"></div>' +
+        '<div class="b-pago" style="background:#f47230;width:' + (100 * x.temporarios / max) + '%"></div></div><div class="barra-val"><b>' + x.total + '</b><small>' + (x.temporarios ? x.temporarios + ' temporários' : 'todos efetivos') + '</small></div>';
+      ligarTip(row, '<strong>' + esc(x.nome) + '</strong><br>Efetivos: ' + x.efetivos + '<br>Temporários e substitutos: ' + x.temporarios);
+      cont.appendChild(row);
+    });
+    var tb = $('#tab-escolas tbody');
+    var nome = function (s) { return s.toLowerCase().replace(/(^|\s|-)\S/g, function (c) { return c.toUpperCase(); }).replace(/\b(De|Da|Do|Dos|Das|E)\b/g, function (w) { return w.toLowerCase(); }); };
+    tb.innerHTML = p.escolas.map(function (e, i) {
+      var pr = (e.tipos['Professores efetivos'] || 0) + (e.tipos['Professores substitutos e temporários'] || 0);
+      var ap = e.tipos['Apoio escolar (TDE, atendentes, inspetores)'] || 0;
+      var det = Object.keys(e.tipos).sort(function (a, b) { return e.tipos[b] - e.tipos[a]; }).map(function (k) { return esc(k) + ': ' + e.tipos[k]; }).join(' · ');
+      return '<tr class="esc" data-i="' + i + '" tabindex="0"><td><div class="f-nome">' + esc(nome(e.nome)) + '</div></td><td class="r">' + e.total + '</td><td class="r">' + pr + '</td><td class="r">' + ap + '</td><td class="r">' + e.temporarios + '</td></tr>' +
+        '<tr class="esc-det" data-d="' + i + '" hidden><td colspan="5">' + det + '</td></tr>';
+    }).join('');
+    tb.querySelectorAll('tr.esc').forEach(function (tr) {
+      var abre = function () { var d = tb.querySelector('[data-d="' + tr.getAttribute('data-i') + '"]'); d.hidden = !d.hidden; };
+      tr.addEventListener('click', abre);
+      tr.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); abre(); } });
+    });
   }
 
   var params = new URLSearchParams(location.search);
@@ -151,8 +189,31 @@
     ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
 
     pizza('#pizza-origem', d.origem, 'Origem do dinheiro da educação');
-    pizza('#pizza-tipo', d.tipologia, 'Gasto da educação por tipo');
-    barras('#barras-tipo', d.tipologia, t.empenhado);
+    function porEtapa(e) {
+      var x = e ? d.por_etapa[e] : { tipologia: d.tipologia, total: t };
+      pizza('#pizza-tipo', x.tipologia, 'Gasto da educação por tipo');
+      barras('#barras-tipo', x.tipologia, x.total.empenhado);
+    }
+    document.querySelectorAll('#abas-etapa [role=tab]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('#abas-etapa [role=tab]').forEach(function (o) { o.setAttribute('aria-selected', o === b ? 'true' : 'false'); });
+        porEtapa(b.getAttribute('data-etapa'));
+      });
+    });
+    porEtapa('');
+
+    // Valorização
+    var fol = d.folha || [], totFol = fol.reduce(function (a, i) { return a + i.empenhado; }, 0);
+    var form = (d.tipologia.filter(function (i) { return /^Formação/.test(i.nome); })[0] || { empenhado: 0, pago: 0 });
+    var tempo = (fol.filter(function (i) { return /tempo de serviço/.test(i.nome); })[0] || { empenhado: 0 });
+    $('#kpis-valor').innerHTML = [
+      { v: curto(totFol), l: 'em salários e encargos', s: Math.round(100 * totFol / t.empenhado) + '% de todo o gasto com educação' },
+      { v: curto(tempo.empenhado), l: 'em gratificação por tempo de serviço', s: 'a principal gratificação paga na educação' },
+      { v: curto(form.empenhado), l: 'em formação e material pedagógico', s: totFol ? 'R$ ' + (100 * form.empenhado / totFol).toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + ' para cada R$ 100 de folha' : '' }
+    ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+    barras('#barras-folha', fol, totFol);
+    $('#nota-formacao').innerHTML = 'Nos dados de ' + d.ano + ', encontramos <b>' + brl.format(form.empenhado) + '</b> em despesas da educação descritas como cursos, capacitação, assessoria pedagógica, sistema de ensino, apostilas, livros ou material didático. ' +
+      'Formações oferecidas de graça pelo MEC ou pelo Estado não aparecem nos gastos da Prefeitura. Se a rede tem um contrato de formação que não aparece aqui, ele pode estar descrito de outro jeito: <a href="https://forms.gle/jzcTe2mh9qr9KGqn6" rel="noopener">avise a gente</a>.';
     barras('#barras-etapa', d.etapa, t.empenhado);
     barras('#barras-modal', d.modalidade.map(function (m) { return /^Outros/.test(m.nome) ? Object.assign({}, m, { nome: 'Não se aplica (salários, encargos, repasses)' }) : m; }), t.empenhado, true);
 
@@ -176,6 +237,15 @@
     $('#nota-fundeb').innerHTML = 'No período: recebido ' + brl.format(f.recebido) + ' · despesa liquidada no FUNDEB ' + brl.format(liqF) + ' · pago ' + brl.format(pagoF) + '.' +
       (liqF > f.recebido + 1 ? ' <b>A despesa já atestada no FUNDEB supera o que o fundo recebeu em ' + brl.format(liqF - f.recebido) + '.</b> A diferença precisa ser coberta por outras fontes ou pelo FUNDEB dos próximos meses.' : '') +
       ' O percentual dos 70% aqui é calculado por nós (despesa liquidada com profissionais ÷ FUNDEB recebido). O cálculo oficial é o do TCE, na seção "Os índices oficiais".';
+
+    var tx = TCE[d.ano];
+    if (tx && tx.fundeb_receita && tx.fundeb < 70) {
+      var falta = 0.7 * tx.fundeb_receita - tx.fundeb_prof;
+      $('#falta-70').innerHTML = '<b>Em ' + d.ano + ', faltaram ' + brl.format(falta) + '</b> para chegar aos 70%: o município recebeu ' + brl.format(tx.fundeb_receita) + ' do FUNDEB e aplicou ' + brl.format(tx.fundeb_prof) +
+        ' na remuneração dos profissionais (' + pctf(tx.fundeb) + '), segundo o TCE. Não encontramos nos dados pagamento de abono ou rateio para cobrir a diferença.';
+    } else if (tx) {
+      $('#falta-70').textContent = 'Em ' + d.ano + ', segundo o TCE, ' + pctf(tx.fundeb) + ' do FUNDEB foi para os profissionais' + (tx.parcial ? ' até ' + tx.mes : '') + '.';
+    }
 
     // Mês a mês (pago)
     var ms = d.meses, maxM = Math.max.apply(null, ms.map(function (m) { return m.pago; }).concat([1]));
@@ -214,5 +284,6 @@
     desenhar();
 
     indices(d.ano);
+    json('dados/educacao-pessoal.json').then(pessoas).catch(function () { $('#pessoas').hidden = true; });
   }
 })();
