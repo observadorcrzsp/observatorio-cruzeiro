@@ -214,10 +214,12 @@
     var nome = function (s) { return s.toLowerCase().replace(/(^|\s|-)\S/g, function (c) { return c.toUpperCase(); }).replace(/\b(De|Da|Do|Dos|Das|E)\b/g, function (w) { return w.toLowerCase(); }); };
     tb.innerHTML = p.escolas.map(function (e, i) {
       var pr = (e.tipos['Professores efetivos'] || 0) + (e.tipos['Professores substitutos e temporários'] || 0);
-      var ap = e.tipos['Apoio escolar (TDE, atendentes, inspetores)'] || 0;
+      var td = e.tipos['Técnicos em Desenvolvimento Escolar (TDE)'] || 0;
+      var at = e.tipos['Atendentes de creche'] || 0;
+      var ip = e.tipos['Inspetores de alunos'] || 0;
       var det = Object.keys(e.tipos).sort(function (a, b) { return e.tipos[b] - e.tipos[a]; }).map(function (k) { return esc(k) + ': ' + e.tipos[k]; }).join(' · ');
-      return '<tr class="esc" data-i="' + i + '" tabindex="0"><td><div class="f-nome">' + esc(nome(e.nome)) + '</div></td><td class="r">' + e.total + '</td><td class="r">' + pr + '</td><td class="r">' + ap + '</td><td class="r">' + e.temporarios + '</td></tr>' +
-        '<tr class="esc-det" data-d="' + i + '" hidden><td colspan="5">' + det + '</td></tr>';
+      return '<tr class="esc" data-i="' + i + '" tabindex="0"><td><div class="f-nome">' + esc(nome(e.nome)) + '</div></td><td class="r">' + e.total + '</td><td class="r">' + pr + '</td><td class="r">' + td + '</td><td class="r">' + at + '</td><td class="r">' + ip + '</td><td class="r">' + e.temporarios + '</td></tr>' +
+        '<tr class="esc-det" data-d="' + i + '" hidden><td colspan="7">' + det + '</td></tr>';
     }).join('');
     tb.querySelectorAll('tr.esc').forEach(function (tr) {
       var abre = function () { var d = tb.querySelector('[data-d="' + tr.getAttribute('data-i') + '"]'); d.hidden = !d.hidden; };

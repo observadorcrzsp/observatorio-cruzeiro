@@ -41,16 +41,22 @@
    "total": 61
   },
   {
-   "nome": "Apoio escolar (atendentes, inspetores, cuidadores)",
-   "efetivos": 48,
-   "temporarios": 0,
-   "total": 48
-  },
-  {
    "nome": "Merenda",
    "efetivos": 39,
    "temporarios": 0,
    "total": 39
+  },
+  {
+   "nome": "Inspetores de alunos",
+   "efetivos": 27,
+   "temporarios": 0,
+   "total": 27
+  },
+  {
+   "nome": "Atendentes de creche",
+   "efetivos": 21,
+   "temporarios": 0,
+   "total": 21
   },
   {
    "nome": "Outros",
@@ -81,12 +87,13 @@
     "Outros": 3,
     "Professores efetivos": 14,
     "Direção e coordenação pedagógica": 56,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
+    "Atendentes de creche": 1,
     "Motoristas": 7,
     "Administrativo": 8,
     "Cargos de confiança": 2,
     "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Merenda": 2,
+    "Inspetores de alunos": 1,
     "Professores substitutos e temporários": 1
    }
   },
@@ -100,7 +107,7 @@
     "Administrativo": 4,
     "Técnicos em Desenvolvimento Escolar (TDE)": 11,
     "Limpeza, manutenção e vigilância": 5,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 4
+    "Inspetores de alunos": 4
    }
   },
   {
@@ -108,7 +115,7 @@
    "total": 54,
    "temporarios": 19,
    "tipos": {
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
+    "Inspetores de alunos": 2,
     "Professores substitutos e temporários": 13,
     "Limpeza, manutenção e vigilância": 6,
     "Professores efetivos": 15,
@@ -129,7 +136,7 @@
     "Limpeza, manutenção e vigilância": 3,
     "Técnicos em Desenvolvimento Escolar (TDE)": 11,
     "Administrativo": 3,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
+    "Inspetores de alunos": 1,
     "Merenda": 1
    }
   },
@@ -141,7 +148,7 @@
     "Professores substitutos e temporários": 4,
     "Técnicos em Desenvolvimento Escolar (TDE)": 12,
     "Professores efetivos": 21,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 5,
+    "Atendentes de creche": 5,
     "Merenda": 3,
     "Limpeza, manutenção e vigilância": 3,
     "Administrativo": 1
@@ -156,7 +163,7 @@
     "Professores efetivos": 21,
     "Professores substitutos e temporários": 5,
     "Limpeza, manutenção e vigilância": 6,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
+    "Inspetores de alunos": 2,
     "Outros": 1,
     "Administrativo": 2
    }
@@ -171,7 +178,7 @@
     "Professores efetivos": 12,
     "Merenda": 3,
     "Limpeza, manutenção e vigilância": 3,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
+    "Atendentes de creche": 2,
     "Administrativo": 1
    }
   },
@@ -184,7 +191,7 @@
     "Limpeza, manutenção e vigilância": 4,
     "Técnicos em Desenvolvimento Escolar (TDE)": 6,
     "Professores efetivos": 23,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 3,
+    "Inspetores de alunos": 3,
     "Administrativo": 2
    }
   },
@@ -198,7 +205,7 @@
     "Limpeza, manutenção e vigilância": 3,
     "Professores substitutos e temporários": 7,
     "Merenda": 1,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
+    "Atendentes de creche": 2,
     "Administrativo": 1
    }
   },
@@ -226,7 +233,7 @@
     "Técnicos em Desenvolvimento Escolar (TDE)": 11,
     "Professores substitutos e temporários": 2,
     "Administrativo": 1,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 1
+    "Atendentes de creche": 1
    }
   },
   {
@@ -239,7 +246,7 @@
     "Professores efetivos": 17,
     "Técnicos em Desenvolvimento Escolar (TDE)": 5,
     "Administrativo": 4,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 3
+    "Inspetores de alunos": 3
    }
   },
   {
@@ -247,7 +254,7 @@
    "total": 34,
    "temporarios": 6,
    "tipos": {
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
+    "Atendentes de creche": 2,
     "Técnicos em Desenvolvimento Escolar (TDE)": 9,
     "Merenda": 2,
     "Professores efetivos": 13,
@@ -264,7 +271,7 @@
     "Professores efetivos": 14,
     "Técnicos em Desenvolvimento Escolar (TDE)": 8,
     "Professores substitutos e temporários": 4,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 3,
+    "Inspetores de alunos": 3,
     "Administrativo": 2,
     "Limpeza, manutenção e vigilância": 2
    }
@@ -276,7 +283,7 @@
    "tipos": {
     "Professores efetivos": 14,
     "Limpeza, manutenção e vigilância": 4,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
+    "Inspetores de alunos": 1,
     "Técnicos em Desenvolvimento Escolar (TDE)": 6,
     "Professores substitutos e temporários": 5,
     "Administrativo": 2,
@@ -292,7 +299,7 @@
     "Professores substitutos e temporários": 2,
     "Limpeza, manutenção e vigilância": 5,
     "Técnicos em Desenvolvimento Escolar (TDE)": 6,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
+    "Inspetores de alunos": 1,
     "Administrativo": 1
    }
   },
@@ -304,7 +311,7 @@
     "Limpeza, manutenção e vigilância": 4,
     "Professores substitutos e temporários": 6,
     "Professores efetivos": 13,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
+    "Inspetores de alunos": 1,
     "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Administrativo": 1,
     "Merenda": 1
@@ -332,7 +339,7 @@
     "Professores substitutos e temporários": 7,
     "Administrativo": 2,
     "Técnicos em Desenvolvimento Escolar (TDE)": 6,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 1
+    "Inspetores de alunos": 1
    }
   },
   {
@@ -342,7 +349,7 @@
    "tipos": {
     "Professores efetivos": 13,
     "Técnicos em Desenvolvimento Escolar (TDE)": 5,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
+    "Inspetores de alunos": 1,
     "Limpeza, manutenção e vigilância": 3,
     "Administrativo": 2,
     "Outros": 1,
@@ -356,7 +363,7 @@
    "temporarios": 3,
    "tipos": {
     "Professores substitutos e temporários": 2,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
+    "Inspetores de alunos": 2,
     "Administrativo": 2,
     "Limpeza, manutenção e vigilância": 3,
     "Professores efetivos": 13,
@@ -374,7 +381,7 @@
     "Administrativo": 1,
     "Outros": 1,
     "Limpeza, manutenção e vigilância": 1,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
+    "Atendentes de creche": 2,
     "Merenda": 2
    }
   },
@@ -388,7 +395,7 @@
     "Professores substitutos e temporários": 5,
     "Merenda": 4,
     "Limpeza, manutenção e vigilância": 1,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 2
+    "Atendentes de creche": 2
    }
   },
   {
@@ -415,7 +422,7 @@
     "Direção e coordenação pedagógica": 1,
     "Professores substitutos e temporários": 3,
     "Administrativo": 2,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 1
+    "Inspetores de alunos": 1
    }
   },
   {
@@ -429,7 +436,7 @@
     "Direção e coordenação pedagógica": 6,
     "Administrativo": 1,
     "Professores efetivos": 2,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
+    "Atendentes de creche": 1,
     "Outros": 1
    }
   },
@@ -488,7 +495,7 @@
    "tipos": {
     "Professores efetivos": 4,
     "Merenda": 2,
-    "Apoio escolar (atendentes, inspetores, cuidadores)": 3,
+    "Atendentes de creche": 3,
     "Limpeza, manutenção e vigilância": 1,
     "Técnicos em Desenvolvimento Escolar (TDE)": 1
    }
@@ -604,7 +611,7 @@
   },
   {
    "cargo": "INSPETOR DE ALUNOS",
-   "tipo": "Apoio escolar (atendentes, inspetores, cuidadores)",
+   "tipo": "Inspetores de alunos",
    "efetivos": 27,
    "temporarios": 0,
    "total": 27
@@ -618,7 +625,7 @@
   },
   {
    "cargo": "ATENDENTE CRECHE",
-   "tipo": "Apoio escolar (atendentes, inspetores, cuidadores)",
+   "tipo": "Atendentes de creche",
    "efetivos": 21,
    "temporarios": 0,
    "total": 21
