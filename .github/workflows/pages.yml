@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "Robô do Observatório"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dados/
+          git add dados/ arquivo/
           if git diff --cached --quiet; then
             echo "Sem mudanças nos dados."
           else
@@ -57,8 +57,8 @@ jobs:
       - name: Montar pasta do site
         run: |
           mkdir -p _site
-          cp index.html prefeitura.html educacao.html licitacoes.html casos.html _site/
-          cp -r assets dados _site/
+          cp index.html prefeitura.html educacao.html licitacoes.html casos.html controle.html _site/
+          cp -r assets dados arquivo _site/
           # Carimba a versão nos links de CSS/JS: o navegador nunca fica com a versão velha.
           V=$(git rev-parse --short HEAD)-$(date +%s)
           sed -i "s/__V__/$V/g" _site/*.html

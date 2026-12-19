@@ -1,0 +1,187 @@
+{
+ "atualizado": "2026-12-19",
+ "mp": [
+  {
+   "data": "2025-10-13",
+   "publicado": "2025-10-29",
+   "orgao": "4ª Promotoria de Justiça de Cruzeiro",
+   "procedimento": "SIS MP NF nº 0247.0000896/2025",
+   "tipo": "Recomendação",
+   "tema": "Pessoal",
+   "titulo": "Frente de Trabalho no lugar de concursados",
+   "resumo": "O MP apura o uso do programa Frente de Trabalho para ocupar funções permanentes, em vez de nomear aprovados em concursos válidos. Segundo a Prefeitura, eram 967 pessoas no programa, enquanto só 9 dos 100 aprovados para Ajudante Geral tinham sido chamados.",
+   "recomenda": [
+    "Parar imediatamente novas admissões no programa para atividades permanentes",
+    "Encerrar o programa em até 120 dias",
+    "Substituir aos poucos pelos aprovados em concurso (Ajudante Geral e Pintor)",
+    "Publicar a recomendação no portal da transparência"
+   ],
+   "prazo": "120 dias para encerrar o programa (vencido em fevereiro de 2026)",
+   "pagina": "https://www.cruzeiro.sp.gov.br/sis-mp-nf-no-0247-0000896-2025/",
+   "pdf": "https://www.cruzeiro.sp.gov.br/wp-content/uploads/2025/10/Recomendacao-MP-frente-de-Trabalho-1.pdf"
+  },
+  {
+   "data": "2024-12-28",
+   "publicado": "2025-01-23",
+   "orgao": "4ª Promotoria de Justiça de Cruzeiro",
+   "procedimento": "Notícia de Fato nº 0247.0000746/2024",
+   "tipo": "Recomendação",
+   "tema": "Concursos",
+   "titulo": "Conflito de interesses em concurso",
+   "resumo": "Suspeita de conflito de interesses: um servidor que integra a comissão de licitação ficou em 1º lugar no concurso para agente de contratação e teria participado da contratação da empresa que organizou o concurso.",
+   "recomenda": [
+    "Divulgar o inteiro teor da recomendação",
+    "Nos próximos concursos, afastar das funções de licitação, desde a escolha da banca até a prova, os servidores que forem prestar o concurso, com ato publicado na imprensa oficial"
+   ],
+   "prazo": "20 dias para divulgar",
+   "pagina": "https://www.cruzeiro.sp.gov.br/recomendacao-noticia-de-fato-no-0247-0000746-2024/",
+   "pdf": "https://www.cruzeiro.sp.gov.br/wp-content/uploads/2025/01/Recomendacao-Concursos-Publicos.pdf"
+  },
+  {
+   "data": "2024-12-05",
+   "publicado": "2024-12-05",
+   "orgao": "Promotoria de Justiça de Cruzeiro",
+   "procedimento": "Procedimento Preparatório de Inquérito Civil nº 0247.0002673/2023 (Recomendação 069/2024)",
+   "tipo": "Recomendação",
+   "tema": "Pessoal",
+   "titulo": "Quinquênio pago a 49 comissionados",
+   "resumo": "Possíveis irregularidades no pagamento de adicional por tempo de serviço (quinquênio) a 49 servidores ocupantes apenas de cargo em comissão, com prejuízo aos cofres públicos. O MP registra que o TCE já tinha apontado o problema em 2022.",
+   "recomenda": [],
+   "prazo": "",
+   "pagina": "https://www.cruzeiro.sp.gov.br/recomendacao-069-2024/",
+   "pdf": "https://www.cruzeiro.sp.gov.br/wp-content/uploads/2024/12/0069-Recomendacao.pdf"
+  },
+  {
+   "data": "2023-02-14",
+   "publicado": "2023-02-14",
+   "orgao": "4ª Promotoria de Justiça de Cruzeiro",
+   "procedimento": "SEI 29.0001.0248070.2022-53 (Recomendação 9215479)",
+   "tipo": "Recomendação",
+   "tema": "Pessoal",
+   "titulo": "Nomeação de comissionada com condenação por improbidade",
+   "resumo": "Nomeação, para cargo em comissão, de agente pública condenada por ato de improbidade administrativa em decisão confirmada por órgão colegiado.",
+   "recomenda": [],
+   "prazo": "",
+   "pagina": "https://www.cruzeiro.sp.gov.br/recomendacao-9215479/",
+   "pdf": "https://www.cruzeiro.sp.gov.br/wp-content/uploads/2023/02/Recomendacao_9215479_IDCRecomendacao_29.0001.0251693.2021_11-1.pdf"
+  },
+  {
+   "data": "2022-10-20",
+   "publicado": "2022-11-01",
+   "orgao": "Ministério Público do Estado de São Paulo",
+   "procedimento": "PPIC nº 42.0247.0001368/2022-4",
+   "tipo": "Recomendação administrativa",
+   "tema": "Saúde",
+   "titulo": "Fiscalização do convênio com a Santa Casa",
+   "resumo": "Fiscalização do Convênio nº 01/2021 entre a Prefeitura e a Santa Casa de Misericórdia de Cruzeiro: cumprimento de metas e do plano de trabalho.",
+   "recomenda": [
+    "Usar a auditoria da Controladoria Geral do Município para fiscalizar metas e prestações de contas, inclusive as pendentes",
+    "Dar à Controladoria acesso amplo aos dados",
+    "Publicar a recomendação no site da Prefeitura por pelo menos 15 dias"
+   ],
+   "prazo": "48 horas para publicar",
+   "pagina": "https://www.cruzeiro.sp.gov.br/municipio-adota-medidas-para-verificar-recomendacao-do-ministerio-publico/",
+   "pdf": ""
+  }
+ ],
+ "tce": [
+  {
+   "periodo": "Out/2026",
+   "processo": "Acompanhamento da gestão fiscal",
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/19988051.pdf",
+   "parcial": true,
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Despesas correntes em 101,49% das receitas correntes: acima do limite de 95% do art. 167-A da Constituição. O TCE alerta a Prefeitura para adotar as medidas cabíveis."
+    },
+    {
+     "n": "ok",
+     "t": "Arrecadação 1,07% acima da previsão até outubro."
+    },
+    {
+     "n": "ok",
+     "t": "Mínimos de educação (25%) e saúde (15%) atendidos até o período."
+    }
+   ]
+  },
+  {
+   "periodo": "2025",
+   "processo": "TC 6626/989/24",
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/18905608.pdf",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "FUNDEB: não atendeu ao art. 26 da Lei 14.113/2020 (mínimo de 70% para os profissionais da educação). Aplicou 69,12%.",
+     "link": "educacao.html#fundeb"
+    },
+    {
+     "n": "alerta",
+     "t": "Despesas correntes em 101,72% das receitas correntes, acima do limite de 95% do art. 167-A da Constituição. Alerta do TCE."
+    },
+    {
+     "n": "alerta",
+     "t": "Déficit orçamentário de 8,68%: gastou mais do que arrecadou no ano."
+    },
+    {
+     "n": "atencao",
+     "t": "Arrecadação R$ 16,2 milhões (3,93%) abaixo da previsão do orçamento."
+    },
+    {
+     "n": "atencao",
+     "t": "Documentos entregues fora do prazo ao TCE, entre eles os pareceres dos conselhos do FUNDEB e da Saúde."
+    },
+    {
+     "n": "ok",
+     "t": "Mínimos de educação (25%) e saúde (15%) atendidos. Gasto com pessoal abaixo do limite (45,9% em agosto/2025, limite 54%)."
+    }
+   ]
+  },
+  {
+   "periodo": "2024",
+   "processo": "Acompanhamento da gestão fiscal",
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/17113226.pdf",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Despesas correntes em 100,46% das receitas correntes, acima do limite de 95% do art. 167-A. Alerta do TCE."
+    },
+    {
+     "n": "alerta",
+     "t": "Déficit orçamentário de 7,84%."
+    },
+    {
+     "n": "atencao",
+     "t": "Arrecadação R$ 11,0 milhões (2,84%) abaixo da previsão."
+    },
+    {
+     "n": "ok",
+     "t": "Mínimos de educação, FUNDEB (70%) e saúde atendidos."
+    }
+   ]
+  },
+  {
+   "periodo": "2023",
+   "processo": "Acompanhamento da gestão fiscal",
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/15554735.pdf",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Despesas correntes em 110,07% das receitas correntes, acima do limite de 95% do art. 167-A. Alerta do TCE."
+    },
+    {
+     "n": "alerta",
+     "t": "Déficit orçamentário de 17,40%."
+    },
+    {
+     "n": "alerta",
+     "t": "Arrecadação R$ 61,5 milhões (15,9%) abaixo da previsão do orçamento."
+    },
+    {
+     "n": "ok",
+     "t": "Mínimos de educação, FUNDEB (70%) e saúde atendidos."
+    }
+   ]
+  }
+ ]
+}

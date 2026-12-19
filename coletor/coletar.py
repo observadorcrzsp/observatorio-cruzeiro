@@ -804,6 +804,12 @@ def main():
             print(f"ERRO pessoal da educação: {e}", file=sys.stderr)
         try:
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import controle_mp
+            controle_mp.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO recomendações do MP: {e}", file=sys.stderr)
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import educacao_tce
             educacao_tce.atualizar([anos[0] - 1, anos[0]])
         except Exception as e:  # noqa: BLE001

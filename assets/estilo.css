@@ -310,3 +310,21 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 }
 .aviso-anos{margin:24px 0 0;padding:14px 18px;border-left:4px solid #E07B1A;background:#FFF6EC;border-radius:8px;font-size:15px;line-height:1.5}
 .selo-ano{display:inline-block;vertical-align:middle;margin-left:8px;padding:3px 10px;border-radius:999px;background:#FFF6EC;border:1px solid #E07B1A;color:#9A4A06;font-size:13px;font-weight:700;letter-spacing:.02em}
+/* Órgãos de controle */
+.ctrl-lista{display:grid;gap:16px;margin-top:16px}
+.ctrl{background:#fff;border:1px solid #E2DED9;border-radius:14px;padding:20px 22px}
+.ctrl h3{margin:4px 0 6px;font-size:20px}
+.ctrl p{margin:8px 0;line-height:1.5}
+.ctrl ul{margin:6px 0 10px;padding-left:20px;line-height:1.5}
+.ctrl-meta{font-size:13px;color:var(--muted);margin:0}
+.ctrl-org{font-size:14px;color:var(--muted)}
+.ctrl-prazo{color:#9A4A06}
+.ctrl-links a{font-weight:600}
+.ctrl-pub{font-size:12px;color:var(--muted)}
+.ctrl-pontos{list-style:none;padding:0!important}
+.ctrl-pontos li{position:relative;padding:8px 10px 8px 30px;border-radius:8px;margin:6px 0}
+.ctrl-pontos li::before{position:absolute;left:10px;top:8px;font-weight:700}
+.cp-alerta{background:#FDECEA}.cp-alerta::before{content:"!";color:#B42318}
+.cp-atencao{background:#FFF6EC}.cp-atencao::before{content:"•";color:#C2560C}
+.cp-ok{background:#EEF6EC}.cp-ok::before{content:"✓";color:#237A16}
+.ctrl-novos{line-height:1.7}
