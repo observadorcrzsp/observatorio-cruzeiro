@@ -179,11 +179,18 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <p class="nota-mini">* 2026 ainda em andamento: posição de outubro. Os percentuais que calculamos no painel a partir dos dados brutos batem com os do TCE em todos os anos fechados.</p>
 </section>
 
-<section class="wrap sec" aria-labelledby="t-ideb">
-<h2 id="t-ideb">Aprendizagem: IDEB e escolas</h2>
+<section class="wrap sec" aria-labelledby="t-ideb" id="ideb">
+<h2 id="t-ideb">Aprendizagem: o IDEB das escolas municipais</h2>
+<p class="sub">O IDEB, do Ministério da Educação, vai de 0 a 10 e junta duas coisas: quanto os alunos aprendem em português e matemática (prova do SAEB) e quantos são aprovados. É medido a cada dois anos, no 5º e no 9º ano. As metas oficiais iam até 2021; depois disso o MEC não fixou metas novas por escola.</p>
+<div class="abas" role="tablist" aria-label="Etapa do IDEB" id="abas-ideb">
+<button type="button" role="tab" aria-selected="true" data-e="iniciais">Anos iniciais (1º ao 5º)</button>
+<button type="button" role="tab" aria-selected="false" data-e="finais">Anos finais (6º ao 9º)</button>
+</div>
+<div class="kpis" id="kpis-ideb"></div>
+<div class="painel-box tabela-box"><table class="tabela tabela-ideb" id="tab-ideb"></table></div>
+<p class="nota-mini">Escolas sem nota tiveram poucos alunos fazendo a prova ou não participaram naquele ano. "Precisa de atenção": IDEB de 2023 abaixo de 5,5, ou queda de 0,5 ponto ou mais desde 2019. Fonte: <a href="https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados" rel="noopener">INEP, resultados do Ideb por escola</a>.</p>
 <div class="box em-breve">
-<p><b>Em preparação.</b> Vamos juntar aqui o IDEB de cada escola municipal (o índice do Ministério da Educação que combina aprendizagem e aprovação), as metas e o que melhorou ou piorou. Depois, o gasto e os profissionais por escola, para ver se o investimento chega onde precisa.</p>
-<p>Trabalha na educação e tem sugestões? <a href="https://forms.gle/jzcTe2mh9qr9KGqn6" rel="noopener">Mande a sua observação</a>.</p>
+<p><b>Próximo passo:</b> cruzar o IDEB de cada escola com quantos profissionais ela tem e quanto recebe, para ver se o investimento chega onde a aprendizagem mais precisa. Trabalha numa dessas escolas e quer contar o que vê? <a href="https://forms.gle/jzcTe2mh9qr9KGqn6" rel="noopener">Mande a sua observação</a>.</p>
 </div>
 </section>
 

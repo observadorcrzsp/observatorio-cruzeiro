@@ -126,6 +126,45 @@
       '</tbody>';
   }
 
+  function ideb(dados) {
+    var nomeBonito = function (n) {
+      return n.replace(/^ESCOLA MUNICIPAL /, '').replace(/ EMEIEF$/, '').toLowerCase().replace(/(^|\s)\S/g, function (c) { return c.toUpperCase(); })
+        .replace(/\b(De|Da|Do|Dos|Das|E)\b/g, function (w) { return w.toLowerCase(); }).replace(/\bProfa?\b|\bProfessora?\b/g, function (w) { return w; });
+    };
+    var fmt = function (v) { return v == null ? '<span class="sem">—</span>' : v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }); };
+    function desenhar(e) {
+      var et = dados.etapas[e];
+      var mun = et.escolas.filter(function (x) { return x.rede === 'Municipal' && (x.ideb[2023] != null || x.ideb[2021] != null || x.ideb[2019] != null); });
+      var est = et.escolas.filter(function (x) { return x.rede === 'Estadual' && x.ideb[2023] != null; });
+      var media = function (l) { var v = l.map(function (x) { return x.ideb[2023]; }).filter(function (v) { return v != null; }); return v.length ? v.reduce(function (a, b) { return a + b; }, 0) / v.length : null; };
+      var aten = mun.filter(function (x) { var a = x.ideb[2023], b = x.ideb[2019]; return a != null && (a < 5.5 || (b != null && b - a >= 0.5)); });
+      var bateu = mun.filter(function (x) { return x.ideb[2021] != null && x.meta[2021] != null && x.ideb[2021] >= x.meta[2021]; });
+      var comMeta = mun.filter(function (x) { return x.ideb[2021] != null && x.meta[2021] != null; });
+      var mm = media(mun), me = media(est);
+      $('#kpis-ideb').innerHTML = [
+        { v: mm != null ? fmt(Math.round(mm * 10) / 10) : '—', l: 'IDEB médio das escolas municipais (2023)', s: me != null ? 'escolas estaduais da cidade: ' + fmt(Math.round(me * 10) / 10) : '' },
+        { v: bateu.length + ' de ' + comMeta.length, l: 'escolas bateram a meta de 2021', s: 'a última meta oficial do MEC' },
+        { v: String(aten.length), l: 'escolas precisam de atenção', s: 'IDEB abaixo de 5,5 ou em queda desde 2019' }
+      ].map(function (k) { return '<div class="kpi"><b>' + k.v + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+      mun.sort(function (a, b) { return (b.ideb[2023] || 0) - (a.ideb[2023] || 0); });
+      $('#tab-ideb').innerHTML = '<thead><tr><th>Escola</th><th class="r">2017</th><th class="r">2019</th><th class="r">2021</th><th class="r">2023</th><th class="r">Meta 2021</th><th class="r">Português<br><small>SAEB 2023</small></th><th class="r">Matemática<br><small>SAEB 2023</small></th><th>Situação</th></tr></thead><tbody>' +
+        mun.map(function (x) {
+          var a = x.ideb[2023], b = x.ideb[2019];
+          var sit = a == null ? '<span class="sem">sem nota em 2023</span>' : (aten.indexOf(x) >= 0 ? '<span class="tag tag-ruim">Precisa de atenção</span>' : (a >= 6.5 ? '<span class="tag tag-bom">Destaque</span>' : '<span class="tag">Estável</span>'));
+          var seta = (a != null && b != null) ? (a - b >= 0.2 ? ' <span class="sobe">▲</span>' : (b - a >= 0.2 ? ' <span class="desce">▼</span>' : '')) : '';
+          return '<tr><td><div class="f-nome">' + esc(nomeBonito(x.nome)) + '</div></td><td class="r">' + fmt(x.ideb[2017]) + '</td><td class="r">' + fmt(x.ideb[2019]) + '</td><td class="r">' + fmt(x.ideb[2021]) +
+            '</td><td class="r"><b>' + fmt(a) + '</b>' + seta + '</td><td class="r">' + fmt(x.meta[2021]) + '</td><td class="r">' + (x.port_2023 != null ? Math.round(x.port_2023) : '—') + '</td><td class="r">' + (x.mat_2023 != null ? Math.round(x.mat_2023) : '—') + '</td><td>' + sit + '</td></tr>';
+        }).join('') + '</tbody>';
+    }
+    document.querySelectorAll('#abas-ideb [role=tab]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('#abas-ideb [role=tab]').forEach(function (o) { o.setAttribute('aria-selected', o === b ? 'true' : 'false'); });
+        desenhar(b.getAttribute('data-e'));
+      });
+    });
+    desenhar('iniciais');
+  }
+
   function pessoas(p) {
     var MESC = p.competencia.split('/');
     $('#pessoas-comp').textContent = 'Posição de ' + MESES_LONGOS[+MESC[0] - 1] + ' de ' + MESC[1] + '.';
@@ -284,6 +323,7 @@
     desenhar();
 
     indices(d.ano);
+    json('dados/educacao-ideb.json').then(ideb).catch(function () { $('#ideb').hidden = true; });
     json('dados/educacao-pessoal.json').then(pessoas).catch(function () { $('#pessoas').hidden = true; });
   }
 })();

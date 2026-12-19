@@ -259,3 +259,8 @@ a.card:hover{border-color:var(--verde)}
 .explica h3{margin:0 0 8px;font-size:18px}.explica p{margin:0 0 10px}
 .esc-det td{background:#FAF8F6;font-size:14px;color:var(--muted)}
 #tab-escolas tbody tr.esc{cursor:pointer}
+.tabela-ideb td,.tabela-ideb th{padding:10px 12px}
+.tabela-ideb .sem{color:#B8B3AE}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:#EEEBE8;color:var(--tinta);white-space:nowrap}
+.tag-ruim{background:#fdecea;color:#b42318}.tag-bom{background:#e3f1df;color:#1f6b12}
+.sobe{color:#1f6b12;font-size:11px}.desce{color:#b42318;font-size:11px}
