@@ -111,11 +111,14 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <h2 id="t-fila">Fila das creches</h2>
 <p class="sub">Crianças classificadas na lista de espera por vaga em creche, segundo a lista pública da Secretaria de Educação. Contamos só os totais: nenhum nome ou protocolo é guardado ou publicado. <span id="fila-atual"></span></p>
 <div class="kpis" id="kpis-fila"></div>
+<h3 class="h3-painel">Faltam vagas? A conta da meta</h3>
+<p class="sub" id="cobertura-txt"></p>
+<div class="kpis" id="kpis-cobertura"></div>
 <div class="duo-graf">
 <div class="painel-box"><h3 class="h3-box">Por creche</h3><div id="fila-escola" class="barras"></div></div>
 <div class="painel-box"><h3 class="h3-box">Por idade</h3><div id="fila-etapa" class="barras"></div><h3 class="h3-box" style="margin-top:22px">Bairros com mais crianças esperando</h3><div id="fila-bairro" class="barras"></div></div>
 </div>
-<p class="nota-mini">A lista mostra só quem já se inscreveu e foi classificado. Famílias que não se inscreveram não aparecem, então a falta real de vagas pode ser maior. O Plano Nacional de Educação tem como meta atender pelo menos metade das crianças de 0 a 3 anos em creche: esse cálculo entra aqui quando juntarmos os dados de população do IBGE e de matrículas do INEP. Fonte: <a href="https://inscricoes.sistemasemeccruzeiro.com.br/lista" rel="noopener">lista de classificação das creches</a>.</p>
+<p class="nota-mini">A lista mostra só quem já se inscreveu e foi classificado. Famílias que não se inscreveram não aparecem. A conta da meta usa a população do Censo do IBGE de 2022 e as matrículas do Censo Escolar de 2025; a população de crianças pode ter mudado desde 2022. Fontes: IBGE (tabela 9514), INEP (Censo Escolar 2025) e <a href="https://inscricoes.sistemasemeccruzeiro.com.br/lista" rel="noopener">lista de classificação das creches</a>.</p>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-fundeb" id="fundeb">
@@ -204,6 +207,20 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <p class="sub">Os mesmos índices, na posição de dezembro de cada ano. Em vermelho, abaixo do mínimo. Na coluna "Ensino, pago" o vermelho é um sinal de alerta, não descumprimento: a lei mede o mínimo pela despesa liquidada. Clique no ano para abrir o relatório do TCE.</p>
 <div class="painel-box tabela-box"><table class="tabela tabela-indices" id="tab-tce"></table></div>
 <p class="nota-mini">* 2026 ainda em andamento: posição de outubro. Os percentuais que calculamos no painel a partir dos dados brutos batem com os do TCE em todos os anos fechados.</p>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-escolas" id="escolas">
+<h2 id="t-escolas">Escola por escola</h2>
+<p class="sub">Alunos, turmas, professores, salas e estrutura de cada escola e creche municipal, segundo o Censo Escolar 2025 do INEP, junto com o quadro de servidores da Prefeitura, o IDEB e a fila da creche. Toque numa escola para ver a ficha completa.</p>
+<div class="kpis" id="kpis-rede"></div>
+<div class="filtros">
+<label>Buscar escola<input type="search" id="busca-escola" placeholder="Nome da escola ou creche"></label>
+<label>Tipo<select id="filtro-escola"><option value="">Todas</option><option>Escola</option><option>Creche</option></select></label>
+<label>Ordenar por<select id="ordem-escola"><option value="alunos">Mais alunos</option><option value="alunos_professor">Mais alunos por professor</option><option value="alunos_sala">Mais alunos por sala</option><option value="alunos_turma">Mais alunos por turma</option><option value="nome">Nome</option></select></label>
+</div>
+<div class="painel-box tabela-box"><table class="tabela" id="tab-escola-censo">
+<thead><tr><th>Escola</th><th class="r">Alunos</th><th class="r">Turmas</th><th class="r">Professores</th><th class="r">Alunos por professor</th><th class="r">Salas</th><th class="r">Alunos por sala</th></tr></thead><tbody></tbody></table></div>
+<p class="nota-mini">"Professores" é o número de docentes informado pela escola ao Censo Escolar (maio de 2025). "Alunos por sala" considera todos os turnos juntos: escolas com manhã e tarde usam a mesma sala duas vezes. Os servidores mostrados na ficha vêm do cadastro de pessoal da Prefeitura e podem não bater com o Censo.</p>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-ideb" id="ideb">

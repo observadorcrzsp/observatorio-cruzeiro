@@ -276,3 +276,7 @@ a.card:hover{border-color:var(--verde)}
 @media (max-width:860px){.duo-graf{grid-template-columns:1fr}}
 .h3-box{font-size:16px;margin:0 0 12px}
 .barras-curtas .barra{grid-template-columns:minmax(120px,200px) 1fr 50px}
+.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 22px;padding:6px 2px 10px;font-size:14px;color:var(--tinta)}
+.ficha h4{margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.ficha ul{margin:0;padding:0;list-style:none}.ficha li{margin:2px 0}
+.ficha .sim::before{content:"✓ ";color:#1f6b12;font-weight:700}.ficha .nao{color:#9a948e}.ficha .nao::before{content:"✗ ";color:#b42318}
