@@ -58,7 +58,10 @@ TRANSPORTE = re.compile(r"TRANSPORTE ESCOLAR|TRANSP\.? ?ESCOLAR|TRANSPORTE DE AL
 PREDIAL = re.compile(r"MANUTEN[ÇC][ÃA]O PREDIAL|REFORMA|OBRA:|CONSERVA[ÇC][ÃA]O DE (BENS )?IM[ÓO]VE", re.I)
 
 
-FORMACAO = re.compile(r"CURSO|CAPACITA|FORMA[ÇC][ÃA]O CONTINUADA|FORMA[ÇC][ÃA]O DE PROF|TREINAMENTO|ASSESSORIA PEDAG|PALESTRA|SEMIN[ÁA]RIO|SISTEMA DE ENSINO|APOSTILA|MATERIAL DID[ÁA]TICO|MATERIAL PEDAG|LIVRO", re.I)
+SOFTWARE = re.compile(r"SOFTWARE|PLATAFORMA DIGITAL|PLATAFORMA DE CONTE|SISTEMA DE GEST|LICEN[ÇC]A DE USO|LOCA[ÇC][ÃA]O DE SISTEMA|SISTEMA INFORMATIZADO|SISTEMA WEB", re.I)
+DIDATICO = re.compile(r"APOSTILA|MATERIAL DID[ÁA]TICO|MATERIAL PEDAG|LIVRO|SISTEMA DE ENSINO|MATERIAL APOSTILADO|JOGOS PEDAG|BRINQUEDOS PEDAG", re.I)
+FORMACAO = re.compile(r"CURSO|CAPACITA|FORMA[ÇC][ÃA]O CONTINUADA|FORMA[ÇC][ÃA]O DE PROF|TREINAMENTO|ASSESSORIA PEDAG|PALESTRA|SEMIN[ÁA]RIO|CONGRESSO", re.I)
+UNIFORME = re.compile(r"UNIFORME|KITS? ESCOLAR|KITS? DE MATERIAL ESCOLAR|MOCHILA|AGASALHO|T[ÊE]NIS ESCOLAR", re.I)
 
 
 def tipologia(elemento, historico, subfuncao):
@@ -80,8 +83,15 @@ def tipologia(elemento, historico, subfuncao):
         return "Equipamentos e mobiliário"
     if g == "3350":
         return "Repasses a entidades"
-    if g != "3190" and FORMACAO.search(h):
-        return "Formação de professores e material pedagógico"
+    if g not in ("3190", "3191"):
+        if UNIFORME.search(h):
+            return "Uniformes e kits escolares"
+        if SOFTWARE.search(h):
+            return "Software e sistemas"
+        if DIDATICO.search(h):
+            return "Material didático e apostilas"
+        if FORMACAO.search(h):
+            return "Formação de professores"
     if cod[:6] == "339030":
         return "Material de consumo"
     if cod[:6] in ("339039", "339040", "339037", "339036", "339035"):

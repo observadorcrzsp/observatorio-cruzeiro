@@ -43,7 +43,7 @@
     'Outros repasses federais': '#f2a600', 'Repasses do Estado': '#ee7fac', 'Emendas parlamentares': '#6a4ce2', 'Outras fontes': CINZA,
     'Folha de pagamento': '#257de0', 'Merenda': '#f47230', 'Auxílios dos servidores (alimentação e transporte)': '#00b894',
     'Transporte escolar': '#f2a600', 'Material de consumo': '#ee7fac', 'Serviços contratados': '#6a4ce2',
-    'Obras, reformas e manutenção de prédios': '#008a17', 'Equipamentos e mobiliário': '#ec4647', 'Repasses a entidades': '#8a6d3b', 'Formação de professores e material pedagógico': '#1d1d1b', 'Outras despesas': CINZA,
+    'Obras, reformas e manutenção de prédios': '#008a17', 'Equipamentos e mobiliário': '#ec4647', 'Repasses a entidades': '#8a6d3b', 'Formação de professores': '#1d1d1b', 'Software e sistemas': '#0f6e8c', 'Material didático e apostilas': '#c2185b', 'Uniformes e kits escolares': '#9c6b00', 'Outras despesas': CINZA,
     'Profissionais do magistério': '#257de0', 'Demais despesas': '#f47230'
   };
 
@@ -351,15 +351,16 @@
 
     // Valorização
     var fol = d.folha || [], totFol = fol.reduce(function (a, i) { return a + i.empenhado; }, 0);
-    var form = (d.tipologia.filter(function (i) { return /^Formação/.test(i.nome); })[0] || { empenhado: 0, pago: 0 });
+    var soma = function (re) { return d.tipologia.filter(function (i) { return re.test(i.nome); }).reduce(function (a, i) { return { empenhado: a.empenhado + i.empenhado, pago: a.pago + i.pago }; }, { empenhado: 0, pago: 0 }); };
+    var form = soma(/^Formação de professores/), didat = soma(/^Material didático/), soft = soma(/^Software/);
     var tempo = (fol.filter(function (i) { return /tempo de serviço/.test(i.nome); })[0] || { empenhado: 0 });
     $('#kpis-valor').innerHTML = [
       { v: curto(totFol), l: 'em salários e encargos', s: Math.round(100 * totFol / t.empenhado) + '% de todo o gasto com educação' },
       { v: curto(tempo.empenhado), l: 'em gratificação por tempo de serviço', s: 'a principal gratificação paga na educação' },
-      { v: curto(form.empenhado), l: 'em formação e material pedagógico', s: totFol ? 'R$ ' + (100 * form.empenhado / totFol).toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + ' para cada R$ 100 de folha' : '' }
+      { v: curto(form.empenhado), l: 'em formação de professores', s: (totFol ? 'R$ ' + (100 * form.empenhado / totFol).toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + ' para cada R$ 100 de folha · ' : '') + 'material didático: ' + curto(didat.empenhado) + ' · software: ' + curto(soft.empenhado) }
     ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
     barras('#barras-folha', fol, totFol);
-    $('#nota-formacao').innerHTML = 'Nos dados de ' + d.ano + ', encontramos <b>' + brl.format(form.empenhado) + '</b> em despesas da educação descritas como cursos, capacitação, assessoria pedagógica, sistema de ensino, apostilas, livros ou material didático. ' +
+    $('#nota-formacao').innerHTML = 'Nos dados de ' + d.ano + ', encontramos <b>' + brl.format(form.empenhado) + '</b> em despesas da educação descritas como cursos, capacitação, treinamento, palestras ou assessoria pedagógica, além de ' + brl.format(didat.empenhado) + ' em material didático, apostilas e livros e ' + brl.format(soft.empenhado) + ' em software e plataformas. ' +
       'Formações oferecidas de graça pelo MEC ou pelo Estado não aparecem nos gastos da Prefeitura. Se a rede tem um contrato de formação que não aparece aqui, ele pode estar descrito de outro jeito: <a href="https://forms.gle/jzcTe2mh9qr9KGqn6" rel="noopener">avise a gente</a>.';
     barras('#barras-etapa', d.etapa, t.empenhado);
     barras('#barras-modal', d.modalidade.map(function (m) { return /^Outros/.test(m.nome) ? Object.assign({}, m, { nome: 'Não se aplica (salários, encargos, repasses)' }) : m; }), t.empenhado, true);
