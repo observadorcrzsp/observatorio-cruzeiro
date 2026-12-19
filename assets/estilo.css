@@ -330,3 +330,7 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .ctrl-novos{line-height:1.7}
 .graf-com{background:#fff;border:1px solid #E2DED9;border-radius:14px;padding:12px}
 .ctrl-depois{background:#FDECEA;border-radius:8px;padding:10px 12px}
+/* Fotos P&B (as mesmas dos cards do Instagram) */
+.hero-foto{background:linear-gradient(90deg,rgba(24,74,18,.88) 0%,rgba(24,74,18,.62) 55%,rgba(24,74,18,.30) 100%),var(--foto) center/cover no-repeat,var(--verde)}
+@media (max-width:760px){.hero-foto{background:linear-gradient(rgba(24,74,18,.74),rgba(24,74,18,.80)),var(--foto) center/cover no-repeat,var(--verde)}}
+.card-foto{display:block;flex:none;height:auto!important;max-height:none;width:calc(100% + 48px);margin:-24px -24px 4px;aspect-ratio:2/1;object-fit:cover;border-radius:12px 12px 0 0;filter:grayscale(1)}
