@@ -374,17 +374,30 @@
 {
 "cargo": "Assessor de Secretário",
 "vagas": 69,
-"portal": 77
+"sistema": 78,
+"portal": 78,
+"concursados": 2
 },
 {
 "cargo": "Diretor de Departamento",
 "vagas": 72,
-"portal": 70
+"sistema": 74,
+"portal": 77,
+"concursados": 9
 },
 {
 "cargo": "Subsecretário",
 "vagas": 19,
-"portal": 18
+"sistema": 19,
+"portal": 19,
+"concursados": 5
+},
+{
+"cargo": "Secretário",
+"vagas": null,
+"sistema": 18,
+"portal": 17,
+"concursados": 3
 }
 ],
 "fg": {
@@ -443,5 +456,6 @@
 "valor": 1500
 }
 ]
-}
+},
+"quadro_fonte": "Portal da Transparência, Recursos Humanos > Cargos (quadro de vagas, nov/2026)"
 }
