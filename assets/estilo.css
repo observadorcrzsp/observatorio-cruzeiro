@@ -308,3 +308,5 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
  #tab-escola-censo th:nth-child(7),#tab-escola-censo tr.esc td:nth-child(7){display:none}
  #tab-escola-censo td,#tab-escola-censo th{padding:10px 8px;font-size:14px}
 }
+.aviso-anos{margin:24px 0 0;padding:14px 18px;border-left:4px solid #E07B1A;background:#FFF6EC;border-radius:8px;font-size:15px;line-height:1.5}
+.selo-ano{display:inline-block;vertical-align:middle;margin-left:8px;padding:3px 10px;border-radius:999px;background:#FFF6EC;border:1px solid #E07B1A;color:#9A4A06;font-size:13px;font-weight:700;letter-spacing:.02em}

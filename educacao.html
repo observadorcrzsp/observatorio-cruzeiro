@@ -47,6 +47,9 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 
 <main>
 
+<section class="wrap" aria-label="Sobre os anos dos dados">
+<div class="aviso-anos"><b>Atenção aos anos dos dados.</b> O seletor de ano vale para gastos, FUNDEB e funcionários, que a Prefeitura informa todo mês. Já os dados por escola (alunos, turmas, salas e professores) vêm do <b>Censo Escolar de 2025</b>, o mais recente divulgado pelo INEP. O Censo é feito uma vez por ano, e o de 2026 ainda não saiu. O IDEB é de <b>2025</b> e a população de crianças é do Censo do IBGE de <b>2022</b>. Essas partes não mudam com o seletor.</div>
+</section>
 <section class="wrap sec" aria-labelledby="t-resumo">
 <h2 id="t-resumo" class="vh">Resumo</h2>
 <p class="aviso" id="aviso" hidden></p>
@@ -207,7 +210,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </section>
 
 <section class="wrap sec" aria-labelledby="t-escolas" id="escolas">
-<h2 id="t-escolas">Escola por escola</h2>
+<h2 id="t-escolas">Escola por escola <span class="selo-ano">Censo 2025</span></h2>
 <p class="sub">Alunos, turmas, professores, salas e estrutura de cada escola e creche municipal, segundo o Censo Escolar 2025 do INEP, junto com o quadro de servidores da Prefeitura, o IDEB e a fila da creche. Toque numa escola para ver a ficha completa.</p>
 <div class="kpis" id="kpis-rede"></div>
 <p class="nota-mini" id="nota-diretores"></p>
@@ -222,7 +225,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </section>
 
 <section class="wrap sec" aria-labelledby="t-ideb" id="ideb">
-<h2 id="t-ideb">Aprendizagem: o IDEB das escolas municipais</h2>
+<h2 id="t-ideb">Aprendizagem: o IDEB das escolas municipais <span class="selo-ano">IDEB 2025</span></h2>
 <p class="sub">O IDEB, do Ministério da Educação, vai de 0 a 10 e junta duas coisas: quanto os alunos aprendem em português e matemática (prova do SAEB) e quantos são aprovados. É medido a cada dois anos, no 5º e no 9º ano. As metas por escola iam até 2021; a referência nacional que segue valendo é a meta do Plano Nacional de Educação (6,0 nos anos iniciais e 5,5 nos anos finais). Os dados mais recentes são de 2025.</p>
 <div class="abas" role="tablist" aria-label="Etapa do IDEB" id="abas-ideb">
 <button type="button" role="tab" aria-selected="true" data-e="iniciais">Anos iniciais (1º ao 5º)</button>
