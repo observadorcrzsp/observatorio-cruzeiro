@@ -126,6 +126,16 @@
       '</tbody>';
   }
 
+  // Referências: Brasil e meta nacional (INEP/MEC, Ideb 2023); níveis do SAEB usados pelo Todos Pela Educação, QEdu e Saresp.
+  var REF = {
+    iniciais: { brasil: 6.0, meta: 6.0, serie: '5º ano', lp: [150, 200], mt: [175, 225] },
+    finais: { brasil: 5.0, meta: 5.5, serie: '9º ano', lp: [200, 275], mt: [225, 300] }
+  };
+  function nivel(v, faixa) {
+    if (v == null) return '';
+    return v >= faixa[1] ? 'nv-adequado' : (v >= faixa[0] ? 'nv-basico' : 'nv-insuf');
+  }
+
   function ideb(dados) {
     var nomeBonito = function (n) {
       return n.replace(/^ESCOLA MUNICIPAL /, '').replace(/ EMEIEF$/, '').toLowerCase().replace(/(^|\s)\S/g, function (c) { return c.toUpperCase(); })
@@ -142,7 +152,8 @@
       var comMeta = mun.filter(function (x) { return x.ideb[2021] != null && x.meta[2021] != null; });
       var mm = media(mun), me = media(est);
       $('#kpis-ideb').innerHTML = [
-        { v: mm != null ? fmt(Math.round(mm * 10) / 10) : '—', l: 'IDEB médio das escolas municipais (2023)', s: me != null ? 'escolas estaduais da cidade: ' + fmt(Math.round(me * 10) / 10) : '' },
+        { v: mm != null ? fmt(Math.round(mm * 10) / 10) : '—', l: 'IDEB médio das escolas municipais (2023)', s: 'Brasil: ' + fmt(REF[e].brasil) + ' · meta nacional: ' + fmt(REF[e].meta) + (me != null ? ' · estaduais da cidade: ' + fmt(Math.round(me * 10) / 10) : '') },
+        { v: mun.filter(function (x) { return x.ideb[2023] != null && x.ideb[2023] >= REF[e].meta; }).length + ' de ' + mun.filter(function (x) { return x.ideb[2023] != null; }).length, l: 'escolas na meta nacional em 2023', s: 'IDEB de ' + fmt(REF[e].meta) + ' ou mais' },
         { v: bateu.length + ' de ' + comMeta.length, l: 'escolas bateram a meta de 2021', s: 'a última meta oficial do MEC' },
         { v: String(aten.length), l: 'escolas precisam de atenção', s: 'IDEB abaixo de 5,5 ou em queda desde 2019' }
       ].map(function (k) { return '<div class="kpi"><b>' + k.v + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
@@ -153,8 +164,12 @@
           var sit = a == null ? '<span class="sem">sem nota em 2023</span>' : (aten.indexOf(x) >= 0 ? '<span class="tag tag-ruim">Precisa de atenção</span>' : (a >= 6.5 ? '<span class="tag tag-bom">Destaque</span>' : '<span class="tag">Estável</span>'));
           var seta = (a != null && b != null) ? (a - b >= 0.2 ? ' <span class="sobe">▲</span>' : (b - a >= 0.2 ? ' <span class="desce">▼</span>' : '')) : '';
           return '<tr><td><div class="f-nome">' + esc(nomeBonito(x.nome)) + '</div></td><td class="r">' + fmt(x.ideb[2017]) + '</td><td class="r">' + fmt(x.ideb[2019]) + '</td><td class="r">' + fmt(x.ideb[2021]) +
-            '</td><td class="r"><b>' + fmt(a) + '</b>' + seta + '</td><td class="r">' + fmt(x.meta[2021]) + '</td><td class="r">' + (x.port_2023 != null ? Math.round(x.port_2023) : '—') + '</td><td class="r">' + (x.mat_2023 != null ? Math.round(x.mat_2023) : '—') + '</td><td>' + sit + '</td></tr>';
-        }).join('') + '</tbody>';
+            '</td><td class="r"><b>' + fmt(a) + '</b>' + seta + '</td><td class="r">' + fmt(x.meta[2021]) + '</td><td class="r ' + nivel(x.port_2023, REF[e].lp) + '">' + (x.port_2023 != null ? Math.round(x.port_2023) : '—') + '</td><td class="r ' + nivel(x.mat_2023, REF[e].mt) + '">' + (x.mat_2023 != null ? Math.round(x.mat_2023) : '—') + '</td><td>' + sit + '</td></tr>';
+        }).join('') + '<tr class="ref"><td>Brasil, todas as redes (2023)</td><td></td><td></td><td></td><td class="r"><b>' + fmt(REF[e].brasil) + '</b></td><td class="r">' + fmt(REF[e].meta) + '<br><small>meta nacional</small></td><td class="r"><small>adequado: ' + REF[e].lp[1] + '+</small></td><td class="r"><small>adequado: ' + REF[e].mt[1] + '+</small></td><td></td></tr></tbody>';
+      $('#ref-ideb').innerHTML = '<b>Como ler as notas do SAEB (' + REF[e].serie + '):</b> ' +
+        '<span class="nv nv-adequado">Adequado</span> português ' + REF[e].lp[1] + '+ e matemática ' + REF[e].mt[1] + '+ · ' +
+        '<span class="nv nv-basico">Básico</span> português ' + REF[e].lp[0] + ' a ' + (REF[e].lp[1] - 1) + ', matemática ' + REF[e].mt[0] + ' a ' + (REF[e].mt[1] - 1) + ' · ' +
+        '<span class="nv nv-insuf">Insuficiente</span> abaixo disso. A nota é a média dos alunos da escola: "adequado" quer dizer que o aluno médio aprendeu o esperado para a série, não que todos aprenderam.';
     }
     document.querySelectorAll('#abas-ideb [role=tab]').forEach(function (b) {
       b.addEventListener('click', function () {

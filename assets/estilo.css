@@ -264,3 +264,7 @@ a.card:hover{border-color:var(--verde)}
 .tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:#EEEBE8;color:var(--tinta);white-space:nowrap}
 .tag-ruim{background:#fdecea;color:#b42318}.tag-bom{background:#e3f1df;color:#1f6b12}
 .sobe{color:#1f6b12;font-size:11px}.desce{color:#b42318;font-size:11px}
+.nv-adequado{background:#e3f1df;color:#1f6b12;font-weight:600}.nv-basico{background:#fff6dc;color:#7a5a00}.nv-insuf{background:#fdecea;color:#b42318;font-weight:600}
+.nv{display:inline-block;padding:1px 8px;border-radius:999px;font-size:13px}
+.ref-ideb{font-size:14px;line-height:1.9;margin:14px 0 12px}
+.tabela-ideb tr.ref td{background:#F4F2EF;border-top:2px solid var(--borda)}
