@@ -329,3 +329,4 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .cp-ok{background:#EEF6EC}.cp-ok::before{content:"✓";color:#237A16}
 .ctrl-novos{line-height:1.7}
 .graf-com{background:#fff;border:1px solid #E2DED9;border-radius:14px;padding:12px}
+.ctrl-depois{background:#FDECEA;border-radius:8px;padding:10px 12px}

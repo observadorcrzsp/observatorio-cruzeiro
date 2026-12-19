@@ -23,6 +23,7 @@
       '<p class="ctrl-org">' + esc(m.orgao) + ' · ' + esc(m.procedimento) + '</p>' +
       '<p>' + esc(m.resumo) + '</p>' + rec +
       (m.prazo ? '<p class="ctrl-prazo"><b>Prazo:</b> ' + esc(m.prazo) + '</p>' : '') +
+      (m.depois ? '<p class="ctrl-depois"><b>Depois da recomendação:</b> ' + esc(m.depois) + '</p>' : '') +
       '<p class="ctrl-links">' + links.join(' · ') + '</p>' +
       '<p class="ctrl-pub">Publicado pela Prefeitura em ' + dt(m.publicado) + '</p></article>';
   }
