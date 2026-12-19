@@ -386,5 +386,62 @@
 "vagas": 19,
 "portal": 18
 }
+],
+"fg": {
+"fonte": "Dados de despesa entregues pela Prefeitura ao TCE-SP (elemento 3.1.90.11.33 – Gratificação por exercício de funções), valor pago",
+"anos": [
+{
+"ano": 2021,
+"pago": 476665.0,
+"meses": 12
+},
+{
+"ano": 2022,
+"pago": 464380.0,
+"meses": 12
+},
+{
+"ano": 2023,
+"pago": 473245.14,
+"meses": 12
+},
+{
+"ano": 2024,
+"pago": 491201.67,
+"meses": 12
+},
+{
+"ano": 2025,
+"pago": 1061400.04,
+"meses": 12
+},
+{
+"ano": 2026,
+"pago": 1028246.26,
+"meses": 10
+}
+],
+"lei": [
+{
+"funcao": "Chefe de Seção",
+"vagas": 30,
+"valor": 1500
+},
+{
+"funcao": "Coordenador",
+"vagas": 30,
+"valor": 1000
+},
+{
+"funcao": "Líder de Equipe",
+"vagas": 30,
+"valor": 500
+},
+{
+"funcao": "Comandante da Guarda Municipal",
+"vagas": 1,
+"valor": 1500
+}
 ]
+}
 }

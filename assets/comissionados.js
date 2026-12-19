@@ -20,6 +20,18 @@
     $('#graf-com').innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" role="img" aria-label="Comissionados por mês, de ' + ini.comissionados + ' a ' + ult.comissionados + '">' + g +
       '<path d="' + path + '" fill="none" stroke="#C2560C" stroke-width="2.5"/>' + pts +
       '<text x="' + (x(M.length - 1) - 4) + '" y="' + (y(ult.comissionados) - 8) + '" text-anchor="end" font-size="12" font-weight="700" fill="#1A1A1A">' + ult.comissionados + '</text></svg>';
+
+    if (d.fg) {
+      var nf = function (v) { return 'R$ ' + (v / 1e6 >= 1 ? (v / 1e6).toFixed(2).replace('.', ',') + ' mi' : Math.round(v / 1e3) + ' mil'); };
+      var tv = 0, tq = 0;
+      $('#tab-fg').innerHTML = d.fg.lei.map(function (l) { tv += l.vagas * l.valor; tq += l.vagas; return '<tr><td>' + l.funcao + '</td><td class="r">' + l.vagas + '</td><td class="r">R$ ' + l.valor.toLocaleString('pt-BR') + '</td></tr>'; }).join('') +
+        '<tr><td><b>Total</b></td><td class="r"><b>' + tq + '</b></td><td class="r"><b>R$ ' + tv.toLocaleString('pt-BR') + '</b></td></tr>';
+      var mx = Math.max.apply(null, d.fg.anos.map(function (a) { return a.pago; }));
+      $('#barras-fg').innerHTML = d.fg.anos.map(function (a) {
+        return '<div class="barra-linha"><span class="bl-rot">' + a.ano + (a.meses < 12 ? '*' : '') + '</span><span class="bl-trilho"><span class="bl-barra' + (a.ano >= 2025 ? ' bl-destaque' : '') + '" style="width:' + (a.pago / mx * 100).toFixed(1) + '%"></span></span><span class="bl-val">' + nf(a.pago) + '</span></div>';
+      }).join('');
+      $('#nota-fg').innerHTML = 'Com a nova estrutura, o gasto com gratificação por função <b>mais que dobrou</b>: cerca de R$ 0,5 milhão por ano até 2024 e R$ 1,06 milhão em 2025. * 2026: janeiro a outubro. Observação: a própria lei traz valores diferentes para as funções gratificadas. A tabela do Anexo VII (acima) fixa R$ 1.500, R$ 1.000 e R$ 500; o estudo de impacto financeiro (Anexo VIII) calculou o custo com R$ 500, R$ 300 e R$ 150. Fonte dos pagamentos: dados que a Prefeitura entrega ao TCE-SP.';
+    }
     $('#tab-com').innerHTML = d.lei.map(function (l) {
       var df = l.portal - l.vagas;
       return '<tr><td>' + l.cargo + '</td><td class="r">' + l.vagas + '</td><td class="r">' + l.portal + '</td><td class="r' + (df > 0 ? ' cel-alerta' : '') + '">' + (df > 0 ? '+' + df : df) + '</td></tr>';

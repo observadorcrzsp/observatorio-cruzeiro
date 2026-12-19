@@ -334,3 +334,9 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .hero-foto{background:linear-gradient(90deg,rgba(24,74,18,.88) 0%,rgba(24,74,18,.62) 55%,rgba(24,74,18,.30) 100%),var(--foto) center/cover no-repeat,var(--verde)}
 @media (max-width:760px){.hero-foto{background:linear-gradient(rgba(24,74,18,.74),rgba(24,74,18,.80)),var(--foto) center/cover no-repeat,var(--verde)}}
 .card-foto{display:block;flex:none;height:auto!important;max-height:none;width:calc(100% + 48px);margin:-24px -24px 4px;aspect-ratio:2/1;object-fit:cover;border-radius:12px 12px 0 0;filter:grayscale(1)}
+.h4-mini{font-size:15px;margin:8px 0}
+.barra-linha{display:grid;grid-template-columns:52px 1fr 92px;align-items:center;gap:8px;margin:7px 0;font-size:14px}
+.bl-trilho{background:#F0EEEA;border-radius:4px;height:18px;overflow:hidden}
+.bl-barra{display:block;height:100%;background:#8FAE86;border-radius:0 4px 4px 0}
+.bl-destaque{background:#C2560C}
+.bl-val{text-align:right;font-variant-numeric:tabular-nums}
