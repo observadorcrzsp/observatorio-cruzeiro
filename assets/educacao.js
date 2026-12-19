@@ -128,8 +128,8 @@
 
   // Referências: Brasil e meta nacional (INEP/MEC, Ideb 2023); níveis do SAEB usados pelo Todos Pela Educação, QEdu e Saresp.
   var REF = {
-    iniciais: { brasil: 6.0, meta: 6.0, serie: '5º ano', lp: [150, 200], mt: [175, 225] },
-    finais: { brasil: 5.0, meta: 5.5, serie: '9º ano', lp: [200, 275], mt: [225, 300] }
+    iniciais: { brasil: 6.3, publica: 6.1, meta: 6.0, serie: '5º ano', lp: [150, 200], mt: [175, 225] },
+    finais: { brasil: 5.3, publica: 5.0, meta: 5.5, serie: '9º ano', lp: [200, 275], mt: [225, 300] }
   };
   function nivel(v, faixa) {
     if (v == null) return '';
@@ -142,30 +142,34 @@
         .replace(/\b(De|Da|Do|Dos|Das|E)\b/g, function (w) { return w.toLowerCase(); }).replace(/\bProfa?\b|\bProfessora?\b/g, function (w) { return w; });
     };
     var fmt = function (v) { return v == null ? '<span class="sem">—</span>' : v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }); };
+    var U = dados.ultimo || 2025, P = U - 2, PP = U - 4, A3 = U - 6;
     function desenhar(e) {
       var et = dados.etapas[e];
-      var mun = et.escolas.filter(function (x) { return x.rede === 'Municipal' && (x.ideb[2023] != null || x.ideb[2021] != null || x.ideb[2019] != null); });
-      var est = et.escolas.filter(function (x) { return x.rede === 'Estadual' && x.ideb[2023] != null; });
-      var media = function (l) { var v = l.map(function (x) { return x.ideb[2023]; }).filter(function (v) { return v != null; }); return v.length ? v.reduce(function (a, b) { return a + b; }, 0) / v.length : null; };
-      var aten = mun.filter(function (x) { var a = x.ideb[2023], b = x.ideb[2019]; return a != null && (a < 5.5 || (b != null && b - a >= 0.5)); });
-      var bateu = mun.filter(function (x) { return x.ideb[2021] != null && x.meta[2021] != null && x.ideb[2021] >= x.meta[2021]; });
-      var comMeta = mun.filter(function (x) { return x.ideb[2021] != null && x.meta[2021] != null; });
-      var mm = media(mun), me = media(est);
+      var mun = et.escolas.filter(function (x) { return x.rede === 'Municipal' && (x.ideb[U] != null || x.ideb[P] != null || x.ideb[PP] != null); });
+      var est = et.escolas.filter(function (x) { return x.rede === 'Estadual' && x.ideb[U] != null; });
+      var media = function (l) { var v = l.map(function (x) { return x.ideb[U]; }).filter(function (v) { return v != null; }); return v.length ? v.reduce(function (a, b) { return a + b; }, 0) / v.length : null; };
+      var aten = mun.filter(function (x) { var a = x.ideb[U], b = x.ideb[PP]; return a != null && (a < 5.5 || (b != null && b - a >= 0.5)); });
+      var comNota = mun.filter(function (x) { return x.ideb[U] != null; });
+      var naMeta = comNota.filter(function (x) { return x.ideb[U] >= REF[e].meta; });
+      var acimaPub = comNota.filter(function (x) { return x.ideb[U] >= REF[e].publica; });
+      var mm = media(mun), me = media(est), r1 = function (v) { return Math.round(v * 10) / 10; };
       $('#kpis-ideb').innerHTML = [
-        { v: mm != null ? fmt(Math.round(mm * 10) / 10) : '—', l: 'IDEB médio das escolas municipais (2023)', s: 'Brasil: ' + fmt(REF[e].brasil) + ' · meta nacional: ' + fmt(REF[e].meta) + (me != null ? ' · estaduais da cidade: ' + fmt(Math.round(me * 10) / 10) : '') },
-        { v: mun.filter(function (x) { return x.ideb[2023] != null && x.ideb[2023] >= REF[e].meta; }).length + ' de ' + mun.filter(function (x) { return x.ideb[2023] != null; }).length, l: 'escolas na meta nacional em 2023', s: 'IDEB de ' + fmt(REF[e].meta) + ' ou mais' },
-        { v: bateu.length + ' de ' + comMeta.length, l: 'escolas bateram a meta de 2021', s: 'a última meta oficial do MEC' },
-        { v: String(aten.length), l: 'escolas precisam de atenção', s: 'IDEB abaixo de 5,5 ou em queda desde 2019' }
+        { v: mm != null ? fmt(r1(mm)) : '—', l: 'IDEB médio das escolas municipais (' + U + ')', s: 'Brasil, rede pública: ' + fmt(REF[e].publica) + ' · Brasil, todas as redes: ' + fmt(REF[e].brasil) + (me != null ? ' · estaduais da cidade: ' + fmt(r1(me)) : '') },
+        { v: acimaPub.length + ' de ' + comNota.length, l: 'escolas no nível da rede pública do Brasil ou acima', s: 'IDEB de ' + fmt(REF[e].publica) + ' ou mais em ' + U },
+        { v: naMeta.length + ' de ' + comNota.length, l: 'escolas na meta nacional', s: 'meta do PNE: ' + fmt(REF[e].meta) },
+        { v: String(aten.length), l: 'escolas precisam de atenção', s: 'IDEB abaixo de 5,5 ou em queda desde ' + PP }
       ].map(function (k) { return '<div class="kpi"><b>' + k.v + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
-      mun.sort(function (a, b) { return (b.ideb[2023] || 0) - (a.ideb[2023] || 0); });
-      $('#tab-ideb').innerHTML = '<thead><tr><th>Escola</th><th class="r">2017</th><th class="r">2019</th><th class="r">2021</th><th class="r">2023</th><th class="r">Meta 2021</th><th class="r">Português<br><small>SAEB 2023</small></th><th class="r">Matemática<br><small>SAEB 2023</small></th><th>Situação</th></tr></thead><tbody>' +
+      mun.sort(function (a, b) { return (b.ideb[U] || 0) - (a.ideb[U] || 0); });
+      $('#tab-ideb').innerHTML = '<thead><tr><th>Escola</th><th class="r">' + A3 + '</th><th class="r">' + PP + '</th><th class="r">' + P + '</th><th class="r">' + U + '</th><th class="r">Meta 2021</th><th class="r">Português<br><small>SAEB ' + U + '</small></th><th class="r">Matemática<br><small>SAEB ' + U + '</small></th><th>Situação</th></tr></thead><tbody>' +
         mun.map(function (x) {
-          var a = x.ideb[2023], b = x.ideb[2019];
-          var sit = a == null ? '<span class="sem">sem nota em 2023</span>' : (aten.indexOf(x) >= 0 ? '<span class="tag tag-ruim">Precisa de atenção</span>' : (a >= 6.5 ? '<span class="tag tag-bom">Destaque</span>' : '<span class="tag">Estável</span>'));
+          var a = x.ideb[U], b = x.ideb[P];
+          var sit = a == null ? '<span class="sem">sem nota em ' + U + '</span>' : (aten.indexOf(x) >= 0 ? '<span class="tag tag-ruim">Precisa de atenção</span>' : (a >= 6.5 ? '<span class="tag tag-bom">Destaque</span>' : '<span class="tag">Estável</span>'));
           var seta = (a != null && b != null) ? (a - b >= 0.2 ? ' <span class="sobe">▲</span>' : (b - a >= 0.2 ? ' <span class="desce">▼</span>' : '')) : '';
-          return '<tr><td><div class="f-nome">' + esc(nomeBonito(x.nome)) + '</div></td><td class="r">' + fmt(x.ideb[2017]) + '</td><td class="r">' + fmt(x.ideb[2019]) + '</td><td class="r">' + fmt(x.ideb[2021]) +
-            '</td><td class="r"><b>' + fmt(a) + '</b>' + seta + '</td><td class="r">' + fmt(x.meta[2021]) + '</td><td class="r ' + nivel(x.port_2023, REF[e].lp) + '">' + (x.port_2023 != null ? Math.round(x.port_2023) : '—') + '</td><td class="r ' + nivel(x.mat_2023, REF[e].mt) + '">' + (x.mat_2023 != null ? Math.round(x.mat_2023) : '—') + '</td><td>' + sit + '</td></tr>';
-        }).join('') + '<tr class="ref"><td>Brasil, todas as redes (2023)</td><td></td><td></td><td></td><td class="r"><b>' + fmt(REF[e].brasil) + '</b></td><td class="r">' + fmt(REF[e].meta) + '<br><small>meta nacional</small></td><td class="r"><small>adequado: ' + REF[e].lp[1] + '+</small></td><td class="r"><small>adequado: ' + REF[e].mt[1] + '+</small></td><td></td></tr></tbody>';
+          return '<tr><td><div class="f-nome">' + esc(nomeBonito(x.nome)) + '</div></td><td class="r">' + fmt(x.ideb[A3]) + '</td><td class="r">' + fmt(x.ideb[PP]) + '</td><td class="r">' + fmt(x.ideb[P]) +
+            '</td><td class="r"><b>' + fmt(a) + '</b>' + seta + '</td><td class="r">' + fmt(x.meta[2021]) + '</td><td class="r ' + nivel(x.port, REF[e].lp) + '">' + (x.port != null ? Math.round(x.port) : '—') + '</td><td class="r ' + nivel(x.mat, REF[e].mt) + '">' + (x.mat != null ? Math.round(x.mat) : '—') + '</td><td>' + sit + '</td></tr>';
+        }).join('') +
+        '<tr class="ref"><td>Brasil, rede pública (' + U + ')</td><td></td><td></td><td></td><td class="r"><b>' + fmt(REF[e].publica) + '</b></td><td class="r">' + fmt(REF[e].meta) + '<br><small>meta nacional</small></td><td class="r"><small>adequado: ' + REF[e].lp[1] + '+</small></td><td class="r"><small>adequado: ' + REF[e].mt[1] + '+</small></td><td></td></tr>' +
+        '<tr class="ref"><td>Brasil, todas as redes (' + U + ')</td><td></td><td></td><td></td><td class="r"><b>' + fmt(REF[e].brasil) + '</b></td><td></td><td></td><td></td><td></td></tr></tbody>';
       $('#ref-ideb').innerHTML = '<b>Como ler as notas do SAEB (' + REF[e].serie + '):</b> ' +
         '<span class="nv nv-adequado">Adequado</span> português ' + REF[e].lp[1] + '+ e matemática ' + REF[e].mt[1] + '+ · ' +
         '<span class="nv nv-basico">Básico</span> português ' + REF[e].lp[0] + ' a ' + (REF[e].lp[1] - 1) + ', matemática ' + REF[e].mt[0] + ' a ' + (REF[e].mt[1] - 1) + ' · ' +

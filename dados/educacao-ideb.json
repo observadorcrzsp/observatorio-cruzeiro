@@ -1,5 +1,6 @@
 {
- "fonte": "INEP — Resultados do Ideb por escola, 2023",
+ "fonte": "INEP — Resultados do Ideb por escola, 2025",
+ "ultimo": 2025,
  "etapas": {
   "iniciais": {
    "rotulo": "Anos iniciais (1º ao 5º ano)",
@@ -18,7 +19,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -30,9 +32,9 @@
       "2019": 4.7,
       "2021": 5.0
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ARNOLFO AZEVEDO DR",
@@ -48,7 +50,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -60,9 +63,9 @@
       "2019": 6.4,
       "2021": 6.6
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "JOAQUIM REBOUCAS DE CARVALHO NETTO PROF",
@@ -78,7 +81,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -90,9 +94,9 @@
       "2019": 5.9,
       "2021": 6.2
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ESCOLA MUNICIPAL PADRE MAURILIO BARBOSA TOMANIK",
@@ -108,7 +112,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -120,9 +125,9 @@
       "2019": 6.6,
       "2021": 6.8
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ESCOLA MUNICIPAL ANTONIO XAVIER",
@@ -138,7 +143,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -150,9 +156,9 @@
       "2019": 6.5,
       "2021": 6.8
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSOR JOAQUIM DE PAULA GUIMARAES",
@@ -168,7 +174,8 @@
       "2017": 6.0,
       "2019": 4.8,
       "2021": 5.8,
-      "2023": 5.9
+      "2023": 5.9,
+      "2025": 6.3
      },
      "meta": {
       "2007": 4.0,
@@ -180,9 +187,9 @@
       "2019": 5.8,
       "2021": 6.1
      },
-     "mat_2023": 222.09,
-     "port_2023": 208.02,
-     "aprov_2023": 99.2
+     "mat": 232.85,
+     "port": 214.97,
+     "aprov": 100.0
     },
     {
      "nome": "ESCOLA MUNICIPAL LIONS",
@@ -198,7 +205,8 @@
       "2017": 5.1,
       "2019": 5.2,
       "2021": 5.2,
-      "2023": 5.1
+      "2023": 5.1,
+      "2025": 5.5
      },
      "meta": {
       "2007": 4.2,
@@ -210,9 +218,9 @@
       "2019": 6.0,
       "2021": 6.3
      },
-     "mat_2023": 196.88,
-     "port_2023": 186.63,
-     "aprov_2023": 100.0
+     "mat": 209.01,
+     "port": 199.79,
+     "aprov": 99.3
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSORA MARIA LEONOR COSTA",
@@ -228,7 +236,8 @@
       "2017": 5.7,
       "2019": 5.9,
       "2021": 5.6,
-      "2023": 5.5
+      "2023": 5.5,
+      "2025": 5.3
      },
      "meta": {
       "2007": 4.3,
@@ -240,9 +249,9 @@
       "2019": 6.1,
       "2021": 6.3
      },
-     "mat_2023": 209.57,
-     "port_2023": 202.28,
-     "aprov_2023": 98.2
+     "mat": 202.52,
+     "port": 198.15,
+     "aprov": 98.2
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSOR MARCINIO PEREIRA DE CASTRO",
@@ -258,7 +267,8 @@
       "2017": 5.8,
       "2019": 5.9,
       "2021": 6.0,
-      "2023": 6.0
+      "2023": 6.0,
+      "2025": 6.0
      },
      "meta": {
       "2007": null,
@@ -270,9 +280,9 @@
       "2019": 6.9,
       "2021": 7.1
      },
-     "mat_2023": 220.99,
-     "port_2023": 211.07,
-     "aprov_2023": 99.5
+     "mat": 222.91,
+     "port": 209.69,
+     "aprov": 99.4
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSORA GIRLENE DE CARVALHO ALVARENGA MARTINOLI",
@@ -288,7 +298,8 @@
       "2017": 6.2,
       "2019": 6.0,
       "2021": 6.2,
-      "2023": 5.8
+      "2023": 5.8,
+      "2025": 5.7
      },
      "meta": {
       "2007": 4.6,
@@ -300,9 +311,9 @@
       "2019": 6.3,
       "2021": 6.6
      },
-     "mat_2023": 216.76,
-     "port_2023": 205.43,
-     "aprov_2023": 100.0
+     "mat": 217.78,
+     "port": 203.53,
+     "aprov": 98.5
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSOR ITAMAR GIL MOELER",
@@ -318,7 +329,8 @@
       "2017": 6.2,
       "2019": 5.8,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": 5.5
      },
      "meta": {
       "2007": null,
@@ -330,9 +342,9 @@
       "2019": 5.6,
       "2021": 5.8
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": 207.8,
+     "port": 197.31,
+     "aprov": 100.0
     },
     {
      "nome": "ESCOLA MUNICIPAL JOSE RIBEIRO DA SILVA",
@@ -348,7 +360,8 @@
       "2017": 6.4,
       "2019": 5.7,
       "2021": 5.3,
-      "2023": 5.1
+      "2023": 5.1,
+      "2025": 5.5
      },
      "meta": {
       "2007": null,
@@ -360,9 +373,9 @@
       "2019": 6.1,
       "2021": 6.3
      },
-     "mat_2023": 206.44,
-     "port_2023": 188.07,
-     "aprov_2023": 96.9
+     "mat": 210.09,
+     "port": 198.25,
+     "aprov": 98.7
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSORA MARIA GERALDINA RAMALHO GOSLING",
@@ -378,7 +391,8 @@
       "2017": null,
       "2019": 5.5,
       "2021": 5.1,
-      "2023": 5.4
+      "2023": 5.4,
+      "2025": 5.4
      },
      "meta": {
       "2007": 4.9,
@@ -390,9 +404,9 @@
       "2019": 6.6,
       "2021": 6.8
      },
-     "mat_2023": 210.19,
-     "port_2023": 192.55,
-     "aprov_2023": 99.1
+     "mat": 204.51,
+     "port": 196.85,
+     "aprov": 100.0
     },
     {
      "nome": "OLGA RAMOS FERREIRA PROFA EMEIEF",
@@ -408,7 +422,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -420,9 +435,9 @@
       "2019": 7.2,
       "2021": 7.4
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSOR JOAO PIRES DE LIMA",
@@ -438,7 +453,8 @@
       "2017": 7.0,
       "2019": 6.5,
       "2021": 6.4,
-      "2023": 6.6
+      "2023": 6.6,
+      "2025": 7.0
      },
      "meta": {
       "2007": 4.6,
@@ -450,9 +466,9 @@
       "2019": 6.4,
       "2021": 6.6
      },
-     "mat_2023": 234.06,
-     "port_2023": 228.8,
-     "aprov_2023": 99.3
+     "mat": 250.67,
+     "port": 233.61,
+     "aprov": 100.0
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSORA DALILA FILGUEIRAS PINTO",
@@ -468,7 +484,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": 4.0,
@@ -480,12 +497,12 @@
       "2019": 5.9,
       "2021": 6.2
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
-     "nome": "MANOELA MAGALHAES LEITE ESCOBAR PROFA EMEIEF",
+     "nome": "CRECHE MUNICIPAL PROFESSORA MANOELA MAGALHAES LEITE ESCOBAR",
      "rede": "Municipal",
      "codigo": 35096581,
      "ideb": {
@@ -498,7 +515,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": 4.4,
@@ -510,9 +528,9 @@
       "2019": 6.2,
       "2021": 6.4
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ESCOLA MUNICIPAL DOUTOR JOSE DIOGO BASTOS CENTRO DE ATENCAO INTEGRAL A CRIANCA",
@@ -528,7 +546,8 @@
       "2017": null,
       "2019": 5.0,
       "2021": 4.8,
-      "2023": 5.0
+      "2023": 5.0,
+      "2025": null
      },
      "meta": {
       "2007": 4.0,
@@ -540,9 +559,9 @@
       "2019": 5.9,
       "2021": 6.1
      },
-     "mat_2023": 194.32,
-     "port_2023": 180.54,
-     "aprov_2023": 100.0
+     "mat": null,
+     "port": null,
+     "aprov": 98.8
     },
     {
      "nome": "ESCOLA MUNICIPAL DOUTOR ARNOLFO AZEVEDO",
@@ -558,7 +577,8 @@
       "2017": 7.1,
       "2019": 6.9,
       "2021": null,
-      "2023": 6.6
+      "2023": 6.6,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -570,9 +590,9 @@
       "2019": 5.8,
       "2021": 6.1
      },
-     "mat_2023": 231.4,
-     "port_2023": 231.4,
-     "aprov_2023": 99.5
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSORA ITA FORTES",
@@ -588,7 +608,8 @@
       "2017": 6.6,
       "2019": 6.7,
       "2021": 6.2,
-      "2023": 6.7
+      "2023": 6.7,
+      "2025": 6.8
      },
      "meta": {
       "2007": null,
@@ -600,9 +621,9 @@
       "2019": 5.6,
       "2021": 5.9
      },
-     "mat_2023": 244.3,
-     "port_2023": 223.63,
-     "aprov_2023": 100.0
+     "mat": 248.28,
+     "port": 226.29,
+     "aprov": 100.0
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSOR JOAQUIM REBOUCAS DE CARVALHO NETTO",
@@ -618,7 +639,8 @@
       "2017": 5.9,
       "2019": 6.2,
       "2021": 6.0,
-      "2023": 5.8
+      "2023": 5.8,
+      "2025": 6.1
      },
      "meta": {
       "2007": null,
@@ -630,9 +652,9 @@
       "2019": 6.2,
       "2021": 6.5
      },
-     "mat_2023": 223.13,
-     "port_2023": 203.63,
-     "aprov_2023": 98.7
+     "mat": 226.33,
+     "port": 211.94,
+     "aprov": 99.3
     },
     {
      "nome": "ESCOLA MUNICIPAL PADRE FRANCISCO DE ASSIS CARVALHO",
@@ -648,7 +670,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -660,9 +683,9 @@
       "2019": 4.9,
       "2021": 5.2
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ALBERTO SABIN DR EMEIEF",
@@ -678,7 +701,8 @@
       "2017": null,
       "2019": null,
       "2021": 6.8,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -690,9 +714,9 @@
       "2019": null,
       "2021": null
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ITA FORTES PROFA",
@@ -708,7 +732,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -720,9 +745,9 @@
       "2019": 5.9,
       "2021": 6.2
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "FRANCISCO DE ASSIS CARVALHO PADRE",
@@ -738,7 +763,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -750,9 +776,9 @@
       "2019": 6.4,
       "2021": 6.6
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     }
    ]
   },
@@ -773,7 +799,8 @@
       "2017": null,
       "2019": null,
       "2021": 4.7,
-      "2023": null
+      "2023": null,
+      "2025": 5.1
      },
      "meta": {
       "2007": null,
@@ -785,9 +812,9 @@
       "2019": 5.5,
       "2021": 5.7
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": 93.6
+     "mat": 264.06,
+     "port": 265.0,
+     "aprov": 92.9
     },
     {
      "nome": "HUMBERTO TURNER",
@@ -803,7 +830,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": 4.6
      },
      "meta": {
       "2007": null,
@@ -815,9 +843,9 @@
       "2019": 4.7,
       "2021": 5.0
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": 237.75,
+     "port": 242.12,
+     "aprov": 98.8
     },
     {
      "nome": "VIRGILIO ANTUNES PROF",
@@ -833,7 +861,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -845,9 +874,9 @@
       "2019": 5.3,
       "2021": 5.5
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "MARIO DA SILVA PINTO DR",
@@ -863,7 +892,8 @@
       "2017": 4.6,
       "2019": 5.3,
       "2021": 5.3,
-      "2023": 4.5
+      "2023": 4.5,
+      "2025": 4.9
      },
      "meta": {
       "2007": null,
@@ -875,9 +905,9 @@
       "2019": 5.5,
       "2021": 5.8
      },
-     "mat_2023": 246.07,
-     "port_2023": 252.65,
-     "aprov_2023": 91.3
+     "mat": 258.14,
+     "port": 252.62,
+     "aprov": 94.6
     },
     {
      "nome": "OSWALDO CRUZ",
@@ -893,7 +923,8 @@
       "2017": null,
       "2019": 5.8,
       "2021": 5.5,
-      "2023": 5.9
+      "2023": 5.9,
+      "2025": 5.8
      },
      "meta": {
       "2007": null,
@@ -905,9 +936,9 @@
       "2019": 5.5,
       "2021": 5.8
      },
-     "mat_2023": 278.0,
-     "port_2023": 280.18,
-     "aprov_2023": 98.5
+     "mat": 282.61,
+     "port": 281.95,
+     "aprov": 95.9
     },
     {
      "nome": "JOSE RODRIGUES ALVES SOBRINHO DR",
@@ -923,7 +954,8 @@
       "2017": null,
       "2019": 4.8,
       "2021": null,
-      "2023": 4.2
+      "2023": 4.2,
+      "2025": 4.0
      },
      "meta": {
       "2007": null,
@@ -935,9 +967,9 @@
       "2019": 4.8,
       "2021": 5.1
      },
-     "mat_2023": 243.72,
-     "port_2023": 259.42,
-     "aprov_2023": 84.4
+     "mat": 219.47,
+     "port": 237.09,
+     "aprov": 93.4
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSOR JOAQUIM DE PAULA GUIMARAES",
@@ -953,7 +985,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -965,9 +998,9 @@
       "2019": 6.0,
       "2021": 6.2
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ESCOLA MUNICIPAL LIONS",
@@ -983,7 +1016,8 @@
       "2017": null,
       "2019": 5.0,
       "2021": 4.5,
-      "2023": 4.6
+      "2023": 4.6,
+      "2025": 4.8
      },
      "meta": {
       "2007": null,
@@ -995,9 +1029,9 @@
       "2019": 5.9,
       "2021": 6.1
      },
-     "mat_2023": 229.45,
-     "port_2023": 252.23,
-     "aprov_2023": 98.8
+     "mat": 242.5,
+     "port": 247.1,
+     "aprov": 98.6
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSORA MARIA LEONOR COSTA",
@@ -1013,7 +1047,8 @@
       "2017": 4.8,
       "2019": 4.5,
       "2021": 5.3,
-      "2023": 5.2
+      "2023": 5.2,
+      "2025": 5.0
      },
      "meta": {
       "2007": null,
@@ -1025,9 +1060,9 @@
       "2019": 5.9,
       "2021": 6.1
      },
-     "mat_2023": 265.66,
-     "port_2023": 265.39,
-     "aprov_2023": 93.9
+     "mat": 257.93,
+     "port": 256.47,
+     "aprov": 96.3
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSOR MARCINIO PEREIRA DE CASTRO",
@@ -1043,7 +1078,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -1055,9 +1091,9 @@
       "2019": 6.5,
       "2021": 6.7
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSORA DALILA FILGUEIRAS PINTO",
@@ -1073,7 +1109,8 @@
       "2017": null,
       "2019": 5.4,
       "2021": 5.5,
-      "2023": 5.0
+      "2023": 5.0,
+      "2025": 5.1
      },
      "meta": {
       "2007": null,
@@ -1085,12 +1122,12 @@
       "2019": 5.6,
       "2021": 5.8
      },
-     "mat_2023": 251.54,
-     "port_2023": 266.32,
-     "aprov_2023": 95.5
+     "mat": 259.11,
+     "port": 257.27,
+     "aprov": 97.3
     },
     {
-     "nome": "MANOELA MAGALHAES LEITE ESCOBAR PROFA EMEIEF",
+     "nome": "CRECHE MUNICIPAL PROFESSORA MANOELA MAGALHAES LEITE ESCOBAR",
      "rede": "Municipal",
      "codigo": 35096581,
      "ideb": {
@@ -1103,7 +1140,8 @@
       "2017": null,
       "2019": null,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -1115,9 +1153,9 @@
       "2019": 4.4,
       "2021": 4.6
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": null
+     "mat": null,
+     "port": null,
+     "aprov": null
     },
     {
      "nome": "ESCOLA MUNICIPAL DOUTOR JOSE DIOGO BASTOS CENTRO DE ATENCAO INTEGRAL A CRIANCA",
@@ -1133,7 +1171,8 @@
       "2017": null,
       "2019": 4.8,
       "2021": null,
-      "2023": null
+      "2023": null,
+      "2025": null
      },
      "meta": {
       "2007": null,
@@ -1145,9 +1184,9 @@
       "2019": 4.8,
       "2021": 5.1
      },
-     "mat_2023": null,
-     "port_2023": null,
-     "aprov_2023": 99.1
+     "mat": null,
+     "port": null,
+     "aprov": 94.4
     },
     {
      "nome": "ESCOLA MUNICIPAL PADRE FRANCISCO DE ASSIS CARVALHO",
@@ -1163,7 +1202,8 @@
       "2017": null,
       "2019": 4.4,
       "2021": null,
-      "2023": 5.1
+      "2023": 5.1,
+      "2025": 5.5
      },
      "meta": {
       "2007": null,
@@ -1175,9 +1215,9 @@
       "2019": 5.3,
       "2021": 5.6
      },
-     "mat_2023": 254.21,
-     "port_2023": 263.3,
-     "aprov_2023": 97.1
+     "mat": 266.21,
+     "port": 271.7,
+     "aprov": 97.4
     },
     {
      "nome": "ESCOLA MUNICIPAL PROFESSOR ANTONIO VICENTE DA SILVA BUENO",
@@ -1193,7 +1233,8 @@
       "2017": 5.5,
       "2019": 6.1,
       "2021": 5.8,
-      "2023": 5.8
+      "2023": 5.8,
+      "2025": 6.1
      },
      "meta": {
       "2007": null,
@@ -1205,9 +1246,9 @@
       "2019": 5.9,
       "2021": 6.1
      },
-     "mat_2023": 273.12,
-     "port_2023": 276.3,
-     "aprov_2023": 99.5
+     "mat": 281.86,
+     "port": 284.12,
+     "aprov": 99.3
     },
     {
      "nome": "ABRAO BENJAMIM PROF",
@@ -1223,7 +1264,8 @@
       "2017": null,
       "2019": 4.5,
       "2021": 4.4,
-      "2023": 4.5
+      "2023": 4.5,
+      "2025": 3.6
      },
      "meta": {
       "2007": null,
@@ -1235,9 +1277,9 @@
       "2019": 5.4,
       "2021": 5.6
      },
-     "mat_2023": 235.53,
-     "port_2023": 246.38,
-     "aprov_2023": 96.7
+     "mat": 230.24,
+     "port": 219.84,
+     "aprov": 86.7
     },
     {
      "nome": "HILDA ROCHA PINTO PROFA",
@@ -1253,7 +1295,8 @@
       "2017": 4.8,
       "2019": 4.8,
       "2021": 4.9,
-      "2023": 5.1
+      "2023": 5.1,
+      "2025": 5.7
      },
      "meta": {
       "2007": null,
@@ -1265,9 +1308,9 @@
       "2019": 5.9,
       "2021": 6.1
      },
-     "mat_2023": 252.19,
-     "port_2023": 258.89,
-     "aprov_2023": 98.9
+     "mat": 269.0,
+     "port": 280.04,
+     "aprov": 98.0
     }
    ]
   }
