@@ -59,7 +59,7 @@ def main():
             for p in buscar(tipo, t):
                 titulo = limpa(p["title"]["rendered"])
                 texto = limpa(p["content"]["rendered"])
-                if not EH_MP.search(titulo + " " + texto[:600]) or NAO_MP.search(titulo):
+                if not EH_MP.search(titulo) or NAO_MP.search(titulo):
                     continue
                 pdfs = sorted(set(re.findall(r'https?://[^"\']+?\.pdf', p["content"]["rendered"], re.I)))
                 achados[p["link"]] = {"titulo": titulo, "publicado": p["date"][:10], "link": p["link"], "pdfs": pdfs}
@@ -84,7 +84,7 @@ def main():
         itens.append(it)
     # o que já vimos e sumiu da busca continua registrado (com a nossa cópia)
     for link, old in antigo.items():
-        if link not in achados:
+        if link not in achados and EH_MP.search(old.get("titulo", "")) and not NAO_MP.search(old.get("titulo", "")):
             old["sumiu_da_busca_em"] = old.get("sumiu_da_busca_em", HOJE)
             itens.append(old)
     itens.sort(key=lambda x: x["publicado"], reverse=True)
