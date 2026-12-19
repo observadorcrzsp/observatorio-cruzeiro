@@ -272,3 +272,7 @@ a.card:hover{border-color:var(--verde)}
 .mult-pilha i{display:block;width:100%}
 .mult-pilha .mp-ef{background:#8FC384}.mult-pilha .mp-tp{background:#f47230}
 .mult-pilha:hover i{filter:brightness(.88)}
+.duo-graf{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+@media (max-width:860px){.duo-graf{grid-template-columns:1fr}}
+.h3-box{font-size:16px;margin:0 0 12px}
+.barras-curtas .barra{grid-template-columns:minmax(120px,200px) 1fr 50px}

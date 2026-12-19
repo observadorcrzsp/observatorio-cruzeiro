@@ -1,0 +1,77 @@
+{
+ "historico": [
+  {
+   "dia": "2026-12-18",
+   "2027": 53,
+   "2026": 0
+  }
+ ],
+ "fonte": "Sistema de inscrições das creches da Secretaria Municipal de Educação (lista pública de classificação)",
+ "atualizado": "2026-12-18",
+ "periodos": {
+  "2027": {
+   "ano": 2027,
+   "inscricoes_de": "2026-09-08",
+   "inscricoes_ate": "2026-12-17",
+   "aguardando": 53,
+   "prioridade": 0,
+   "espera_media_dias": 22,
+   "espera_max_dias": 88,
+   "por_escola": {
+    "C.M. CRECHE SANTA LUZIA": 26,
+    "C.M. CRECHE MARIA RODRIGUES": 8,
+    "C.M. CRECHE HELOISA QUINTANILHA DE BARROS": 5,
+    "C.M. CRECHE DONA LILI": 3,
+    "C.M. CRECHE MANOELA MAGALHÃES LEITE ESCOBAR": 3,
+    "C.M. CRECHE DOM BOSCO": 2,
+    "C.M. CRECHE PADRE HAMILTON GUEDES RAMOS": 2,
+    "C.M. CRECHE FORESTA MASSEI CABRAL": 1,
+    "C.M. CRECHE OLIVIA CARUSO": 1,
+    "C.M. CRECHE PROFA. JAYRA DA CRUZ PAYÃO PELLEGRINI": 1,
+    "C.M. LUCIENE GLÓRIA DE ANDRADE NASCIMENTO, PROFA.": 1
+   },
+   "por_etapa": {
+    "Maternal I": 19,
+    "Berçário II": 15,
+    "Maternal II": 14,
+    "Berçário I": 5
+   },
+   "por_bairro": {
+    "Vila Pontilhão": 9,
+    "Vila Ana Rosa Novaes": 8,
+    "Vila Brasil": 5,
+    "Jardim América": 3,
+    "Vila Washington Beleza": 3,
+    "Vila Regina Célia": 3,
+    "Itagaçaba": 2,
+    "Vila Comerciários": 2,
+    "Vila Romana": 2,
+    "Vila Doutor João Batista (Parte Baixa)": 2,
+    "Vila Bionde": 2,
+    "Jardim São José": 2,
+    "Vila Paulo Romeu": 1,
+    "Vila Suely": 1,
+    "Lagoa Dourada II": 1,
+    "Lagoa Dourada I": 1,
+    "Jardim Paraíso": 1,
+    "Retiro da Mantiqueira": 1,
+    "Parque Primavera": 1,
+    "Santa Cecilia": 1,
+    "Jardim Residencial dos Metalúrgicos": 1,
+    "Centro": 1
+   }
+  },
+  "2026": {
+   "ano": 2026,
+   "inscricoes_de": "2026-02-01",
+   "inscricoes_ate": "2026-08-14",
+   "aguardando": 0,
+   "prioridade": 0,
+   "espera_media_dias": null,
+   "espera_max_dias": null,
+   "por_escola": {},
+   "por_etapa": {},
+   "por_bairro": {}
+  }
+ }
+}

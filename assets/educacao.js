@@ -278,6 +278,36 @@
     }
   }
 
+  function fila(f) {
+    var anos = Object.keys(f.periodos).sort();
+    var ano = anos.filter(function (a) { return f.periodos[a].aguardando > 0; }).pop() || anos[anos.length - 1];
+    var p = f.periodos[ano];
+    var dt = f.atualizado.split('-');
+    $('#fila-atual').textContent = 'Lista para o ano letivo de ' + ano + ', consultada em ' + dt[2] + '/' + dt[1] + '/' + dt[0] + '.';
+    var top = Object.keys(p.por_escola)[0];
+    var nome = function (s) { return s.replace(/^C\.M\. (CRECHE )?/, '').toLowerCase().replace(/(^|\s)\S/g, function (c) { return c.toUpperCase(); }).replace(/\b(De|Da|Do|Dos|Das)\b/g, function (w) { return w.toLowerCase(); }); };
+    $('#kpis-fila').innerHTML = [
+      { v: String(p.aguardando), l: 'crianças esperando vaga', s: 'para ' + ano + (p.prioridade ? ' · ' + p.prioridade + ' com prioridade' : '') },
+      { v: p.espera_media_dias != null ? p.espera_media_dias + ' dias' : '—', l: 'de espera em média', s: p.espera_max_dias != null ? 'a mais antiga espera há ' + p.espera_max_dias + ' dias' : '' },
+      { v: top ? String(p.por_escola[top]) : '—', l: 'na fila da ' + (top ? nome(top) : ''), s: top ? Math.round(100 * p.por_escola[top] / p.aguardando) + '% de toda a fila' : '' }
+    ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
+    function contagem(sel, obj, max, fmt) {
+      var cont = $(sel); cont.innerHTML = ''; cont.classList.add('barras-curtas');
+      var ks = Object.keys(obj).slice(0, max || 99), m = Math.max.apply(null, ks.map(function (k) { return obj[k]; }).concat([1]));
+      ks.forEach(function (k) {
+        var row = document.createElement('div'); row.className = 'barra';
+        row.innerHTML = '<div class="barra-rot"><strong>' + esc(fmt ? fmt(k) : k) + '</strong></div><div class="barra-trilho"><div class="b-emp" style="width:' + (100 * obj[k] / m) + '%"></div></div><div class="barra-val"><b>' + obj[k] + '</b></div>';
+        cont.appendChild(row);
+      });
+    }
+    contagem('#fila-escola', p.por_escola, 0, nome);
+    var ordem = ['Berçário I', 'Berçário II', 'Maternal I', 'Maternal II'], et = {};
+    ordem.forEach(function (k) { if (p.por_etapa[k]) et[k] = p.por_etapa[k]; });
+    Object.keys(p.por_etapa).forEach(function (k) { if (!(k in et)) et[k] = p.por_etapa[k]; });
+    contagem('#fila-etapa', et);
+    contagem('#fila-bairro', p.por_bairro, 6);
+  }
+
   var params = new URLSearchParams(location.search);
   var anoPedido = /^\d{4}$/.test(params.get('ano') || '') ? params.get('ano') : null;
   function json(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
@@ -401,6 +431,7 @@
     indices(d.ano);
     json('dados/educacao-ideb.json').then(ideb).catch(function () { $('#ideb').hidden = true; });
     Promise.all([json('dados/educacao-pessoal-historico.json'), json('dados/educacao-anos.json')]).then(function (r) { historico(r[0], r[1]); }).catch(function () {});
+    json('dados/creches-fila.json').then(fila).catch(function () { $('#creches').hidden = true; });
     json('dados/educacao-pessoal.json').then(pessoas).catch(function () { $('#pessoas').hidden = true; });
   }
 })();

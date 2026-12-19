@@ -107,6 +107,17 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </div>
 </section>
 
+<section class="wrap sec" aria-labelledby="t-fila" id="creches">
+<h2 id="t-fila">Fila das creches</h2>
+<p class="sub">Crianças classificadas na lista de espera por vaga em creche, segundo a lista pública da Secretaria de Educação. Contamos só os totais: nenhum nome ou protocolo é guardado ou publicado. <span id="fila-atual"></span></p>
+<div class="kpis" id="kpis-fila"></div>
+<div class="duo-graf">
+<div class="painel-box"><h3 class="h3-box">Por creche</h3><div id="fila-escola" class="barras"></div></div>
+<div class="painel-box"><h3 class="h3-box">Por idade</h3><div id="fila-etapa" class="barras"></div><h3 class="h3-box" style="margin-top:22px">Bairros com mais crianças esperando</h3><div id="fila-bairro" class="barras"></div></div>
+</div>
+<p class="nota-mini">A lista mostra só quem já se inscreveu e foi classificado. Famílias que não se inscreveram não aparecem, então a falta real de vagas pode ser maior. O Plano Nacional de Educação tem como meta atender pelo menos metade das crianças de 0 a 3 anos em creche: esse cálculo entra aqui quando juntarmos os dados de população do IBGE e de matrículas do INEP. Fonte: <a href="https://inscricoes.sistemasemeccruzeiro.com.br/lista" rel="noopener">lista de classificação das creches</a>.</p>
+</section>
+
 <section class="wrap sec" aria-labelledby="t-fundeb" id="fundeb">
 <h2 id="t-fundeb">FUNDEB</h2>
 <p class="sub">O FUNDEB é a maior fonte da educação municipal. A lei exige que pelo menos <b>70%</b> do que o município recebe no ano vá para a remuneração dos profissionais da educação básica em efetivo exercício.</p>

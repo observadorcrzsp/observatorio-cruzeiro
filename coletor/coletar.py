@@ -688,6 +688,58 @@ def coletar_pessoal_educacao():
     print(f"Pessoal da educação ({comp}): {saida['total']} servidores, {len(escolas)} lotações")
 
 
+# ---------------------------------------------------------------- Fila das creches (sistema de inscrições da Secretaria de Educação)
+FILA_API = "https://inscricoes.sistemasemeccruzeiro.com.br/api"
+
+
+def _get_fila(caminho):
+    req = urllib.request.Request(FILA_API + caminho, headers={"User-Agent": "ObservatorioCidadaoCruzeiro/1.0", "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def coletar_fila_creches():
+    """Totais da lista de espera das creches. NUNCA guarda nome, protocolo ou dado individual."""
+    caminho = os.path.join(SAIDA, "creches-fila.json")
+    try:
+        with open(caminho, encoding="utf-8") as fh:
+            dados = json.load(fh)
+    except Exception:  # noqa: BLE001
+        dados = {"historico": []}
+    hoje = datetime.now(BRT)
+    periodos = _get_fila("/periodos").get("data") or []
+    atual = {}
+    for per in periodos:
+        lista = _get_fila("/inscricoes/classificadas?" + urllib.parse.urlencode({"periodo_id": per["id"]})).get("data") or []
+        esperas = []
+        for x in lista:
+            try:
+                ins = datetime.fromisoformat(str(x.get("data_inscricao")).replace("Z", "+00:00"))
+                esperas.append((hoje - ins.astimezone(BRT)).days)
+            except Exception:  # noqa: BLE001
+                pass
+        por = {k: defaultdict(int) for k in ("escola", "etapa", "bairro")}
+        for x in lista:
+            for k in por:
+                por[k][(x.get(k) or "Não informado").strip()] += 1
+        atual[str(per["ano"])] = {
+            "ano": per["ano"], "inscricoes_de": per.get("data_inicio", "")[:10], "inscricoes_ate": per.get("data_fim", "")[:10],
+            "aguardando": len(lista), "prioridade": sum(1 for x in lista if x.get("prioridade")),
+            "espera_media_dias": round(sum(esperas) / len(esperas)) if esperas else None,
+            "espera_max_dias": max(esperas) if esperas else None,
+            **{f"por_{k}": dict(sorted(v.items(), key=lambda i: -i[1])) for k, v in por.items()},
+        }
+    dados.update({"fonte": "Sistema de inscrições das creches da Secretaria Municipal de Educação (lista pública de classificação)",
+                  "atualizado": hoje.strftime("%Y-%m-%d"), "periodos": atual})
+    dia = hoje.strftime("%Y-%m-%d")
+    hist = [h for h in dados.get("historico", []) if h["dia"] != dia]
+    hist.append({"dia": dia, **{a: p["aguardando"] for a, p in atual.items()}})
+    dados["historico"] = hist[-1500:]
+    with open(caminho, "w", encoding="utf-8") as fh:
+        json.dump(dados, fh, ensure_ascii=False, indent=1)
+    print("Fila das creches:", {a: p["aguardando"] for a, p in atual.items()})
+
+
 def main():
     # Uso: coletar.py            -> ano corrente
     #      coletar.py 2024       -> um ano
@@ -736,6 +788,10 @@ def main():
             coletar_divida()
         except Exception as e:  # noqa: BLE001
             print(f"ERRO dívida: {e}", file=sys.stderr)
+        try:
+            coletar_fila_creches()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO fila das creches: {e}", file=sys.stderr)
         try:
             coletar_historico_pessoal_educacao()
         except Exception as e:  # noqa: BLE001
