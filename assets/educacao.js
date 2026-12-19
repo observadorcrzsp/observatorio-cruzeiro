@@ -190,10 +190,12 @@
     var prof = p.tipos.filter(function (x) { return /^Professores/.test(x.nome); });
     var nProf = prof.reduce(function (a, x) { return a + x.total; }, 0);
     var nProfT = prof.reduce(function (a, x) { return a + x.temporarios; }, 0);
+    var tde = p.tipos.filter(function (x) { return /TDE/.test(x.nome); })[0] || { total: 0, temporarios: 0 };
+    var nTde = tde.total;
     $('#kpis-pessoas').innerHTML = [
       { v: p.total.toLocaleString('pt-BR'), l: 'servidores na educação', s: 'em ' + p.escolas.length + ' unidades (escolas, creches e Secretaria)' },
-      { v: nProf.toLocaleString('pt-BR'), l: 'professores', s: Math.round(100 * nProf / p.total) + '% dos servidores da educação' },
-      { v: Math.round(100 * nProfT / nProf) + '%', l: 'dos professores são temporários ou substitutos', s: nProfT + ' de ' + nProf },
+      { v: nProf.toLocaleString('pt-BR'), l: 'professores', s: 'mais ' + nTde + ' TDEs, que têm equivalência a professor: ' + (nProf + nTde) + ' no total' },
+      { v: Math.round(100 * nProfT / nProf) + '%', l: 'dos professores são temporários ou substitutos', s: nProfT + ' de ' + nProf + ' · TDEs: ' + tde.temporarios + ' de ' + nTde },
       { v: Math.round(100 * p.temporarios / p.total) + '%', l: 'de todos os servidores são temporários', s: p.temporarios + ' de ' + p.total }
     ].map(function (k) { return '<div class="kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>'; }).join('');
     var cont = $('#barras-pessoas'); cont.innerHTML = '';
@@ -205,6 +207,9 @@
       ligarTip(row, '<strong>' + esc(x.nome) + '</strong><br>Efetivos: ' + x.efetivos + '<br>Temporários e substitutos: ' + x.temporarios);
       cont.appendChild(row);
     });
+    $('#tab-funcoes tbody').innerHTML = (p.cargos || []).map(function (c) {
+      return '<tr><td>' + esc(c.cargo.charAt(0) + c.cargo.slice(1).toLowerCase()) + '<div class="f-meta">' + esc(c.tipo || '') + '</div></td><td class="r">' + (c.efetivos || 0) + '</td><td class="r">' + (c.temporarios || 0) + '</td><td class="r"><b>' + c.total + '</b></td></tr>';
+    }).join('');
     var tb = $('#tab-escolas tbody');
     var nome = function (s) { return s.toLowerCase().replace(/(^|\s|-)\S/g, function (c) { return c.toUpperCase(); }).replace(/\b(De|Da|Do|Dos|Das|E)\b/g, function (w) { return w.toLowerCase(); }); };
     tb.innerHTML = p.escolas.map(function (e, i) {
@@ -219,6 +224,58 @@
       tr.addEventListener('click', abre);
       tr.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); abre(); } });
     });
+  }
+
+  function historico(h, anosIx) {
+    var meses = h.meses;
+    var grupos = {
+      prof: { nome: 'professores', ef: ['Professores efetivos | efet'], tp: ['Professores substitutos e temporários | temp', 'Professores efetivos | temp'] },
+      tde: { nome: 'TDEs', ef: ['Técnicos em Desenvolvimento Escolar (TDE) | efet'], tp: ['Técnicos em Desenvolvimento Escolar (TDE) | temp'] },
+      todos: { nome: 'servidores da educação', ef: null, tp: null }
+    };
+    function val(m, g) {
+      if (!g.ef) return { ef: m.total - m.temporarios, tp: m.temporarios };
+      var soma = function (ks) { return ks.reduce(function (a, k) { return a + (m[k] || 0); }, 0); };
+      return { ef: soma(g.ef), tp: soma(g.tp) };
+    }
+    function desenhar(chave) {
+      var g = grupos[chave], box = $('#hist-pessoal'); box.innerHTML = '';
+      var max = Math.max.apply(null, meses.map(function (m) { var v = val(m, g); return v.ef + v.tp; }));
+      var anos = []; meses.forEach(function (m) { var a = m.mes.slice(0, 4); if (anos.indexOf(a) < 0) anos.push(a); });
+      anos.forEach(function (a) {
+        var ms = meses.filter(function (m) { return m.mes.slice(0, 4) === a; });
+        var picos = ms.map(function (m) { var v = val(m, g); return v.ef + v.tp; });
+        var card = document.createElement('div'); card.className = 'mult';
+        card.innerHTML = '<div class="mult-h"><strong>' + a + '</strong><span>de ' + Math.min.apply(null, picos) + ' a ' + Math.max.apply(null, picos) + ' ' + g.nome + '</span></div><div class="mult-cols"></div><div class="mult-eixo"><span>jan</span><span>dez</span></div>';
+        var cols = card.querySelector('.mult-cols');
+        for (var i = 1; i <= 12; i++) {
+          var m = ms.filter(function (x) { return +x.mes.slice(5) === i; })[0];
+          var c = document.createElement('div'); c.className = 'mult-pilha'; c.tabIndex = 0;
+          if (m) {
+            var v = val(m, g);
+            c.innerHTML = '<i class="mp-tp" style="height:' + (100 * v.tp / max) + '%"></i><i class="mp-ef" style="height:' + (100 * v.ef / max) + '%"></i>';
+            ligarTip(c, '<strong>' + MESES_LONGOS[i - 1] + '/' + a + '</strong><br>Efetivos: ' + v.ef + '<br>Temporários e substitutos: ' + v.tp + '<br>Total: ' + (v.ef + v.tp));
+          }
+          cols.appendChild(c);
+        }
+        box.appendChild(card);
+      });
+    }
+    document.querySelectorAll('#abas-hist [role=tab]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('#abas-hist [role=tab]').forEach(function (o) { o.setAttribute('aria-selected', o === b ? 'true' : 'false'); });
+        desenhar(b.getAttribute('data-g'));
+      });
+    });
+    desenhar('prof');
+    // Comparação de setembro (meio do ano letivo) entre os anos
+    var set = meses.filter(function (m) { return m.mes.slice(5) === '09'; }).map(function (m) { var v = val(m, grupos.prof); return m.mes.slice(0, 4) + ': ' + v.tp; });
+    $('#nota-hist').textContent = 'Professores temporários e substitutos em setembro de cada ano: ' + set.join(' · ') + '.';
+    if (anosIx) {
+      var he = anosIx.anos.filter(function (a) { return a.horas_extras != null; });
+      $('#tab-he').innerHTML = '<thead><tr><th>Horas extras pagas na educação</th>' + he.map(function (a) { return '<th class="r">' + a.ano + (a.ate_mes < 12 ? '*' : '') + '</th>'; }).join('') + '</tr></thead><tbody><tr><td>Serviços extraordinários (liquidado)</td>' +
+        he.map(function (a) { return '<td class="r">' + curto(a.horas_extras) + '</td>'; }).join('') + '</tr></tbody>';
+    }
   }
 
   var params = new URLSearchParams(location.search);
@@ -343,6 +400,7 @@
 
     indices(d.ano);
     json('dados/educacao-ideb.json').then(ideb).catch(function () { $('#ideb').hidden = true; });
+    Promise.all([json('dados/educacao-pessoal-historico.json'), json('dados/educacao-anos.json')]).then(function (r) { historico(r[0], r[1]); }).catch(function () {});
     json('dados/educacao-pessoal.json').then(pessoas).catch(function () { $('#pessoas').hidden = true; });
   }
 })();

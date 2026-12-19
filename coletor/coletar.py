@@ -575,7 +575,8 @@ TIPOS_CARGO = [
     ("Professores efetivos", r"^PROFESSOR(?!.*(SUBST|TEMP|- T$))"),
     ("Professores substitutos e temporários", r"^PROFESSOR"),
     ("Direção e coordenação pedagógica", r"DIRETOR|COORDENADOR|VICE"),
-    ("Apoio escolar (TDE, atendentes, inspetores)", r"DESENVOLVIMENTO ESCOLAR|ATENDENTE|INSPETOR|CUIDADOR|MONITOR|AUXILIAR DE CLASSE"),
+    ("Técnicos em Desenvolvimento Escolar (TDE)", r"DESENVOLVIMENTO ESCOLAR"),
+    ("Apoio escolar (atendentes, inspetores, cuidadores)", r"ATENDENTE|INSPETOR|CUIDADOR|MONITOR|AUXILIAR DE CLASSE"),
     ("Merenda", r"MERENDEIR|COZINH|NUTRICION"),
     ("Limpeza, manutenção e vigilância", r"SERVENTE|AJUDANTE|ZELADOR|VIGIA|VIGILANTE|PORTEIRO|JARDINEIRO|PEDREIRO|ELETRICISTA"),
     ("Cargos de confiança", r"ASSESSOR|CHEFE|SECRETARIO MUNICIPAL"),
@@ -591,6 +592,53 @@ def tipo_cargo(cargo):
         if re.search(rx, c):
             return nome
     return "Outros"
+
+
+def _contar_educacao(lista):
+    c = defaultdict(int)
+    for r in lista:
+        if not LOTACAO_EDUCACAO.search((r.get("lotacao") or "").strip()):
+            continue
+        t = tipo_cargo(r.get("cargo"))
+        temp = bool(TEMPORARIO.search(r.get("cargo") or ""))
+        c["total"] += 1
+        c["temporarios"] += temp
+        c[t + (" | temp" if temp else " | efet")] += 1
+    return dict(c)
+
+
+def coletar_historico_pessoal_educacao(desde=2021):
+    """Quadro da educação mês a mês, para ver contratações e oscilações. Incremental."""
+    caminho = os.path.join(SAIDA, "educacao-pessoal-historico.json")
+    try:
+        with open(caminho, encoding="utf-8") as fh:
+            hist = {m["mes"]: m for m in json.load(fh)["meses"]}
+    except Exception:  # noqa: BLE001
+        hist = {}
+    hoje = datetime.now(BRT)
+    a, m = desde, 1
+    recentes = set()
+    for k in range(3):  # sempre recoleta os 3 últimos meses
+        mm, aa = hoje.month - k, hoje.year
+        while mm < 1:
+            mm, aa = mm + 12, aa - 1
+        recentes.add(f"{aa}-{mm:02d}")
+    while (a, m) <= (hoje.year, hoje.month):
+        chave = f"{a}-{m:02d}"
+        if chave not in hist or chave in recentes:
+            try:
+                lista = get("rh/servidores/servidores_ativos", {"competencia": f"{m:02d}/{a}", "id_entidade": 2}).get("servidores_ativos") or []
+                if lista:
+                    hist[chave] = {"mes": chave, **_contar_educacao(lista)}
+            except Exception as e:  # noqa: BLE001
+                print(f"Histórico pessoal {chave}: {e}", file=sys.stderr)
+        m += 1
+        if m > 12:
+            a, m = a + 1, 1
+    with open(caminho, "w", encoding="utf-8") as fh:
+        json.dump({"fonte": "Portal da Transparência da Prefeitura — servidores ativos por competência",
+                   "meses": [hist[k] for k in sorted(hist)]}, fh, ensure_ascii=False, separators=(",", ":"))
+    print(f"Histórico do pessoal da educação: {len(hist)} meses")
 
 
 def coletar_pessoal_educacao():
@@ -611,7 +659,7 @@ def coletar_pessoal_educacao():
             break
     if not lista:
         return
-    tipos, escolas, cargos = defaultdict(lambda: [0, 0]), {}, defaultdict(int)
+    tipos, escolas, cargos = defaultdict(lambda: [0, 0]), {}, {}
     total = [0, 0]
     for r in lista:
         lot = (r.get("lotacao") or "").strip()
@@ -621,7 +669,8 @@ def coletar_pessoal_educacao():
         temp = 1 if TEMPORARIO.search(r.get("cargo") or "") else 0
         tipos[t][temp] += 1
         total[temp] += 1
-        cargos[(r.get("cargo") or "").strip()] += 1
+        cg = cargos.setdefault((r.get("cargo") or "").strip(), [0, 0, t])
+        cg[temp] += 1
         e = escolas.setdefault(lot, {"nome": lot, "total": 0, "temporarios": 0, "tipos": defaultdict(int)})
         e["total"] += 1
         e["temporarios"] += temp
@@ -631,7 +680,8 @@ def coletar_pessoal_educacao():
         "total": sum(total), "temporarios": total[1],
         "tipos": sorted(({"nome": k, "efetivos": v[0], "temporarios": v[1], "total": v[0] + v[1]} for k, v in tipos.items()), key=lambda x: -x["total"]),
         "escolas": sorted(({**e, "tipos": dict(e["tipos"])} for e in escolas.values()), key=lambda x: -x["total"]),
-        "cargos": sorted(({"cargo": k, "total": v} for k, v in cargos.items()), key=lambda x: -x["total"]),
+        "cargos": sorted(({"cargo": k, "tipo": v[2], "efetivos": v[0], "temporarios": v[1], "total": v[0] + v[1]} for k, v in cargos.items()),
+                         key=lambda x: -x["total"]),
     }
     with open(os.path.join(SAIDA, "educacao-pessoal.json"), "w", encoding="utf-8") as fh:
         json.dump(saida, fh, ensure_ascii=False, indent=1)
@@ -686,6 +736,10 @@ def main():
             coletar_divida()
         except Exception as e:  # noqa: BLE001
             print(f"ERRO dívida: {e}", file=sys.stderr)
+        try:
+            coletar_historico_pessoal_educacao()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO histórico do pessoal: {e}", file=sys.stderr)
         try:
             coletar_pessoal_educacao()
         except Exception as e:  # noqa: BLE001

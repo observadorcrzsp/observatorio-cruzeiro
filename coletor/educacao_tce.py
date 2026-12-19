@@ -169,6 +169,8 @@ def processar_ano(pasta, ano):
         por["tipologia"][t][campo] += v
         por["etapa"][e][campo] += v
         meses[mes][campo] += v
+        if (r["ds_elemento"] or "").startswith("31901644"):
+            meses[mes]["horas_extras_" + campo] = meses[mes].get("horas_extras_" + campo, 0.0) + v
         ge = grupo_etapa(r["ds_subfuncao_governo"])
         cod_el = (r["ds_elemento"] or "")[:8]
         if ge:
@@ -298,7 +300,8 @@ def processar_pasta(pasta):
             continue
         with open(os.path.join(SAIDA, f"educacao-{ano}.json"), "w", encoding="utf-8") as fh:
             json.dump(d, fh, ensure_ascii=False, separators=(",", ":"))
-        resumo_por_ano[ano] = ({"ano": ano, "ate_mes": d["ate_mes"], **d["total"], "fundeb_recebido": d["fundeb"]["recebido"]})
+        resumo_por_ano[ano] = ({"ano": ano, "ate_mes": d["ate_mes"], **d["total"], "fundeb_recebido": d["fundeb"]["recebido"],
+                                "horas_extras": round(sum(m.get("horas_extras_liquidado", 0) for m in d["meses"]), 2)})
         print(ano, d["ate_mes_nome"], {k: round(v / 1e6, 1) for k, v in d["total"].items()}, "FUNDEB", round(d["fundeb"]["recebido"] / 1e6, 1),
               "mag%", d["fundeb"]["magisterio_liquidado_pct"])
     with open(os.path.join(SAIDA, "educacao-anos.json"), "w", encoding="utf-8") as fh:

@@ -11,10 +11,10 @@
    "total": 400
   },
   {
-   "nome": "Apoio escolar (TDE, atendentes, inspetores)",
-   "efetivos": 179,
+   "nome": "Técnicos em Desenvolvimento Escolar (TDE)",
+   "efetivos": 131,
    "temporarios": 97,
-   "total": 276
+   "total": 228
   },
   {
    "nome": "Professores substitutos e temporários",
@@ -39,6 +39,12 @@
    "efetivos": 61,
    "temporarios": 0,
    "total": 61
+  },
+  {
+   "nome": "Apoio escolar (atendentes, inspetores, cuidadores)",
+   "efetivos": 48,
+   "temporarios": 0,
+   "total": 48
   },
   {
    "nome": "Merenda",
@@ -75,10 +81,11 @@
     "Outros": 3,
     "Professores efetivos": 14,
     "Direção e coordenação pedagógica": 56,
-    "Apoio escolar (TDE, atendentes, inspetores)": 6,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
     "Motoristas": 7,
     "Administrativo": 8,
     "Cargos de confiança": 2,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Merenda": 2,
     "Professores substitutos e temporários": 1
    }
@@ -91,8 +98,9 @@
     "Professores efetivos": 35,
     "Professores substitutos e temporários": 9,
     "Administrativo": 4,
-    "Apoio escolar (TDE, atendentes, inspetores)": 15,
-    "Limpeza, manutenção e vigilância": 5
+    "Técnicos em Desenvolvimento Escolar (TDE)": 11,
+    "Limpeza, manutenção e vigilância": 5,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 4
    }
   },
   {
@@ -100,10 +108,11 @@
    "total": 54,
    "temporarios": 19,
    "tipos": {
-    "Apoio escolar (TDE, atendentes, inspetores)": 14,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
     "Professores substitutos e temporários": 13,
     "Limpeza, manutenção e vigilância": 6,
     "Professores efetivos": 15,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 12,
     "Direção e coordenação pedagógica": 1,
     "Administrativo": 3,
     "Outros": 1,
@@ -118,8 +127,9 @@
     "Professores substitutos e temporários": 15,
     "Professores efetivos": 17,
     "Limpeza, manutenção e vigilância": 3,
-    "Apoio escolar (TDE, atendentes, inspetores)": 12,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 11,
     "Administrativo": 3,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
     "Merenda": 1
    }
   },
@@ -129,8 +139,9 @@
    "temporarios": 7,
    "tipos": {
     "Professores substitutos e temporários": 4,
-    "Apoio escolar (TDE, atendentes, inspetores)": 17,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 12,
     "Professores efetivos": 21,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 5,
     "Merenda": 3,
     "Limpeza, manutenção e vigilância": 3,
     "Administrativo": 1
@@ -141,10 +152,11 @@
    "total": 48,
    "temporarios": 10,
    "tipos": {
-    "Apoio escolar (TDE, atendentes, inspetores)": 13,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 11,
     "Professores efetivos": 21,
     "Professores substitutos e temporários": 5,
     "Limpeza, manutenção e vigilância": 6,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
     "Outros": 1,
     "Administrativo": 2
    }
@@ -154,11 +166,12 @@
    "total": 45,
    "temporarios": 12,
    "tipos": {
-    "Apoio escolar (TDE, atendentes, inspetores)": 19,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 17,
     "Professores substitutos e temporários": 7,
     "Professores efetivos": 12,
     "Merenda": 3,
     "Limpeza, manutenção e vigilância": 3,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
     "Administrativo": 1
    }
   },
@@ -169,8 +182,9 @@
    "tipos": {
     "Professores substitutos e temporários": 6,
     "Limpeza, manutenção e vigilância": 4,
-    "Apoio escolar (TDE, atendentes, inspetores)": 9,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 6,
     "Professores efetivos": 23,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 3,
     "Administrativo": 2
    }
   },
@@ -180,10 +194,11 @@
    "temporarios": 10,
    "tipos": {
     "Professores efetivos": 15,
-    "Apoio escolar (TDE, atendentes, inspetores)": 16,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 14,
     "Limpeza, manutenção e vigilância": 3,
     "Professores substitutos e temporários": 7,
     "Merenda": 1,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
     "Administrativo": 1
    }
   },
@@ -194,7 +209,7 @@
    "tipos": {
     "Professores substitutos e temporários": 2,
     "Professores efetivos": 21,
-    "Apoio escolar (TDE, atendentes, inspetores)": 13,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 13,
     "Administrativo": 3,
     "Merenda": 1,
     "Limpeza, manutenção e vigilância": 2
@@ -208,9 +223,10 @@
     "Professores efetivos": 17,
     "Merenda": 3,
     "Limpeza, manutenção e vigilância": 4,
-    "Apoio escolar (TDE, atendentes, inspetores)": 12,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 11,
     "Professores substitutos e temporários": 2,
-    "Administrativo": 1
+    "Administrativo": 1,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 1
    }
   },
   {
@@ -221,8 +237,9 @@
     "Professores substitutos e temporários": 4,
     "Limpeza, manutenção e vigilância": 3,
     "Professores efetivos": 17,
-    "Apoio escolar (TDE, atendentes, inspetores)": 8,
-    "Administrativo": 4
+    "Técnicos em Desenvolvimento Escolar (TDE)": 5,
+    "Administrativo": 4,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 3
    }
   },
   {
@@ -230,7 +247,8 @@
    "total": 34,
    "temporarios": 6,
    "tipos": {
-    "Apoio escolar (TDE, atendentes, inspetores)": 11,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 9,
     "Merenda": 2,
     "Professores efetivos": 13,
     "Administrativo": 3,
@@ -244,8 +262,9 @@
    "temporarios": 8,
    "tipos": {
     "Professores efetivos": 14,
-    "Apoio escolar (TDE, atendentes, inspetores)": 11,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 8,
     "Professores substitutos e temporários": 4,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 3,
     "Administrativo": 2,
     "Limpeza, manutenção e vigilância": 2
    }
@@ -257,7 +276,8 @@
    "tipos": {
     "Professores efetivos": 14,
     "Limpeza, manutenção e vigilância": 4,
-    "Apoio escolar (TDE, atendentes, inspetores)": 7,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 6,
     "Professores substitutos e temporários": 5,
     "Administrativo": 2,
     "Outros": 1
@@ -271,7 +291,8 @@
     "Professores efetivos": 15,
     "Professores substitutos e temporários": 2,
     "Limpeza, manutenção e vigilância": 5,
-    "Apoio escolar (TDE, atendentes, inspetores)": 7,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 6,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
     "Administrativo": 1
    }
   },
@@ -283,7 +304,8 @@
     "Limpeza, manutenção e vigilância": 4,
     "Professores substitutos e temporários": 6,
     "Professores efetivos": 13,
-    "Apoio escolar (TDE, atendentes, inspetores)": 5,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Administrativo": 1,
     "Merenda": 1
    }
@@ -295,7 +317,7 @@
    "tipos": {
     "Professores efetivos": 9,
     "Professores substitutos e temporários": 2,
-    "Apoio escolar (TDE, atendentes, inspetores)": 11,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 11,
     "Merenda": 4,
     "Administrativo": 3
    }
@@ -309,7 +331,8 @@
     "Limpeza, manutenção e vigilância": 3,
     "Professores substitutos e temporários": 7,
     "Administrativo": 2,
-    "Apoio escolar (TDE, atendentes, inspetores)": 7
+    "Técnicos em Desenvolvimento Escolar (TDE)": 6,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 1
    }
   },
   {
@@ -318,7 +341,8 @@
    "temporarios": 3,
    "tipos": {
     "Professores efetivos": 13,
-    "Apoio escolar (TDE, atendentes, inspetores)": 6,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 5,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
     "Limpeza, manutenção e vigilância": 3,
     "Administrativo": 2,
     "Outros": 1,
@@ -332,10 +356,11 @@
    "temporarios": 3,
    "tipos": {
     "Professores substitutos e temporários": 2,
-    "Apoio escolar (TDE, atendentes, inspetores)": 6,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
     "Administrativo": 2,
     "Limpeza, manutenção e vigilância": 3,
     "Professores efetivos": 13,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Merenda": 1
    }
   },
@@ -345,10 +370,11 @@
    "temporarios": 3,
    "tipos": {
     "Professores efetivos": 10,
-    "Apoio escolar (TDE, atendentes, inspetores)": 11,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 9,
     "Administrativo": 1,
     "Outros": 1,
     "Limpeza, manutenção e vigilância": 1,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 2,
     "Merenda": 2
    }
   },
@@ -358,10 +384,11 @@
    "temporarios": 7,
    "tipos": {
     "Professores efetivos": 7,
-    "Apoio escolar (TDE, atendentes, inspetores)": 8,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 6,
     "Professores substitutos e temporários": 5,
     "Merenda": 4,
-    "Limpeza, manutenção e vigilância": 1
+    "Limpeza, manutenção e vigilância": 1,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 2
    }
   },
   {
@@ -370,7 +397,7 @@
    "temporarios": 10,
    "tipos": {
     "Merenda": 3,
-    "Apoio escolar (TDE, atendentes, inspetores)": 4,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Professores efetivos": 6,
     "Professores substitutos e temporários": 9,
     "Limpeza, manutenção e vigilância": 2,
@@ -383,11 +410,12 @@
    "temporarios": 7,
    "tipos": {
     "Professores efetivos": 12,
-    "Apoio escolar (TDE, atendentes, inspetores)": 6,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 5,
     "Limpeza, manutenção e vigilância": 1,
     "Direção e coordenação pedagógica": 1,
     "Professores substitutos e temporários": 3,
-    "Administrativo": 2
+    "Administrativo": 2,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 1
    }
   },
   {
@@ -401,7 +429,7 @@
     "Direção e coordenação pedagógica": 6,
     "Administrativo": 1,
     "Professores efetivos": 2,
-    "Apoio escolar (TDE, atendentes, inspetores)": 1,
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 1,
     "Outros": 1
    }
   },
@@ -412,7 +440,7 @@
    "tipos": {
     "Merenda": 3,
     "Professores efetivos": 3,
-    "Apoio escolar (TDE, atendentes, inspetores)": 8,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 8,
     "Professores substitutos e temporários": 3,
     "Limpeza, manutenção e vigilância": 1,
     "Administrativo": 1
@@ -423,7 +451,7 @@
    "total": 15,
    "temporarios": 3,
    "tipos": {
-    "Apoio escolar (TDE, atendentes, inspetores)": 2,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 2,
     "Professores efetivos": 7,
     "Administrativo": 2,
     "Professores substitutos e temporários": 2,
@@ -435,7 +463,7 @@
    "total": 11,
    "temporarios": 2,
    "tipos": {
-    "Apoio escolar (TDE, atendentes, inspetores)": 3,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 3,
     "Professores efetivos": 2,
     "Administrativo": 1,
     "Limpeza, manutenção e vigilância": 2,
@@ -449,7 +477,7 @@
    "temporarios": 6,
    "tipos": {
     "Professores substitutos e temporários": 4,
-    "Apoio escolar (TDE, atendentes, inspetores)": 3,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 3,
     "Professores efetivos": 4
    }
   },
@@ -460,8 +488,9 @@
    "tipos": {
     "Professores efetivos": 4,
     "Merenda": 2,
-    "Apoio escolar (TDE, atendentes, inspetores)": 4,
-    "Limpeza, manutenção e vigilância": 1
+    "Apoio escolar (atendentes, inspetores, cuidadores)": 3,
+    "Limpeza, manutenção e vigilância": 1,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 1
    }
   },
   {
@@ -490,7 +519,7 @@
    "total": 1,
    "temporarios": 0,
    "tipos": {
-    "Apoio escolar (TDE, atendentes, inspetores)": 1
+    "Técnicos em Desenvolvimento Escolar (TDE)": 1
    }
   },
   {
@@ -505,230 +534,401 @@
  "cargos": [
   {
    "cargo": "PROFESSOR PEB I",
+   "tipo": "Professores efetivos",
+   "efetivos": 270,
+   "temporarios": 0,
    "total": 270
   },
   {
    "cargo": "TECNICO EM DESENVOLVIMENTO ESCOLAR - TDE",
+   "tipo": "Técnicos em Desenvolvimento Escolar (TDE)",
+   "efetivos": 131,
+   "temporarios": 0,
    "total": 131
   },
   {
    "cargo": "TECNICO EM DESENVOLVIMENTO ESCOLAR-TEMP",
+   "tipo": "Técnicos em Desenvolvimento Escolar (TDE)",
+   "efetivos": 0,
+   "temporarios": 97,
    "total": 97
   },
   {
    "cargo": "PROFESSOR PEB I - SUBSTITUTO",
+   "tipo": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 79,
    "total": 79
   },
   {
    "cargo": "TECNICO DE ORGANIZACAO ESCOLAR",
+   "tipo": "Administrativo",
+   "efetivos": 49,
+   "temporarios": 0,
    "total": 49
   },
   {
    "cargo": "SERVENTE",
+   "tipo": "Limpeza, manutenção e vigilância",
+   "efetivos": 42,
+   "temporarios": 0,
    "total": 42
   },
   {
    "cargo": "AJUDANTE GERAL",
+   "tipo": "Limpeza, manutenção e vigilância",
+   "efetivos": 41,
+   "temporarios": 0,
    "total": 41
   },
   {
    "cargo": "PROFESSOR PEB I - TEMPORARIO",
+   "tipo": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 40,
    "total": 40
   },
   {
    "cargo": "COORDENADOR PEDAGÓGICO - 40 HORAS",
+   "tipo": "Direção e coordenação pedagógica",
+   "efetivos": 29,
+   "temporarios": 0,
    "total": 29
   },
   {
    "cargo": "DIRETOR ESCOLAR",
+   "tipo": "Direção e coordenação pedagógica",
+   "efetivos": 29,
+   "temporarios": 0,
    "total": 29
   },
   {
    "cargo": "INSPETOR DE ALUNOS",
+   "tipo": "Apoio escolar (atendentes, inspetores, cuidadores)",
+   "efetivos": 27,
+   "temporarios": 0,
    "total": 27
   },
   {
    "cargo": "PROFESSOR PEB II - EDUCAÇÃO FISICA",
+   "tipo": "Professores efetivos",
+   "efetivos": 22,
+   "temporarios": 0,
    "total": 22
   },
   {
    "cargo": "ATENDENTE CRECHE",
+   "tipo": "Apoio escolar (atendentes, inspetores, cuidadores)",
+   "efetivos": 21,
+   "temporarios": 0,
    "total": 21
   },
   {
    "cargo": "PROFESSOR PEB II - ARTES",
+   "tipo": "Professores efetivos",
+   "efetivos": 20,
+   "temporarios": 0,
    "total": 20
   },
   {
    "cargo": "PROFESSOR PEB II - MATEMATICA",
+   "tipo": "Professores efetivos",
+   "efetivos": 19,
+   "temporarios": 0,
    "total": 19
   },
   {
    "cargo": "MERENDEIRA COZINHEIRA",
+   "tipo": "Merenda",
+   "efetivos": 18,
+   "temporarios": 0,
    "total": 18
   },
   {
    "cargo": "PROFESSOR PEB II - LINGUA PORTUGUESA",
+   "tipo": "Professores efetivos",
+   "efetivos": 17,
+   "temporarios": 0,
    "total": 17
   },
   {
    "cargo": "MERENDEIRA",
+   "tipo": "Merenda",
+   "efetivos": 16,
+   "temporarios": 0,
    "total": 16
   },
   {
    "cargo": "PROFESSOR DE EDUCACAO ESPECIAL",
+   "tipo": "Professores efetivos",
+   "efetivos": 14,
+   "temporarios": 0,
    "total": 14
   },
   {
    "cargo": "PROFESSOR PEB II - GEOGRAFIA",
+   "tipo": "Professores efetivos",
+   "efetivos": 8,
+   "temporarios": 0,
    "total": 8
   },
   {
    "cargo": "MOTORISTA - D",
+   "tipo": "Motoristas",
+   "efetivos": 7,
+   "temporarios": 0,
    "total": 7
   },
   {
    "cargo": "PROFESSOR PEB II - CIENCIAS",
+   "tipo": "Professores efetivos",
+   "efetivos": 7,
+   "temporarios": 0,
    "total": 7
   },
   {
    "cargo": "PROFESSOR PEB II - HISTORIA",
+   "tipo": "Professores efetivos",
+   "efetivos": 7,
+   "temporarios": 0,
    "total": 7
   },
   {
    "cargo": "ASSESSOR DE SECRETARIO",
+   "tipo": "Cargos de confiança",
+   "efetivos": 6,
+   "temporarios": 0,
    "total": 6
   },
   {
    "cargo": "DIRETOR",
+   "tipo": "Direção e coordenação pedagógica",
+   "efetivos": 6,
+   "temporarios": 0,
    "total": 6
   },
   {
    "cargo": "PROFESSOR PEB II - LINGUA PORTUGUESA - T",
+   "tipo": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 6,
    "total": 6
   },
   {
    "cargo": "PROFESSOR PEB II",
+   "tipo": "Professores efetivos",
+   "efetivos": 5,
+   "temporarios": 0,
    "total": 5
   },
   {
    "cargo": "SECRETARIO DE ESCOLA",
+   "tipo": "Administrativo",
+   "efetivos": 5,
+   "temporarios": 0,
    "total": 5
   },
   {
    "cargo": "PROFESSOR PEB II - INGLES",
+   "tipo": "Professores efetivos",
+   "efetivos": 5,
+   "temporarios": 0,
    "total": 5
   },
   {
    "cargo": "ESCRITURARIO",
+   "tipo": "Administrativo",
+   "efetivos": 5,
+   "temporarios": 0,
    "total": 5
   },
   {
    "cargo": "PROFESSOR DE LIBRAS",
+   "tipo": "Professores efetivos",
+   "efetivos": 5,
+   "temporarios": 0,
    "total": 5
   },
   {
    "cargo": "PROFESSOR PEB II - ARTES - TEMPORARIO",
+   "tipo": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 5,
    "total": 5
   },
   {
    "cargo": "PROFESSOR PEB II-FORMACAO ESPECIAL TEMP",
+   "tipo": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 4,
    "total": 4
   },
   {
    "cargo": "COZINHEIRO",
+   "tipo": "Merenda",
+   "efetivos": 3,
+   "temporarios": 0,
    "total": 3
   },
   {
    "cargo": "PROFESSOR PEB II - EDUCAÇÃO FISICA -TEMP",
+   "tipo": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 3,
    "total": 3
   },
   {
    "cargo": "PROFESSOR PEB II - MATEMATICA - TEMP",
+   "tipo": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 2,
    "total": 2
   },
   {
    "cargo": "PROFESSOR PEB II - HISTORIA - TEMPORARIO",
+   "tipo": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 2,
    "total": 2
   },
   {
    "cargo": "PINTOR DE PAREDE",
+   "tipo": "Outros",
+   "efetivos": 2,
+   "temporarios": 0,
    "total": 2
   },
   {
    "cargo": "MOTORISTA - D - 40 HORAS",
+   "tipo": "Motoristas",
+   "efetivos": 2,
+   "temporarios": 0,
    "total": 2
   },
   {
    "cargo": "NUTRICIONISTA",
+   "tipo": "Merenda",
+   "efetivos": 2,
+   "temporarios": 0,
    "total": 2
   },
   {
    "cargo": "PADEIRO",
+   "tipo": "Outros",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "INSTRUTOR ARTESANATO",
+   "tipo": "Outros",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "ENCARREGADO EQUIPE",
+   "tipo": "Outros",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "PROFESSOR LIBRAS - TEMP",
+   "tipo": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 1,
    "total": 1
   },
   {
    "cargo": "MOTORISTA",
+   "tipo": "Motoristas",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "CONTADOR",
+   "tipo": "Outros",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "COLETOR LIXO",
+   "tipo": "Outros",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "PROFESSOR PEB II - GEOGRAFIA -TEMPORARIO",
+   "tipo": "Professores substitutos e temporários",
+   "efetivos": 0,
+   "temporarios": 1,
    "total": 1
   },
   {
    "cargo": "CADASTRADOR",
+   "tipo": "Outros",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "PADEIRO/CONFEITEIRO",
+   "tipo": "Outros",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "PROFESSOR PEB III - MUSICA",
+   "tipo": "Professores efetivos",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "TECNICO ENFERMAGEM",
+   "tipo": "Outros",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "PEDREIRO",
+   "tipo": "Limpeza, manutenção e vigilância",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "CARPINTEIRO",
+   "tipo": "Outros",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "ESCRITURARIO (40 HORAS)",
+   "tipo": "Administrativo",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "FONOAUDIOLOGO",
+   "tipo": "Outros",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   },
   {
    "cargo": "SUBSECRETARIO",
+   "tipo": "Administrativo",
+   "efetivos": 1,
+   "temporarios": 0,
    "total": 1
   }
  ]

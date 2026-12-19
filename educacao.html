@@ -136,6 +136,22 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="legenda" aria-hidden="true"><span><i class="lg lg-emp"></i>Total</span><span><i class="lg" style="background:#f47230"></i>Temporários e substitutos</span></div>
 <div id="barras-pessoas" class="barras"></div>
 </div>
+<details class="detalhe"><summary>Ver todas as funções, com efetivos e temporários</summary>
+<div class="painel-box tabela-box"><table class="tabela" id="tab-funcoes">
+<thead><tr><th>Função</th><th class="r">Efetivos</th><th class="r">Temporários e substitutos</th><th class="r">Total</th></tr></thead><tbody></tbody></table></div>
+</details>
+
+<h3 class="h3-painel">Contratações ao longo do ano</h3>
+<p class="sub">Quantas pessoas estavam trabalhando na educação em cada mês, de 2021 até hoje. Verde: efetivos. Laranja: temporários e substitutos. Os temporários costumam ser dispensados em dezembro e recontratados aos poucos no ano seguinte. Compare um ano com o outro.</p>
+<div class="abas" role="tablist" aria-label="Grupo" id="abas-hist">
+<button type="button" role="tab" aria-selected="true" data-g="prof">Professores</button>
+<button type="button" role="tab" aria-selected="false" data-g="tde">TDEs</button>
+<button type="button" role="tab" aria-selected="false" data-g="todos">Toda a educação</button>
+</div>
+<div class="multiplos" id="hist-pessoal"></div>
+<p class="nota-mini" id="nota-hist"></p>
+<div class="painel-box tabela-box"><table class="tabela" id="tab-he"></table></div>
+
 <h3 class="h3-painel">Por escola e creche</h3>
 <p class="sub">Quantas pessoas trabalham em cada unidade. Toque numa linha para ver por tipo de cargo.</p>
 <div class="painel-box tabela-box"><table class="tabela" id="tab-escolas">
