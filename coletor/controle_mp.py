@@ -88,8 +88,29 @@ def main():
             old["sumiu_da_busca_em"] = old.get("sumiu_da_busca_em", HOJE)
             itens.append(old)
     itens.sort(key=lambda x: x["publicado"], reverse=True)
+    # confere se os links originais das recomendações resumidas continuam no ar
+    fora = {}
+    try:
+        cur = json.load(open(os.path.join(RAIZ, "dados", "controle.json"), encoding="utf-8"))
+        old_fora = {}
+        if os.path.exists(SAIDA):
+            old_fora = json.load(open(SAIDA, encoding="utf-8")).get("fora_do_ar", {})
+        for m in cur.get("mp", []):
+            for u in (m.get("pdf"), m.get("pagina")):
+                if not u:
+                    continue
+                try:
+                    req = urllib.request.Request(u, headers=UA, method="GET")
+                    with urllib.request.urlopen(req, timeout=60) as r:
+                        ok = r.status < 400
+                except Exception:  # noqa: BLE001
+                    ok = False
+                if not ok:
+                    fora[u] = old_fora.get(u, HOJE)
+    except Exception as e:  # noqa: BLE001
+        print(f"  aviso: conferência de links falhou: {e}", file=sys.stderr)
     json.dump({"atualizado": HOJE, "fonte": "Busca no site da Prefeitura de Cruzeiro (cruzeiro.sp.gov.br)",
-               "itens": itens}, open(SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+               "fora_do_ar": fora, "itens": itens}, open(SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"MP no portal: {len(itens)} publicações")
 
 

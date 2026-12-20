@@ -2,7 +2,7 @@
   function $(s) { return document.querySelector(s); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function dt(s) { if (!s) return ''; var p = s.split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
-  var MP = [], PORTAL = [];
+  var MP = [], PORTAL = [], FORA = {};
   function copiaDe(url) {
     for (var i = 0; i < PORTAL.length; i++) {
       var cs = PORTAL[i].copias || [];
@@ -14,9 +14,11 @@
     var rec = m.recomenda && m.recomenda.length ? '<p class="ctrl-r"><b>O que o MP recomendou</b></p><ul>' + m.recomenda.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>' : '<p class="ctrl-r">O que foi recomendado está detalhado no documento original.</p>';
     var cp = m.pdf ? copiaDe(m.pdf) : '';
     var links = [];
-    if (m.pdf) links.push('<a href="' + esc(m.pdf) + '" rel="noopener">Documento (PDF)</a>');
-    if (cp) links.push('<a href="' + esc(cp) + '">Cópia guardada pelo Observatório</a>');
-    if (m.pagina) links.push('<a href="' + esc(m.pagina) + '" rel="noopener">Publicação no site da Prefeitura</a>');
+    var pdfFora = m.pdf && FORA[m.pdf], pagFora = m.pagina && FORA[m.pagina];
+    if (m.pdf && !pdfFora) links.push('<a href="' + esc(m.pdf) + '" rel="noopener">Documento (PDF)</a>');
+    if (m.pdf && pdfFora && cp) links.push('<a href="' + esc(cp) + '">Documento (cópia guardada pelo Observatório)</a>');
+    if (m.pagina && !pagFora) links.push('<a href="' + esc(m.pagina) + '" rel="noopener">Publicação no site da Prefeitura</a>');
+    var aviso = (pdfFora || pagFora) ? '<p class="ctrl-depois"><b>Saiu do site da Prefeitura</b> em ' + dt(pdfFora || pagFora) + '. Mantemos a cópia que guardamos antes.</p>' : '';
     return '<article class="ctrl">' +
       '<p class="ctrl-meta"><span class="tag">' + esc(m.tema) + '</span> ' + esc(m.tipo) + ' · ' + dt(m.data) + '</p>' +
       '<h3>' + esc(m.titulo) + '</h3>' +
@@ -24,7 +26,7 @@
       '<p>' + esc(m.resumo) + '</p>' + rec +
       (m.prazo ? '<p class="ctrl-prazo"><b>Prazo:</b> ' + esc(m.prazo) + '</p>' : '') +
       (m.depois ? '<p class="ctrl-depois"><b>Depois da recomendação:</b> ' + esc(m.depois) + '</p>' : '') +
-      '<p class="ctrl-links">' + links.join(' · ') + '</p>' +
+      aviso + '<p class="ctrl-links">' + links.join(' · ') + '</p>' +
       '<p class="ctrl-pub">Publicado pela Prefeitura em ' + dt(m.publicado) + '</p></article>';
   }
   function desenhaMP() {
@@ -56,7 +58,7 @@
   }
   fetch('dados/controle-mp-portal.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { itens: [] }; }).catch(function () { return { itens: [] }; })
     .then(function (p) {
-      PORTAL = p.itens || [];
+      PORTAL = p.itens || []; FORA = p.fora_do_ar || {};
       return fetch('dados/controle.json?' + Date.now()).then(function (r) { return r.json(); });
     }).then(function (d) {
       MP = d.mp.slice().sort(function (a, b) { return a.data < b.data ? 1 : -1; });
