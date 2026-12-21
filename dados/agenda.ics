@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Agenda pública de Cruzeiro (Observatório)
 X-WR-TIMEZONE:America/Sao_Paulo
 BEGIN:VEVENT
-UID:20260622-37461579-0@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20260622-52945722-0@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Participe do Orçamento Participativo 2026
@@ -14,8 +14,8 @@ DESCRIPTION: Fonte: Site da Prefeitura https://www.cruzeiro.sp.gov.br/participe-
 URL:https://www.cruzeiro.sp.gov.br/participe-do-orcamento-participativo-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:20260921-90391781-1@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20260921-20541562-1@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:Convocação e Pauta: 183ª Reunião Ordinária – 21/09/2026
@@ -23,8 +23,8 @@ DESCRIPTION: Fonte: Site da Prefeitura https://www.cruzeiro.sp.gov.br/convocacao
 URL:https://www.cruzeiro.sp.gov.br/convocacao-e-pauta-183a-reuniao-ordinaria-21-09-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261116-13733551-2@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20261116-26453703-2@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;TZID=America/Sao_Paulo:20261116T180000
 DTEND;TZID=America/Sao_Paulo:20261116T200000
 SUMMARY:38ª Sessão Ordinária da Câmara
@@ -33,8 +33,8 @@ LOCATION:Câmara Municipal – Av. Major Novaes\, 499\, Centro
 URL:https://www.cmcruzeiro.sp.gov.br/index.php/atividade-legislativa/ordem-do-dia
 END:VEVENT
 BEGIN:VEVENT
-UID:20261123-78167438-3@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20261123-25201302-3@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;TZID=America/Sao_Paulo:20261123T180000
 DTEND;TZID=America/Sao_Paulo:20261123T200000
 SUMMARY:39ª Sessão Ordinária da Câmara
@@ -43,8 +43,8 @@ LOCATION:Câmara Municipal – Av. Major Novaes\, 499\, Centro
 URL:https://www.cmcruzeiro.sp.gov.br/index.php/atividade-legislativa/ordem-do-dia
 END:VEVENT
 BEGIN:VEVENT
-UID:20261130-41255300-4@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20261130-67911906-4@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;TZID=America/Sao_Paulo:20261130T180000
 DTEND;TZID=America/Sao_Paulo:20261130T200000
 SUMMARY:40ª Sessão Ordinária da Câmara
@@ -53,8 +53,8 @@ LOCATION:Câmara Municipal – Av. Major Novaes\, 499\, Centro
 URL:https://www.cmcruzeiro.sp.gov.br/index.php/atividade-legislativa/ordem-do-dia
 END:VEVENT
 BEGIN:VEVENT
-UID:20261207-82592519-5@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20261207-25742883-5@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;TZID=America/Sao_Paulo:20261207T180000
 DTEND;TZID=America/Sao_Paulo:20261207T200000
 SUMMARY:41ª Sessão Ordinária da Câmara
@@ -63,8 +63,8 @@ LOCATION:Câmara Municipal – Av. Major Novaes\, 499\, Centro
 URL:https://www.cmcruzeiro.sp.gov.br/index.php/atividade-legislativa/ordem-do-dia
 END:VEVENT
 BEGIN:VEVENT
-UID:20261214-91772315-6@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20261214-17785589-6@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;TZID=America/Sao_Paulo:20261214T180000
 DTEND;TZID=America/Sao_Paulo:20261214T200000
 SUMMARY:42ª Sessão Ordinária da Câmara
@@ -73,120 +73,120 @@ LOCATION:Câmara Municipal – Av. Major Novaes\, 499\, Centro
 URL:https://www.cmcruzeiro.sp.gov.br/index.php/atividade-legislativa/ordem-do-dia
 END:VEVENT
 BEGIN:VEVENT
-UID:20270130-79811850-7@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270130-66686023-7@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Prazo: publicação do RREO – 6º bimestre de 2026
 DESCRIPTION:Relatório Resumido da Execução Orçamentária do 6º bimestre de 2026: deve ser publicado até 30 dias após o fim do bimestre (LRF\, art. 52). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270130-18948718-8@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270130-10646255-8@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Prazo: publicação do RGF – 3º quadrimestre de 2026
 DESCRIPTION:Relatório de Gestão Fiscal do 3º quadrimestre de 2026: publicação até 30 dias após o fim do quadrimestre (LRF\, art. 55\, §2º). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270228-57888287-9@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270228-85514712-9@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Prazo: audiência de metas fiscais – 3º quadrimestre de 2026
 DESCRIPTION:Até o fim deste mês a Prefeitura deve apresentar\, em audiência pública na Câmara\, o cumprimento das metas fiscais do 3º quadrimestre de 2026 (Lei de Responsabilidade Fiscal\, art. 9º\, §4º). A data exata é marcada pela Câmara/Prefeitura. Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270228-347784-10@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270228-11512497-10@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Prazo: prestação de contas da Saúde – 3º quadrimestre de 2026
 DESCRIPTION:Até o fim deste mês a Secretaria de Saúde deve apresentar relatório do 3º quadrimestre de 2026 em audiência pública na Câmara (Lei Complementar 141/2012\, art. 36\, §5º). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270330-62141065-11@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270330-4430371-11@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Prazo: publicação do RREO – 1º bimestre de 2027
 DESCRIPTION:Relatório Resumido da Execução Orçamentária do 1º bimestre de 2027: deve ser publicado até 30 dias após o fim do bimestre (LRF\, art. 52). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270530-90897390-12@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270530-71727717-12@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Prazo: publicação do RREO – 2º bimestre de 2027
 DESCRIPTION:Relatório Resumido da Execução Orçamentária do 2º bimestre de 2027: deve ser publicado até 30 dias após o fim do bimestre (LRF\, art. 52). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270530-17605760-13@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270530-12169441-13@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Prazo: publicação do RGF – 1º quadrimestre de 2027
 DESCRIPTION:Relatório de Gestão Fiscal do 1º quadrimestre de 2027: publicação até 30 dias após o fim do quadrimestre (LRF\, art. 55\, §2º). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270531-26515830-14@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270531-14739264-14@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Prazo: audiência de metas fiscais – 1º quadrimestre de 2027
 DESCRIPTION:Até o fim deste mês a Prefeitura deve apresentar\, em audiência pública na Câmara\, o cumprimento das metas fiscais do 1º quadrimestre de 2027 (Lei de Responsabilidade Fiscal\, art. 9º\, §4º). A data exata é marcada pela Câmara/Prefeitura. Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270531-76901208-15@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270531-94341527-15@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Prazo: prestação de contas da Saúde – 1º quadrimestre de 2027
 DESCRIPTION:Até o fim deste mês a Secretaria de Saúde deve apresentar relatório do 1º quadrimestre de 2027 em audiência pública na Câmara (Lei Complementar 141/2012\, art. 36\, §5º). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270730-51185137-16@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270730-96731076-16@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Prazo: publicação do RREO – 3º bimestre de 2027
 DESCRIPTION:Relatório Resumido da Execução Orçamentária do 3º bimestre de 2027: deve ser publicado até 30 dias após o fim do bimestre (LRF\, art. 52). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270930-34741006-17@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270930-85707389-17@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prazo: audiência de metas fiscais – 2º quadrimestre de 2027
 DESCRIPTION:Até o fim deste mês a Prefeitura deve apresentar\, em audiência pública na Câmara\, o cumprimento das metas fiscais do 2º quadrimestre de 2027 (Lei de Responsabilidade Fiscal\, art. 9º\, §4º). A data exata é marcada pela Câmara/Prefeitura. Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270930-60610630-18@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270930-99824828-18@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prazo: prestação de contas da Saúde – 2º quadrimestre de 2027
 DESCRIPTION:Até o fim deste mês a Secretaria de Saúde deve apresentar relatório do 2º quadrimestre de 2027 em audiência pública na Câmara (Lei Complementar 141/2012\, art. 36\, §5º). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270930-24575328-19@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270930-99378561-19@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prazo: publicação do RREO – 4º bimestre de 2027
 DESCRIPTION:Relatório Resumido da Execução Orçamentária do 4º bimestre de 2027: deve ser publicado até 30 dias após o fim do bimestre (LRF\, art. 52). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20270930-2511867-20@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20270930-89204075-20@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prazo: publicação do RGF – 2º quadrimestre de 2027
 DESCRIPTION:Relatório de Gestão Fiscal do 2º quadrimestre de 2027: publicação até 30 dias após o fim do quadrimestre (LRF\, art. 55\, §2º). Fonte: Calendário legal / Observatório 
 END:VEVENT
 BEGIN:VEVENT
-UID:20271130-85257365-21@observatoriocruzeiro
-DTSTAMP:20261221T155653Z
+UID:20271130-36383397-21@observatoriocruzeiro
+DTSTAMP:20261221T155738Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:Prazo: publicação do RREO – 5º bimestre de 2027

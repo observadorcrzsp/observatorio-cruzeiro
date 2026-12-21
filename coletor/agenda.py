@@ -13,9 +13,9 @@ BR = timezone(timedelta(hours=-3))
 HOJE = datetime.now(BR).date()
 WP = "https://www.cruzeiro.sp.gov.br/wp-json/wp/v2/posts"
 CAMARA = "https://www.cmcruzeiro.sp.gov.br/index.php/atividade-legislativa/ordem-do-dia"
-TERMOS = ["audiência pública", "consulta pública", "conferência municipal", "orçamento participativo", "reunião ordinária", "convocação e pauta", "casa dos conselhos"]
-EH_EVENTO = re.compile(r"audi[êe]ncia p[úu]blica|consulta p[úu]blica|confer[êe]ncia|or[çc]amento participativo|plen[áa]ria|reuni[ãa]o (ordin|extraord|p[úu]blica)|casa dos conselhos|conselho municipal", re.I)
-NAO_EVENTO = re.compile(r"concurso|processo seletivo|lugar|extrato|chamamento|avalia[çc][ãa]o psicol|entrevista|plano de trabalho|conselheiros? tutelar|empreendedor|classifica[çc][ãa]o|resultado|homologa", re.I)
+TERMOS = ["audiência pública", "consulta pública", "conferência municipal", "orçamento participativo", "reunião ordinária"]
+EH_EVENTO = re.compile(r"audi[êe]ncia p[úu]blica|consulta p[úu]blica|confer[êe]ncia|or[çc]amento participativo|plen[áa]ria|reuni[ãa]o (ordin|extraord|p[úu]blica)", re.I)
+NAO_EVENTO = re.compile(r"casa dos conselhos|plen[áa]ria da casa|concurso|processo seletivo|lugar|extrato|chamamento|avalia[çc][ãa]o psicol|entrevista|plano de trabalho|conselheiros? tutelar|empreendedor|classifica[çc][ãa]o|resultado|homologa", re.I)
 
 
 def vale(e):
