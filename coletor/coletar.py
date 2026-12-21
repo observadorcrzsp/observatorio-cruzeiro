@@ -572,8 +572,9 @@ def coletar_divida():
 # ---------------------------------------------------------------- Pessoal da educação (portal de RH)
 LOTACAO_EDUCACAO = re.compile(r"EDUCA|ESCOLA|EMEF|EMEI|CRECHE|CEIC|ENSINO", re.I)
 TIPOS_CARGO = [
-    ("Professores efetivos", r"^PROFESSOR(?!.*(SUBST|TEMP|- T$))"),
-    ("Professores substitutos e temporários", r"^PROFESSOR"),
+    ("Professores temporários (contrato)", r"^PROFESSOR.*(TEMP|- T$)"),
+    ("Professores substitutos (concursados)", r"^PROFESSOR.*SUBST"),
+    ("Professores efetivos", r"^PROFESSOR"),
     ("Cargos em comissão", r"^(ASSESSOR DE SECRETARIO|ASSESSOR|DIRETOR|SUBSECRETARIO|SECRETARIO|CHEFE DE GABINETE|OUVIDOR)$"),
     ("Direção e coordenação pedagógica", r"DIRETOR|COORDENADOR|VICE"),
     ("Técnicos em Desenvolvimento Escolar (TDE)", r"DESENVOLVIMENTO ESCOLAR"),
@@ -585,7 +586,7 @@ TIPOS_CARGO = [
     ("Administrativo", r"ORGANIZACAO ESCOLAR|SECRETARIO|ESCRITURARIO|AGENTE ADMIN|AUXILIAR ADMIN|ASSISTENTE ADMIN|TECNICO ADMIN"),
     ("Motoristas", r"MOTORISTA"),
 ]
-TEMPORARIO = re.compile(r"SUBST|TEMP|- T$", re.I)
+TEMPORARIO = re.compile(r"TEMP|- T$", re.I)  # substituto em Cruzeiro é cargo de concurso (quadro próprio, admitidos em 2010/2012)
 
 
 def tipo_cargo(cargo):

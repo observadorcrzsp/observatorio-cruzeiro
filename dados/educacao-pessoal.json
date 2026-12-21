@@ -2,7 +2,7 @@
  "competencia": "12/2026",
  "fonte": "Portal da Transparência da Prefeitura — Recursos Humanos, servidores ativos",
  "total": 1095,
- "temporarios": 240,
+ "temporarios": 161,
  "tipos": [
   {
    "nome": "Professores efetivos",
@@ -17,16 +17,22 @@
    "total": 228
   },
   {
-   "nome": "Professores substitutos e temporários",
-   "efetivos": 0,
-   "temporarios": 143,
-   "total": 143
-  },
-  {
    "nome": "Limpeza, manutenção e vigilância",
    "efetivos": 84,
    "temporarios": 0,
    "total": 84
+  },
+  {
+   "nome": "Professores substitutos (concursados)",
+   "efetivos": 79,
+   "temporarios": 0,
+   "total": 79
+  },
+  {
+   "nome": "Professores temporários (contrato)",
+   "efetivos": 0,
+   "temporarios": 64,
+   "total": 64
   },
   {
    "nome": "Administrativo",
@@ -94,31 +100,33 @@
     "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Merenda": 2,
     "Inspetores de alunos": 1,
-    "Professores substitutos e temporários": 1
+    "Professores temporários (contrato)": 1
    }
   },
   {
    "nome": "EMEIEF PROF MARIA LEONOR COSTA",
    "total": 68,
-   "temporarios": 14,
+   "temporarios": 9,
    "tipos": {
     "Professores efetivos": 35,
-    "Professores substitutos e temporários": 9,
+    "Professores substitutos (concursados)": 5,
     "Administrativo": 4,
     "Técnicos em Desenvolvimento Escolar (TDE)": 11,
     "Limpeza, manutenção e vigilância": 5,
-    "Inspetores de alunos": 4
+    "Inspetores de alunos": 4,
+    "Professores temporários (contrato)": 4
    }
   },
   {
    "nome": "EMEIEF LIONS - KM 4",
    "total": 54,
-   "temporarios": 19,
+   "temporarios": 13,
    "tipos": {
     "Inspetores de alunos": 2,
-    "Professores substitutos e temporários": 13,
+    "Professores substitutos (concursados)": 6,
     "Limpeza, manutenção e vigilância": 6,
     "Professores efetivos": 15,
+    "Professores temporários (contrato)": 7,
     "Técnicos em Desenvolvimento Escolar (TDE)": 12,
     "Direção e coordenação pedagógica": 1,
     "Administrativo": 3,
@@ -129,12 +137,13 @@
   {
    "nome": "EMEI PROF MARCINIO PEREIRA DE CASTRO",
    "total": 51,
-   "temporarios": 21,
+   "temporarios": 11,
    "tipos": {
-    "Professores substitutos e temporários": 15,
+    "Professores substitutos (concursados)": 10,
     "Professores efetivos": 17,
     "Limpeza, manutenção e vigilância": 3,
     "Técnicos em Desenvolvimento Escolar (TDE)": 11,
+    "Professores temporários (contrato)": 5,
     "Administrativo": 3,
     "Inspetores de alunos": 1,
     "Merenda": 1
@@ -143,26 +152,28 @@
   {
    "nome": "Creche Dom Bosco - I Retiro",
    "total": 49,
-   "temporarios": 7,
+   "temporarios": 4,
    "tipos": {
-    "Professores substitutos e temporários": 4,
+    "Professores substitutos (concursados)": 3,
     "Técnicos em Desenvolvimento Escolar (TDE)": 12,
     "Professores efetivos": 21,
     "Atendentes de creche": 5,
     "Merenda": 3,
     "Limpeza, manutenção e vigilância": 3,
-    "Administrativo": 1
+    "Administrativo": 1,
+    "Professores temporários (contrato)": 1
    }
   },
   {
    "nome": "EMEI PADRE MAURILIO B TOMANIK",
    "total": 48,
-   "temporarios": 10,
+   "temporarios": 6,
    "tipos": {
     "Técnicos em Desenvolvimento Escolar (TDE)": 11,
     "Professores efetivos": 21,
-    "Professores substitutos e temporários": 5,
+    "Professores substitutos (concursados)": 4,
     "Limpeza, manutenção e vigilância": 6,
+    "Professores temporários (contrato)": 1,
     "Inspetores de alunos": 2,
     "Outros": 1,
     "Administrativo": 2
@@ -171,12 +182,13 @@
   {
    "nome": "Creche Dona Heloiza Quintanilha de Barros - Vl Romana",
    "total": 45,
-   "temporarios": 12,
+   "temporarios": 9,
    "tipos": {
     "Técnicos em Desenvolvimento Escolar (TDE)": 17,
-    "Professores substitutos e temporários": 7,
+    "Professores substitutos (concursados)": 3,
     "Professores efetivos": 12,
     "Merenda": 3,
+    "Professores temporários (contrato)": 4,
     "Limpeza, manutenção e vigilância": 3,
     "Atendentes de creche": 2,
     "Administrativo": 1
@@ -187,7 +199,7 @@
    "total": 44,
    "temporarios": 11,
    "tipos": {
-    "Professores substitutos e temporários": 6,
+    "Professores temporários (contrato)": 6,
     "Limpeza, manutenção e vigilância": 4,
     "Técnicos em Desenvolvimento Escolar (TDE)": 6,
     "Professores efetivos": 23,
@@ -198,13 +210,14 @@
   {
    "nome": "Creche Santa Luzia",
    "total": 43,
-   "temporarios": 10,
+   "temporarios": 6,
    "tipos": {
     "Professores efetivos": 15,
     "Técnicos em Desenvolvimento Escolar (TDE)": 14,
     "Limpeza, manutenção e vigilância": 3,
-    "Professores substitutos e temporários": 7,
+    "Professores substitutos (concursados)": 4,
     "Merenda": 1,
+    "Professores temporários (contrato)": 3,
     "Atendentes de creche": 2,
     "Administrativo": 1
    }
@@ -212,9 +225,9 @@
   {
    "nome": "EMEF Prof Joaquim Rebouças de Carvalho",
    "total": 42,
-   "temporarios": 9,
+   "temporarios": 7,
    "tipos": {
-    "Professores substitutos e temporários": 2,
+    "Professores substitutos (concursados)": 2,
     "Professores efetivos": 21,
     "Técnicos em Desenvolvimento Escolar (TDE)": 13,
     "Administrativo": 3,
@@ -225,13 +238,13 @@
   {
    "nome": "CRECHE OLIVIA CARUSO VILA SUELY",
    "total": 39,
-   "temporarios": 3,
+   "temporarios": 1,
    "tipos": {
     "Professores efetivos": 17,
     "Merenda": 3,
     "Limpeza, manutenção e vigilância": 4,
     "Técnicos em Desenvolvimento Escolar (TDE)": 11,
-    "Professores substitutos e temporários": 2,
+    "Professores substitutos (concursados)": 2,
     "Administrativo": 1,
     "Atendentes de creche": 1
    }
@@ -239,38 +252,39 @@
   {
    "nome": "EMEF Padre Francisco de Assis Carvalho",
    "total": 36,
-   "temporarios": 7,
+   "temporarios": 6,
    "tipos": {
-    "Professores substitutos e temporários": 4,
+    "Professores temporários (contrato)": 3,
     "Limpeza, manutenção e vigilância": 3,
     "Professores efetivos": 17,
     "Técnicos em Desenvolvimento Escolar (TDE)": 5,
     "Administrativo": 4,
-    "Inspetores de alunos": 3
+    "Inspetores de alunos": 3,
+    "Professores substitutos (concursados)": 1
    }
   },
   {
    "nome": "DONA LILI ESCOLA MUNICIPAL",
    "total": 34,
-   "temporarios": 6,
+   "temporarios": 2,
    "tipos": {
     "Atendentes de creche": 2,
     "Técnicos em Desenvolvimento Escolar (TDE)": 9,
     "Merenda": 2,
     "Professores efetivos": 13,
     "Administrativo": 3,
-    "Professores substitutos e temporários": 4,
+    "Professores substitutos (concursados)": 4,
     "Limpeza, manutenção e vigilância": 1
    }
   },
   {
    "nome": "EMEIEF PROF JOAQUIM P GUIMARAES",
    "total": 33,
-   "temporarios": 8,
+   "temporarios": 4,
    "tipos": {
     "Professores efetivos": 14,
     "Técnicos em Desenvolvimento Escolar (TDE)": 8,
-    "Professores substitutos e temporários": 4,
+    "Professores substitutos (concursados)": 4,
     "Inspetores de alunos": 3,
     "Administrativo": 2,
     "Limpeza, manutenção e vigilância": 2
@@ -285,7 +299,7 @@
     "Limpeza, manutenção e vigilância": 4,
     "Inspetores de alunos": 1,
     "Técnicos em Desenvolvimento Escolar (TDE)": 6,
-    "Professores substitutos e temporários": 5,
+    "Professores temporários (contrato)": 5,
     "Administrativo": 2,
     "Outros": 1
    }
@@ -293,25 +307,27 @@
   {
    "nome": "EMEIEF PROF GIRLENE C A MARTINOLLI",
    "total": 30,
-   "temporarios": 5,
+   "temporarios": 4,
    "tipos": {
     "Professores efetivos": 15,
-    "Professores substitutos e temporários": 2,
+    "Professores substitutos (concursados)": 1,
     "Limpeza, manutenção e vigilância": 5,
     "Técnicos em Desenvolvimento Escolar (TDE)": 6,
     "Inspetores de alunos": 1,
+    "Professores temporários (contrato)": 1,
     "Administrativo": 1
    }
   },
   {
    "nome": "Ita Fortes PROF ESCOLA MUNICIPAL",
    "total": 30,
-   "temporarios": 8,
+   "temporarios": 5,
    "tipos": {
     "Limpeza, manutenção e vigilância": 4,
-    "Professores substitutos e temporários": 6,
+    "Professores temporários (contrato)": 3,
     "Professores efetivos": 13,
     "Inspetores de alunos": 1,
+    "Professores substitutos (concursados)": 3,
     "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Administrativo": 1,
     "Merenda": 1
@@ -323,7 +339,7 @@
    "temporarios": 7,
    "tipos": {
     "Professores efetivos": 9,
-    "Professores substitutos e temporários": 2,
+    "Professores temporários (contrato)": 2,
     "Técnicos em Desenvolvimento Escolar (TDE)": 11,
     "Merenda": 4,
     "Administrativo": 3
@@ -332,12 +348,13 @@
   {
    "nome": "JOSE RIBEIRO DA SILVA - ESCOLA MUNICIPAL",
    "total": 28,
-   "temporarios": 11,
+   "temporarios": 7,
    "tipos": {
     "Professores efetivos": 9,
     "Limpeza, manutenção e vigilância": 3,
-    "Professores substitutos e temporários": 7,
+    "Professores substitutos (concursados)": 4,
     "Administrativo": 2,
+    "Professores temporários (contrato)": 3,
     "Técnicos em Desenvolvimento Escolar (TDE)": 6,
     "Inspetores de alunos": 1
    }
@@ -345,7 +362,7 @@
   {
    "nome": "ANTONIO XAVIER ESCOLA MUNICIPAL",
    "total": 27,
-   "temporarios": 3,
+   "temporarios": 2,
    "tipos": {
     "Professores efetivos": 13,
     "Técnicos em Desenvolvimento Escolar (TDE)": 5,
@@ -353,20 +370,21 @@
     "Limpeza, manutenção e vigilância": 3,
     "Administrativo": 2,
     "Outros": 1,
-    "Professores substitutos e temporários": 1,
+    "Professores substitutos (concursados)": 1,
     "Merenda": 1
    }
   },
   {
    "nome": "EMEIEF PROF JOAO PIRES DE LIMA",
    "total": 27,
-   "temporarios": 3,
+   "temporarios": 2,
    "tipos": {
-    "Professores substitutos e temporários": 2,
+    "Professores substitutos (concursados)": 1,
     "Inspetores de alunos": 2,
     "Administrativo": 2,
     "Limpeza, manutenção e vigilância": 3,
     "Professores efetivos": 13,
+    "Professores temporários (contrato)": 1,
     "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Merenda": 1
    }
@@ -388,25 +406,27 @@
   {
    "nome": "Creche Foresta Massei Cabral - Itagaçaba",
    "total": 25,
-   "temporarios": 7,
+   "temporarios": 4,
    "tipos": {
     "Professores efetivos": 7,
     "Técnicos em Desenvolvimento Escolar (TDE)": 6,
-    "Professores substitutos e temporários": 5,
+    "Professores temporários (contrato)": 2,
     "Merenda": 4,
     "Limpeza, manutenção e vigilância": 1,
-    "Atendentes de creche": 2
+    "Atendentes de creche": 2,
+    "Professores substitutos (concursados)": 3
    }
   },
   {
    "nome": "Creche Padre Hamilton Guedes",
    "total": 25,
-   "temporarios": 10,
+   "temporarios": 3,
    "tipos": {
     "Merenda": 3,
     "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Professores efetivos": 6,
-    "Professores substitutos e temporários": 9,
+    "Professores temporários (contrato)": 2,
+    "Professores substitutos (concursados)": 7,
     "Limpeza, manutenção e vigilância": 2,
     "Administrativo": 1
    }
@@ -414,15 +434,16 @@
   {
    "nome": "EMEIEF PROF DALILA FILGUERAS PINTO",
    "total": 25,
-   "temporarios": 7,
+   "temporarios": 5,
    "tipos": {
     "Professores efetivos": 12,
     "Técnicos em Desenvolvimento Escolar (TDE)": 5,
     "Limpeza, manutenção e vigilância": 1,
     "Cargos em comissão": 1,
-    "Professores substitutos e temporários": 3,
+    "Professores substitutos (concursados)": 2,
     "Administrativo": 2,
-    "Inspetores de alunos": 1
+    "Inspetores de alunos": 1,
+    "Professores temporários (contrato)": 1
    }
   },
   {
@@ -431,7 +452,7 @@
    "temporarios": 6,
    "tipos": {
     "Cargos em comissão": 6,
-    "Professores substitutos e temporários": 6,
+    "Professores temporários (contrato)": 6,
     "Motoristas": 3,
     "Administrativo": 1,
     "Direção e coordenação pedagógica": 4,
@@ -443,49 +464,51 @@
   {
    "nome": "MANOELA MAGALHAES L ESCOB - CRECHE",
    "total": 19,
-   "temporarios": 7,
+   "temporarios": 6,
    "tipos": {
     "Merenda": 3,
     "Professores efetivos": 3,
     "Técnicos em Desenvolvimento Escolar (TDE)": 8,
-    "Professores substitutos e temporários": 3,
+    "Professores substitutos (concursados)": 1,
     "Limpeza, manutenção e vigilância": 1,
+    "Professores temporários (contrato)": 2,
     "Administrativo": 1
    }
   },
   {
    "nome": "EMEI PROF ITAMAR GIL MOELER",
    "total": 15,
-   "temporarios": 3,
+   "temporarios": 1,
    "tipos": {
     "Técnicos em Desenvolvimento Escolar (TDE)": 2,
     "Professores efetivos": 7,
     "Administrativo": 2,
-    "Professores substitutos e temporários": 2,
+    "Professores substitutos (concursados)": 2,
     "Limpeza, manutenção e vigilância": 2
    }
   },
   {
    "nome": "Creche Maria Rodrigues",
    "total": 11,
-   "temporarios": 2,
+   "temporarios": 0,
    "tipos": {
     "Técnicos em Desenvolvimento Escolar (TDE)": 3,
     "Professores efetivos": 2,
     "Administrativo": 1,
     "Limpeza, manutenção e vigilância": 2,
-    "Professores substitutos e temporários": 2,
+    "Professores substitutos (concursados)": 2,
     "Outros": 1
    }
   },
   {
    "nome": "JOAO BASTOS SOARES ESCOLA MUNICIPAL",
    "total": 11,
-   "temporarios": 6,
+   "temporarios": 3,
    "tipos": {
-    "Professores substitutos e temporários": 4,
+    "Professores substitutos (concursados)": 3,
     "Técnicos em Desenvolvimento Escolar (TDE)": 3,
-    "Professores efetivos": 4
+    "Professores efetivos": 4,
+    "Professores temporários (contrato)": 1
    }
   },
   {
@@ -503,12 +526,12 @@
   {
    "nome": "CEIC",
    "total": 7,
-   "temporarios": 1,
+   "temporarios": 0,
    "tipos": {
     "Limpeza, manutenção e vigilância": 1,
     "Professores efetivos": 2,
     "Merenda": 1,
-    "Professores substitutos e temporários": 1,
+    "Professores substitutos (concursados)": 1,
     "Administrativo": 1,
     "Outros": 1
    }
@@ -562,9 +585,9 @@
   },
   {
    "cargo": "PROFESSOR PEB I - SUBSTITUTO",
-   "tipo": "Professores substitutos e temporários",
-   "efetivos": 0,
-   "temporarios": 79,
+   "tipo": "Professores substitutos (concursados)",
+   "efetivos": 79,
+   "temporarios": 0,
    "total": 79
   },
   {
@@ -590,7 +613,7 @@
   },
   {
    "cargo": "PROFESSOR PEB I - TEMPORARIO",
-   "tipo": "Professores substitutos e temporários",
+   "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
    "temporarios": 40,
    "total": 40
@@ -716,7 +739,7 @@
   },
   {
    "cargo": "PROFESSOR PEB II - LINGUA PORTUGUESA - T",
-   "tipo": "Professores substitutos e temporários",
+   "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
    "temporarios": 6,
    "total": 6
@@ -758,14 +781,14 @@
   },
   {
    "cargo": "PROFESSOR PEB II - ARTES - TEMPORARIO",
-   "tipo": "Professores substitutos e temporários",
+   "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
    "temporarios": 5,
    "total": 5
   },
   {
    "cargo": "PROFESSOR PEB II-FORMACAO ESPECIAL TEMP",
-   "tipo": "Professores substitutos e temporários",
+   "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
    "temporarios": 4,
    "total": 4
@@ -779,21 +802,21 @@
   },
   {
    "cargo": "PROFESSOR PEB II - EDUCAÇÃO FISICA -TEMP",
-   "tipo": "Professores substitutos e temporários",
+   "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
    "temporarios": 3,
    "total": 3
   },
   {
    "cargo": "PROFESSOR PEB II - MATEMATICA - TEMP",
-   "tipo": "Professores substitutos e temporários",
+   "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
    "temporarios": 2,
    "total": 2
   },
   {
    "cargo": "PROFESSOR PEB II - HISTORIA - TEMPORARIO",
-   "tipo": "Professores substitutos e temporários",
+   "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
    "temporarios": 2,
    "total": 2
@@ -842,7 +865,7 @@
   },
   {
    "cargo": "PROFESSOR LIBRAS - TEMP",
-   "tipo": "Professores substitutos e temporários",
+   "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
    "temporarios": 1,
    "total": 1
@@ -870,7 +893,7 @@
   },
   {
    "cargo": "PROFESSOR PEB II - GEOGRAFIA -TEMPORARIO",
-   "tipo": "Professores substitutos e temporários",
+   "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
    "temporarios": 1,
    "total": 1

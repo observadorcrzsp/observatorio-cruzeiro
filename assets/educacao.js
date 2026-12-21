@@ -221,7 +221,7 @@
     $('#kpis-pessoas').innerHTML = [
       { v: p.total.toLocaleString('pt-BR'), l: 'servidores na educação', s: 'em ' + p.escolas.length + ' unidades (escolas, creches e Secretaria)' },
       { v: nProf.toLocaleString('pt-BR'), l: 'professores', s: 'mais ' + nTde + ' TDEs, que têm equivalência a professor: ' + (nProf + nTde) + ' no total' },
-      { v: Math.round(100 * nProfT / nProf) + '%', l: 'dos professores são temporários ou substitutos', s: nProfT + ' de ' + nProf + ' · TDEs: ' + tde.temporarios + ' de ' + nTde, nivel: nProfT / nProf > 0.2 ? 'atencao' : '' },
+      (function () { var pc = 100 * nProfT / nProf, pm = 100 * (nProfT + tde.temporarios) / (nProf + nTde); return { v: Math.round(pc) + '%', l: 'dos professores são temporários (contrato)', s: nProfT + ' de ' + nProf + ' · contando os TDEs: ' + Math.round(pm) + '% · meta do PNE: no máximo 30% sem cargo efetivo até 2031 (Lei 15.388/2026, meta 17.d)', nivel: Math.max(pc, pm) > 30 ? 'alerta' : Math.max(pc, pm) > 25 ? 'atencao' : '' }; })(),
       { v: Math.round(100 * p.temporarios / p.total) + '%', l: 'de todos os servidores são temporários', s: p.temporarios + ' de ' + p.total }
     ].map(kh).join('');
     var cont = $('#barras-pessoas'); cont.innerHTML = '';
@@ -230,7 +230,7 @@
       var row = document.createElement('div'); row.className = 'barra'; row.tabIndex = 0;
       row.innerHTML = '<div class="barra-rot"><strong>' + esc(x.nome) + '</strong></div><div class="barra-trilho"><div class="b-emp" style="width:' + (100 * x.total / max) + '%"></div>' +
         '<div class="b-pago" style="background:#f47230;width:' + (100 * x.temporarios / max) + '%"></div></div><div class="barra-val"><b>' + x.total + '</b><small>' + (/comissão/.test(x.nome) ? 'livre nomeação' : x.temporarios ? x.temporarios + ' temporários' : 'todos efetivos') + '</small></div>';
-      ligarTip(row, '<strong>' + esc(x.nome) + '</strong><br>Efetivos: ' + x.efetivos + '<br>Temporários e substitutos: ' + x.temporarios);
+      ligarTip(row, '<strong>' + esc(x.nome) + '</strong><br>Efetivos: ' + x.efetivos + '<br>Temporários (contrato): ' + x.temporarios);
       cont.appendChild(row);
     });
     $('#tab-funcoes tbody').innerHTML = (p.cargos || []).map(function (c) {
@@ -239,7 +239,7 @@
     var tb = $('#tab-escolas tbody');
     var nome = function (s) { return s.toLowerCase().replace(/(^|\s|-)\S/g, function (c) { return c.toUpperCase(); }).replace(/\b(De|Da|Do|Dos|Das|E)\b/g, function (w) { return w.toLowerCase(); }); };
     tb.innerHTML = p.escolas.map(function (e, i) {
-      var pr = (e.tipos['Professores efetivos'] || 0) + (e.tipos['Professores substitutos e temporários'] || 0);
+      var pr = (e.tipos['Professores efetivos'] || 0) + (e.tipos['Professores substitutos (concursados)'] || 0) + (e.tipos['Professores temporários (contrato)'] || 0) + (e.tipos['Professores substitutos e temporários'] || 0);
       var td = e.tipos['Técnicos em Desenvolvimento Escolar (TDE)'] || 0;
       var at = e.tipos['Atendentes de creche'] || 0;
       var ip = e.tipos['Inspetores de alunos'] || 0;
@@ -257,7 +257,7 @@
   function historico(h, anosIx) {
     var meses = h.meses;
     var grupos = {
-      prof: { nome: 'professores', ef: ['Professores efetivos | efet'], tp: ['Professores substitutos e temporários | temp', 'Professores efetivos | temp'] },
+      prof: { nome: 'professores', ef: ['Professores efetivos | efet', 'Professores substitutos (concursados) | efet'], tp: ['Professores temporários (contrato) | temp', 'Professores substitutos e temporários | temp', 'Professores efetivos | temp'] },
       tde: { nome: 'TDEs', ef: ['Técnicos em Desenvolvimento Escolar (TDE) | efet'], tp: ['Técnicos em Desenvolvimento Escolar (TDE) | temp'] },
       todos: { nome: 'servidores da educação', ef: null, tp: null }
     };
@@ -282,7 +282,7 @@
           if (m) {
             var v = val(m, g);
             c.innerHTML = '<i class="mp-tp" style="height:' + (100 * v.tp / max) + '%"></i><i class="mp-ef" style="height:' + (100 * v.ef / max) + '%"></i>';
-            ligarTip(c, '<strong>' + MESES_LONGOS[i - 1] + '/' + a + '</strong><br>Efetivos: ' + v.ef + '<br>Temporários e substitutos: ' + v.tp + '<br>Total: ' + (v.ef + v.tp));
+            ligarTip(c, '<strong>' + MESES_LONGOS[i - 1] + '/' + a + '</strong><br>Efetivos: ' + v.ef + '<br>Temporários (contrato): ' + v.tp + '<br>Total: ' + (v.ef + v.tp));
           }
           cols.appendChild(c);
         }
@@ -298,7 +298,7 @@
     desenhar('prof');
     // Comparação de setembro (meio do ano letivo) entre os anos
     var set = meses.filter(function (m) { return m.mes.slice(5) === '09'; }).map(function (m) { var v = val(m, grupos.prof); return m.mes.slice(0, 4) + ': ' + v.tp; });
-    $('#nota-hist').textContent = 'Professores temporários e substitutos em setembro de cada ano: ' + set.join(' · ') + '.';
+    $('#nota-hist').textContent = 'Professores temporários (contrato) em setembro de cada ano: ' + set.join(' · ') + '.';
     if (anosIx) {
       var he = anosIx.anos.filter(function (a) { return a.horas_extras != null; });
       $('#tab-he').innerHTML = '<thead><tr><th>Horas extras pagas na educação</th>' + he.map(function (a) { return '<th class="r">' + a.ano + (a.ate_mes < 12 ? '*' : '') + '</th>'; }).join('') + '</tr></thead><tbody><tr><td>Serviços extraordinários (liquidado)</td>' +
