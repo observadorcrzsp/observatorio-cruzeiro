@@ -1,0 +1,83 @@
+[
+ {
+  "ano": 2027,
+  "projeto": "PL 149/2026",
+  "situacao": "Em votação na Câmara (sessão extraordinária de 21/12/2026)",
+  "total": 445460071.44,
+  "fonte": "Projeto de lei enviado pela Prefeitura em 30/09/2026 (Câmara Sem Papel, processo 1725/2026)",
+  "funcoes": [
+   {
+    "nome": "Saúde",
+    "inicial": 129901083.58
+   },
+   {
+    "nome": "Educação",
+    "inicial": 111701477.29
+   },
+   {
+    "nome": "Administração",
+    "inicial": 47221235.87
+   },
+   {
+    "nome": "Urbanismo",
+    "inicial": 38454960.7
+   },
+   {
+    "nome": "Saneamento",
+    "inicial": 26588000.0
+   },
+   {
+    "nome": "Encargos Especiais",
+    "inicial": 23060320.0
+   },
+   {
+    "nome": "Assistência Social",
+    "inicial": 15615245.59
+   },
+   {
+    "nome": "Legislativa",
+    "inicial": 14996002.86
+   },
+   {
+    "nome": "Segurança Pública",
+    "inicial": 9511686.0
+   },
+   {
+    "nome": "Reserva de Contingência",
+    "inicial": 8948663.55
+   },
+   {
+    "nome": "Desporto e Lazer",
+    "inicial": 5155804.0
+   },
+   {
+    "nome": "Trabalho",
+    "inicial": 3254290.0
+   },
+   {
+    "nome": "Direitos da Cidadania",
+    "inicial": 3019386.0
+   },
+   {
+    "nome": "Cultura",
+    "inicial": 2556934.0
+   },
+   {
+    "nome": "Transporte",
+    "inicial": 1633758.0
+   },
+   {
+    "nome": "Essencial à Justiça",
+    "inicial": 1448470.0
+   },
+   {
+    "nome": "Gestão Ambiental",
+    "inicial": 1429084.0
+   },
+   {
+    "nome": "Comércio e Serviços",
+    "inicial": 963670.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,1787 @@
+{
+ "atualizado": "2026-12-21",
+ "fonte": "Tesouro Nacional - SICONFI, RREO",
+ "anos": [
+  {
+   "ano": 2015,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 160462992.97,
+    "atualizada": 165927994.73,
+    "empenhado": 160375539.4,
+    "liquidado": 155080697.55
+   },
+   "receita": {
+    "prevista": 160462992.97,
+    "prevista_atualizada": 160462992.97,
+    "arrecadada": 155006319.06
+   },
+   "saldo_anos_anteriores": 0,
+   "funcoes": [
+    {
+     "nome": "Educação",
+     "inicial": 50211316,
+     "atualizada": 49423388.53,
+     "empenhado": 49226149.12,
+     "liquidado": 46036290.53
+    },
+    {
+     "nome": "Saúde",
+     "inicial": 45501994.89,
+     "atualizada": 50497648.01,
+     "empenhado": 48723027.32,
+     "liquidado": 48508960.07
+    },
+    {
+     "nome": "Administração",
+     "inicial": 22318090,
+     "atualizada": 23499662.1,
+     "empenhado": 22038720.82,
+     "liquidado": 21026182.4
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 10156474.23,
+     "atualizada": 12416435.13,
+     "empenhado": 12273400.46,
+     "liquidado": 12222950.79
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 9863208,
+     "atualizada": 9974969,
+     "empenhado": 9961451.92,
+     "liquidado": 9946105.23
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 6200909.77,
+     "atualizada": 6200909.77,
+     "empenhado": 6055944.84,
+     "liquidado": 6055944.84
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 6717690,
+     "atualizada": 6717690,
+     "empenhado": 4995419.06,
+     "liquidado": 4312614.13
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 3856620,
+     "atualizada": 3877547,
+     "empenhado": 3877156.32,
+     "liquidado": 3877156.32
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 3051732.08,
+     "atualizada": 2388241.48,
+     "empenhado": 2375235.43,
+     "liquidado": 2263822.77
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 408760,
+     "atualizada": 412382,
+     "empenhado": 412376.25,
+     "liquidado": 412376.25
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 290000,
+     "atualizada": 197351,
+     "empenhado": 197348.55,
+     "liquidado": 183911.66
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 275000,
+     "atualizada": 183195,
+     "empenhado": 176016.8,
+     "liquidado": 174226.8
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 62600,
+     "atualizada": 44380,
+     "empenhado": 44378.36,
+     "liquidado": 41241.61
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 35000,
+     "atualizada": 16192,
+     "empenhado": 16191.65,
+     "liquidado": 16191.65
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 25000,
+     "atualizada": 2723,
+     "empenhado": 2722.5,
+     "liquidado": 2722.5
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 1488598,
+     "atualizada": 75280.71
+    }
+   ]
+  },
+  {
+   "ano": 2016,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 140903185.18,
+    "atualizada": 148782040.36,
+    "empenhado": 148724262.89,
+    "liquidado": 146949102.18
+   },
+   "receita": {
+    "prevista": 147491813.16,
+    "prevista_atualizada": 147491813.16,
+    "arrecadada": 148848851.87
+   },
+   "saldo_anos_anteriores": 0,
+   "funcoes": [
+    {
+     "nome": "Saúde",
+     "inicial": 45857711.98,
+     "atualizada": 51187639.12,
+     "empenhado": 51187555.29,
+     "liquidado": 50211628.25
+    },
+    {
+     "nome": "Educação",
+     "inicial": 48118992.8,
+     "atualizada": 48754707,
+     "empenhado": 48754662.94,
+     "liquidado": 48715643.21
+    },
+    {
+     "nome": "Administração",
+     "inicial": 13989062,
+     "atualizada": 15655723.45,
+     "empenhado": 15655642.51,
+     "liquidado": 15488424.93
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 10893900,
+     "atualizada": 13312789.57,
+     "empenhado": 13312781.78,
+     "liquidado": 13310677.49
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 11650000,
+     "atualizada": 11930381.62,
+     "empenhado": 11930377.59,
+     "liquidado": 11930377.59
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 4343908,
+     "atualizada": 4310507.85,
+     "empenhado": 4310503.8,
+     "liquidado": 3801482.41
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 3250170.4,
+     "atualizada": 2858017.96,
+     "empenhado": 2800480.07,
+     "liquidado": 2739639.87
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 513000,
+     "atualizada": 391758.1,
+     "empenhado": 391754.42,
+     "liquidado": 391754.42
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 240000,
+     "atualizada": 160004,
+     "empenhado": 160003.2,
+     "liquidado": 143320.09
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 205740,
+     "atualizada": 113982.26,
+     "empenhado": 113980.45,
+     "liquidado": 109633.08
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 61200,
+     "atualizada": 46916.09,
+     "empenhado": 46913.92,
+     "liquidado": 46913.92
+    },
+    {
+     "nome": "Judiciária",
+     "inicial": 234000,
+     "atualizada": 42558.6,
+     "empenhado": 42555.59,
+     "liquidado": 42555.59
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 40500,
+     "atualizada": 11615.05,
+     "empenhado": 11612.93,
+     "liquidado": 11612.93
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 25000,
+     "atualizada": 5439.5,
+     "empenhado": 5438.4,
+     "liquidado": 5438.4
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 1480000,
+     "atualizada": 0.19
+    }
+   ]
+  },
+  {
+   "ano": 2017,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 145981125,
+    "atualizada": 147749740,
+    "empenhado": 147348178.94,
+    "liquidado": 146390123.79
+   },
+   "receita": {
+    "prevista": 152670500,
+    "prevista_atualizada": 152670500,
+    "arrecadada": 151459455.9
+   },
+   "saldo_anos_anteriores": 0,
+   "funcoes": [
+    {
+     "nome": "Educação",
+     "inicial": 49845401.16,
+     "atualizada": 48234178.22,
+     "empenhado": 48234161.97,
+     "liquidado": 48135300.52
+    },
+    {
+     "nome": "Saúde",
+     "inicial": 47714146.23,
+     "atualizada": 47564349.19,
+     "empenhado": 47564328.47,
+     "liquidado": 46982334.05
+    },
+    {
+     "nome": "Administração",
+     "inicial": 14497900,
+     "atualizada": 15365180.67,
+     "empenhado": 15365180.67,
+     "liquidado": 15294392.28
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 11460000,
+     "atualizada": 14147767.9,
+     "empenhado": 14147765.63,
+     "liquidado": 14147665.63
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 11780000,
+     "atualizada": 13634082.61,
+     "empenhado": 13232560.79,
+     "liquidado": 13205237.72
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 4227200,
+     "atualizada": 4743411.35,
+     "empenhado": 4743411.35,
+     "liquidado": 4735904.55
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 3947977.61,
+     "atualizada": 3099223.94,
+     "empenhado": 3099223.94,
+     "liquidado": 2951237.91
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 417500,
+     "atualizada": 625457.29,
+     "empenhado": 625457.29,
+     "liquidado": 615087.29
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 133000,
+     "atualizada": 108233.71,
+     "empenhado": 108233.71,
+     "liquidado": 108233.71
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 181000,
+     "atualizada": 105569.7,
+     "empenhado": 105569.7,
+     "liquidado": 102769.7
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 64000,
+     "atualizada": 45258.32,
+     "empenhado": 45258.32,
+     "liquidado": 41928.32
+    },
+    {
+     "nome": "Judiciária",
+     "inicial": 180000,
+     "atualizada": 45235.19,
+     "empenhado": 45235.19,
+     "liquidado": 45235.19
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 33000,
+     "atualizada": 27641.32,
+     "empenhado": 27641.32,
+     "liquidado": 20646.33
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 20000,
+     "atualizada": 4150.59,
+     "empenhado": 4150.59,
+     "liquidado": 4150.59
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 1480000
+    }
+   ]
+  },
+  {
+   "ano": 2018,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 191476882.21,
+    "atualizada": 199023991.88,
+    "empenhado": 190793150.51,
+    "liquidado": 186509808.85
+   },
+   "receita": {
+    "prevista": 193328293.49,
+    "prevista_atualizada": 193328293.49,
+    "arrecadada": 187824612.05
+   },
+   "saldo_anos_anteriores": 0,
+   "funcoes": [
+    {
+     "nome": "Educação",
+     "inicial": 59261573.92,
+     "atualizada": 60110620.66,
+     "empenhado": 59220306.74,
+     "liquidado": 58560246.26
+    },
+    {
+     "nome": "Saúde",
+     "inicial": 52309859.68,
+     "atualizada": 54751690.75,
+     "empenhado": 54720419.06,
+     "liquidado": 53584207.22
+    },
+    {
+     "nome": "Administração",
+     "inicial": 24112191.65,
+     "atualizada": 25494804.18,
+     "empenhado": 24286969.06,
+     "liquidado": 23010708.79
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 14896127.48,
+     "atualizada": 18182263.23,
+     "empenhado": 18066472.04,
+     "liquidado": 17668079.24
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 14753900.51,
+     "atualizada": 13182058.3,
+     "empenhado": 13111961.6,
+     "liquidado": 13111961.6
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 6997593.49,
+     "atualizada": 6997593.49,
+     "empenhado": 6302758.88,
+     "liquidado": 6302758.88
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 9029700,
+     "atualizada": 9966700,
+     "empenhado": 4925977.24,
+     "liquidado": 4400175.44
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 4803057.12,
+     "atualizada": 4632282.75,
+     "empenhado": 4493878.75,
+     "liquidado": 4493878.75
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 4301103.6,
+     "atualizada": 4393931.22,
+     "empenhado": 4362358.52,
+     "liquidado": 4087522.97
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 597274.76,
+     "atualizada": 668283.31,
+     "empenhado": 668283.31,
+     "liquidado": 668283.31
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 125000,
+     "atualizada": 348482.84,
+     "empenhado": 338484.16,
+     "liquidado": 328910.24
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 165000,
+     "atualizada": 209421.69,
+     "empenhado": 209421.69,
+     "liquidado": 209421.69
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 80500,
+     "atualizada": 72868.28,
+     "empenhado": 72868.28,
+     "liquidado": 70663.28
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 35000,
+     "atualizada": 12931.18,
+     "empenhado": 12931.18,
+     "liquidado": 12931.18
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 9000,
+     "atualizada": 60,
+     "empenhado": 60,
+     "liquidado": 60
+    }
+   ]
+  },
+  {
+   "ano": 2019,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 195729203.19,
+    "atualizada": 213988154.07,
+    "empenhado": 210536900.86,
+    "liquidado": 206705264.31
+   },
+   "receita": {
+    "prevista": 197587575.5,
+    "prevista_atualizada": 197587575.5,
+    "arrecadada": 207574015.49
+   },
+   "saldo_anos_anteriores": 0,
+   "funcoes": [
+    {
+     "nome": "Educação",
+     "inicial": 59314752,
+     "atualizada": 60544907.78,
+     "empenhado": 60281951.25,
+     "liquidado": 60171709.76
+    },
+    {
+     "nome": "Saúde",
+     "inicial": 50511140.86,
+     "atualizada": 59242790.66,
+     "empenhado": 59242499.94,
+     "liquidado": 58606360.47
+    },
+    {
+     "nome": "Administração",
+     "inicial": 26650618.49,
+     "atualizada": 31863931.59,
+     "empenhado": 31099355.7,
+     "liquidado": 29670290.02
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 19251548.09,
+     "atualizada": 18876760.09,
+     "empenhado": 18876759.53,
+     "liquidado": 18631572.59
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 15494923.26,
+     "atualizada": 14748997.63,
+     "empenhado": 14724300.82,
+     "liquidado": 14724300.82
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 9294700,
+     "atualizada": 9656500,
+     "empenhado": 8207611.5,
+     "liquidado": 6990293.77
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 7581695.48,
+     "atualizada": 7581695.48,
+     "empenhado": 6631857.53,
+     "liquidado": 6631857.53
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 4248492.87,
+     "atualizada": 4905987.16,
+     "empenhado": 4905985.41,
+     "liquidado": 4787210.41
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 1357980,
+     "atualizada": 4504122.25,
+     "empenhado": 4504122.25,
+     "liquidado": 4504122.25
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 689200,
+     "atualizada": 830567.19,
+     "empenhado": 830567.19,
+     "liquidado": 830567.19
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 240000,
+     "atualizada": 464631.23,
+     "empenhado": 464631.23,
+     "liquidado": 464631.23
+    },
+    {
+     "nome": "Comunicações",
+     "inicial": 416700,
+     "atualizada": 326323.72,
+     "empenhado": 326323.72,
+     "liquidado": 326323.72
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 443056,
+     "atualizada": 262039.39,
+     "empenhado": 262039.39,
+     "liquidado": 262039.39
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 140000,
+     "atualizada": 99192.41,
+     "empenhado": 99190.96,
+     "liquidado": 24280.72
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 68026.14,
+     "atualizada": 62032.27,
+     "empenhado": 62031.56,
+     "liquidado": 62031.56
+    },
+    {
+     "nome": "Habitação",
+     "inicial": 14130,
+     "atualizada": 13712.88,
+     "empenhado": 13712.88,
+     "liquidado": 13712.88
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 9000,
+     "atualizada": 3960.5,
+     "empenhado": 3960,
+     "liquidado": 3960
+    },
+    {
+     "nome": "Ciência e Tecnologia",
+     "inicial": 3240,
+     "atualizada": 1.84
+    }
+   ]
+  },
+  {
+   "ano": 2020,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 217070000,
+    "atualizada": 254470100.1,
+    "empenhado": 246698196.71,
+    "liquidado": 241065148.62
+   },
+   "receita": {
+    "prevista": 217070000,
+    "prevista_atualizada": 217070000,
+    "arrecadada": 246698391.32
+   },
+   "saldo_anos_anteriores": 1515436.04,
+   "funcoes": [
+    {
+     "nome": "Saúde",
+     "inicial": 58344184.21,
+     "atualizada": 84019323.68,
+     "empenhado": 83665665.81,
+     "liquidado": 80739665.58
+    },
+    {
+     "nome": "Educação",
+     "inicial": 60359680.16,
+     "atualizada": 61973538.54,
+     "empenhado": 61578095.44,
+     "liquidado": 61296373.89
+    },
+    {
+     "nome": "Administração",
+     "inicial": 29871657,
+     "atualizada": 33636494.58,
+     "empenhado": 32702457.99,
+     "liquidado": 31954478.91
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 20002100,
+     "atualizada": 25361462.45,
+     "empenhado": 26885891.85,
+     "liquidado": 25998471.79
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 17329859.92,
+     "atualizada": 14605288.54,
+     "empenhado": 14445872.72,
+     "liquidado": 14445872.72
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 9375000,
+     "atualizada": 13561549.88,
+     "empenhado": 8009098.09,
+     "liquidado": 7522393.96
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 7957631.3,
+     "atualizada": 7557631.3,
+     "empenhado": 6112545.71,
+     "liquidado": 6112545.71
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 4602349.07,
+     "atualizada": 6030054.84,
+     "empenhado": 5757824.34,
+     "liquidado": 5454601.3
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 5085000,
+     "atualizada": 3572581.64,
+     "empenhado": 3572581.64,
+     "liquidado": 3572581.64
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 7440,
+     "atualizada": 1585341.39,
+     "empenhado": 1585338.24,
+     "liquidado": 1585338.24
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 829500,
+     "atualizada": 992647.2,
+     "empenhado": 992639.75,
+     "liquidado": 992639.75
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 186000,
+     "atualizada": 795381.74,
+     "empenhado": 795380.81,
+     "liquidado": 795380.81
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 275320,
+     "atualizada": 279412.23,
+     "empenhado": 279412.23,
+     "liquidado": 279412.23
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 267000,
+     "atualizada": 174865.31,
+     "empenhado": 174865.31,
+     "liquidado": 174865.31
+    },
+    {
+     "nome": "Comunicações",
+     "inicial": 152040,
+     "atualizada": 58484.06,
+     "empenhado": 58484.06,
+     "liquidado": 58484.06
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 67450,
+     "atualizada": 50531.55,
+     "empenhado": 50531.55,
+     "liquidado": 50531.55
+    },
+    {
+     "nome": "Habitação",
+     "inicial": 257700,
+     "atualizada": 31511.17,
+     "empenhado": 31511.17,
+     "liquidado": 31511.17
+    },
+    {
+     "nome": "Ciência e Tecnologia",
+     "inicial": 3000
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 2097088.34,
+     "atualizada": 184000
+    }
+   ]
+  },
+  {
+   "ano": 2021,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 226151300,
+    "atualizada": 290491761.51,
+    "empenhado": 280607619.13,
+    "liquidado": 272770929.35
+   },
+   "receita": {
+    "prevista": 226151300,
+    "prevista_atualizada": 226151300,
+    "arrecadada": 269970594.23
+   },
+   "saldo_anos_anteriores": 4415436.04,
+   "funcoes": [
+    {
+     "nome": "Saúde",
+     "inicial": 61579206.02,
+     "atualizada": 99705982.67,
+     "empenhado": 99581962.48,
+     "liquidado": 98206142.56
+    },
+    {
+     "nome": "Educação",
+     "inicial": 59352827.7,
+     "atualizada": 65090162.77,
+     "empenhado": 64550456.39,
+     "liquidado": 63198665.16
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 19727060,
+     "atualizada": 36102375.22,
+     "empenhado": 35582954.46,
+     "liquidado": 32845671.96
+    },
+    {
+     "nome": "Administração",
+     "inicial": 30347000,
+     "atualizada": 32947774.91,
+     "empenhado": 31422717.81,
+     "liquidado": 31119719.36
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 17642313,
+     "atualizada": 14801786.31,
+     "empenhado": 14681809.47,
+     "liquidado": 14681809.47
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 9362000,
+     "atualizada": 14837318.22,
+     "empenhado": 10790132.81,
+     "liquidado": 9750960.27
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 7957631.3,
+     "atualizada": 7957631.3,
+     "empenhado": 6292541.04,
+     "liquidado": 6292541.04
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 6449567.58,
+     "atualizada": 6032045.57,
+     "empenhado": 5978723.37,
+     "liquidado": 5899110.42
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 5023272,
+     "atualizada": 5966255.42,
+     "empenhado": 5966252.9,
+     "liquidado": 5966252.9
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 2651800,
+     "atualizada": 2694981.98,
+     "empenhado": 2690171.23,
+     "liquidado": 2690171.23
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 1955000,
+     "atualizada": 1049669.05,
+     "empenhado": 1040047.26,
+     "liquidado": 90035.07
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 1009900,
+     "atualizada": 1007870.23,
+     "empenhado": 983742.95,
+     "liquidado": 983742.95
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 280000,
+     "atualizada": 408057.59,
+     "empenhado": 400219.3,
+     "liquidado": 400219.3
+    },
+    {
+     "nome": "Ciência e Tecnologia",
+     "inicial": 367000,
+     "atualizada": 258752.38,
+     "empenhado": 258742.08,
+     "liquidado": 258742.08
+    },
+    {
+     "nome": "Comunicações",
+     "inicial": 92540,
+     "atualizada": 167393.67,
+     "empenhado": 167393.67,
+     "liquidado": 167393.67
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 335000,
+     "atualizada": 154467.26,
+     "empenhado": 150500.95,
+     "liquidado": 150500.95
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 86000,
+     "atualizada": 74036.96,
+     "empenhado": 69250.96,
+     "liquidado": 69250.96
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 1933182.4,
+     "atualizada": 1235200
+    }
+   ]
+  },
+  {
+   "ano": 2022,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 274810478.59,
+    "atualizada": 358511508.57,
+    "empenhado": 343047530.14,
+    "liquidado": 334275384.33
+   },
+   "receita": {
+    "prevista": 274810478.59,
+    "prevista_atualizada": 285490478.59,
+    "arrecadada": 320132386.31
+   },
+   "saldo_anos_anteriores": 6765260.96,
+   "funcoes": [
+    {
+     "nome": "Saúde",
+     "inicial": 77329172.28,
+     "atualizada": 112227916.63,
+     "empenhado": 111559454.13,
+     "liquidado": 107668659.93
+    },
+    {
+     "nome": "Educação",
+     "inicial": 75779206.75,
+     "atualizada": 81145260.52,
+     "empenhado": 80053990.02,
+     "liquidado": 78563907.36
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 22752880,
+     "atualizada": 40379715.43,
+     "empenhado": 39970465.52,
+     "liquidado": 39515396.57
+    },
+    {
+     "nome": "Administração",
+     "inicial": 33020060,
+     "atualizada": 38285187.9,
+     "empenhado": 37525819.93,
+     "liquidado": 37238854.14
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 19339558.5,
+     "atualizada": 19712364.93,
+     "empenhado": 19277422.6,
+     "liquidado": 19277422.6
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 12686100,
+     "atualizada": 29263895.09,
+     "empenhado": 19242750.01,
+     "liquidado": 18687865.77
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 7041007.56,
+     "atualizada": 9061148.42,
+     "empenhado": 8960015.46,
+     "liquidado": 8687847.76
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 7581240,
+     "atualizada": 8643311.92,
+     "empenhado": 8612548.72,
+     "liquidado": 8300860.14
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 9420075.5,
+     "atualizada": 9420075.5,
+     "empenhado": 7810150.8,
+     "liquidado": 7810150.8
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 1720050,
+     "atualizada": 2429794.35,
+     "empenhado": 2414463.09,
+     "liquidado": 2404795.05
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 1891230,
+     "atualizada": 2023418.27,
+     "empenhado": 1983740.03,
+     "liquidado": 753993
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 1577814,
+     "atualizada": 1874049.85,
+     "empenhado": 1870205.4,
+     "liquidado": 1807031.78
+    },
+    {
+     "nome": "Essencial à Justiça",
+     "inicial": 813740,
+     "atualizada": 1391692.68,
+     "empenhado": 1387334.85,
+     "liquidado": 1383971.35
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 384040,
+     "atualizada": 806726.13,
+     "empenhado": 797690.31,
+     "liquidado": 764188.24
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 352568,
+     "atualizada": 763901.5,
+     "empenhado": 732997.73,
+     "liquidado": 722722.99
+    },
+    {
+     "nome": "Transporte",
+     "inicial": 312610,
+     "atualizada": 381194.28,
+     "empenhado": 378891.5,
+     "liquidado": 223872.51
+    },
+    {
+     "nome": "Ciência e Tecnologia",
+     "inicial": 327720,
+     "atualizada": 368797.85,
+     "empenhado": 368792.72,
+     "liquidado": 368187.02
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 84270,
+     "atualizada": 100797.32,
+     "empenhado": 100797.32,
+     "liquidado": 95657.32
+    },
+    {
+     "nome": "Direitos da Cidadania",
+     "inicial": 16480
+    },
+    {
+     "nome": "Comunicações",
+     "inicial": 4950
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 2375706,
+     "atualizada": 232260
+    }
+   ]
+  },
+  {
+   "ano": 2023,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 334908630.38,
+    "atualizada": 390222516.04,
+    "empenhado": 380282259.45,
+    "liquidado": 372718869.57
+   },
+   "receita": {
+    "prevista": 334908630.38,
+    "prevista_atualizada": 386496683.31,
+    "arrecadada": 325008637.93
+   },
+   "saldo_anos_anteriores": 3802001.09,
+   "funcoes": [
+    {
+     "nome": "Saúde",
+     "inicial": 88925940.9,
+     "atualizada": 111715593.18,
+     "empenhado": 111233246.28,
+     "liquidado": 107684911.41
+    },
+    {
+     "nome": "Educação",
+     "inicial": 91054022.7,
+     "atualizada": 100940547.06,
+     "empenhado": 100906267.47,
+     "liquidado": 100328276.64
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 25576842.9,
+     "atualizada": 42357580.42,
+     "empenhado": 42306537.25,
+     "liquidado": 40506684.42
+    },
+    {
+     "nome": "Administração",
+     "inicial": 38667000,
+     "atualizada": 41901788.58,
+     "empenhado": 40546697.11,
+     "liquidado": 40289051.03
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 21450800.82,
+     "atualizada": 30068131.08,
+     "empenhado": 23016209.94,
+     "liquidado": 23016209.94
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 28336397,
+     "atualizada": 22490015.18,
+     "empenhado": 22410867.58,
+     "liquidado": 22410867.58
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 9131179.07,
+     "atualizada": 10278170.3,
+     "empenhado": 10274861.82,
+     "liquidado": 10115868.46
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 10215788.9,
+     "atualizada": 10215788.9,
+     "empenhado": 9690124.64,
+     "liquidado": 9562616.33
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 8130710,
+     "atualizada": 9584084.84,
+     "empenhado": 9535277.74,
+     "liquidado": 9475881.84
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 831000,
+     "atualizada": 2584792.88,
+     "empenhado": 2341872.45,
+     "liquidado": 1795531.61
+    },
+    {
+     "nome": "Essencial à Justiça",
+     "inicial": 2143690,
+     "atualizada": 2233327.79,
+     "empenhado": 2233327.79,
+     "liquidado": 2229077.98
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 2620846.97,
+     "atualizada": 1956076.05,
+     "empenhado": 1906434.6,
+     "liquidado": 1887902.93
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 2155290,
+     "atualizada": 1764289.71,
+     "empenhado": 1764289.71,
+     "liquidado": 1688523.41
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 825128.12,
+     "atualizada": 879341.8,
+     "empenhado": 868817.8,
+     "liquidado": 808667.83
+    },
+    {
+     "nome": "Transporte",
+     "inicial": 500600,
+     "atualizada": 458189.97,
+     "empenhado": 458189.97,
+     "liquidado": 446619.92
+    },
+    {
+     "nome": "Ciência e Tecnologia",
+     "inicial": 452900,
+     "atualizada": 398032.78,
+     "empenhado": 398032.78,
+     "liquidado": 143639.49
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 907020,
+     "atualizada": 310288.41,
+     "empenhado": 310288.41,
+     "liquidado": 248491.84
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 82700,
+     "atualizada": 83018.75,
+     "empenhado": 79714.75,
+     "liquidado": 78845.55
+    },
+    {
+     "nome": "Direitos da Cidadania",
+     "inicial": 4000,
+     "atualizada": 1201.36,
+     "empenhado": 1201.36,
+     "liquidado": 1201.36
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 2896773,
+     "atualizada": 2257
+    }
+   ]
+  },
+  {
+   "ano": 2024,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 339031952.71,
+    "atualizada": 409651982.87,
+    "empenhado": 403287651.57,
+    "liquidado": 392385877.08
+   },
+   "receita": {
+    "prevista": 339031952.71,
+    "prevista_atualizada": 386238125.22,
+    "arrecadada": 375266564.71
+   },
+   "saldo_anos_anteriores": 0,
+   "funcoes": [
+    {
+     "nome": "Saúde",
+     "inicial": 96763124.83,
+     "atualizada": 129258467.38,
+     "empenhado": 126557219.16,
+     "liquidado": 120914173.96
+    },
+    {
+     "nome": "Educação",
+     "inicial": 80035554,
+     "atualizada": 98654042.21,
+     "empenhado": 98373224.96,
+     "liquidado": 98280301.22
+    },
+    {
+     "nome": "Administração",
+     "inicial": 37449659.62,
+     "atualizada": 37607961.33,
+     "empenhado": 37468259.61,
+     "liquidado": 37108736.3
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 24267966.47,
+     "atualizada": 35728533.28,
+     "empenhado": 35298145.39,
+     "liquidado": 33068362.72
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 28526840,
+     "atualizada": 34753252.07,
+     "empenhado": 34697359,
+     "liquidado": 34695404.16
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 17992916.61,
+     "atualizada": 23215403.28,
+     "empenhado": 21278306.29,
+     "liquidado": 19914354.83
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 11213194.93,
+     "atualizada": 12586269.83,
+     "empenhado": 12537992.32,
+     "liquidado": 12439700.6
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 10744119.52,
+     "atualizada": 10744119.52,
+     "empenhado": 10255598.54,
+     "liquidado": 10255598.54
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 9517133.2,
+     "atualizada": 9238018.95,
+     "empenhado": 9187870.8,
+     "liquidado": 8806218.93
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 4251103.31,
+     "atualizada": 5692025.1,
+     "empenhado": 5518494.15,
+     "liquidado": 5221009.57
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 3842075.62,
+     "atualizada": 4591886.28,
+     "empenhado": 4574059.71,
+     "liquidado": 4483792.25
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 2617549.77,
+     "atualizada": 2560005.41,
+     "empenhado": 2560005.41,
+     "liquidado": 2438096.73
+    },
+    {
+     "nome": "Essencial à Justiça",
+     "inicial": 2787775.82,
+     "atualizada": 1765943.47,
+     "empenhado": 1765943.47,
+     "liquidado": 1760063.47
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 3865370.56,
+     "atualizada": 1338419.83,
+     "empenhado": 1338419.83,
+     "liquidado": 1288702.98
+    },
+    {
+     "nome": "Ciência e Tecnologia",
+     "inicial": 783597.95,
+     "atualizada": 912867.93,
+     "empenhado": 912867.93,
+     "liquidado": 905781.64
+    },
+    {
+     "nome": "Transporte",
+     "inicial": 390363.5,
+     "atualizada": 795416.93,
+     "empenhado": 795416.93,
+     "liquidado": 665962.1
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 551825,
+     "atualizada": 99222.99,
+     "empenhado": 98144.99,
+     "liquidado": 69294
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 73135,
+     "atualizada": 73627.08,
+     "empenhado": 70323.08,
+     "liquidado": 70323.08
+    },
+    {
+     "nome": "Direitos da Cidadania",
+     "inicial": 857
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 3357790,
+     "atualizada": 36500
+    }
+   ]
+  },
+  {
+   "ano": 2025,
+   "bimestre": 6,
+   "ano_fechado": true,
+   "despesa": {
+    "inicial": 398802305.24,
+    "atualizada": 439142747.67,
+    "empenhado": 427055372.44,
+    "liquidado": 410877992.14
+   },
+   "receita": {
+    "prevista": 398802305.24,
+    "prevista_atualizada": 411259083.82,
+    "arrecadada": 395094792.47
+   },
+   "saldo_anos_anteriores": 0,
+   "funcoes": [
+    {
+     "nome": "Saúde",
+     "inicial": 125002206.59,
+     "atualizada": 139563287.89,
+     "empenhado": 138391073.63,
+     "liquidado": 129230625.7
+    },
+    {
+     "nome": "Educação",
+     "inicial": 94418974.37,
+     "atualizada": 100468234.04,
+     "empenhado": 100083766.72,
+     "liquidado": 99525419.83
+    },
+    {
+     "nome": "Administração",
+     "inicial": 36074178.67,
+     "atualizada": 44621486,
+     "empenhado": 41583131.32,
+     "liquidado": 39751436.05
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 30410352.37,
+     "atualizada": 42006049.54,
+     "empenhado": 40601176.9,
+     "liquidado": 39087150.02
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 37736746.88,
+     "atualizada": 28351391.33,
+     "empenhado": 27932570.77,
+     "liquidado": 27923991.83
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 22483306,
+     "atualizada": 22633306,
+     "empenhado": 19030801.34,
+     "liquidado": 17426342.68
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 12609196.3,
+     "atualizada": 15846040.09,
+     "empenhado": 15714303.82,
+     "liquidado": 15428932.63
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 11133809.11,
+     "atualizada": 13098598.95,
+     "empenhado": 12070255.99,
+     "liquidado": 12070255.99
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 9311232.94,
+     "atualizada": 10801803.72,
+     "empenhado": 10771803.72,
+     "liquidado": 10494457.29
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 4268438.42,
+     "atualizada": 5691956.75,
+     "empenhado": 5676310.73,
+     "liquidado": 5417942.82
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 2623873.6,
+     "atualizada": 4314885.71,
+     "empenhado": 4187972.22,
+     "liquidado": 4144733.01
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 2387412.24,
+     "atualizada": 3787279.78,
+     "empenhado": 3787279.76,
+     "liquidado": 3759863.72
+    },
+    {
+     "nome": "Essencial à Justiça",
+     "inicial": 1743558.38,
+     "atualizada": 1651439.89,
+     "empenhado": 1651439.89,
+     "liquidado": 1647012.39
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 1911173.16,
+     "atualizada": 1559655.3,
+     "empenhado": 1558757.1,
+     "liquidado": 1524284.26
+    },
+    {
+     "nome": "Direitos da Cidadania",
+     "inicial": 4090,
+     "atualizada": 1301290.86,
+     "empenhado": 1300440.86,
+     "liquidado": 1277326.2
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 1313256.5,
+     "atualizada": 1647519.56,
+     "empenhado": 1239317.46,
+     "liquidado": 919467.36
+    },
+    {
+     "nome": "Ciência e Tecnologia",
+     "inicial": 985248.28,
+     "atualizada": 862179.45,
+     "empenhado": 862179.45,
+     "liquidado": 823463.69
+    },
+    {
+     "nome": "Transporte",
+     "inicial": 553732.13,
+     "atualizada": 515356.51,
+     "empenhado": 515356.51,
+     "liquidado": 351400.8
+    },
+    {
+     "nome": "Defesa Nacional",
+     "inicial": 142417.74,
+     "atualizada": 100726.3,
+     "empenhado": 97434.25,
+     "liquidado": 73885.87
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 3689101.56,
+     "atualizada": 320260
+    }
+   ]
+  },
+  {
+   "ano": 2026,
+   "bimestre": 5,
+   "ano_fechado": false,
+   "despesa": {
+    "inicial": 422829155.53,
+    "atualizada": 528364989.99,
+    "empenhado": 406860811.97,
+    "liquidado": 354711940.97
+   },
+   "receita": {
+    "prevista": 422829155.53,
+    "prevista_atualizada": 422829155.53,
+    "arrecadada": 356130457.03
+   },
+   "saldo_anos_anteriores": 2634610.4,
+   "funcoes": [
+    {
+     "nome": "Saúde",
+     "inicial": 126546966.43,
+     "atualizada": 154553093.65,
+     "empenhado": 138087570.85,
+     "liquidado": 120497769.76
+    },
+    {
+     "nome": "Educação",
+     "inicial": 104715215.6,
+     "atualizada": 107696869.52,
+     "empenhado": 89969825.66,
+     "liquidado": 82220783.94
+    },
+    {
+     "nome": "Administração",
+     "inicial": 44778232.25,
+     "atualizada": 45985731.3,
+     "empenhado": 38719410.02,
+     "liquidado": 34306456.01
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 34896778.16,
+     "atualizada": 92204582.26,
+     "empenhado": 38152256.98,
+     "liquidado": 32024446.96
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 23405000,
+     "atualizada": 33293804.07,
+     "empenhado": 19725443.87,
+     "liquidado": 16223183.3
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 17793530,
+     "atualizada": 17651049.92,
+     "empenhado": 17418126.4,
+     "liquidado": 15331705.37
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 15045998.9,
+     "atualizada": 16512684.14,
+     "empenhado": 15020319.15,
+     "liquidado": 13689223.23
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 14214220.72,
+     "atualizada": 14214220.72,
+     "empenhado": 11425489.25,
+     "liquidado": 10657011.39
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 9721105.3,
+     "atualizada": 10738373.55,
+     "empenhado": 9576452.27,
+     "liquidado": 8697976.09
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 4118320,
+     "atualizada": 6226611.24,
+     "empenhado": 5639271.63,
+     "liquidado": 4202329
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 2254300,
+     "atualizada": 6245047.3,
+     "empenhado": 5624656.92,
+     "liquidado": 1239708.3
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 6158400.6,
+     "atualizada": 6579800.6,
+     "empenhado": 5323517.67,
+     "liquidado": 4907750.7
+    },
+    {
+     "nome": "Direitos da Cidadania",
+     "inicial": 5384892.27,
+     "atualizada": 6705248.24,
+     "empenhado": 3988867.48,
+     "liquidado": 3618439
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 4043285.3,
+     "atualizada": 3947770,
+     "empenhado": 3437229.84,
+     "liquidado": 3041883.99
+    },
+    {
+     "nome": "Transporte",
+     "inicial": 1523700,
+     "atualizada": 2157387,
+     "empenhado": 2006849.4,
+     "liquidado": 1407149.04
+    },
+    {
+     "nome": "Essencial à Justiça",
+     "inicial": 1491410,
+     "atualizada": 1604785,
+     "empenhado": 1471148.36,
+     "liquidado": 1444973.67
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 2544140,
+     "atualizada": 1707911.48,
+     "empenhado": 1274376.22,
+     "liquidado": 1201151.22
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 4193660,
+     "atualizada": 340020
+    }
+   ]
+  }
+ ],
+ "projetos": [
+  {
+   "ano": 2027,
+   "projeto": "PL 149/2026",
+   "situacao": "Em votação na Câmara (sessão extraordinária de 21/12/2026)",
+   "total": 445460071.44,
+   "fonte": "Projeto de lei enviado pela Prefeitura em 30/09/2026 (Câmara Sem Papel, processo 1725/2026)",
+   "funcoes": [
+    {
+     "nome": "Saúde",
+     "inicial": 129901083.58
+    },
+    {
+     "nome": "Educação",
+     "inicial": 111701477.29
+    },
+    {
+     "nome": "Administração",
+     "inicial": 47221235.87
+    },
+    {
+     "nome": "Urbanismo",
+     "inicial": 38454960.7
+    },
+    {
+     "nome": "Saneamento",
+     "inicial": 26588000.0
+    },
+    {
+     "nome": "Encargos Especiais",
+     "inicial": 23060320.0
+    },
+    {
+     "nome": "Assistência Social",
+     "inicial": 15615245.59
+    },
+    {
+     "nome": "Legislativa",
+     "inicial": 14996002.86
+    },
+    {
+     "nome": "Segurança Pública",
+     "inicial": 9511686.0
+    },
+    {
+     "nome": "Reserva de Contingência",
+     "inicial": 8948663.55
+    },
+    {
+     "nome": "Desporto e Lazer",
+     "inicial": 5155804.0
+    },
+    {
+     "nome": "Trabalho",
+     "inicial": 3254290.0
+    },
+    {
+     "nome": "Direitos da Cidadania",
+     "inicial": 3019386.0
+    },
+    {
+     "nome": "Cultura",
+     "inicial": 2556934.0
+    },
+    {
+     "nome": "Transporte",
+     "inicial": 1633758.0
+    },
+    {
+     "nome": "Essencial à Justiça",
+     "inicial": 1448470.0
+    },
+    {
+     "nome": "Gestão Ambiental",
+     "inicial": 1429084.0
+    },
+    {
+     "nome": "Comércio e Serviços",
+     "inicial": 963670.0
+    }
+   ]
+  }
+ ]
+}

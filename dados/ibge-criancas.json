@@ -1,0 +1,12 @@
+{
+ "fonte": "IBGE, Censo Demográfico 2022 (tabela 9514)",
+ "ano": 2022,
+ "idades": {
+  "Menos de 1 ano": 791,
+  "1 ano": 816,
+  "2 anos": 838,
+  "3 anos": 869,
+  "4 anos": 857,
+  "5 anos": 831
+ }
+}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Orçamento · Observatório Cidadão de Cruzeiro</title>
+<meta name="description" content="O orçamento de Cruzeiro ano a ano: o que a lei aprovada pela Câmara previa e o que a Prefeitura gastou de fato, por área.">
+<link rel="icon" type="image/png" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css?v=__V__">
+<script>
+/* Se o navegador mostrar uma versão guardada do site, recarrega com a nova. */
+(function(){var v='__V__';if(v.indexOf('__')===0)return;
+fetch('versao.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(n){n=n.trim();
+if(n&&n!==v&&sessionStorage.getItem('rec')!==n){try{sessionStorage.setItem('rec',n)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toString());}}).catch(function(){});})();
+</script>
+</head>
+<body>
+
+<header>
+<div class="wrap top">
+<a class="marca" href="./"><img src="assets/icone.png" alt=""><span>Observatório Cidadão<br>de Cruzeiro</span></a>
+<nav aria-label="Principal" class="nav-grupos">
+<div class="ng"><span class="ng-rot">Órgãos</span><a href="prefeitura.html">Prefeitura</a><a href="index.html#orgaos">SAAE</a><a href="index.html#orgaos">Câmara</a><a href="index.html#orgaos">ESC</a></div>
+<div class="ng"><span class="ng-rot">Temas</span><a href="orcamento.html" aria-current="page">Orçamento</a><a href="educacao.html">Educação</a><span class="ng-breve" title="Em breve">Saúde</span><span class="ng-breve" title="Em breve">Obras</span></div>
+<div class="ng"><span class="ng-rot">Acompanhamento</span><a href="licitacoes.html">Licitações</a><a href="casos.html">Casos</a><a href="controle.html">MP e TCE</a><a href="agenda.html">Agenda</a><a class="btn" href="index.html#observador">Seja um observador</a></div>
+</nav>
+</div>
+</header>
+
+<section class="hero hero-painel hero-foto" style="--foto:url(img/topo-prefeitura.jpg)">
+<div class="wrap">
+<div class="hero-txt">
+<p class="eyebrow-claro">Orçamento municipal</p>
+<h1>O que a lei previa e o que foi gasto</h1>
+<p>Todo ano a Câmara aprova a lei do orçamento: quanto a cidade espera arrecadar e quanto pode gastar em cada área. Aqui comparamos, ano a ano, o que estava na lei com o que a Prefeitura gastou de fato no fim do ano.</p>
+</div>
+<a class="hero-logo" href="./" aria-label="Início"><img src="assets/icone.png" alt=""></a>
+</div>
+</section>
+
+<main>
+<section class="wrap" aria-label="Aviso">
+<div class="aviso-anos"><b>Como ler.</b> <b>Previsto na lei</b> é o valor aprovado pela Câmara antes do ano começar. Ao longo do ano a Prefeitura muda esse orçamento, por decreto e por novas leis (os chamados créditos adicionais); o resultado é o <b>autorizado depois das alterações</b>. <b>Gasto</b> é o que foi empenhado, ou seja, a despesa que a Prefeitura assumiu no ano. Valores de todo o município (Prefeitura, Câmara, SAAE e ESC), sem correção pela inflação.</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-res" id="resumo">
+<h2 id="t-res">Resumo <span class="selo-ano" id="res-ano"></span></h2>
+<div class="kpis" id="kpis-orc"></div>
+<div class="destaque-orc" id="dest-orc"></div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-anos" id="anos">
+<h2 id="t-anos">Ano a ano</h2>
+<p class="sub">Para cada ano: o que a lei previa, quanto ficou autorizado depois das alterações e quanto foi gasto. O traço preto é o que a cidade arrecadou. Quando a barra verde passa do traço, a cidade gastou mais do que arrecadou naquele ano.</p>
+<div class="leg-orc"><span class="lc-item"><span class="lq" style="background:#D4A72C"></span>Previsto na lei</span><span class="lc-item"><span class="lq" style="background:#3E7CC4"></span>Autorizado depois das alterações</span><span class="lc-item"><span class="lq" style="background:#237A16"></span>Gasto (empenhado)</span><span class="lc-item"><span class="lq lq-traco"></span>Arrecadado</span></div>
+<div id="graf-orc" class="graf-orc"></div>
+<div class="tabela-box"><table class="tabela tabela-orc">
+<thead><tr><th>Ano</th><th class="r">Previsto na lei</th><th class="r">Alterações no ano</th><th class="r">Gasto</th><th class="r">Gasto x lei</th><th class="r">Arrecadado</th><th class="r">Arrecadado − gasto</th></tr></thead>
+<tbody id="tab-anos"></tbody></table></div>
+<p class="nota-mini"><span class="lc-item"><span class="lc lc-alerta"></span>déficit no ano, ou orçamento alterado em mais de 20%</span><span class="lc-item"><span class="lc lc-atencao"></span>orçamento alterado entre 10% e 20%</span></p>
+<div class="explica"><b>Gastar mais do que arrecadou é sempre irregular?</b> Não necessariamente. Uma parte pode ser coberta por dinheiro que sobrou de anos anteriores (mostramos esse valor quando a Prefeitura o informa). Mas, quando isso se repete ano após ano, a conta vira dívida e restos a pagar para o ano seguinte. O Tribunal de Contas acompanha esse resultado: veja os apontamentos na página <a href="controle.html#tce">MP e TCE</a>.</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-area" id="areas">
+<h2 id="t-area">Por área</h2>
+<p class="sub">Escolha o ano para ver, em cada área, o que estava na lei e quanto foi gasto. Áreas que gastaram muito mais do que a lei previa aparecem em destaque: é ali que o orçamento aprovado pela Câmara foi mais mudado.</p>
+<div class="filtros"><label>Ano<select id="sel-ano"></select></label></div>
+<div class="tabela-box"><table class="tabela tabela-orc">
+<thead id="th-area"></thead><tbody id="tab-area"></tbody></table></div>
+<p class="nota-mini" id="nota-area"></p>
+</section>
+
+<section class="wrap sec" id="fonte">
+<h2>De onde vêm os números</h2>
+<p class="sub">Relatório Resumido da Execução Orçamentária (RREO), que a própria Prefeitura entrega a cada dois meses ao Tesouro Nacional e que fica público no SICONFI. Usamos o relatório do último bimestre de cada ano, que fecha o ano. O ano corrente mostra o último bimestre entregue e é atualizado automaticamente quando sai um novo. O orçamento do ano seguinte, enquanto não vira lei, vem do projeto enviado à Câmara.</p>
+<p class="nota-mini" id="nota-fonte"></p>
+</section>
+<script src="assets/orcamento.js?v=__V__"></script>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="col">
+<img src="assets/logo.png" alt="Observatório Cidadão de Cruzeiro">
+<span>Iniciativa cidadã independente. Sem vínculo com a Prefeitura nem com a Câmara.</span>
+</div>
+<div class="links">
+<a href="#fonte">Como fazemos</a>
+<a class="social" href="https://instagram.com/observatoriocruzeiro" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>@observatoriocruzeiro</span></a>
+</div>
+</div>
+</footer>
+
+</body>
+</html>

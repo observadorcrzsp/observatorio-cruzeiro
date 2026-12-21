@@ -365,3 +365,13 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .cal-dia{background:#fff;border:1px solid #EEE9E3;border-radius:8px;min-height:52px;padding:4px;font-size:13px}
 .cal-dia.hoje{border:2px solid var(--verde)}
 .cal-dia i{display:inline-block;width:8px;height:8px;border-radius:50%;margin:2px 2px 0 0}
+/* Orçamento */
+.leg-orc{display:flex;flex-wrap:wrap;gap:6px 0;margin:4px 0 10px;font-size:14px}
+.lq{display:inline-block;width:14px;height:14px;border-radius:3px}.lq-traco{height:3px;width:18px;background:#151515;border-radius:0}
+.graf-orc{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:16px 12px 10px;overflow-x:auto}
+.graf-orc svg{min-width:640px;display:block}
+.g-ano{outline:none}.g-ano:hover rect,.g-ano:focus rect{fill:rgba(0,0,0,.04)}
+.tabela-orc td small{color:var(--muted);font-weight:400;font-size:12px}
+.lin-projeto td{background:#FFF9EC}
+.explica-alerta{border:2px solid #d9534f;background:#fff6f5}
+.destaque-orc:empty{display:none}
