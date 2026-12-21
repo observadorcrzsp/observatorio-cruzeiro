@@ -110,7 +110,7 @@ def camara():
         if k in vistos:
             continue
         vistos.add(k)
-        out.append({"data": d.isoformat(), "hora": "", "titulo": f"{n}ª Sessão {tp.capitalize()} da Câmara", "tipo": "Câmara",
+        out.append({"data": d.isoformat(), "hora": "18:00" if d.weekday() == 0 and tp.lower().startswith("ordin") else "", "titulo": f"{n}ª Sessão {tp.capitalize()} da Câmara", "tipo": "Câmara",
                     "orgao": "Câmara Municipal", "local": "Câmara Municipal – Av. Major Novaes, 499, Centro", "link": CAMARA,
                     "fonte": "Ordem do Dia – site da Câmara", "data_confirmada": True})
     return out
