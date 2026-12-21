@@ -106,3 +106,50 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# ---- Origem do dinheiro gasto em cada área (arquivos do TCE-SP) ----
+def _grupo_fonte(f):
+    f = f.upper()
+    if f.startswith("TESOURO"):
+        return "livre"
+    if "EMENDA" in f:
+        return "emendas"
+    if "OPERA" in f and "CR" in f:
+        return "emprestimo"
+    if "ADMINISTRA" in f and "INDIRETA" in f:
+        return "indireta"
+    return "repasses"
+
+
+def _chave(s):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", s.upper().strip()) if unicodedata.category(c) != "Mn")
+
+
+def fontes(pasta):
+    """Lê despesas-cruzeiro-AAAA.csv do TCE e grava dados/orcamento-fontes.json:
+    gasto (empenhado) de cada área separado pela origem do dinheiro."""
+    import csv
+    import re
+    destino = os.path.join(RAIZ, "dados", "orcamento-fontes.json")
+    try:
+        saida = json.load(open(destino, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        saida = {}
+    for n in os.listdir(pasta):
+        m = re.match(r"despesas-cruzeiro-(\d{4})\.csv$", n)
+        if not m:
+            continue
+        por, mes = {}, 0
+        with open(os.path.join(pasta, n), encoding="latin-1") as fh:
+            for x in csv.DictReader(fh, delimiter=";"):
+                if x["tp_despesa"] not in ("Empenhado", "Reforço", "Anulação"):
+                    continue
+                v = float(x["vl_despesa"].replace(",", ".")) * (-1 if x["tp_despesa"] == "Anulação" else 1)
+                f = por.setdefault(_chave(x["ds_funcao_governo"]), {})
+                g = _grupo_fonte(x["ds_fonte_recurso"])
+                f[g] = f.get(g, 0) + v
+                mes = max(mes, int(x["mes_referencia"]))
+        saida[m.group(1)] = {"ate_mes": mes, "funcoes": {k: {g: round(v, 2) for g, v in d.items()} for k, d in por.items()}}
+    json.dump(saida, open(destino, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

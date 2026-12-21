@@ -377,6 +377,11 @@ def atualizar(anos):
 
 
 def processar_pasta(pasta):
+    try:
+        import orcamento
+        orcamento.fontes(pasta)
+    except Exception as e:  # noqa: BLE001
+        print(f"orcamento (fontes): {e}", file=sys.stderr)
     anos = sorted({int(m.group(1)) for n in os.listdir(pasta) for m in [re.match(r"despesas-cruzeiro-(\d{4})\.csv$", n)] if m})
     try:
         with open(os.path.join(SAIDA, "educacao-anos.json"), encoding="utf-8") as fh:

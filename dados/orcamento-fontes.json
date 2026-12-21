@@ -1,0 +1,475 @@
+{
+ "2021": {
+  "ate_mes": 12,
+  "funcoes": {
+   "ENCARGOS ESPECIAIS": {
+    "livre": 14401699.77,
+    "indireta": 280109.7
+   },
+   "ADMINISTRACAO": {
+    "livre": 23161012.05,
+    "repasses": 344552.58,
+    "indireta": 7917153.18
+   },
+   "URBANISMO": {
+    "livre": 25978389.23,
+    "emprestimo": 4842248.14,
+    "repasses": 1651528.12,
+    "indireta": 3110788.97
+   },
+   "ASSISTENCIA SOCIAL": {
+    "livre": 4861332.73,
+    "repasses": 1117390.64
+   },
+   "EDUCACAO": {
+    "repasses": 46425120.78,
+    "livre": 13346707.93,
+    "indireta": 4357974.08,
+    "emprestimo": 420653.6
+   },
+   "SAUDE": {
+    "livre": 55496600.1,
+    "repasses": 44085362.38,
+    "emprestimo": 0.0
+   },
+   "GESTAO AMBIENTAL": {
+    "livre": 2690171.23
+   },
+   "SEGURANCA PUBLICA": {
+    "livre": 5966252.9
+   },
+   "LEGISLATIVA": {
+    "livre": 6292541.44
+   },
+   "SANEAMENTO": {
+    "indireta": 10790132.81
+   },
+   "CULTURA": {
+    "livre": 400219.3
+   },
+   "DEFESA NACIONAL": {
+    "livre": 69250.96
+   },
+   "TRABALHO": {
+    "livre": 983742.95
+   },
+   "COMERCIO E SERVICOS": {
+    "repasses": 950012.19,
+    "livre": 90035.07
+   },
+   "DESPORTO E LAZER": {
+    "livre": 150500.95
+   },
+   "CIENCIA E TECNOLOGIA": {
+    "livre": 258742.08
+   },
+   "COMUNICACOES": {
+    "livre": 167393.67
+   }
+  }
+ },
+ "2026": {
+  "ate_mes": 10,
+  "funcoes": {
+   "ADMINISTRACAO": {
+    "livre": 30981158.44,
+    "indireta": 7721747.31,
+    "repasses": 5898.13,
+    "emendas": 10606.14
+   },
+   "ENCARGOS ESPECIAIS": {
+    "livre": 16547931.98,
+    "indireta": 870194.42
+   },
+   "URBANISMO": {
+    "livre": 34644176.95,
+    "emprestimo": 2166007.27,
+    "repasses": 1342072.76
+   },
+   "ASSISTENCIA SOCIAL": {
+    "livre": 13042642.93,
+    "repasses": 1775349.9,
+    "emendas": 202326.32
+   },
+   "EDUCACAO": {
+    "livre": 31692003.5,
+    "repasses": 58268172.84,
+    "indireta": 9649.32
+   },
+   "SAUDE": {
+    "livre": 76915041.11,
+    "repasses": 60616810.27,
+    "emendas": 555719.47
+   },
+   "GESTAO AMBIENTAL": {
+    "livre": 1274376.22
+   },
+   "TRABALHO": {
+    "livre": 3437229.84,
+    "emendas": 0.0
+   },
+   "SEGURANCA PUBLICA": {
+    "livre": 9127315.57,
+    "repasses": 399361.4,
+    "emendas": 49775.3
+   },
+   "TRANSPORTE": {
+    "livre": 2006849.4
+   },
+   "CULTURA": {
+    "livre": 5040409.33,
+    "emendas": 175000.0,
+    "repasses": 423862.3
+   },
+   "DESPORTO E LAZER": {
+    "livre": 5198742.37,
+    "emendas": 124775.3
+   },
+   "LEGISLATIVA": {
+    "livre": 11425489.25
+   },
+   "SANEAMENTO": {
+    "indireta": 18813888.56,
+    "repasses": 911555.31
+   },
+   "COMERCIO E SERVICOS": {
+    "livre": 1259934.55,
+    "repasses": 4364722.37
+   },
+   "ESSENCIAL A JUSTICA": {
+    "livre": 1471148.36
+   },
+   "DIREITOS DA CIDADANIA": {
+    "livre": 1713936.93,
+    "repasses": 2274930.55
+   }
+  }
+ },
+ "2024": {
+  "ate_mes": 12,
+  "funcoes": {
+   "ADMINISTRACAO": {
+    "livre": 27727366.59,
+    "indireta": 9740893.02
+   },
+   "ENCARGOS ESPECIAIS": {
+    "livre": 34274678.16,
+    "indireta": 422680.84
+   },
+   "CIENCIA E TECNOLOGIA": {
+    "livre": 912867.93
+   },
+   "URBANISMO": {
+    "livre": 32425940.9,
+    "repasses": 2442652.05,
+    "emendas": 429552.44
+   },
+   "ASSISTENCIA SOCIAL": {
+    "livre": 10549879.9,
+    "repasses": 1772611.92,
+    "emendas": 215500.5
+   },
+   "CULTURA": {
+    "livre": 4760430.87,
+    "emendas": 62717.88,
+    "repasses": 695345.4
+   },
+   "DESPORTO E LAZER": {
+    "livre": 4190037.88,
+    "emendas": 384021.83
+   },
+   "EDUCACAO": {
+    "livre": 41935224.91,
+    "repasses": 56314488.38,
+    "indireta": 29448.78,
+    "emendas": 94062.89
+   },
+   "SAUDE": {
+    "repasses": 52712949.98,
+    "livre": 72735521.61,
+    "emendas": 1108747.57
+   },
+   "ESSENCIAL A JUSTICA": {
+    "livre": 1765943.47
+   },
+   "GESTAO AMBIENTAL": {
+    "livre": 1338419.83,
+    "repasses": 0.0
+   },
+   "TRABALHO": {
+    "livre": 2430363.96,
+    "emendas": 129641.45
+   },
+   "SEGURANCA PUBLICA": {
+    "livre": 8942438.77,
+    "repasses": 245432.03
+   },
+   "TRANSPORTE": {
+    "livre": 795416.93
+   },
+   "LEGISLATIVA": {
+    "livre": 10255598.54
+   },
+   "SANEAMENTO": {
+    "indireta": 18235195.8,
+    "repasses": 3043110.49
+   },
+   "DEFESA NACIONAL": {
+    "livre": 70323.08
+   },
+   "COMERCIO E SERVICOS": {
+    "livre": 78222.99,
+    "emendas": 19922.0
+   },
+   "DIREITOS DA CIDADANIA": {
+    "livre": 0.0
+   }
+  }
+ },
+ "2025": {
+  "ate_mes": 12,
+  "funcoes": {
+   "ADMINISTRACAO": {
+    "livre": 32773101.19,
+    "indireta": 8810030.13
+   },
+   "ENCARGOS ESPECIAIS": {
+    "livre": 27462494.63,
+    "indireta": 470076.14
+   },
+   "URBANISMO": {
+    "livre": 34027573.11,
+    "repasses": 523634.3,
+    "emendas": 50000.0,
+    "emprestimo": 5999969.49
+   },
+   "ASSISTENCIA SOCIAL": {
+    "livre": 11870107.86,
+    "repasses": 3474578.08,
+    "emendas": 369617.88
+   },
+   "CULTURA": {
+    "livre": 3979607.08,
+    "repasses": 170807.47,
+    "emendas": 37557.67
+   },
+   "CIENCIA E TECNOLOGIA": {
+    "livre": 862179.45
+   },
+   "DESPORTO E LAZER": {
+    "livre": 5115862.41,
+    "emendas": 560448.32
+   },
+   "EDUCACAO": {
+    "livre": 40955654.92,
+    "repasses": 59028532.7,
+    "indireta": 19176.34,
+    "emendas": 80402.76
+   },
+   "SAUDE": {
+    "livre": 78288562.23,
+    "repasses": 58285632.4,
+    "emendas": 1816879.0
+   },
+   "ESSENCIAL A JUSTICA": {
+    "livre": 1651439.89
+   },
+   "GESTAO AMBIENTAL": {
+    "livre": 1558757.1,
+    "repasses": 0.0
+   },
+   "TRABALHO": {
+    "livre": 3693406.94,
+    "emendas": 93872.82
+   },
+   "SEGURANCA PUBLICA": {
+    "livre": 10439679.47,
+    "repasses": 332124.25
+   },
+   "DEFESA NACIONAL": {
+    "livre": 67422.3,
+    "emendas": 30011.95
+   },
+   "LEGISLATIVA": {
+    "livre": 12070255.99
+   },
+   "SANEAMENTO": {
+    "indireta": 18176469.29,
+    "repasses": 854332.05
+   },
+   "TRANSPORTE": {
+    "livre": 515356.51
+   },
+   "DIREITOS DA CIDADANIA": {
+    "livre": 1300440.86
+   },
+   "COMERCIO E SERVICOS": {
+    "livre": 968056.33,
+    "repasses": 271261.13
+   }
+  }
+ },
+ "2023": {
+  "ate_mes": 12,
+  "funcoes": {
+   "ADMINISTRACAO": {
+    "livre": 32825255.4,
+    "indireta": 7721441.71
+   },
+   "ENCARGOS ESPECIAIS": {
+    "livre": 21899748.18,
+    "indireta": 511119.4
+   },
+   "URBANISMO": {
+    "livre": 31254905.44,
+    "repasses": 10596859.25,
+    "emprestimo": 286596.6,
+    "emendas": 168175.96
+   },
+   "ASSISTENCIA SOCIAL": {
+    "livre": 8498737.35,
+    "repasses": 1596193.06,
+    "emendas": 179931.41
+   },
+   "EDUCACAO": {
+    "livre": 45048584.91,
+    "repasses": 55702008.96,
+    "indireta": 83678.22,
+    "emendas": 71995.38
+   },
+   "CULTURA": {
+    "livre": 1801032.27,
+    "emendas": 12500.0,
+    "repasses": 528340.18
+   },
+   "SAUDE": {
+    "livre": 74112934.99,
+    "repasses": 36384481.76,
+    "emendas": 735829.53
+   },
+   "GESTAO AMBIENTAL": {
+    "livre": 1764289.71
+   },
+   "TRABALHO": {
+    "livre": 1866434.6,
+    "emendas": 40000.0
+   },
+   "SEGURANCA PUBLICA": {
+    "livre": 9208321.37,
+    "repasses": 326956.37
+   },
+   "TRANSPORTE": {
+    "livre": 458189.97
+   },
+   "LEGISLATIVA": {
+    "livre": 9690124.64
+   },
+   "SANEAMENTO": {
+    "indireta": 19544508.27,
+    "repasses": 3471701.67
+   },
+   "DESPORTO E LAZER": {
+    "livre": 648600.36,
+    "emendas": 220217.44
+   },
+   "ESSENCIAL A JUSTICA": {
+    "livre": 2233327.79
+   },
+   "CIENCIA E TECNOLOGIA": {
+    "livre": 398032.78
+   },
+   "COMERCIO E SERVICOS": {
+    "livre": 290288.41,
+    "emendas": 20000.0
+   },
+   "DEFESA NACIONAL": {
+    "livre": 78018.75,
+    "emendas": 1696.0
+   },
+   "DIREITOS DA CIDADANIA": {
+    "livre": 1201.36
+   }
+  }
+ },
+ "2022": {
+  "ate_mes": 12,
+  "funcoes": {
+   "ADMINISTRACAO": {
+    "livre": 27719755.85,
+    "indireta": 9637358.69,
+    "repasses": 168705.39
+   },
+   "ENCARGOS ESPECIAIS": {
+    "livre": 18612799.25,
+    "indireta": 527920.91,
+    "repasses": 136702.44
+   },
+   "URBANISMO": {
+    "livre": 29075566.7,
+    "repasses": 10440507.77,
+    "emendas": 164391.05,
+    "emprestimo": 290000.0
+   },
+   "ASSISTENCIA SOCIAL": {
+    "livre": 6991177.66,
+    "repasses": 1655266.8,
+    "emendas": 313571.0
+   },
+   "CULTURA": {
+    "livre": 792690.31,
+    "emendas": 5000.0
+   },
+   "EDUCACAO": {
+    "livre": 20999102.69,
+    "repasses": 53792040.38,
+    "indireta": 4514932.55,
+    "emprestimo": 697680.0,
+    "emendas": 50234.4
+   },
+   "SAUDE": {
+    "livre": 65967853.75,
+    "repasses": 42865351.94,
+    "emendas": 2726248.44
+   },
+   "COMERCIO E SERVICOS": {
+    "livre": 743993.0,
+    "repasses": 1229747.03,
+    "emendas": 10000.0
+   },
+   "CIENCIA E TECNOLOGIA": {
+    "livre": 368792.72
+   },
+   "GESTAO AMBIENTAL": {
+    "livre": 1870205.4
+   },
+   "SEGURANCA PUBLICA": {
+    "livre": 7879893.27,
+    "repasses": 732655.45
+   },
+   "TRANSPORTE": {
+    "livre": 378891.5
+   },
+   "LEGISLATIVA": {
+    "livre": 7810150.8
+   },
+   "SANEAMENTO": {
+    "indireta": 16863153.87,
+    "repasses": 2379596.14
+   },
+   "ESSENCIAL A JUSTICA": {
+    "livre": 1387334.85
+   },
+   "TRABALHO": {
+    "livre": 2414463.09
+   },
+   "DEFESA NACIONAL": {
+    "livre": 100797.32
+   },
+   "DESPORTO E LAZER": {
+    "livre": 456486.84,
+    "emendas": 76510.89,
+    "repasses": 200000.0
+   }
+  }
+ }
+}

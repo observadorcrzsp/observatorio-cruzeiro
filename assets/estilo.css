@@ -375,3 +375,4 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .lin-projeto td{background:#FFF9EC}
 .explica-alerta{border:2px solid #d9534f;background:#fff6f5}
 .destaque-orc:empty{display:none}
+.orig{min-width:160px}.orig-bar{display:flex;height:10px;border-radius:3px;overflow:hidden;gap:2px;background:#fff;margin:5px 0 3px}.orig-bar span{display:block;height:100%}.orig small{display:block}
