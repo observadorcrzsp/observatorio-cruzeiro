@@ -343,3 +343,4 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .dot-g{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
 .lista-num{list-style:none;padding:0;margin:4px 0}.lista-num li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #EEE9E3}.lista-num li.tot{font-weight:700;border-bottom:0}
 #fg-edu .dest-num{text-align:left}#fg-edu .dest-num b{color:var(--tinta)}#fg-edu .dest-num span{color:var(--muted)}
+#tab-escola-censo .esc-det td{white-space:normal}.ficha{overflow-wrap:anywhere}.ficha h4 small{white-space:normal}

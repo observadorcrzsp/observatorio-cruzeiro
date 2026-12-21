@@ -2,15 +2,21 @@
  "fonte": "INEP — Censo Escolar 2025 (microdados: tabelas de escola, matrícula, turma, docente e gestor escolar)",
  "ano": 2025,
  "rede": {
-  "alunos": 6673,
+  "alunos": 6608,
   "creche": 1049,
   "pre": 1228,
   "ai": 2826,
   "af": 1505,
-  "eja": 65,
+  "eja": {
+   "alunos": 65,
+   "turmas": 5,
+   "escolas": [
+    "ESCOLA MUNICIPAL PROFESSOR ANTONIO VICENTE DA SILVA BUENO"
+   ]
+  },
   "integral": 1462,
-  "especial": 348,
-  "turmas": 343,
+  "especial": 344,
+  "turmas": 338,
   "professores_censo": 549,
   "salas": 256,
   "unidades": 29,
@@ -73,14 +79,15 @@
    "pessoal": {
     "lotacao": "EMEIEF PROF MARIA LEONOR COSTA",
     "total": 68,
-    "temporarios": 14,
+    "temporarios": 9,
     "tipos": {
      "Professores efetivos": 35,
-     "Professores substitutos e temporários": 9,
+     "Professores substitutos (concursados)": 5,
      "Administrativo": 4,
      "Técnicos em Desenvolvimento Escolar (TDE)": 11,
      "Limpeza, manutenção e vigilância": 5,
-     "Inspetores de alunos": 4
+     "Inspetores de alunos": 4,
+     "Professores temporários (contrato)": 4
     }
    },
    "fila_creche": null,
@@ -91,20 +98,29 @@
    "nome": "ESCOLA MUNICIPAL PROFESSOR ANTONIO VICENTE DA SILVA BUENO",
    "tipo": "Escola",
    "bairro": "",
-   "alunos": 494,
+   "alunos": 429,
    "creche": 0,
    "pre": 0,
    "ai": 0,
    "af": 429,
-   "eja": 65,
+   "eja": {
+    "alunos": 65,
+    "anos_iniciais": 12,
+    "anos_finais": 53,
+    "educacao_especial": 4,
+    "turmas": 5,
+    "turmas_noite": 5,
+    "professores": 14,
+    "maiores_de_18": 57,
+    "alunos_turma": 13.0
+   },
    "integral": 18,
-   "especial": 37,
-   "turmas": 21,
-   "professores_censo": 35,
+   "especial": 33,
+   "turmas": 16,
+   "professores_censo": 25,
    "salas": 8,
-   "alunos_turma": 23.5,
-   "alunos_professor": 14.1,
-   "alunos_sala": 61.8,
+   "alunos_turma": 26.8,
+   "alunos_professor": 17.2,
    "infra": {
     "Biblioteca": false,
     "Sala de leitura": true,
@@ -133,7 +149,7 @@
     "total": 44,
     "temporarios": 11,
     "tipos": {
-     "Professores substitutos e temporários": 6,
+     "Professores temporários (contrato)": 6,
      "Limpeza, manutenção e vigilância": 4,
      "Técnicos em Desenvolvimento Escolar (TDE)": 6,
      "Professores efetivos": 23,
@@ -142,7 +158,12 @@
     }
    },
    "fila_creche": null,
-   "diretor_acesso": "Concurso para o cargo"
+   "diretor_acesso": "Concurso para o cargo",
+   "turnos": {
+    "manha": 234,
+    "tarde": 195,
+    "noite_eja": 65
+   }
   },
   {
    "codigo": "35089497",
@@ -195,12 +216,13 @@
    "pessoal": {
     "lotacao": "EMEI PROF MARCINIO PEREIRA DE CASTRO",
     "total": 51,
-    "temporarios": 21,
+    "temporarios": 11,
     "tipos": {
-     "Professores substitutos e temporários": 15,
+     "Professores substitutos (concursados)": 10,
      "Professores efetivos": 17,
      "Limpeza, manutenção e vigilância": 3,
      "Técnicos em Desenvolvimento Escolar (TDE)": 11,
+     "Professores temporários (contrato)": 5,
      "Administrativo": 3,
      "Inspetores de alunos": 1,
      "Merenda": 1
@@ -254,12 +276,13 @@
    "pessoal": {
     "lotacao": "EMEI PADRE MAURILIO B TOMANIK",
     "total": 48,
-    "temporarios": 10,
+    "temporarios": 6,
     "tipos": {
      "Técnicos em Desenvolvimento Escolar (TDE)": 11,
      "Professores efetivos": 21,
-     "Professores substitutos e temporários": 5,
+     "Professores substitutos (concursados)": 4,
      "Limpeza, manutenção e vigilância": 6,
+     "Professores temporários (contrato)": 1,
      "Inspetores de alunos": 2,
      "Outros": 1,
      "Administrativo": 2
@@ -319,11 +342,11 @@
    "pessoal": {
     "lotacao": "EMEIEF PROF JOAQUIM P GUIMARAES",
     "total": 33,
-    "temporarios": 8,
+    "temporarios": 4,
     "tipos": {
      "Professores efetivos": 14,
      "Técnicos em Desenvolvimento Escolar (TDE)": 8,
-     "Professores substitutos e temporários": 4,
+     "Professores substitutos (concursados)": 4,
      "Inspetores de alunos": 3,
      "Administrativo": 2,
      "Limpeza, manutenção e vigilância": 2
@@ -383,7 +406,7 @@
      "Limpeza, manutenção e vigilância": 4,
      "Inspetores de alunos": 1,
      "Técnicos em Desenvolvimento Escolar (TDE)": 6,
-     "Professores substitutos e temporários": 5,
+     "Professores temporários (contrato)": 5,
      "Administrativo": 2,
      "Outros": 1
     }
@@ -442,12 +465,13 @@
    "pessoal": {
     "lotacao": "EMEIEF LIONS - KM 4",
     "total": 54,
-    "temporarios": 19,
+    "temporarios": 13,
     "tipos": {
      "Inspetores de alunos": 2,
-     "Professores substitutos e temporários": 13,
+     "Professores substitutos (concursados)": 6,
      "Limpeza, manutenção e vigilância": 6,
      "Professores efetivos": 15,
+     "Professores temporários (contrato)": 7,
      "Técnicos em Desenvolvimento Escolar (TDE)": 12,
      "Direção e coordenação pedagógica": 1,
      "Administrativo": 3,
@@ -503,12 +527,13 @@
    "pessoal": {
     "lotacao": "Ita Fortes PROF ESCOLA MUNICIPAL",
     "total": 30,
-    "temporarios": 8,
+    "temporarios": 5,
     "tipos": {
      "Limpeza, manutenção e vigilância": 4,
-     "Professores substitutos e temporários": 6,
+     "Professores temporários (contrato)": 3,
      "Professores efetivos": 13,
      "Inspetores de alunos": 1,
+     "Professores substitutos (concursados)": 3,
      "Técnicos em Desenvolvimento Escolar (TDE)": 4,
      "Administrativo": 1,
      "Merenda": 1
@@ -568,14 +593,15 @@
    "pessoal": {
     "lotacao": "EMEF Padre Francisco de Assis Carvalho",
     "total": 36,
-    "temporarios": 7,
+    "temporarios": 6,
     "tipos": {
-     "Professores substitutos e temporários": 4,
+     "Professores temporários (contrato)": 3,
      "Limpeza, manutenção e vigilância": 3,
      "Professores efetivos": 17,
      "Técnicos em Desenvolvimento Escolar (TDE)": 5,
      "Administrativo": 4,
-     "Inspetores de alunos": 3
+     "Inspetores de alunos": 3,
+     "Professores substitutos (concursados)": 1
     }
    },
    "fila_creche": null,
@@ -626,9 +652,9 @@
    "pessoal": {
     "lotacao": "EMEF Prof Joaquim Rebouças de Carvalho",
     "total": 42,
-    "temporarios": 9,
+    "temporarios": 7,
     "tipos": {
-     "Professores substitutos e temporários": 2,
+     "Professores substitutos (concursados)": 2,
      "Professores efetivos": 21,
      "Técnicos em Desenvolvimento Escolar (TDE)": 13,
      "Administrativo": 3,
@@ -684,13 +710,14 @@
    "pessoal": {
     "lotacao": "EMEIEF PROF GIRLENE C A MARTINOLLI",
     "total": 30,
-    "temporarios": 5,
+    "temporarios": 4,
     "tipos": {
      "Professores efetivos": 15,
-     "Professores substitutos e temporários": 2,
+     "Professores substitutos (concursados)": 1,
      "Limpeza, manutenção e vigilância": 5,
      "Técnicos em Desenvolvimento Escolar (TDE)": 6,
      "Inspetores de alunos": 1,
+     "Professores temporários (contrato)": 1,
      "Administrativo": 1
     }
    },
@@ -748,15 +775,16 @@
    "pessoal": {
     "lotacao": "EMEIEF PROF DALILA FILGUERAS PINTO",
     "total": 25,
-    "temporarios": 7,
+    "temporarios": 5,
     "tipos": {
      "Professores efetivos": 12,
      "Técnicos em Desenvolvimento Escolar (TDE)": 5,
      "Limpeza, manutenção e vigilância": 1,
-     "Direção e coordenação pedagógica": 1,
-     "Professores substitutos e temporários": 3,
+     "Cargos em comissão": 1,
+     "Professores substitutos (concursados)": 2,
      "Administrativo": 2,
-     "Inspetores de alunos": 1
+     "Inspetores de alunos": 1,
+     "Professores temporários (contrato)": 1
     }
    },
    "fila_creche": null,
@@ -807,12 +835,13 @@
    "pessoal": {
     "lotacao": "JOSE RIBEIRO DA SILVA - ESCOLA MUNICIPAL",
     "total": 28,
-    "temporarios": 11,
+    "temporarios": 7,
     "tipos": {
      "Professores efetivos": 9,
      "Limpeza, manutenção e vigilância": 3,
-     "Professores substitutos e temporários": 7,
+     "Professores substitutos (concursados)": 4,
      "Administrativo": 2,
+     "Professores temporários (contrato)": 3,
      "Técnicos em Desenvolvimento Escolar (TDE)": 6,
      "Inspetores de alunos": 1
     }
@@ -917,13 +946,14 @@
    "pessoal": {
     "lotacao": "EMEIEF PROF JOAO PIRES DE LIMA",
     "total": 27,
-    "temporarios": 3,
+    "temporarios": 2,
     "tipos": {
-     "Professores substitutos e temporários": 2,
+     "Professores substitutos (concursados)": 1,
      "Inspetores de alunos": 2,
      "Administrativo": 2,
      "Limpeza, manutenção e vigilância": 3,
      "Professores efetivos": 13,
+     "Professores temporários (contrato)": 1,
      "Técnicos em Desenvolvimento Escolar (TDE)": 4,
      "Merenda": 1
     }
@@ -969,13 +999,14 @@
    "pessoal": {
     "lotacao": "Creche Santa Luzia",
     "total": 43,
-    "temporarios": 10,
+    "temporarios": 6,
     "tipos": {
      "Professores efetivos": 15,
      "Técnicos em Desenvolvimento Escolar (TDE)": 14,
      "Limpeza, manutenção e vigilância": 3,
-     "Professores substitutos e temporários": 7,
+     "Professores substitutos (concursados)": 4,
      "Merenda": 1,
+     "Professores temporários (contrato)": 3,
      "Atendentes de creche": 2,
      "Administrativo": 1
     }
@@ -1028,7 +1059,7 @@
    "pessoal": {
     "lotacao": "ANTONIO XAVIER ESCOLA MUNICIPAL",
     "total": 27,
-    "temporarios": 3,
+    "temporarios": 2,
     "tipos": {
      "Professores efetivos": 13,
      "Técnicos em Desenvolvimento Escolar (TDE)": 5,
@@ -1036,7 +1067,7 @@
      "Limpeza, manutenção e vigilância": 3,
      "Administrativo": 2,
      "Outros": 1,
-     "Professores substitutos e temporários": 1,
+     "Professores substitutos (concursados)": 1,
      "Merenda": 1
     }
    },
@@ -1081,12 +1112,13 @@
    "pessoal": {
     "lotacao": "Creche Dona Heloiza Quintanilha de Barros - Vl Romana",
     "total": 45,
-    "temporarios": 12,
+    "temporarios": 9,
     "tipos": {
      "Técnicos em Desenvolvimento Escolar (TDE)": 17,
-     "Professores substitutos e temporários": 7,
+     "Professores substitutos (concursados)": 3,
      "Professores efetivos": 12,
      "Merenda": 3,
+     "Professores temporários (contrato)": 4,
      "Limpeza, manutenção e vigilância": 3,
      "Atendentes de creche": 2,
      "Administrativo": 1
@@ -1133,15 +1165,16 @@
    "pessoal": {
     "lotacao": "Creche Dom Bosco - I Retiro",
     "total": 49,
-    "temporarios": 7,
+    "temporarios": 4,
     "tipos": {
-     "Professores substitutos e temporários": 4,
+     "Professores substitutos (concursados)": 3,
      "Técnicos em Desenvolvimento Escolar (TDE)": 12,
      "Professores efetivos": 21,
      "Atendentes de creche": 5,
      "Merenda": 3,
      "Limpeza, manutenção e vigilância": 3,
-     "Administrativo": 1
+     "Administrativo": 1,
+     "Professores temporários (contrato)": 1
     }
    },
    "fila_creche": 2,
@@ -1185,11 +1218,12 @@
    "pessoal": {
     "lotacao": "JOAO BASTOS SOARES ESCOLA MUNICIPAL",
     "total": 11,
-    "temporarios": 6,
+    "temporarios": 3,
     "tipos": {
-     "Professores substitutos e temporários": 4,
+     "Professores substitutos (concursados)": 3,
      "Técnicos em Desenvolvimento Escolar (TDE)": 3,
-     "Professores efetivos": 4
+     "Professores efetivos": 4,
+     "Professores temporários (contrato)": 1
     }
    },
    "fila_creche": null,
@@ -1240,12 +1274,12 @@
    "pessoal": {
     "lotacao": "EMEI PROF ITAMAR GIL MOELER",
     "total": 15,
-    "temporarios": 3,
+    "temporarios": 1,
     "tipos": {
      "Técnicos em Desenvolvimento Escolar (TDE)": 2,
      "Professores efetivos": 7,
      "Administrativo": 2,
-     "Professores substitutos e temporários": 2,
+     "Professores substitutos (concursados)": 2,
      "Limpeza, manutenção e vigilância": 2
     }
    },
@@ -1290,14 +1324,14 @@
    "pessoal": {
     "lotacao": "DONA LILI ESCOLA MUNICIPAL",
     "total": 34,
-    "temporarios": 6,
+    "temporarios": 2,
     "tipos": {
      "Atendentes de creche": 2,
      "Técnicos em Desenvolvimento Escolar (TDE)": 9,
      "Merenda": 2,
      "Professores efetivos": 13,
      "Administrativo": 3,
-     "Professores substitutos e temporários": 4,
+     "Professores substitutos (concursados)": 4,
      "Limpeza, manutenção e vigilância": 1
     }
    },
@@ -1342,13 +1376,13 @@
    "pessoal": {
     "lotacao": "CRECHE OLIVIA CARUSO VILA SUELY",
     "total": 39,
-    "temporarios": 3,
+    "temporarios": 1,
     "tipos": {
      "Professores efetivos": 17,
      "Merenda": 3,
      "Limpeza, manutenção e vigilância": 4,
      "Técnicos em Desenvolvimento Escolar (TDE)": 11,
-     "Professores substitutos e temporários": 2,
+     "Professores substitutos (concursados)": 2,
      "Administrativo": 1,
      "Atendentes de creche": 1
     }
@@ -1397,7 +1431,7 @@
     "temporarios": 7,
     "tipos": {
      "Professores efetivos": 9,
-     "Professores substitutos e temporários": 2,
+     "Professores temporários (contrato)": 2,
      "Técnicos em Desenvolvimento Escolar (TDE)": 11,
      "Merenda": 4,
      "Administrativo": 3
@@ -1444,14 +1478,15 @@
    "pessoal": {
     "lotacao": "Creche Foresta Massei Cabral - Itagaçaba",
     "total": 25,
-    "temporarios": 7,
+    "temporarios": 4,
     "tipos": {
      "Professores efetivos": 7,
      "Técnicos em Desenvolvimento Escolar (TDE)": 6,
-     "Professores substitutos e temporários": 5,
+     "Professores temporários (contrato)": 2,
      "Merenda": 4,
      "Limpeza, manutenção e vigilância": 1,
-     "Atendentes de creche": 2
+     "Atendentes de creche": 2,
+     "Professores substitutos (concursados)": 3
     }
    },
    "fila_creche": 1,
@@ -1495,12 +1530,13 @@
    "pessoal": {
     "lotacao": "Creche Padre Hamilton Guedes",
     "total": 25,
-    "temporarios": 10,
+    "temporarios": 3,
     "tipos": {
      "Merenda": 3,
      "Técnicos em Desenvolvimento Escolar (TDE)": 4,
      "Professores efetivos": 6,
-     "Professores substitutos e temporários": 9,
+     "Professores temporários (contrato)": 2,
+     "Professores substitutos (concursados)": 7,
      "Limpeza, manutenção e vigilância": 2,
      "Administrativo": 1
     }
@@ -1611,13 +1647,14 @@
    "pessoal": {
     "lotacao": "MANOELA MAGALHAES L ESCOB - CRECHE",
     "total": 19,
-    "temporarios": 7,
+    "temporarios": 6,
     "tipos": {
      "Merenda": 3,
      "Professores efetivos": 3,
      "Técnicos em Desenvolvimento Escolar (TDE)": 8,
-     "Professores substitutos e temporários": 3,
+     "Professores substitutos (concursados)": 1,
      "Limpeza, manutenção e vigilância": 1,
+     "Professores temporários (contrato)": 2,
      "Administrativo": 1
     }
    },
@@ -1662,13 +1699,13 @@
    "pessoal": {
     "lotacao": "Creche Maria Rodrigues",
     "total": 11,
-    "temporarios": 2,
+    "temporarios": 0,
     "tipos": {
      "Técnicos em Desenvolvimento Escolar (TDE)": 3,
      "Professores efetivos": 2,
      "Administrativo": 1,
      "Limpeza, manutenção e vigilância": 2,
-     "Professores substitutos e temporários": 2,
+     "Professores substitutos (concursados)": 2,
      "Outros": 1
     }
    },

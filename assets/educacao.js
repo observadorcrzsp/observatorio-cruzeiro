@@ -340,7 +340,7 @@
     var r = d.rede, c = d.cobertura, nf = function (v) { return v.toLocaleString('pt-BR'); };
     var k = function (l) { return l.map(kh).join(''); };
     $('#kpis-rede').innerHTML = k([
-      { v: nf(r.alunos), l: 'alunos na rede municipal', s: 'creche ' + nf(r.creche) + ' · pré-escola ' + nf(r.pre) + ' · anos iniciais ' + nf(r.ai) + ' · anos finais ' + nf(r.af) + (r.eja ? ' · EJA ' + nf(r.eja) : '') },
+      { v: nf(r.alunos), l: 'alunos na rede municipal', s: 'creche ' + nf(r.creche) + ' · pré-escola ' + nf(r.pre) + ' · anos iniciais ' + nf(r.ai) + ' · anos finais ' + nf(r.af) + (r.eja && r.eja.alunos ? ' · e mais ' + nf(r.eja.alunos) + ' na EJA (noite), contados à parte' : '') },
       { v: nf(r.unidades), l: 'escolas e creches municipais', s: (r.unidades - r.creches) + ' escolas e ' + r.creches + ' creches' },
       { v: (r.alunos / r.turmas).toLocaleString('pt-BR', { maximumFractionDigits: 1 }), l: 'alunos por turma, em média', s: nf(r.turmas) + ' turmas em ' + r.unidades + ' unidades' },
       { v: nf(r.integral), l: 'alunos em tempo integral', s: Math.round(100 * r.integral / r.alunos) + '% da rede · ' + nf(r.especial) + ' alunos da educação especial' }
@@ -367,12 +367,14 @@
       return n.length ? '<div class="nota-escola"><b>Nota do Observatório:</b> ' + n.map(function (t) { return esc(t.texto) + ' <small>(' + esc(t.data) + ')</small>'; }).join('<br>') + '</div>' : '';
     }
     function ficha(x) {
-      var et = [['Creche', x.creche], ['Pré-escola', x.pre], ['Anos iniciais', x.ai], ['Anos finais', x.af], ['EJA', x.eja]].filter(function (e) { return e[1]; });
+      var et = [['Creche', x.creche], ['Pré-escola', x.pre], ['Anos iniciais', x.ai], ['Anos finais', x.af]].filter(function (e) { return e[1]; });
+      var ej = x.eja && x.eja.alunos ? '<div><h4>EJA – Educação de Jovens e Adultos <small>(noite, contada à parte)</small></h4><ul><li>Alunos: <b>' + x.eja.alunos + '</b> (anos iniciais ' + x.eja.anos_iniciais + ', anos finais ' + x.eja.anos_finais + ')</li><li>Turmas: <b>' + x.eja.turmas + '</b> · alunos por turma: <b>' + fmt1(x.eja.alunos_turma) + '</b></li><li>Professores que dão aula na EJA: <b>' + x.eja.professores + '</b> (muitos também dão aula de dia)</li>' + (x.eja.educacao_especial ? '<li>Educação especial: <b>' + x.eja.educacao_especial + '</b></li>' : '') + '</ul></div>' : '';
+      var tn = x.turnos ? '<li>Manhã: <b>' + x.turnos.manha + '</b> · tarde: <b>' + x.turnos.tarde + '</b></li>' : '';
       var inf = Object.keys(x.infra).map(function (k) { return '<li class="' + (x.infra[k] ? 'sim' : 'nao') + '">' + esc(k) + '</li>'; }).join('');
       var p = x.pessoal, pes = p ? Object.keys(p.tipos).sort(function (a, b) { return p.tipos[b] - p.tipos[a]; }).map(function (k) { return '<li>' + esc(k) + ': <b>' + p.tipos[k] + '</b></li>'; }).join('') + '<li>Temporários: <b>' + p.temporarios + '</b> de ' + p.total + '</li>' : '<li>Não encontramos esta unidade no cadastro de pessoal da Prefeitura.</li>';
       var ib = Object.keys(x.ideb || {}).map(function (e) { var i = x.ideb[e]; return '<li>' + (e === 'iniciais' ? 'Anos iniciais' : 'Anos finais') + ': <b>' + fmt1(i['2025']) + '</b> em 2025 (' + fmt1(i['2023']) + ' em 2023)</li>'; }).join('') || '<li>Sem IDEB (creche, pré-escola ou poucos alunos avaliados).</li>';
       return '<div class="ficha"><div><h4>Alunos</h4><ul>' + et.map(function (e) { return '<li>' + e[0] + ': <b>' + e[1] + '</b></li>'; }).join('') +
-        '<li>Tempo integral: <b>' + x.integral + '</b></li><li>Educação especial: <b>' + x.especial + '</b></li><li>Alunos por turma: <b>' + fmt1(x.alunos_turma) + '</b></li>' + (x.fila_creche ? '<li>Na fila de espera: <b>' + x.fila_creche + '</b></li>' : '') + '</ul></div>' +
+        tn + '<li>Tempo integral: <b>' + x.integral + '</b></li><li>Educação especial: <b>' + x.especial + '</b></li><li>Alunos por turma: <b>' + fmt1(x.alunos_turma) + '</b></li>' + (x.fila_creche ? '<li>Na fila de espera: <b>' + x.fila_creche + '</b></li>' : '') + '</ul></div>' + ej +
         '<div><h4>Servidores (cadastro da Prefeitura)</h4><ul>' + pes + '</ul></div><div><h4>Aprendizagem</h4><ul>' + ib + '</ul></div><div><h4>Estrutura <small>(informada pela escola ao Censo)</small></h4><ul>' + inf + '</ul></div></div>' + notasDe(x);
     }
     // Referência de alunos por turma: Custo Aluno-Qualidade inicial (Parecer CNE/CEB 8/2010): creche 13, pré-escola 22, anos iniciais 24, anos finais 30.
@@ -384,7 +386,7 @@
       l.sort(function (a, b) { return o === 'nome' ? nome(a.nome).localeCompare(nome(b.nome)) : (b[o] || 0) - (a[o] || 0); });
       var tb = $('#tab-escola-censo tbody');
       tb.innerHTML = l.map(function (x, i) {
-        return '<tr class="esc" data-i="' + i + '" tabindex="0"><td><div class="f-nome">' + esc(nome(x.nome)) + ((NOTAS[x.codigo] || []).length ? ' <span class="tag">nota</span>' : '') + '</div><div class="f-meta">' + x.tipo + (x.integral === x.alunos && x.alunos ? ' · tempo integral' : '') + '</div></td><td class="r">' + x.alunos + '</td><td class="r">' + x.turmas + '</td><td class="r ' + nivelTurma(x) + '">' + fmt1(x.alunos_turma) + '</td><td class="r">' + x.professores_censo + '</td><td class="r">' + fmt1(x.alunos_professor) + '</td><td class="r">' + x.salas + '</td></tr>' +
+        return '<tr class="esc" data-i="' + i + '" tabindex="0"><td><div class="f-nome">' + esc(nome(x.nome)) + ((NOTAS[x.codigo] || []).length ? ' <span class="tag">nota</span>' : '') + '</div><div class="f-meta">' + x.tipo + (x.integral === x.alunos && x.alunos ? ' · tempo integral' : '') + (x.eja && x.eja.alunos ? ' · <span class="tag">+ EJA ' + x.eja.alunos + ' à noite</span>' : '') + '</div></td><td class="r">' + x.alunos + '</td><td class="r">' + x.turmas + '</td><td class="r ' + nivelTurma(x) + '">' + fmt1(x.alunos_turma) + '</td><td class="r">' + x.professores_censo + '</td><td class="r">' + fmt1(x.alunos_professor) + '</td><td class="r">' + x.salas + '</td></tr>' +
           '<tr class="esc-det" data-d="' + i + '" hidden><td colspan="7">' + ficha(x) + '</td></tr>';
       }).join('') || '<tr><td colspan="7">Nenhuma escola encontrada.</td></tr>';
       tb.querySelectorAll('tr.esc').forEach(function (tr) {
