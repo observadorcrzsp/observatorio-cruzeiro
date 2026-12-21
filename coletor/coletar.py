@@ -810,6 +810,11 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"ERRO recomendações do MP: {e}", file=sys.stderr)
         try:
+            import agenda
+            agenda.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO agenda: {e}", file=sys.stderr)
+        try:
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import educacao_tce
             educacao_tce.atualizar([anos[0] - 1, anos[0]])

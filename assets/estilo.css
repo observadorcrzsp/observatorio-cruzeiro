@@ -344,3 +344,24 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .lista-num{list-style:none;padding:0;margin:4px 0}.lista-num li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #EEE9E3}.lista-num li.tot{font-weight:700;border-bottom:0}
 #fg-edu .dest-num{text-align:left}#fg-edu .dest-num b{color:var(--tinta)}#fg-edu .dest-num span{color:var(--muted)}
 #tab-escola-censo .esc-det td{white-space:normal}.ficha{overflow-wrap:anywhere}.ficha h4 small{white-space:normal}
+/* Agenda */
+.agenda-acoes{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}
+.btn-sec{background:#fff!important;color:var(--verde)!important;border:1px solid var(--verde)}
+.chip{border:1px solid #DDD7D0;background:#fff;border-radius:999px;padding:6px 12px;margin:4px 6px 4px 0;font:inherit;font-size:14px;cursor:pointer}
+.chip i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.chip.ativo{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.ag-lista{display:grid;gap:12px;margin:14px 0}
+.ag-item{display:grid;grid-template-columns:64px 1fr;gap:14px;background:#fff;border:1px solid #E2DED9;border-radius:14px;padding:16px}
+.ag-data{border-left:4px solid;padding-left:10px;display:flex;flex-direction:column}
+.ag-data b{font-size:26px;line-height:1}.ag-data span{font-size:13px;color:var(--muted)}
+.ag-txt h3{margin:2px 0 4px;font-size:18px}.ag-txt p{margin:4px 0;line-height:1.45}
+.ag-tipo{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin:0!important}
+.ag-quando{font-size:14px;color:var(--muted)}
+.cal-nav{display:flex;align-items:center;gap:14px;margin:8px 0}
+.cal-nav button{border:1px solid #DDD7D0;background:#fff;border-radius:8px;width:36px;height:36px;font-size:20px;cursor:pointer}
+.cal-nav b{text-transform:capitalize;min-width:170px;text-align:center}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:640px}
+.cal-dia-sem{font-size:12px;color:var(--muted);text-align:center;padding:4px 0}
+.cal-dia{background:#fff;border:1px solid #EEE9E3;border-radius:8px;min-height:52px;padding:4px;font-size:13px}
+.cal-dia.hoje{border:2px solid var(--verde)}
+.cal-dia i{display:inline-block;width:8px;height:8px;border-radius:50%;margin:2px 2px 0 0}
