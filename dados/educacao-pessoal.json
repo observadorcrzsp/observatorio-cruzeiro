@@ -29,16 +29,16 @@
    "total": 84
   },
   {
-   "nome": "Direção e coordenação pedagógica",
-   "efetivos": 64,
+   "nome": "Administrativo",
+   "efetivos": 60,
    "temporarios": 0,
-   "total": 64
+   "total": 60
   },
   {
-   "nome": "Administrativo",
-   "efetivos": 61,
+   "nome": "Direção e coordenação pedagógica",
+   "efetivos": 58,
    "temporarios": 0,
-   "total": 61
+   "total": 58
   },
   {
    "nome": "Merenda",
@@ -59,6 +59,12 @@
    "total": 21
   },
   {
+   "nome": "Cargos em comissão",
+   "efetivos": 13,
+   "temporarios": 0,
+   "total": 13
+  },
+  {
    "nome": "Outros",
    "efetivos": 12,
    "temporarios": 0,
@@ -69,12 +75,6 @@
    "efetivos": 10,
    "temporarios": 0,
    "total": 10
-  },
-  {
-   "nome": "Cargos de confiança",
-   "efetivos": 6,
-   "temporarios": 0,
-   "total": 6
   }
  ],
  "escolas": [
@@ -86,11 +86,11 @@
     "Limpeza, manutenção e vigilância": 4,
     "Outros": 3,
     "Professores efetivos": 14,
-    "Direção e coordenação pedagógica": 56,
+    "Direção e coordenação pedagógica": 53,
     "Atendentes de creche": 1,
+    "Cargos em comissão": 6,
     "Motoristas": 7,
-    "Administrativo": 8,
-    "Cargos de confiança": 2,
+    "Administrativo": 7,
     "Técnicos em Desenvolvimento Escolar (TDE)": 4,
     "Merenda": 2,
     "Inspetores de alunos": 1,
@@ -419,7 +419,7 @@
     "Professores efetivos": 12,
     "Técnicos em Desenvolvimento Escolar (TDE)": 5,
     "Limpeza, manutenção e vigilância": 1,
-    "Direção e coordenação pedagógica": 1,
+    "Cargos em comissão": 1,
     "Professores substitutos e temporários": 3,
     "Administrativo": 2,
     "Inspetores de alunos": 1
@@ -430,11 +430,11 @@
    "total": 24,
    "temporarios": 6,
    "tipos": {
-    "Cargos de confiança": 4,
+    "Cargos em comissão": 6,
     "Professores substitutos e temporários": 6,
     "Motoristas": 3,
-    "Direção e coordenação pedagógica": 6,
     "Administrativo": 1,
+    "Direção e coordenação pedagógica": 4,
     "Professores efetivos": 2,
     "Atendentes de creche": 1,
     "Outros": 1
@@ -702,14 +702,14 @@
   },
   {
    "cargo": "ASSESSOR DE SECRETARIO",
-   "tipo": "Cargos de confiança",
+   "tipo": "Cargos em comissão",
    "efetivos": 6,
    "temporarios": 0,
    "total": 6
   },
   {
    "cargo": "DIRETOR",
-   "tipo": "Direção e coordenação pedagógica",
+   "tipo": "Cargos em comissão",
    "efetivos": 6,
    "temporarios": 0,
    "total": 6
@@ -933,7 +933,7 @@
   },
   {
    "cargo": "SUBSECRETARIO",
-   "tipo": "Administrativo",
+   "tipo": "Cargos em comissão",
    "efetivos": 1,
    "temporarios": 0,
    "total": 1

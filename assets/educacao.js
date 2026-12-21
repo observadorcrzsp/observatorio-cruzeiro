@@ -49,9 +49,30 @@
     'Folha de pagamento': '#257de0', 'Merenda': '#f47230', 'Auxílios dos servidores (alimentação e transporte)': '#00b894',
     'Transporte escolar': '#f2a600', 'Material de consumo': '#ee7fac', 'Serviços contratados': '#6a4ce2',
     'Obras, reformas e manutenção de prédios': '#008a17', 'Equipamentos e mobiliário': '#ec4647', 'Repasses a entidades': '#8a6d3b', 'Formação de professores': '#1d1d1b', 'Software e sistemas': '#0f6e8c', 'Material didático e apostilas': '#c2185b', 'Uniformes e kits escolares': '#9c6b00', 'Outras despesas': CINZA,
-    'Profissionais do magistério': '#257de0', 'Demais despesas': '#f47230'
+    'Profissionais do magistério': '#257de0', 'Demais despesas': '#f47230',
+    'Salários e encargos': '#257de0', 'Vale-alimentação e vale-transporte': '#00b894', 'Transporte escolar e veículos': '#f2a600',
+    'Obras e manutenção de prédios': '#008a17', 'Mobiliário e equipamentos': '#ec4647', 'Software e plataformas digitais': '#6a4ce2',
+    'Material didático, uniformes e formação': '#ee7fac', 'Contas, consumo e serviços gerais': '#8a6d3b', 'Entidades conveniadas (APAE, creches)': '#1d1d1b'
   };
+  var ORDEM_GRUPO = ['Salários e encargos', 'Vale-alimentação e vale-transporte', 'Merenda', 'Transporte escolar e veículos', 'Obras e manutenção de prédios', 'Mobiliário e equipamentos', 'Software e plataformas digitais', 'Material didático, uniformes e formação', 'Contas, consumo e serviços gerais', 'Entidades conveniadas (APAE, creches)'];
+  function porGrupo(itens) {
+    var m = {};
+    itens.forEach(function (i) { var g = i.grupo || i.nome; var o = m[g] || (m[g] = { nome: g, empenhado: 0, liquidado: 0, pago: 0 }); o.empenhado += i.empenhado; o.liquidado += i.liquidado || 0; o.pago += i.pago || 0; });
+    return Object.keys(m).map(function (k) { return m[k]; }).sort(function (a, b) { return b.empenhado - a.empenhado; });
+  }
+  function detalhado(itens) {
+    var ord = function (g) { var k = ORDEM_GRUPO.indexOf(g); return k < 0 ? 99 : k; };
+    return itens.slice().sort(function (a, b) { return ord(a.grupo) - ord(b.grupo) || b.empenhado - a.empenhado; });
+  }
 
+  function comEdu() {
+    if (window.PESSOAL_EDU && $('#com-edu')) {
+      var cc = PESSOAL_EDU.cargos.filter(function (c) { return /comissão/.test(c.tipo || ''); });
+      var nomes = { 'ASSESSOR DE SECRETARIO': 'Assessor de Secretário', 'DIRETOR': 'Diretor de departamento', 'SUBSECRETARIO': 'Subsecretário', 'SECRETARIO': 'Secretário(a)', 'CHEFE DE GABINETE': 'Chefe de gabinete' };
+      $('#com-edu').innerHTML = '<ul class="lista-num">' + cc.map(function (c) { return '<li><span>' + esc(nomes[c.cargo] || c.cargo) + '</span><b>' + c.total + '</b></li>'; }).join('') + '<li class="tot"><span>Total</span><b>' + cc.reduce(function (a, c) { return a + c.total; }, 0) + '</b></li></ul>';
+      $('#nota-com-edu').innerHTML = 'Comissionados: cadastro de servidores ativos do Portal da Transparência (' + esc(PESSOAL_EDU.competencia) + '), lotados em unidades da educação. O(a) Secretário(a) de Educação pode estar lotado(a) em outro órgão. Os salários dos comissionados estão dentro de "Vencimentos (efetivos e comissionados)": nos dados entregues ao TCE, a Prefeitura não separa os dois. Diretores e coordenadores das escolas não entram aqui: desde a Lei 5.519/2025 são cargos efetivos, por concurso.';
+    }
+  }
   function pizza(sel, itens, titulo) {
     var box = $(sel); box.innerHTML = '';
     var lista = itens.filter(function (i) { return i.empenhado > 0.5; });
@@ -90,7 +111,7 @@
     var max = Math.max.apply(null, lista.map(function (i) { return Math.max(i.empenhado, i.pago || 0); }).concat([1]));
     lista.forEach(function (i) {
       var row = document.createElement('div'); row.className = 'barra'; row.tabIndex = 0;
-      row.innerHTML = '<div class="barra-rot"><strong>' + esc(i.nome) + '</strong></div>' +
+      row.innerHTML = '<div class="barra-rot"><strong>' + (i.grupo ? '<i class="dot-g" style="background:' + (COR[i.grupo] || CINZA) + '"></i>' : '') + esc(i.nome) + '</strong>' + (i.grupo ? '<div class="f-meta">' + esc(i.grupo) + '</div>' : '') + '</div>' +
         '<div class="barra-trilho"><div class="b-emp" style="width:' + (100 * i.empenhado / max) + '%"></div>' +
         (semPago ? '' : '<div class="b-pago" style="width:' + (100 * i.pago / max) + '%"></div>') + '</div>' +
         '<div class="barra-val"><b>' + curto(i.empenhado) + '</b><small>' + (total ? Math.round(1000 * i.empenhado / total) / 10 : 0).toLocaleString('pt-BR') + '% do total</small></div>';
@@ -208,7 +229,7 @@
     p.tipos.forEach(function (x) {
       var row = document.createElement('div'); row.className = 'barra'; row.tabIndex = 0;
       row.innerHTML = '<div class="barra-rot"><strong>' + esc(x.nome) + '</strong></div><div class="barra-trilho"><div class="b-emp" style="width:' + (100 * x.total / max) + '%"></div>' +
-        '<div class="b-pago" style="background:#f47230;width:' + (100 * x.temporarios / max) + '%"></div></div><div class="barra-val"><b>' + x.total + '</b><small>' + (x.temporarios ? x.temporarios + ' temporários' : 'todos efetivos') + '</small></div>';
+        '<div class="b-pago" style="background:#f47230;width:' + (100 * x.temporarios / max) + '%"></div></div><div class="barra-val"><b>' + x.total + '</b><small>' + (/comissão/.test(x.nome) ? 'livre nomeação' : x.temporarios ? x.temporarios + ' temporários' : 'todos efetivos') + '</small></div>';
       ligarTip(row, '<strong>' + esc(x.nome) + '</strong><br>Efetivos: ' + x.efetivos + '<br>Temporários e substitutos: ' + x.temporarios);
       cont.appendChild(row);
     });
@@ -404,8 +425,8 @@
     pizza('#pizza-origem', d.origem, 'Origem do dinheiro da educação');
     function porEtapa(e) {
       var x = e ? d.por_etapa[e] : { tipologia: d.tipologia, total: t };
-      pizza('#pizza-tipo', x.tipologia, 'Gasto da educação por tipo');
-      barras('#barras-tipo', x.tipologia, x.total.empenhado);
+      pizza('#pizza-tipo', porGrupo(x.tipologia), 'Gasto da educação por grupo');
+      barras('#barras-tipo', detalhado(x.tipologia), x.total.empenhado);
     }
     document.querySelectorAll('#abas-etapa [role=tab]').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -426,13 +447,16 @@
       { nivel: totFol && form.empenhado / totFol < 0.005 ? 'atencao' : '', v: curto(form.empenhado), l: 'em formação de professores', s: (totFol ? 'R$ ' + (100 * form.empenhado / totFol).toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + ' para cada R$ 100 de folha · ' : '') + 'material didático: ' + curto(didat.empenhado) + ' · software: ' + curto(soft.empenhado) }
     ].map(kh).join('');
     barras('#barras-folha', fol, totFol);
+    var fg = (fol.filter(function (i) { return /função gratificada/.test(i.nome); })[0] || { empenhado: 0, pago: 0 });
+    $('#fg-edu').innerHTML = '<div class="dest-num"><b>' + esc(curto(fg.empenhado)) + '</b><span>empenhados em ' + d.ano + (parcial ? ' (até ' + MESES[d.ate_mes - 1] + ')' : '') + '</span></div><p class="f-meta">Valor extra pago a servidores concursados designados para chefia, coordenação ou liderança de equipe. O portal não informa quantas pessoas recebem nem quem são.</p>';
+    comEdu();
     $('#nota-formacao').innerHTML = 'Nos dados de ' + d.ano + ', encontramos <b>' + brl.format(form.empenhado) + '</b> em despesas da educação descritas como cursos, capacitação, treinamento, palestras ou assessoria pedagógica, além de ' + brl.format(didat.empenhado) + ' em material didático, apostilas e livros e ' + brl.format(soft.empenhado) + ' em software e plataformas. ' +
       'Formações oferecidas de graça pelo MEC ou pelo Estado não aparecem nos gastos da Prefeitura. Se a rede tem um contrato de formação que não aparece aqui, ele pode estar descrito de outro jeito: <a href="https://forms.gle/jzcTe2mh9qr9KGqn6" rel="noopener">avise a gente</a>.';
     barras('#barras-etapa', d.etapa, t.empenhado);
     barras('#barras-modal', d.modalidade.map(function (m) { return /^Outros/.test(m.nome) ? Object.assign({}, m, { nome: 'Não se aplica (salários, encargos, repasses)' }) : m; }), t.empenhado, true);
 
     // FUNDEB
-    var folha = (f.tipologia.filter(function (i) { return i.nome === 'Folha de pagamento'; })[0] || { empenhado: 0 }).empenhado;
+    var folha = (f.tipologia.filter(function (i) { return (i.nome === 'Folha de pagamento' || i.nome === 'Salários e encargos'); })[0] || { empenhado: 0 }).empenhado;
     var totF = f.tipologia.reduce(function (a, i) { return a + i.empenhado; }, 0);
     var cem = totF ? Math.round(100 * folha / totF) : 0;
     $('#fundeb-destaque').innerHTML = '<p>De cada <b>R$ 100</b> do FUNDEB empenhados em ' + d.ano + ', <b>R$ ' + cem + '</b> foram para salários e encargos dos profissionais da educação.</p>' +
@@ -502,6 +526,6 @@
     Promise.all([json('dados/educacao-pessoal-historico.json'), json('dados/educacao-anos.json')]).then(function (r) { historico(r[0], r[1]); }).catch(function () {});
     json('dados/notas-educacao.json').catch(function () { return {}; }).then(function (n) { window.__notasEdu = n; return json('dados/educacao-escolas.json'); }).then(escolas).catch(function () { $('#escolas').hidden = true; });
     json('dados/creches-fila.json').then(fila).catch(function () { $('#creches').hidden = true; });
-    json('dados/educacao-pessoal.json').then(pessoas).catch(function () { $('#pessoas').hidden = true; });
+    json('dados/educacao-pessoal.json').then(function (p) { window.PESSOAL_EDU = p; comEdu(); return pessoas(p); }).catch(function () { $('#pessoas').hidden = true; });
   }
 })();

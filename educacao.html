@@ -67,19 +67,19 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 
 <section class="wrap sec" aria-labelledby="t-tipo">
 <h2 id="t-tipo">No que foi gasto</h2>
-<p class="sub">Todo o gasto com educação, separado pelo tipo de despesa: salários, merenda, transporte escolar, material, serviços, obras e equipamentos. Veja o total ou só a educação infantil (creche e pré-escola) ou o ensino fundamental.</p>
+<p class="sub">Todo o gasto com educação, separado em grupos: salários, vale-alimentação, merenda, transporte, obras e manutenção, mobiliário e equipamentos, software, material didático e uniformes, contas e serviços gerais, e entidades conveniadas. Logo abaixo, cada grupo aberto em detalhe. Veja o total ou só a educação infantil (creche e pré-escola) ou o ensino fundamental.</p>
 <div class="abas" role="tablist" aria-label="Etapa" id="abas-etapa">
 <button type="button" role="tab" aria-selected="true" data-etapa="">Total</button>
 <button type="button" role="tab" aria-selected="false" data-etapa="infantil">Educação infantil</button>
 <button type="button" role="tab" aria-selected="false" data-etapa="fundamental">Ensino fundamental</button>
 </div>
 <div class="painel-box pizza-box" id="pizza-tipo"></div>
-<details class="detalhe"><summary>Ver em barras, com o valor pago</summary>
+<h3 class="h3-painel">Cada grupo em detalhe</h3>
 <div class="painel-box">
 <div class="legenda" aria-hidden="true"><span><i class="lg lg-emp"></i>Empenhado</span><span><i class="lg lg-pago"></i>Pago</span></div>
 <div id="barras-tipo" class="barras"></div>
 </div>
-</details>
+<p class="nota-fonte">A separação é feita pelo Observatório a partir da classificação contábil e da descrição de cada empenho nos dados que a Prefeitura entrega ao TCE-SP. Uma despesa mal descrita pode cair no grupo errado; se você encontrar algum caso, <a href="https://forms.gle/jzcTe2mh9qr9KGqn6" rel="noopener">avise a gente</a>.</p>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-valor" id="valorizacao">
@@ -91,6 +91,12 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="legenda" aria-hidden="true"><span><i class="lg lg-emp"></i>Empenhado</span><span><i class="lg lg-pago"></i>Pago</span></div>
 <div id="barras-folha" class="barras"></div>
 </div>
+<h3 class="h3-painel">Comissionados e concursados com função gratificada</h3>
+<div class="duo-graf">
+<div class="painel-box"><h4 class="h4-mini">Cargos em comissão lotados na educação</h4><div id="com-edu"></div></div>
+<div class="painel-box"><h4 class="h4-mini">Pago em gratificação por função na educação</h4><div id="fg-edu"></div></div>
+</div>
+<p class="nota-fonte" id="nota-com-edu"></p>
 <div class="box explica">
 <h3>Para que serve o HTPC</h3>
 <p>O HTPC (Horário de Trabalho Pedagógico Coletivo) faz parte da jornada paga do professor. A Lei do Piso (Lei 11.738/2008) garante que pelo menos um terço da jornada seja fora da sala de aula, para planejar aulas, corrigir atividades, estudar e se formar em grupo. É o momento previsto para a formação continuada na própria escola. Por isso vale perguntar: qual é o plano de formação da rede, quem define os temas e como isso se liga às dificuldades dos alunos?</p>

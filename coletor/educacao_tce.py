@@ -64,39 +64,115 @@ FORMACAO = re.compile(r"CURSO|CAPACITA|FORMA[ÇC][ÃA]O CONTINUADA|FORMA[ÇC][Ã
 UNIFORME = re.compile(r"UNIFORME|KITS? ESCOLAR|KITS? DE MATERIAL ESCOLAR|MOCHILA|AGASALHO|T[ÊE]NIS ESCOLAR", re.I)
 
 
-def tipologia(elemento, historico, subfuncao):
+# Categorias detalhadas -> grupo (o grupo vai para a pizza; a categoria, para as barras)
+GRUPOS = {
+    "Salários e encargos": "Salários e encargos", "Estagiários": "Salários e encargos",
+    "Vale-alimentação": "Vale-alimentação e vale-transporte", "Vale-transporte": "Vale-alimentação e vale-transporte",
+    "Merenda terceirizada": "Merenda", "Gêneros alimentícios e agricultura familiar": "Merenda", "Gás de cozinha": "Merenda",
+    "Transporte escolar terceirizado": "Transporte escolar e veículos", "Combustível": "Transporte escolar e veículos",
+    "Manutenção e peças de veículos": "Transporte escolar e veículos",
+    "Obras e ampliações": "Obras e manutenção de prédios", "Mão de obra de manutenção predial e zeladoria": "Obras e manutenção de prédios",
+    "Material de construção, elétrico e tintas": "Obras e manutenção de prédios",
+    "Mobiliário": "Mobiliário e equipamentos", "Computadores, TVs e eletrônicos": "Mobiliário e equipamentos",
+    "Eletrodomésticos, ar-condicionado e outros equipamentos": "Mobiliário e equipamentos", "Playground e brinquedos": "Mobiliário e equipamentos",
+    "Software e plataformas digitais": "Software e plataformas digitais",
+    "Material didático e kits escolares": "Material didático, uniformes e formação", "Uniformes": "Material didático, uniformes e formação",
+    "Formação de professores (cursos, congressos, palestras)": "Material didático, uniformes e formação",
+    "Energia elétrica e água": "Contas, consumo e serviços gerais", "Internet, telefone e TI": "Contas, consumo e serviços gerais",
+    "Limpeza, higiene e controle de pragas": "Contas, consumo e serviços gerais", "Material de escritório, descartáveis e outros consumos": "Contas, consumo e serviços gerais",
+    "Aluguel de imóveis": "Contas, consumo e serviços gerais", "Vigilância e monitoramento": "Contas, consumo e serviços gerais",
+    "Eventos, alimentação de reuniões e cursos comunitários": "Contas, consumo e serviços gerais",
+    "Outros serviços": "Contas, consumo e serviços gerais", "Indenizações e devoluções": "Contas, consumo e serviços gerais",
+    "APAE e entidades conveniadas": "Entidades conveniadas (APAE, creches)",
+}
+R = lambda p: re.compile(p, re.I)  # noqa: E731
+RX_SOFT = R(r"SOFTWARE|PLATAFORMA DIGITAL|PLATAFORMA DE CONTE|PLATAFORMA EDUCA|SISTEMA DE GEST|LICEN[ÇC]A DE USO|LOCA[ÇC][ÃA]O DE SISTEMA|SISTEMA INFORMATIZADO|SISTEMA WEB|ZOUPHY")
+RX_UNIF = R(r"UNIFORME|AGASALHO|CAMISETA|T[ÊE]NIS ESCOLAR|BERMUDA|CAL[ÇC]A ESCOLAR")
+RX_DIDAT = R(r"APOSTILA|MATERIA(L|IS) DID[ÁA]TIC|MATERIA(L|IS) PEDAG|LIVRO|SISTEMA DE ENSINO|APOSTILADO|JOGOS PEDAG|BRINQUEDOS PEDAG|KITS? (DE )?MATERIA(L|IS) ESCOLAR|KITS? ESCOLAR|MATERIA(L|IS) ESCOLAR|MOCHILA|ATENDIMENTO EDUCACIONAL ESPECIALIZADO")
+RX_FORM = R(r"INSCRI[ÇC][ÃA]O|CURSO|CAPACITA[ÇC][ÃA]O DE (PROF|DOCENT)|FORMA[ÇC][ÃA]O (CONTINUADA|DE PROF|DOCENTE|PEDAG)|PALESTRA|SEMIN[ÁA]RIO|CONGRESSO|VISITA PEDAG|ASSESSORIA PEDAG")
+RX_COMUNIT = R(r"CECAT|CEIC|PANIFICA|SALGADOS|COFFEE|BISCOITO|BOLINHO|REFRIGERANTE|SUCOS|P[ÓO] DE CAF[ÉE]|TENDA|INAUGURA|FORMATURA|EVENTO")
+RX_CONSTR = R(r"MATERIA(L|IS) (DE|PARA) CONSTRU|MATERIA(L|IS) EL[ÉE]TRIC|MATERIA(L|IS) HIDR[ÁA]UL|TINTA|CIMENTO|MADEIRA|FERRAGEN")
+RX_PREDIAL = R(r"MANUTEN[ÇC][ÃA]O PREDIAL|ZELADORIA|REFORMA|OBRA|CONSERVA[ÇC][ÃA]O|M[ÃA]O DE OBRA")
+RX_TRANSP = R(r"TRANSPORTE ESCOLAR|TRANSP\.? ?ESCOLAR|TRANSPORTE DE ALUNOS|TRANSPORTE DOS ALUNOS|TRANSPORTE UNIVERSIT")
+RX_COMB = R(r"DIESEL|GASOLINA|ETANOL|COMBUST")
+RX_VEIC = R(r"VE[ÍI]CULO|[ÔO]NIBUS|PNEU|PE[ÇC]AS")
+RX_GAS = R(r"G[ÁA]S DE COZINHA|G[ÁA]S LIQUEFEITO|P13|P45|BOTIJ")
+RX_ALIM = R(r"G[ÊE]NEROS ALIMENT|AGRICULTURA FAMILIAR|HORTIFRUTI|MERENDA|ALIMENTA[ÇC][ÃA]O ESCOLAR")
+RX_LIMP = R(r"LIMPEZA|HIGIENI|DEDETIZ|IMUNIZA|CONTROLE (DE PRAGAS|SANIT)|DESRATIZ|CAIXA D.[ÁA]GUA")
+RX_VIGI = R(r"CFTV|MONITORAMENTO|VIGIL[ÂA]NCIA|ALARME|SEGURAN[ÇC]A PATRIMONIAL")
+RX_TI = R(r"TELECOMUNICA|INTERNET|LINK DE DADOS|TELEFON")
+RX_PLAY = R(r"PLAYGROUND|PARQUINHO|CIRCUITOS? MISTOS|BRINQUEDO")
+RX_ELETRON = R(r"NOTEBOOK|COMPUTADOR|TELEVIS|TV |PROJETOR|IMPRESSORA|TABLET|CHROMEBOOK|MONITOR")
+RX_MOB = R(r"MOBILI|CARTEIRA|CADEIRA|MESA|ARM[ÁA]RIO|ESTANTE")
+
+
+def tipologia(elemento, historico, subfuncao, credor=""):
     cod = (elemento or "")[:8]
-    g = cod[:4]
-    h = historico or ""
+    g, c6 = cod[:4], cod[:6]
+    h = (historico or "") + " " + (credor or "")
+    if c6 == "339036" and cod.endswith("07"):
+        return "Estagiários"
     if g in ("3190", "3191"):
-        return "Folha de pagamento"
-    if cod[:6] in ("339046", "339049") or cod == "33903972":
-        return "Auxílios dos servidores (alimentação e transporte)"
-    if cod[:6] in ("339039", "339093", "339036", "339033", "339030") and TRANSPORTE.search(h):
-        return "Transporte escolar"
-    if cod == "33903941" or cod == "33903007" or (subfuncao or "").upper().startswith("ALIMENTA"):
-        return "Merenda"
-    if (g == "4490" and cod[4:6] == "51") or cod in ("33903916", "33903024") or (
-            cod[:6] == "339039" and PREDIAL.search(h)):
-        return "Obras, reformas e manutenção de prédios"
-    if g == "4490" and cod[4:6] == "52":
-        return "Equipamentos e mobiliário"
+        return "Salários e encargos"
+    if c6 == "339046":
+        return "Vale-alimentação"
+    if c6 == "339049" or cod == "33903972":
+        return "Vale-transporte"
     if g == "3350":
-        return "Repasses a entidades"
-    if g not in ("3190", "3191"):
-        if UNIFORME.search(h):
-            return "Uniformes e kits escolares"
-        if SOFTWARE.search(h):
-            return "Software e sistemas"
-        if DIDATICO.search(h):
-            return "Material didático e apostilas"
-        if FORMACAO.search(h):
-            return "Formação de professores"
-    if cod[:6] == "339030":
-        return "Material de consumo"
-    if cod[:6] in ("339039", "339040", "339037", "339036", "339035"):
-        return "Serviços contratados"
-    return "Outras despesas"
+        return "APAE e entidades conveniadas"
+    if RX_SOFT.search(h):
+        return "Software e plataformas digitais"
+    if cod == "33903941":
+        return "Merenda terceirizada"
+    if cod == "33903004" or RX_GAS.search(h):
+        return "Gás de cozinha"
+    if c6 == "339093":
+        return "Transporte escolar terceirizado" if RX_TRANSP.search(h) else "Indenizações e devoluções"
+    if c6 == "339039" and RX_TRANSP.search(h):
+        return "Transporte escolar terceirizado"
+    if cod == "33903001" or (c6 == "339030" and RX_COMB.search(h)):
+        return "Combustível"
+    if RX_TRANSP.search(h):
+        return "Transporte escolar terceirizado"
+    if cod == "33903039" or (c6 in ("339030", "339039") and RX_VEIC.search(h) and not RX_PREDIAL.search(h)):
+        return "Manutenção e peças de veículos"
+    if g == "4490" and cod[4:6] == "51":
+        return "Obras e ampliações"
+    if g == "4490" and cod[4:6] == "52":
+        if cod == "44905242" or RX_MOB.search(h):
+            return "Mobiliário"
+        if cod in ("44905235", "44905233") or RX_ELETRON.search(h):
+            return "Computadores, TVs e eletrônicos"
+        if RX_PLAY.search(h):
+            return "Playground e brinquedos"
+        return "Eletrodomésticos, ar-condicionado e outros equipamentos"
+    if RX_UNIF.search(h):
+        return "Uniformes"
+    if cod in ("33903948", "33903922") and RX_FORM.search(h) and not RX_COMUNIT.search(h):
+        return "Formação de professores (cursos, congressos, palestras)"
+    if RX_COMUNIT.search(h):
+        return "Eventos, alimentação de reuniões e cursos comunitários"
+    if cod == "33903014" or RX_DIDAT.search(h):
+        return "Material didático e kits escolares"
+    if cod == "33903007" or RX_ALIM.search(h) or (subfuncao or "").upper().startswith("ALIMENTA"):
+        return "Gêneros alimentícios e agricultura familiar"
+    if cod in ("33903943", "33903944"):
+        return "Energia elétrica e água"
+    if c6 == "339040" or cod == "33903958" or RX_TI.search(h):
+        return "Internet, telefone e TI"
+    if c6 in ("339039", "339035", "339036", "335039") and (RX_PREDIAL.search(h) or cod == "33903916"):
+        return "Mão de obra de manutenção predial e zeladoria"
+    if cod == "33903024" or (c6 == "339030" and RX_CONSTR.search(h)):
+        return "Material de construção, elétrico e tintas"
+    if cod == "33903022" or RX_LIMP.search(h):
+        return "Limpeza, higiene e controle de pragas"
+    if RX_VIGI.search(h):
+        return "Vigilância e monitoramento"
+    if cod in ("33903910", "33903615"):
+        return "Aluguel de imóveis"
+    if c6 == "339030":
+        return "Material de escritório, descartáveis e outros consumos"
+    return "Outros serviços"
 
 
 def etapa(sub):
@@ -113,8 +189,11 @@ def grupo_etapa(sub):
     return None
 
 
-FOLHA = [("Salários dos efetivos", ("31901101",)), ("Salários dos temporários e substitutos", ("319004",)),
+FOLHA = [("Vencimentos (efetivos e comissionados)", ("31901101",)), ("Salários dos temporários e substitutos", ("319004",)),
          ("Gratificação por tempo de serviço", ("31901137",)),
+         ("Gratificação por função (concursados com função gratificada)", ("31901133",)),
+         ("Gratificação por exercício de cargo", ("31901131",)),
+         ("Horas extras", ("31901644",)),
          ("13º salário", ("31901143", "31900413")), ("Férias", ("31901145", "31901146")),
          ("Outras gratificações e adicionais", ("319011",)),
          ("Encargos (INSS e outros)", ("319013", "319113", "319016"))]
@@ -172,7 +251,7 @@ def processar_ano(pasta, ano):
         else:
             continue
         o = origem(r["ds_fonte_recurso"], r["ds_cd_aplicacao_fixo"])
-        t = tipologia(r["ds_elemento"], r["historico_despesa"], r["ds_subfuncao_governo"])
+        t = tipologia(r["ds_elemento"], r["historico_despesa"], r["ds_subfuncao_governo"], r.get("ds_despesa", ""))
         e = etapa(r["ds_subfuncao_governo"])
         total[campo] += v
         por["origem"][o][campo] += v
@@ -225,7 +304,7 @@ def processar_ano(pasta, ano):
                 fund["meses"][int(r["mes_referencia"])]["recebido"] += v
 
     def lista(d, chave="nome"):
-        return sorted(({chave: k, **{c: round(x, 2) for c, x in val.items()}} for k, val in d.items()),
+        return sorted(({chave: k, **({"grupo": GRUPOS[k]} if k in GRUPOS else {}), **{c: round(x, 2) for c, x in val.items()}} for k, val in d.items()),
                       key=lambda i: -i["empenhado"])
 
     fornecedores = []

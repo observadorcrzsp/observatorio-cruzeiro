@@ -574,6 +574,7 @@ LOTACAO_EDUCACAO = re.compile(r"EDUCA|ESCOLA|EMEF|EMEI|CRECHE|CEIC|ENSINO", re.I
 TIPOS_CARGO = [
     ("Professores efetivos", r"^PROFESSOR(?!.*(SUBST|TEMP|- T$))"),
     ("Professores substitutos e temporários", r"^PROFESSOR"),
+    ("Cargos em comissão", r"^(ASSESSOR DE SECRETARIO|ASSESSOR|DIRETOR|SUBSECRETARIO|SECRETARIO|CHEFE DE GABINETE|OUVIDOR)$"),
     ("Direção e coordenação pedagógica", r"DIRETOR|COORDENADOR|VICE"),
     ("Técnicos em Desenvolvimento Escolar (TDE)", r"DESENVOLVIMENTO ESCOLAR"),
     ("Atendentes de creche", r"ATENDENTE"),
@@ -581,7 +582,6 @@ TIPOS_CARGO = [
     ("Cuidadores, monitores e auxiliares de classe", r"CUIDADOR|MONITOR|AUXILIAR DE CLASSE|AGENTE ESCOLAR"),
     ("Merenda", r"MERENDEIR|COZINH|NUTRICION"),
     ("Limpeza, manutenção e vigilância", r"SERVENTE|AJUDANTE|ZELADOR|VIGIA|VIGILANTE|PORTEIRO|JARDINEIRO|PEDREIRO|ELETRICISTA"),
-    ("Cargos de confiança", r"ASSESSOR|CHEFE|SECRETARIO MUNICIPAL"),
     ("Administrativo", r"ORGANIZACAO ESCOLAR|SECRETARIO|ESCRITURARIO|AGENTE ADMIN|AUXILIAR ADMIN|ASSISTENTE ADMIN|TECNICO ADMIN"),
     ("Motoristas", r"MOTORISTA"),
 ]
@@ -589,7 +589,7 @@ TEMPORARIO = re.compile(r"SUBST|TEMP|- T$", re.I)
 
 
 def tipo_cargo(cargo):
-    c = (cargo or "").upper()
+    c = (cargo or "").upper().strip()
     for nome, rx in TIPOS_CARGO:
         if re.search(rx, c):
             return nome
