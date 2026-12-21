@@ -13,8 +13,20 @@ BR = timezone(timedelta(hours=-3))
 HOJE = datetime.now(BR).date()
 WP = "https://www.cruzeiro.sp.gov.br/wp-json/wp/v2/posts"
 CAMARA = "https://www.cmcruzeiro.sp.gov.br/index.php/atividade-legislativa/ordem-do-dia"
-TERMOS = ["audiência pública", "consulta pública", "conferência municipal", "convocação", "orçamento participativo", "edital de convocação"]
-EH_EVENTO = re.compile(r"audi[êe]ncia p[úu]blica|consulta p[úu]blica|confer[êe]ncia|convoca|or[çc]amento participativo|plen[áa]ria|reuni[ãa]o (ordin|extraord|p[úu]blica)", re.I)
+TERMOS = ["audiência pública", "consulta pública", "conferência municipal", "orçamento participativo", "reunião ordinária", "convocação e pauta", "casa dos conselhos"]
+EH_EVENTO = re.compile(r"audi[êe]ncia p[úu]blica|consulta p[úu]blica|confer[êe]ncia|or[çc]amento participativo|plen[áa]ria|reuni[ãa]o (ordin|extraord|p[úu]blica)|casa dos conselhos|conselho municipal", re.I)
+NAO_EVENTO = re.compile(r"concurso|processo seletivo|lugar|extrato|chamamento|avalia[çc][ãa]o psicol|entrevista|plano de trabalho|conselheiros? tutelar|empreendedor|classifica[çc][ãa]o|resultado|homologa", re.I)
+
+
+def vale(e):
+    t = e.get("titulo", "")
+    if e.get("tipo") == "Câmara":
+        return True
+    if not EH_EVENTO.search(t) or NAO_EVENTO.search(t):
+        return False
+    if not e.get("data") and e.get("publicado", "") < (HOJE - timedelta(days=45)).isoformat():
+        return False
+    return True
 MESES = {m: i + 1 for i, m in enumerate(["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"])}
 
 
@@ -64,7 +76,7 @@ def prefeitura():
             continue
         for p in L:
             tit = limpa(p["title"]["rendered"])
-            if not EH_EVENTO.search(tit):
+            if not EH_EVENTO.search(tit) or NAO_EVENTO.search(tit):
                 continue
             pub = datetime.fromisoformat(p["date"][:10]).date()
             if pub < HOJE - timedelta(days=400):
@@ -72,8 +84,8 @@ def prefeitura():
             txt = limpa(p["content"]["rendered"])[:3000]
             cand = [d for d in datas_no_texto(tit + " " + txt, pub.year) if pub - timedelta(days=3) <= d <= pub + timedelta(days=200)]
             data = min(cand) if cand else None
-            tipo = ("Audiência pública" if re.search(r"audi[êe]ncia", tit, re.I) else "Consulta pública" if re.search(r"consulta", tit, re.I)
-                    else "Conferência" if re.search(r"confer[êe]ncia", tit, re.I) else "Convocação e reuniões")
+            tipo = ("Audiência pública" if re.search(r"audi[êe]ncia|or[çc]amento participativo", tit, re.I) else "Consulta pública" if re.search(r"consulta", tit, re.I)
+                    else "Conferência" if re.search(r"confer[êe]ncia", tit, re.I) else "Conselhos e reuniões")
             itens[p["link"]] = {"data": data.isoformat() if data else None, "hora": hora_no_texto(txt) if data else "",
                                 "titulo": tit, "tipo": tipo, "orgao": "Prefeitura", "link": p["link"],
                                 "publicado": pub.isoformat(), "fonte": "Site da Prefeitura", "data_confirmada": bool(data)}
@@ -145,7 +157,7 @@ def main():
     junto = {chave(e): e for e in antigo}
     for e in novos:
         junto[chave(e)] = e
-    ev += list(junto.values())
+    ev += [e for e in junto.values() if vale(e)]
     ev.sort(key=lambda e: (e.get("data") or "9999", e.get("hora") or ""))
     json.dump({"atualizado": HOJE.isoformat(), "eventos": ev}, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(os.path.join(RAIZ, "dados", "agenda.ics"), "w", encoding="utf-8").write(ics(ev))

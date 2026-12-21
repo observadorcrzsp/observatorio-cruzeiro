@@ -3,7 +3,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
   var DIAS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
-  var COR = { 'Câmara': '#257de0', 'Audiência pública': '#008a17', 'Consulta pública': '#6a4ce2', 'Conferência': '#00b894', 'Convocação e reuniões': '#8a6d3b', 'Prazo legal': '#C2560C' };
+  var COR = { 'Câmara': '#257de0', 'Audiência pública': '#008a17', 'Consulta pública': '#6a4ce2', 'Conferência': '#00b894', 'Conselhos e reuniões': '#8a6d3b', 'Prazo legal': '#C2560C' };
   var EV = [], FILTRO = '';
   var hoje = new Date(); hoje.setHours(0, 0, 0, 0);
   var iso = function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
