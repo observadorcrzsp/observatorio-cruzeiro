@@ -14,10 +14,15 @@
    "dia": "2026-12-20",
    "2027": 53,
    "2026": 0
+  },
+  {
+   "dia": "2026-12-21",
+   "2027": 53,
+   "2026": 0
   }
  ],
  "fonte": "Sistema de inscrições das creches da Secretaria Municipal de Educação (lista pública de classificação)",
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-21",
  "periodos": {
   "2027": {
    "ano": 2027,
@@ -25,8 +30,8 @@
    "inscricoes_ate": "2026-12-17",
    "aguardando": 53,
    "prioridade": 0,
-   "espera_media_dias": 23,
-   "espera_max_dias": 89,
+   "espera_media_dias": 24,
+   "espera_max_dias": 90,
    "por_escola": {
     "C.M. CRECHE SANTA LUZIA": 26,
     "C.M. CRECHE MARIA RODRIGUES": 8,
