@@ -82,19 +82,30 @@
     document.querySelectorAll('#graf-orc .g-ano').forEach(function (el, i) { ligarTip(el, grupos[i]); });
 
     // Tabela ano a ano
+    var EXT = FT.externo || {};
+    function colExt(ano) {
+      var e = EXT[String(ano)];
+      if (!e) return '<td class="r">—</td><td class="r">—</td>';
+      var t = e.emendas + e.convenios, det = [];
+      if (e.emendas > 5e4) det.push('emendas ' + mi(e.emendas));
+      if (e.convenios > 5e4) det.push('convênios ' + mi(e.convenios));
+      return '<td class="r">' + (t > 5e4 ? mi(t) + '<br><small>' + det.join('<br>') + '</small>' : '—') + '</td>' +
+        '<td class="r' + (e.emprestimos > 5e4 ? ' cel-emp' : '') + '">' + (e.emprestimos > 5e4 ? '<b>' + mi(e.emprestimos) + '</b>' : '—') + '</td>';
+    }
     $('#tab-anos').innerHTML = A.slice().reverse().map(function (a) {
       var dsp = a.despesa, alt = dsp.atualizada / dsp.inicial - 1, gl = dsp.empenhado / dsp.inicial - 1;
       var res = a.receita.arrecadada - dsp.empenhado;
       return '<tr><td><b>' + a.ano + '</b>' + (a.ano_fechado ? '' : '<br><small>' + ate(a).trim() + '</small>') + '</td>' +
         '<td class="r">' + mi(dsp.inicial) + '</td>' +
         '<td class="r ' + nivelAlt(alt) + '">' + pct(alt) + '<br><small>' + mi(dsp.atualizada - dsp.inicial) + '</small></td>' +
+        colExt(a.ano) +
         '<td class="r">' + mi(dsp.empenhado) + '</td>' +
         '<td class="r">' + (a.ano_fechado ? pct(gl) : '—') + '</td>' +
         '<td class="r">' + mi(a.receita.arrecadada) + '</td>' +
         '<td class="r ' + (a.ano_fechado && res < -1e5 ? 'cel-alerta' : '') + '">' + (a.ano_fechado ? (res < 0 ? '−' : '+') + mi(Math.abs(res)) : '—') +
         (a.ano_fechado && a.saldo_anos_anteriores ? '<br><small>usou ' + mi(a.saldo_anos_anteriores) + ' de anos anteriores</small>' : '') + '</td></tr>';
     }).join('');
-    if (P) $('#tab-anos').insertAdjacentHTML('afterbegin', '<tr class="lin-projeto"><td><b>' + P.ano + '</b><br><small>projeto de lei</small></td><td class="r">' + mi(P.total) + '</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td></tr>');
+    if (P) $('#tab-anos').insertAdjacentHTML('afterbegin', '<tr class="lin-projeto"><td><b>' + P.ano + '</b><br><small>projeto de lei</small></td><td class="r">' + mi(P.total) + '</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td></tr>');
 
     // Por área
     var sel = $('#sel-ano');

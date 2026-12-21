@@ -153,3 +153,39 @@ def fontes(pasta):
                 mes = max(mes, int(x["mes_referencia"]))
         saida[m.group(1)] = {"ate_mes": mes, "funcoes": {k: {g: round(v, 2) for g, v in d.items()} for k, d in por.items()}}
     json.dump(saida, open(destino, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def externo(pasta):
+    """Lê receitas-cruzeiro-AAAA.csv do TCE: quanto entrou de emendas parlamentares,
+    convênios e empréstimos (operações de crédito) em cada ano. Grava em
+    dados/orcamento-fontes.json, chave "externo"."""
+    import csv
+    import re
+    destino = os.path.join(RAIZ, "dados", "orcamento-fontes.json")
+    try:
+        saida = json.load(open(destino, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        saida = {}
+    ext = saida.setdefault("externo", {})
+    for n in os.listdir(pasta):
+        m = re.match(r"receitas-cruzeiro-(\d{4})\.csv$", n)
+        if not m:
+            continue
+        op = em = cv = 0.0
+        mes = 0
+        with open(os.path.join(pasta, n), encoding="latin-1") as fh:
+            for x in csv.DictReader(fh, delimiter=";"):
+                v = float(x["vl_arrecadacao"].replace(",", "."))
+                mes = max(mes, int(x["mes_referencia"]))
+                det = " ".join(x.get(k, "") or "" for k in ("ds_fonte", "ds_d1", "ds_dd2", "ds_d3", "ds_rubrica",
+                                                           "ds_alinea", "ds_subalinea")).lower()
+                if x["ds_subcategoria"].startswith("21"):
+                    op += v
+                elif x["ds_subcategoria"].startswith("19"):
+                    continue
+                elif "emenda" in (x["ds_cd_aplicacao_fixo"] + x["ds_fonte_recurso"]).lower() or "emenda" in det:
+                    em += v
+                elif "conv" in det:
+                    cv += v
+        ext[m.group(1)] = {"ate_mes": mes, "emendas": round(em, 2), "convenios": round(cv, 2), "emprestimos": round(op, 2)}
+    json.dump(saida, open(destino, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -471,5 +471,79 @@
     "repasses": 200000.0
    }
   }
+ },
+ "externo": {
+  "2015": {
+   "ate_mes": 12,
+   "emendas": 0.0,
+   "convenios": 1814549.1,
+   "emprestimos": 0.0
+  },
+  "2026": {
+   "ate_mes": 10,
+   "emendas": 14336798.87,
+   "convenios": 6519842.36,
+   "emprestimos": 7402978.53
+  },
+  "2022": {
+   "ate_mes": 12,
+   "emendas": 2777464.47,
+   "convenios": 15800705.06,
+   "emprestimos": 0.0
+  },
+  "2016": {
+   "ate_mes": 12,
+   "emendas": 0.0,
+   "convenios": 2477079.39,
+   "emprestimos": 0.0
+  },
+  "2021": {
+   "ate_mes": 12,
+   "emendas": 252370.42,
+   "convenios": 5878701.28,
+   "emprestimos": 5322923.4
+  },
+  "2023": {
+   "ate_mes": 12,
+   "emendas": 7829428.34,
+   "convenios": 11728725.54,
+   "emprestimos": 1193630.0
+  },
+  "2018": {
+   "ate_mes": 12,
+   "emendas": 631440.0,
+   "convenios": 4594198.65,
+   "emprestimos": 0.0
+  },
+  "2020": {
+   "ate_mes": 12,
+   "emendas": 5181075.16,
+   "convenios": 7527060.98,
+   "emprestimos": 152790.0
+  },
+  "2024": {
+   "ate_mes": 12,
+   "emendas": 5415389.24,
+   "convenios": 6785955.97,
+   "emprestimos": 0.0
+  },
+  "2019": {
+   "ate_mes": 12,
+   "emendas": 918163.12,
+   "convenios": 5583353.85,
+   "emprestimos": 0.0
+  },
+  "2025": {
+   "ate_mes": 12,
+   "emendas": 14468983.47,
+   "convenios": 2228613.48,
+   "emprestimos": 0.0
+  },
+  "2017": {
+   "ate_mes": 12,
+   "emendas": 0.0,
+   "convenios": 1865569.67,
+   "emprestimos": 0.0
+  }
  }
 }
