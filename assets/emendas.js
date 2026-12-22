@@ -59,8 +59,24 @@
     });
     var ind = E.reduce(function (a, e) { return a + (e.indicado || 0); }, 0), pg = E.reduce(function (a, e) { return a + (e.pago || 0); }, 0);
     $('#em-qtd').textContent = E.length + (E.length === 1 ? ' emenda' : ' emendas') + ' · ' + curto(ind) + ' indicados · ' + curto(pg) + ' pagos';
-    $('#em-lista').innerHTML = E.slice(0, MOSTRA).map(cartao).join('') || '<p>Nenhuma emenda com esses filtros.</p>';
-    $('#em-mais').hidden = E.length <= MOSTRA; $('#em-mais').textContent = 'Ver mais (' + (E.length - MOSTRA) + ' restantes)';
+    if (ESF === 'municipal') {
+      var G = {};
+      E.forEach(function (e) { var k = e.ano + '|' + (e.autor || '(sem autor)'); (G[k] = G[k] || []).push(e); });
+      var chaves = Object.keys(G).sort(function (a, b) { var A = a.split('|'), B = b.split('|'); return B[0] - A[0] || A[1].localeCompare(B[1], 'pt'); });
+      $('#em-lista').innerHTML = chaves.slice(0, MOSTRA).map(function (k) {
+        var L = G[k], ano = k.split('|')[0], aut = k.split('|')[1];
+        var ind = L.reduce(function (a, e) { return a + (e.indicado || 0); }, 0), emp = L.reduce(function (a, e) { return a + (e.empenhado || 0); }, 0), pg = L.reduce(function (a, e) { return a + (e.pago || 0); }, 0);
+        var semPg = L.filter(function (e) { return e.pago < 0.5; }).length;
+        return '<details class="em-grupo"><summary><div class="eg-cab"><span class="ctrl-meta">Emendas de ' + ano + '</span><h3>' + esc(aut) + '</h3><span class="eg-n">' + L.length + (L.length === 1 ? ' indicação' : ' indicações') + (semPg ? ' · ' + semPg + ' sem nenhum pagamento' : '') + '</span></div>' +
+          '<div class="etapas eg-et">' + etapa(true, 'Indicado', curto(ind), '') + etapa(emp > 0.5 ? true : false, 'Empenhado', curto(emp), '') + etapa(pg >= ind * 0.98 ? true : (pg > 0.5 ? false : false), 'Pago', curto(pg), ind - pg > 1 ? 'falta ' + curto(ind - pg) : '') + '</div>' +
+          '<span class="eg-abrir">' + (L.length === 1 ? 'Ver a indicação' : 'Ver as ' + L.length + ' indicações') + '</span></summary>' + L.map(cartao).join('') + '</details>';
+      }).join('') || '<p>Nenhuma emenda com esses filtros.</p>';
+      $('#em-mais').hidden = chaves.length <= MOSTRA; $('#em-mais').textContent = 'Ver mais (' + (chaves.length - MOSTRA) + ' restantes)';
+      $('#em-qtd').textContent = chaves.length + ' cartões (vereador por ano) · ' + $('#em-qtd').textContent;
+    } else {
+      $('#em-lista').innerHTML = E.slice(0, MOSTRA).map(cartao).join('') || '<p>Nenhuma emenda com esses filtros.</p>';
+      $('#em-mais').hidden = E.length <= MOSTRA; $('#em-mais').textContent = 'Ver mais (' + (E.length - MOSTRA) + ' restantes)';
+    }
     var S = D.empenhos_sem_emenda.filter(function (i) { return i.esfera === ESF && (!ano || String(i.ano) === ano); }).sort(function (a, b) { return b.ano - a.ano || b.empenhado - a.empenhado; });
     $('#em-soltos').innerHTML = (ESF !== 'municipal' && S.length) ? '<details class="fc-detalhes"><summary>Outros ' + S.length + ' empenhos pagos com emendas ' + NOMES[ESF] + ' sem ligação a uma emenda específica nos arquivos do TCE (' + curto(S.reduce(function (a, i) { return a + i.empenhado; }, 0)) + ')</summary><ul class="lista-caixa">' +
       S.map(function (i) { return linhaEmp(i).replace('<li><b>', '<li><b>' + i.ano + ' · '); }).join('') + '</ul></details>' : '';

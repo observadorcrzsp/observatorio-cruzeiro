@@ -63,6 +63,27 @@ def credor(txt):
     return "Pessoa física" if t.strip() else ""
 
 
+# Mesma pessoa grafada de jeitos diferentes no portal
+ALIAS_AUTOR = {
+    "ANDERSON (LEPRECHAL)": "Anderson Ferrer Pereira (Leprechal)",
+    "ANDERSON FERRER (LEPRECHAL)": "Anderson Ferrer Pereira (Leprechal)",
+    "ANDERSON FERRER PEREIRA": "Anderson Ferrer Pereira (Leprechal)",
+    "DIEGO MIRANDA": "Diego Henrique Miranda",
+    "EUNICE C. DO NASCIMENTO": "Eunice de C. Nascimento",
+    "JOSE MARCOS DE PAIVA BRANCO": "José Marcos de Paiva Branco (Babu)",
+    "JOSE MARCOS DE PAIVA BRANCO (BABU)": "José Marcos de Paiva Branco (Babu)",
+    "SANDRA DA CUNHA": "Sandra Cunha",
+    "JORGE LUIZ DOS SANTOS (CURRILA)": "Jorge Luiz dos Santos (Currila)",
+    "HIGMAR E WAGNERIANO": "Higmar Lopes / Wagneriano",
+}
+
+
+def autor_padrao(a):
+    import unicodedata
+    k = unicodedata.normalize("NFD", a or "").encode("ascii", "ignore").decode().upper().strip()
+    return ALIAS_AUTOR.get(k, a)
+
+
 def main(anos=None):
     hoje = date.today()
     anos = anos or list(range(2023, hoje.year + 2))
@@ -91,7 +112,7 @@ def main(anos=None):
                                   "pago": reais(e.get("vl_pago"))})
                 lista.append({
                     "id": x["id_emenda_parlamentar"], "esfera": esfera, "ano": int(x.get("ano_emenda") or ano),
-                    "numero": (x.get("nr_emenda") or "").strip(), "autor": sem_cpf(x.get("ds_autoria")),
+                    "numero": (x.get("nr_emenda") or "").strip(), "autor": autor_padrao(sem_cpf(x.get("ds_autoria"))),
                     "situacao": x.get("ds_situacao"), "indicado": reais(x.get("vl_previsto")),
                     "objeto": sem_cpf(em.get("objeto") or x.get("ds_objeto_finalidade")),
                     "tipo": em.get("ds_tp_emenda_parlamentar"), "exercicio": em.get("exercicio_financeiro"),
