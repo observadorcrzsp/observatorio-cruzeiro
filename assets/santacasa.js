@@ -13,7 +13,7 @@
   function teto(v) { var p = Math.pow(10, Math.floor(Math.log10(v))); return [1, 1.5, 2, 3, 4, 5, 6, 8, 10].map(function (k) { return k * p; }).filter(function (k) { return k >= v; })[0]; }
 
   function grafico(c) {
-    var W = Math.max(290, Math.min(c.largo ? 1060 : 520, caixa.clientWidth - 50)), H = c.largo ? 380 : 250, L = 50, R = c.largo ? 56 : 18, T = 26, B = 30, A0 = 2012, A1 = c.fim;
+    var W = Math.max(290, Math.min(c.largo ? 1060 : 520, caixa.clientWidth - 50)), H = c.largo ? 380 : 250, L = 50, R = c.largo ? 56 : 18, T = 26, A0 = 2012, A1 = c.fim, EMPE = (W - L - R) / (A1 - A0) < 35, B = EMPE ? 46 : 30; H += B - 30;
     var max = teto(Math.max.apply(null, c.series.map(function (s) { return Math.max.apply(null, s.p.map(function (q) { return q[1]; })); })));
     var x = function (a) { return L + (a - A0) / (A1 - A0) * (W - L - R); }, y = function (v) { return H - B - v / max * (H - T - B); };
     var s = '';
@@ -21,7 +21,8 @@
       s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(max * k) + '" y2="' + y(max * k) + '" stroke="#E4E1DE"/>' +
         '<text x="' + (L - 7) + '" y="' + (y(max * k) + 5) + '" text-anchor="end" font-size="14" fill="#4A4A4A">' + br(max * k, max * k % 1 ? 1 : 0) + '</text>';
     });
-    for (var a = A0; a <= A1; a++) if ((a - A1) % 3 === 0) s += '<text x="' + x(a) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="14" fill="#4A4A4A">' + a + '</text>';
+    for (var a = A0; a <= A1; a++) s += EMPE ? '<text transform="translate(' + (x(a) + 5) + ' ' + (H - B + 8) + ') rotate(-90)" text-anchor="end" font-size="13" fill="#4A4A4A">' + a + '</text>' :
+      '<text x="' + x(a) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="13" fill="#4A4A4A">' + a + '</text>';
     s += '<line x1="' + x(INTERV) + '" x2="' + x(INTERV) + '" y1="' + (T - 8) + '" y2="' + (H - B) + '" stroke="#151515" stroke-width="1.5" stroke-dasharray="4 4"/>' +
       '<text x="' + (x(INTERV) + 6) + '" y="' + (T - 10) + '" font-size="13" fill="#151515">início da intervenção</text>';
     c.series.forEach(function (r) {
