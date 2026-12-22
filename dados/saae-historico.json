@@ -14,7 +14,99 @@
    "Veículos e combustível": 235228.57,
    "Cobrança pelo uso da água (ANA, SP Águas)": 31685.56,
    "Coleta e destinação do lixo": 3309.6
-  }
+  },
+  "fornecedores": [
+   {
+    "nome": "PREFEITURA MUNICIPAL DE CRUZEIRO",
+    "empenhado": 1382695.0,
+    "sem_licitacao": 0.0,
+    "principal": "Equipamentos e outros investimentos"
+   },
+   {
+    "nome": "CVS COMERCIO DE ALIMENTOS LTDA.",
+    "empenhado": 545000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "TRIBUNAL REGIONAL DO TRABALHO - 15ª REGIÃO",
+    "empenhado": 543138.49,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "ARTHA TECNOLOGIA SOLUÇÕES E IMPORTAÇÃO E EXPORTAÇÃO LTDA EPP",
+    "empenhado": 485000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "BANDEIRANTE ENERGIA S/A",
+    "empenhado": 483448.69,
+    "sem_licitacao": 0.0,
+    "principal": "Energia elétrica"
+   },
+   {
+    "nome": "GODOY & TABACO ARTEFATOS DE CIMENTO LTDA-EPP.",
+    "empenhado": 459000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "GR IND. COM. E TRANSP. DE PRODUTOS QUIMICOS LTDA.",
+    "empenhado": 446410.0,
+    "sem_licitacao": 10510.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "CAIXA ECONOMICA FEDERAL",
+    "empenhado": 253367.55,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SECRETARIA DE SANEAMENTO E RECURSOS HÍDRICOS - SSRH",
+    "empenhado": 160000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SECRETARIA DA RECEITA FEDERAL DO BRASIL",
+    "empenhado": 148677.94,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "ASSOCIAÇÃO PRÓ-GESTÃO DAS ÁGUAS DA BACIA HIDROGRÁFICA DO RIO PARAIBA DO SUL - AGEVAP",
+    "empenhado": 144996.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "ANALYSER COMERCIO E INDUSTRIA LTDA",
+    "empenhado": 124529.0,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "F.J.M. BORGES & CIA LTDA.",
+    "empenhado": 114727.27,
+    "sem_licitacao": 0.0,
+    "principal": "Veículos e combustível"
+   },
+   {
+    "nome": "CEMEAP CENTRO MÉDICO EXAMES ADM. E PERIODICOS LTDA",
+    "empenhado": 108000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "POLÊMICA SERVIÇOS BÁSICOS LTDA.",
+    "empenhado": 94382.1,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   }
+  ]
  },
  {
   "ano": 2018,
@@ -30,7 +122,99 @@
    "Obras": 103700.0,
    "Veículos e combustível": 82119.43,
    "Cobrança pelo uso da água (ANA, SP Águas)": 57351.55
-  }
+  },
+  "fornecedores": [
+   {
+    "nome": "BANDEIRANTE ENERGIA S/A",
+    "empenhado": 681909.74,
+    "sem_licitacao": 0.0,
+    "principal": "Energia elétrica"
+   },
+   {
+    "nome": "CVS COMERCIO DE ALIMENTOS LTDA.",
+    "empenhado": 558000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "GR IND. COM. E TRANSP. DE PRODUTOS QUIMICOS LTDA.",
+    "empenhado": 517865.5,
+    "sem_licitacao": 2880.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "ARTHA TECNOLOGIA SOLUÇÕES E IMPORTAÇÃO E EXPORTAÇÃO LTDA EPP",
+    "empenhado": 496155.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "TRIBUNAL REGIONAL DO TRABALHO - 15ª REGIÃO",
+    "empenhado": 445520.92,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "CAIXA ECONOMICA FEDERAL",
+    "empenhado": 328144.84,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "F.J.M. BORGES & CIA LTDA.",
+    "empenhado": 200275.95,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "EMBRAS EMPRESA BRASILEIRA DE TECNOLOGIA LIMITADA",
+    "empenhado": 185500.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SUALL INDÚSTRIA E COMÉRCIO LTDA",
+    "empenhado": 161250.0,
+    "sem_licitacao": 0.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "AUTO POSTO LIDER CRUZEIRO LTDA.",
+    "empenhado": 158458.85,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SECRETARIA DE SANEAMENTO E RECURSOS HÍDRICOS - SSRH",
+    "empenhado": 137313.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SECRETARIA DA RECEITA FEDERAL DO BRASIL",
+    "empenhado": 132615.15,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "PORTO DE AREIA LOPES LTDA",
+    "empenhado": 119700.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "CEMEAP CENTRO MÉDICO EXAMES ADM. E PERIODICOS LTDA",
+    "empenhado": 110484.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "GESTCOM INFORMATICA LTDA-ME.",
+    "empenhado": 107780.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   }
+  ]
  },
  {
   "ano": 2019,
@@ -47,7 +231,99 @@
    "Produtos para tratar a água": 15161.83,
    "Coleta e destinação do lixo": 410.93,
    "Veículos e combustível": 224.0
-  }
+  },
+  "fornecedores": [
+   {
+    "nome": "PREFEITURA MUNICIPAL DE CRUZEIRO",
+    "empenhado": 2161010.84,
+    "sem_licitacao": 0.0,
+    "principal": "Equipamentos e outros investimentos"
+   },
+   {
+    "nome": "PETRANOVA MINERAÇÃO E CONSTRUÇÕES LTDA.",
+    "empenhado": 1212781.3,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "BANDEIRANTE ENERGIA S/A",
+    "empenhado": 851913.63,
+    "sem_licitacao": 0.0,
+    "principal": "Energia elétrica"
+   },
+   {
+    "nome": "CVS COMERCIO DE ALIMENTOS LTDA.",
+    "empenhado": 580000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "VALLENGE CONSULTORIA, PROJETOS E OBRAS LTDA.",
+    "empenhado": 574360.45,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "FOLHA DE PAGAMENTO",
+    "empenhado": 423619.96,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "GR IND. COM. E TRANSP. DE PRODUTOS QUIMICOS LTDA.",
+    "empenhado": 415555.0,
+    "sem_licitacao": 13200.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "TRIBUNAL REGIONAL DO TRABALHO - 15ª REGIÃO",
+    "empenhado": 400253.52,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "CAIXA ECONOMICA FEDERAL",
+    "empenhado": 365120.05,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "EQUIPAX IND. E COM. DE EQUIPAMENTOS EIRELI.",
+    "empenhado": 347937.0,
+    "sem_licitacao": 12937.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "TRACTOR TERRA TERRAPLANAGEM, TRANSP.E CONSTR.CIVIL LTDA.",
+    "empenhado": 305561.43,
+    "sem_licitacao": 20960.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "I C RODRIGUES ENGENHARIA",
+    "empenhado": 289646.49,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "ARTHA TECNOLOGIA SOLUÇÕES E IMPORTAÇÃO E EXPORTAÇÃO LTDA EPP",
+    "empenhado": 254623.42,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "LEANDRO MAXIMO DA SILVA",
+    "empenhado": 239113.2,
+    "sem_licitacao": 0.0,
+    "principal": "Equipamentos e outros investimentos"
+   },
+   {
+    "nome": "F.J.M. BORGES & CIA LTDA.",
+    "empenhado": 215921.99,
+    "sem_licitacao": 4354.8,
+    "principal": "Manutenção, materiais e outros serviços"
+   }
+  ]
  },
  {
   "ano": 2020,
@@ -64,7 +340,99 @@
    "Equipamentos e outros investimentos": 341648.62,
    "Veículos e combustível": 60277.72,
    "Cobrança pelo uso da água (ANA, SP Águas)": 24092.67
-  }
+  },
+  "fornecedores": [
+   {
+    "nome": "ECO RIO SOLUCOES AMBIENTAIS EIRELI",
+    "empenhado": 2419641.6,
+    "sem_licitacao": 1760259.36,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "ELECTRA PAVIMENTAÇÃO E CONSTRUÇÃO CIVIL LTDA",
+    "empenhado": 1528318.23,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "BANDEIRANTE ENERGIA S/A",
+    "empenhado": 661754.32,
+    "sem_licitacao": 0.0,
+    "principal": "Energia elétrica"
+   },
+   {
+    "nome": "FOLHA DE PAGAMENTO",
+    "empenhado": 602445.49,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "CVS COMERCIO DE ALIMENTOS LTDA.",
+    "empenhado": 561500.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "TRACTOR TERRA TERRAPLANAGEM, TRANSP.E CONSTR.CIVIL LTDA.",
+    "empenhado": 399913.41,
+    "sem_licitacao": 94000.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "SECRETARIA ESTADO MEIO AMBIENTE",
+    "empenhado": 366414.6,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "GR IND. COM. E TRANSP. DE PRODUTOS QUIMICOS LTDA.",
+    "empenhado": 336863.0,
+    "sem_licitacao": 0.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "CAIXA ECONOMICA FEDERAL",
+    "empenhado": 315129.98,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SILVA & NASCIMENTO EXTRACAO E MANUTENCAO DE EQUIPAMENTOS LTDA",
+    "empenhado": 278800.0,
+    "sem_licitacao": 13000.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "TRIBUNAL REGIONAL DO TRABALHO - 15ª REGIÃO",
+    "empenhado": 257396.21,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "EMBRAS EMPRESA BRASILEIRA DE TECNOLOGIA LIMITADA",
+    "empenhado": 185000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "GALTEC ENGENHARIA E CONSTRUCOES LTDA",
+    "empenhado": 183626.53,
+    "sem_licitacao": 183626.53,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SECRETARIA DE SANEAMENTO E RECURSOS HÍDRICOS - SSRH",
+    "empenhado": 170823.84,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SECRETARIA DA RECEITA FEDERAL DO BRASIL",
+    "empenhado": 153693.49,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   }
+  ]
  },
  {
   "ano": 2021,
@@ -81,7 +449,99 @@
    "Equipamentos e outros investimentos": 533358.88,
    "Veículos e combustível": 188796.46,
    "Cobrança pelo uso da água (ANA, SP Águas)": 49393.17
-  }
+  },
+  "fornecedores": [
+   {
+    "nome": "ELECTRA PAVIMENTAÇÃO E CONSTRUÇÃO CIVIL LTDA",
+    "empenhado": 2603351.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "ECO RIO SOLUCOES AMBIENTAIS EIRELI",
+    "empenhado": 1778334.44,
+    "sem_licitacao": 1778334.44,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "CONSTRUTORA MONTE NEGRO EIRELI",
+    "empenhado": 1019922.15,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "R & R ENGENHARIA LTDA",
+    "empenhado": 989924.44,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "DACT ENGENHARIA LTDA",
+    "empenhado": 989924.44,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "BANDEIRANTE ENERGIA S/A",
+    "empenhado": 884598.72,
+    "sem_licitacao": 0.0,
+    "principal": "Energia elétrica"
+   },
+   {
+    "nome": "FOLHA DE PAGAMENTO",
+    "empenhado": 498346.71,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "VALLENGE CONSULTORIA, PROJETOS E OBRAS LTDA.",
+    "empenhado": 426020.16,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "GR IND. COM. E TRANSP. DE PRODUTOS QUIMICOS LTDA.",
+    "empenhado": 407991.34,
+    "sem_licitacao": 0.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "SECRETARIA ESTADO MEIO AMBIENTE",
+    "empenhado": 365595.12,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "NINE DIGITAL BANK - CERTIFICACAO DIGITAL E SOLUCOES EMPRESARIAIS LTDA",
+    "empenhado": 364185.9,
+    "sem_licitacao": 27310.5,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "CAIXA ECONOMICA FEDERAL",
+    "empenhado": 305593.6,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "LEANDRO MAXIMO DA SILVA",
+    "empenhado": 229477.95,
+    "sem_licitacao": 229477.95,
+    "principal": "Equipamentos e outros investimentos"
+   },
+   {
+    "nome": "PROGRESSAO - CONSTRUCOES E CONSULTORIA LTDA",
+    "empenhado": 226718.5,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "CRUZ CORSIS SOCIEDADE SIMPLES LTDA",
+    "empenhado": 207500.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   }
+  ]
  },
  {
   "ano": 2022,
@@ -98,7 +558,99 @@
    "Veículos e combustível": 222241.14,
    "Cobrança pelo uso da água (ANA, SP Águas)": 57827.63,
    "Equipamentos e outros investimentos": 45073.56
-  }
+  },
+  "fornecedores": [
+   {
+    "nome": "CONSORCIO ETE-CRUZEIRO",
+    "empenhado": 5500000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "ELECTRA PAVIMENTAÇÃO E CONSTRUÇÃO CIVIL LTDA",
+    "empenhado": 4212470.81,
+    "sem_licitacao": 0.0,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "CONSORCIO ETE-CRUZEIRO II",
+    "empenhado": 2253524.83,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "DUCAR SERVICOS E LOCACOES LTDA",
+    "empenhado": 1515309.66,
+    "sem_licitacao": 0.0,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "VALLENGE CONSULTORIA, PROJETOS E OBRAS LTDA.",
+    "empenhado": 999734.93,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "BANDEIRANTE ENERGIA S/A",
+    "empenhado": 996547.28,
+    "sem_licitacao": 0.0,
+    "principal": "Energia elétrica"
+   },
+   {
+    "nome": "CLMT TRANSPORTES, SERVIÇOS E COMÉRCIO LTDA - ME",
+    "empenhado": 523217.09,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "GR IND. COM. E TRANSP. DE PRODUTOS QUIMICOS LTDA.",
+    "empenhado": 414533.18,
+    "sem_licitacao": 1800.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "M.A. GARCEZ DA COSTA LTDA. EPP.",
+    "empenhado": 368729.71,
+    "sem_licitacao": 4546.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "SECRETARIA ESTADO MEIO AMBIENTE",
+    "empenhado": 365423.68,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "CAIXA ECONOMICA FEDERAL",
+    "empenhado": 312193.12,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "TRIBUNAL REGIONAL DO TRABALHO - 15ª REGIÃO",
+    "empenhado": 299046.12,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SANEX SOLUCOES EIRELI",
+    "empenhado": 245282.76,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "VTR TUBOS INDUSTRIA E COMERCIO LTDA",
+    "empenhado": 234087.5,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SECRETARIA DA RECEITA FEDERAL DO BRASIL",
+    "empenhado": 220563.47,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   }
+  ]
  },
  {
   "ano": 2023,
@@ -115,7 +667,99 @@
    "Veículos e combustível": 245442.25,
    "Equipamentos e outros investimentos": 182053.91,
    "Cobrança pelo uso da água (ANA, SP Águas)": 21092.5
-  }
+  },
+  "fornecedores": [
+   {
+    "nome": "CONSORCIO ETE-CRUZEIRO",
+    "empenhado": 4739381.69,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "ELECTRA PAVIMENTAÇÃO E CONSTRUÇÃO CIVIL LTDA",
+    "empenhado": 4661107.92,
+    "sem_licitacao": 0.0,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "CONSORCIO ETE-CRUZEIRO II",
+    "empenhado": 3381378.93,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "V.S.A. AMBIENTAL LTDA",
+    "empenhado": 1804179.9,
+    "sem_licitacao": 0.0,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "VALLENGE CONSULTORIA, PROJETOS E OBRAS LTDA.",
+    "empenhado": 1153344.29,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "BANDEIRANTE ENERGIA S/A",
+    "empenhado": 878609.53,
+    "sem_licitacao": 0.0,
+    "principal": "Energia elétrica"
+   },
+   {
+    "nome": "TRACTOR TERRA TERRAPLANAGEM, TRANSP.E CONSTR.CIVIL LTDA.",
+    "empenhado": 526250.25,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "GR IND. COM. E TRANSP. DE PRODUTOS QUIMICOS LTDA.",
+    "empenhado": 499737.6,
+    "sem_licitacao": 0.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "CLMT TRANSPORTES, SERVIÇOS E COMÉRCIO LTDA - ME",
+    "empenhado": 483257.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "DEPARTAMENTO DE AGUAS E ENERGIA ELETRICA",
+    "empenhado": 365423.68,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "CAIXA ECONOMICA FEDERAL",
+    "empenhado": 320110.26,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "TRIBUNAL REGIONAL DO TRABALHO - 15ª REGIÃO",
+    "empenhado": 241622.81,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SECRETARIA DA RECEITA FEDERAL DO BRASIL",
+    "empenhado": 240895.44,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SILVIO APARECIDO LISBOA",
+    "empenhado": 228836.38,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "RICARDO DANIEL GONCALVES DE MATOS 26498434899",
+    "empenhado": 219672.27,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   }
+  ]
  },
  {
   "ano": 2024,
@@ -132,7 +776,99 @@
    "Equipamentos e outros investimentos": 258127.58,
    "Veículos e combustível": 232417.91,
    "Cobrança pelo uso da água (ANA, SP Águas)": 445.51
-  }
+  },
+  "fornecedores": [
+   {
+    "nome": "ELECTRA PAVIMENTAÇÃO E CONSTRUÇÃO CIVIL LTDA",
+    "empenhado": 5118132.55,
+    "sem_licitacao": 0.0,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "CONSORCIO ETE-CRUZEIRO II",
+    "empenhado": 3029565.68,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "CONSORCIO ETE-CRUZEIRO",
+    "empenhado": 2321293.12,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "V.S.A. AMBIENTAL LTDA",
+    "empenhado": 2140597.52,
+    "sem_licitacao": 0.0,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "BANDEIRANTE ENERGIA S/A",
+    "empenhado": 1194841.02,
+    "sem_licitacao": 0.0,
+    "principal": "Energia elétrica"
+   },
+   {
+    "nome": "VALLENGE CONSULTORIA, PROJETOS E OBRAS LTDA.",
+    "empenhado": 986531.77,
+    "sem_licitacao": 25000.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "GR IND. COM. E TRANSP. DE PRODUTOS QUIMICOS LTDA.",
+    "empenhado": 698308.8,
+    "sem_licitacao": 0.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "CLMT TRANSPORTES, SERVIÇOS E COMÉRCIO LTDA - ME",
+    "empenhado": 566571.47,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "OZIEL RODRIGUES DA SILVA - PALETES E LOCACOES",
+    "empenhado": 370218.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "DEPARTAMENTO DE AGUAS E ENERGIA ELETRICA",
+    "empenhado": 367283.42,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "EMBRAS EMPRESA BRASILEIRA DE TECNOLOGIA LIMITADA",
+    "empenhado": 317200.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "CAIXA ECONOMICA FEDERAL",
+    "empenhado": 301831.63,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SECRETARIA DA RECEITA FEDERAL DO BRASIL",
+    "empenhado": 262868.26,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "SERVIÇO AUTÔNOMO DE ÁGUA E ESGOTO DE CRUZEIRO",
+    "empenhado": 258367.85,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "NINE DIGITAL BANK - CERTIFICACAO DIGITAL E SOLUCOES EMPRESARIAIS LTDA",
+    "empenhado": 227625.85,
+    "sem_licitacao": 694.02,
+    "principal": "Manutenção, materiais e outros serviços"
+   }
+  ]
  },
  {
   "ano": 2025,
@@ -149,7 +885,99 @@
    "Veículos e combustível": 279259.46,
    "Equipamentos e outros investimentos": 136186.19,
    "Cobrança pelo uso da água (ANA, SP Águas)": 40942.8
-  }
+  },
+  "fornecedores": [
+   {
+    "nome": "ESTRE SPI AMBIENTAL S.A.",
+    "empenhado": 2582758.37,
+    "sem_licitacao": 2582758.37,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "V.S.A. AMBIENTAL LTDA",
+    "empenhado": 2208242.03,
+    "sem_licitacao": 0.0,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "ELECTRA PAVIMENTAÇÃO E CONSTRUÇÃO CIVIL LTDA",
+    "empenhado": 2178025.69,
+    "sem_licitacao": 0.0,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "VALLENGE CONSULTORIA PROJETOS E OBRAS LTDA",
+    "empenhado": 1164711.28,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "BANDEIRANTE ENERGIA S/A",
+    "empenhado": 1101667.01,
+    "sem_licitacao": 0.0,
+    "principal": "Energia elétrica"
+   },
+   {
+    "nome": "CONSORCIO ETE-CRUZEIRO II",
+    "empenhado": 936313.15,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "GR IND. COM. E TRANSP. DE PRODUTOS QUIMICOS LTDA.",
+    "empenhado": 783543.9,
+    "sem_licitacao": 0.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "CLMT TRANSPORTES, SERVIÇOS E COMÉRCIO LTDA ME",
+    "empenhado": 575888.75,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "MDA MEDICOES E CONCESSAO LTDA",
+    "empenhado": 414594.0,
+    "sem_licitacao": 48138.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "DEPARTAMENTO DE AGUAS E ENERGIA ELETRICA",
+    "empenhado": 385000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "CONSORCIO ETE-CRUZEIRO",
+    "empenhado": 351020.19,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "R & S INSTALACAO E MANUTENCAO INDUSTRIAL LTDA",
+    "empenhado": 340313.48,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "JF PALETES E SERVICOS LTDA",
+    "empenhado": 286168.8,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "EMBRAS EMPRESA BRASILEIRA DE TECNOLOGIA LIMITADA",
+    "empenhado": 284134.04,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "MINISTERIO DA FAZENDA - RFB",
+    "empenhado": 280030.92,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   }
+  ]
  },
  {
   "ano": 2026,
@@ -166,6 +994,98 @@
    "Veículos e combustível": 573165.67,
    "Cobrança pelo uso da água (ANA, SP Águas)": 498491.88,
    "Equipamentos e outros investimentos": 106176.85
-  }
+  },
+  "fornecedores": [
+   {
+    "nome": "DQO-X ENGENHARIA E SANEAMENTO LTDA",
+    "empenhado": 2209666.49,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "V.S.A. AMBIENTAL LTDA",
+    "empenhado": 2201918.9,
+    "sem_licitacao": 0.0,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "TROUPE PRODUÇÕES LTDA - EPP",
+    "empenhado": 2168780.27,
+    "sem_licitacao": 2168780.27,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "BANDEIRANTE ENERGIA S/A",
+    "empenhado": 1188789.82,
+    "sem_licitacao": 0.0,
+    "principal": "Energia elétrica"
+   },
+   {
+    "nome": "ESTRE SPI AMBIENTAL S.A.",
+    "empenhado": 948845.92,
+    "sem_licitacao": 948845.92,
+    "principal": "Coleta e destinação do lixo"
+   },
+   {
+    "nome": "CONSORCIO ETE-CRUZEIRO II",
+    "empenhado": 840283.51,
+    "sem_licitacao": 0.0,
+    "principal": "Obras"
+   },
+   {
+    "nome": "M&S Serviços Administrativos Ltda",
+    "empenhado": 779263.56,
+    "sem_licitacao": 779263.56,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "GR IND. COM. E TRANSP. DE PRODUTOS QUIMICOS LTDA.",
+    "empenhado": 599492.3,
+    "sem_licitacao": 0.0,
+    "principal": "Produtos para tratar a água"
+   },
+   {
+    "nome": "MDA MEDICOES E CONCESSAO LTDA",
+    "empenhado": 461409.28,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "DEPARTAMENTO DE AGUAS E ENERGIA ELETRICA",
+    "empenhado": 417262.46,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "AGENCIA NACIONAL DE AGUAS - ANA",
+    "empenhado": 395000.0,
+    "sem_licitacao": 0.0,
+    "principal": "Cobrança pelo uso da água (ANA, SP Águas)"
+   },
+   {
+    "nome": "JF PALETES E SERVICOS LTDA",
+    "empenhado": 353534.1,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "C. G. T. TERRAPLENAGEM E TRANSPORTES LTDA",
+    "empenhado": 341916.0,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   },
+   {
+    "nome": "LOCADORA DE VEICULOS AUTHANA LTDA",
+    "empenhado": 305460.63,
+    "sem_licitacao": 0.0,
+    "principal": "Veículos e combustível"
+   },
+   {
+    "nome": "ANDRADE & MEDEIROS ENGENHARIA LTDA",
+    "empenhado": 279758.92,
+    "sem_licitacao": 0.0,
+    "principal": "Manutenção, materiais e outros serviços"
+   }
+  ]
  }
 ]

@@ -51,7 +51,7 @@ def processar(pasta):
         if not m:
             continue
         a = int(m.group(1))
-        g, mes = {}, 0
+        g, mes, forn = {}, 0, {}
         with open(os.path.join(pasta, n), encoding="latin-1") as fh:
             for x in csv.DictReader(fh, delimiter=";"):
                 if ORGAO not in x["ds_orgao"].upper() or x["tp_despesa"] not in ("Empenhado", "Reforço", "Anulação"):
@@ -59,6 +59,13 @@ def processar(pasta):
                 v = float(x["vl_despesa"].replace(",", ".")) * (-1 if x["tp_despesa"] == "Anulação" else 1)
                 k = grupo(x)
                 g[k] = g.get(k, 0) + v
+                if k != "Pessoal e encargos":
+                    nf = (x.get("ds_despesa") or "").strip()
+                    f = forn.setdefault(nf, {"empenhado": 0.0, "sem_licitacao": 0.0, "grupo": {}})
+                    f["empenhado"] += v
+                    f["grupo"][k] = f["grupo"].get(k, 0) + v
+                    if re.search(r"DISPENSA|INEXIG", (x.get("ds_modalidade_lic") or "").upper()):
+                        f["sem_licitacao"] += v
                 mes = max(mes, int(x["mes_referencia"]))
         rec = 0.0
         rp = os.path.join(pasta, f"receitas-cruzeiro-{a}.csv")
@@ -71,7 +78,11 @@ def processar(pasta):
             continue
         anos[a] = {"ano": a, "ate_mes": mes, "gasto": round(sum(g.values()), 2),
                    "arrecadado": round(rec, 2) if rec else None,
-                   "grupos": {k: round(v, 2) for k, v in sorted(g.items(), key=lambda kv: -kv[1])}}
+                   "grupos": {k: round(v, 2) for k, v in sorted(g.items(), key=lambda kv: -kv[1])},
+                   "fornecedores": [{"nome": n, "empenhado": round(f["empenhado"], 2), "sem_licitacao": round(f["sem_licitacao"], 2),
+                                     "principal": max(f["grupo"].items(), key=lambda kv: kv[1])[0]}
+                                    for n, f in sorted(forn.items(), key=lambda kv: -kv[1]["empenhado"])[:15]
+                                    if f["empenhado"] > 0 and not re.search(r"AGUA E ESGOTO|INSS|INSTITUTO NACIONAL DO SEGURO", n.upper())]}
     destino = os.path.join(RAIZ, "dados", "saae-historico.json")
     antigo = {}
     if os.path.exists(destino):

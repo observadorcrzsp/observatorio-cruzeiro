@@ -422,3 +422,5 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .barra-seg{display:flex;gap:2px;height:22px;border-radius:5px;overflow:hidden;background:#EFECE8}
 .barra-seg .seg{display:block;height:100%}
 .leg-obra{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:6px;font-size:14px}
+.barra-seg .seg-saldo{background:repeating-linear-gradient(135deg,var(--c) 0 3px,#fff 3px 7px);opacity:.75}
+.leg-obra .lc-item{margin-right:18px}

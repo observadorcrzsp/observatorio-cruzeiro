@@ -35,8 +35,9 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="wrap">
 <div class="hero-txt">
 <p class="eyebrow-claro">SAAE · Serviço Autônomo de Água e Esgoto</p>
-<h1>Água, esgoto e lixo de Cruzeiro</h1>
+<h1>Água, esgoto e lixo de Cruzeiro em <span id="h1-ano"></span></h1>
 <p>O SAAE é uma autarquia do município: cuida da água, do esgoto e da coleta de lixo da cidade, com orçamento próprio, pago principalmente pelas contas que chegam na sua casa.</p>
+<div class="hero-linha"><div class="ano-sel"><label for="sel-ano">Ver outro ano</label><select id="sel-ano"></select></div><p class="atualizado" id="hero-nota"></p></div>
 </div>
 <a class="hero-logo" href="./" aria-label="Início"><img src="assets/icone.png" alt=""></a>
 </div>
@@ -65,13 +66,6 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="kpis" id="kpis-saae"></div>
 </section>
 
-<section class="wrap sec" aria-labelledby="t-obras" id="obras">
-<h2 id="t-obras">Obras de esgoto</h2>
-<p class="sub">As estações de tratamento de esgoto (ETEs) contratadas pelo SAAE desde 2020: quanto valia cada contrato, quantas vezes foi alterado, quanto já foi pago e quando foi o último pagamento.</p>
-<div id="lista-obras"></div>
-<p class="nota-mini">Contratos: Portal da Transparência do SAAE. Pagamentos: arquivos que o município entrega ao TCE-SP (atualizados até <span id="obras-ate"></span>). "Pago" é o dinheiro que efetivamente saiu do caixa para a empresa.</p>
-</section>
-
 <section class="wrap sec" aria-labelledby="t-anos" id="anos">
 <h2 id="t-anos">Quanto o SAAE arrecada e quanto gasta</h2>
 <p class="sub">Ano a ano, o que entrou no caixa do SAAE (principalmente as contas de água, esgoto e lixo) e o que ele gastou.</p>
@@ -81,9 +75,16 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </section>
 
 <section class="wrap sec" aria-labelledby="t-onde" id="destino">
-<h2 id="t-onde">Para onde vai o dinheiro</h2>
-<div class="filtros"><label>Ano<select id="sel-ano-saae"></select></label></div>
+<h2 id="t-onde">Para onde vai o dinheiro <span class="selo-ano" id="onde-ano"></span></h2>
+<p class="sub">Escolha o ano no topo da página.</p>
 <div id="barras-destino" class="barras-saae"></div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-obras" id="obras">
+<h2 id="t-obras">Obras de esgoto</h2>
+<p class="sub">As estações de tratamento de esgoto (ETEs) contratadas pelo SAAE desde 2020: quanto valia cada contrato, quantas vezes foi alterado, quanto já foi pago e quando foi o último pagamento.</p>
+<div id="lista-obras"></div>
+<p class="nota-mini">Contratos: Portal da Transparência do SAAE. Pagamentos: arquivos que o município entrega ao TCE-SP (atualizados até <span id="obras-ate"></span>). "Pago" é o dinheiro que efetivamente saiu do caixa para a empresa.</p>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-pes" id="pessoas">
@@ -98,11 +99,12 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <section class="wrap sec" aria-labelledby="t-forn" id="fornecedores">
 <h2 id="t-forn">Quem mais recebe do SAAE <span class="selo-ano" id="forn-ano"></span></h2>
 <div class="tabela-box"><table class="tabela"><thead><tr><th>Empresa</th><th class="r">Empenhado</th><th class="r">Sem licitação</th></tr></thead><tbody id="tab-forn-saae"></tbody></table></div>
+<p class="nota-mini" id="forn-nota"></p>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-contr" id="contratos">
-<h2 id="t-contr">Contratos do SAAE</h2>
-<div class="filtros"><label>Ano<select id="sel-contr-saae"></select></label></div>
+<h2 id="t-contr">Contratos assinados <span class="selo-ano" id="contr-ano"></span></h2>
+<p class="sub" id="contr-nota"></p>
 <div id="lista-contr-saae" class="pub-lista"></div>
 </section>
 

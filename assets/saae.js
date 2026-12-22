@@ -18,17 +18,8 @@
   Promise.all([j('dados/saae-historico.json'), j('dados/saae-obras.json'), j('dados/saae-pessoal.json').catch(function () { return null; }),
     j('dados/saae-anos.json').catch(function () { return null; })]).then(function (R) {
     var H = R[0], O = R[1], P = R[2], IDX = R[3];
-    var fech = H.filter(function (a) { return a.ate_mes === 12; }), F = fech[fech.length - 1], cur = H[H.length - 1];
-
-    // Resumo
-    var res = F.arrecadado - F.gasto;
+    var cur = H[H.length - 1];
     var pagoObras = O.reduce(function (s, o) { return s + o.partes.reduce(function (t, p) { return t + (p.pago_total || 0); }, 0); }, 0);
-    $('#res-ano').textContent = F.ano;
-    $('#kpis-saae').innerHTML =
-      '<div class="kpi"><b>' + mi(F.arrecadado) + '</b><span>arrecadado em ' + F.ano + '</span><small>contas de água, esgoto e lixo e outras receitas</small></div>' +
-      '<div class="kpi' + (res < 0 ? ' kpi-atencao' : '') + '"><b>' + mi(F.gasto) + '</b><span>gasto em ' + F.ano + '</span><small>' + (res < 0 ? 'gastou ' + mil(-res) + ' a mais do que arrecadou' : 'sobraram ' + mil(res)) + '</small></div>' +
-      '<div class="kpi kpi-alerta"><b>' + mi(pagoObras) + '</b><span>pagos nas obras de esgoto desde 2021</span><small>veja abaixo a situação de cada estação</small></div>' +
-      (P ? '<div class="kpi"><b>' + P.total + '</b><span>funcionários</span><small>em ' + mesAno(P.competencia + '-01') + '</small></div>' : '');
 
     // Obras: por obra, barra do que já foi pago por contrato, barra feito/falta e um card por contrato
     var CORES = ['#D4A72C', '#3E7CC4', '#237A16', '#8C6D1F'];
@@ -60,10 +51,17 @@
       // custo previsto = o que já foi pago nos contratos encerrados + valor dos contratos em vigor
       var previsto = o.partes.reduce(function (s, p) { return s + (p.encerrado ? (p.pago_total || 0) : p.contratos.reduce(function (t, k) { return t + k.valor; }, 0)); }, 0);
       var feito = Math.min(1, pagoTot / previsto);
-      var seg = o.partes.map(function (p, i) { var v = p.pago_total || 0; return v ? '<span class="seg" style="width:' + (100 * v / pagoTot).toFixed(2) + '%;background:' + CORES[i] + '" title="' + esc(p.rotulo) + ': ' + mi(v) + '"></span>' : ''; }).join('');
-      var leg = o.partes.map(function (p, i) { return '<span class="lc-item"><span class="lq" style="background:' + CORES[i] + '"></span>' + esc(p.rotulo) + ' (' + esc(p.fase) + '): <b>' + mi(p.pago_total || 0) + '</b></span>'; }).join('');
+      var saldo = function (p) { return p.encerrado ? 0 : Math.max(0, p.contratos.reduce(function (t, k) { return t + k.valor; }, 0) - (p.pago_total || 0)); };
+      var saldoTot = o.partes.reduce(function (s, p) { return s + saldo(p); }, 0), escala = pagoTot + saldoTot;
+      var seg = o.partes.map(function (p, i) {
+        var v = p.pago_total || 0, r = saldo(p), h = '';
+        if (v) h += '<span class="seg" style="width:' + (100 * v / escala).toFixed(2) + '%;background:' + CORES[i] + '" title="' + esc(p.rotulo) + ': ' + mi(v) + ' pagos"></span>';
+        if (r) h += '<span class="seg seg-saldo" style="width:' + (100 * r / escala).toFixed(2) + '%;--c:' + CORES[i] + '" title="' + esc(p.rotulo) + ': ' + mi(r) + ' ainda a pagar pelo contrato"></span>';
+        return h;
+      }).join('');
+      var leg = o.partes.map(function (p, i) { var r = saldo(p); return '<span class="lc-item"><span class="lq" style="background:' + CORES[i] + '"></span>' + esc(p.rotulo) + ' (' + esc(p.fase) + '): <b>' + mi(p.pago_total || 0) + '</b> pagos' + (r ? ' · ' + mi(r) + ' a pagar' : p.encerrado ? ' · encerrado' : '') + '</span>'; }).join('');
       return '<div class="obra-bloco"><h3 class="obra-titulo">' + esc(o.nome) + '</h3><p class="sub">' + esc(o.resumo) + '</p>' +
-        '<div class="obra-barra-bloco"><p class="obra-rot">Quanto já foi gasto: <b>' + mi(pagoTot) + '</b> em ' + o.partes.length + ' contratações</p><div class="barra-seg">' + seg + '</div><div class="leg-obra">' + leg + '</div></div>' +
+        '<div class="obra-barra-bloco"><p class="obra-rot">Quanto já foi gasto: <b>' + mi(pagoTot) + '</b> em ' + o.partes.length + ' contratações' + (saldoTot ? ' · ainda disponível nos contratos em vigor: <b>' + mi(saldoTot) + '</b>' : '') + '</p><div class="barra-seg">' + seg + '</div><div class="leg-obra">' + leg + '</div>' + (saldoTot ? '<p class="nota-mini">Parte cheia: já pago. Parte listrada: valor do contrato que ainda pode ser pago.</p>' : '') + '</div>' +
         '<div class="obra-barra-bloco"><p class="obra-rot">Execução financeira: <b>' + Math.round(100 * feito) + '% pago</b>, falta ' + Math.round(100 * (1 - feito)) + '%</p><div class="barra-seg"><span class="seg" style="width:' + (100 * feito).toFixed(1) + '%;background:#3E7CC4"></span><span class="seg" style="width:' + (100 * (1 - feito)).toFixed(1) + '%;background:#d9534f"></span></div>' +
         '<p class="nota-mini">Pago em relação ao custo previsto da obra (o que foi pago nos contratos encerrados mais o valor dos contratos em vigor). Não é a medição da obra no local: o portal não publica o percentual físico executado.</p></div>' +
         '<div class="obras-lista">' + o.partes.map(function (p, i) { return cardParte(p, CORES[i]); }).join('') + '</div></div>';
@@ -89,22 +87,74 @@
       return '<tr><td><b>' + a.ano + '</b>' + (fechado ? '' : '<br><small>até ' + MESES[a.ate_mes - 1] + '</small>') + '</td><td class="r">' + (a.arrecadado ? mi(a.arrecadado) : '—') + '</td><td class="r">' + mi(a.gasto) + '</td><td class="r ' + (fechado && r < -5e5 ? 'cel-alerta' : '') + '">' + (a.arrecadado ? (r < 0 ? '−' : '+') + mi(Math.abs(r)) : '—') + '</td></tr>';
     }).join('');
 
-    // Para onde vai
-    var sel = $('#sel-ano-saae');
-    sel.innerHTML = H.slice().reverse().map(function (a) { return '<option value="' + a.ano + '">' + a.ano + (a.ate_mes < 12 ? ' (até ' + MESES[a.ate_mes - 1] + ')' : '') + '</option>'; }).join('');
-    sel.value = F.ano;
+    // Seletor de ano (topo): vale para resumo, destino, funcionários, fornecedores e contratos
+    var sel = $('#sel-ano');
+    sel.innerHTML = H.slice().reverse().map(function (a) { return '<option value="' + a.ano + '">' + a.ano + '</option>'; }).join('');
+    var pedido = +(new URLSearchParams(location.search).get('ano') || cur.ano);
+    sel.value = H.some(function (a) { return a.ano === pedido; }) ? pedido : cur.ano;
     var COR = { 'Obras': '#C2560C', 'Coleta e destinação do lixo': '#8C6D1F' };
-    function destino() {
-      var a = H.filter(function (x) { return x.ano === +sel.value; })[0];
+    var anosP = IDX ? IDX.anos.filter(function (a) { return a.empenhado > 0; }).map(function (a) { return a.ano; }) : [];
+    var ANTIGOS = null;
+    function antigos() { return ANTIGOS ? Promise.resolve(ANTIGOS) : j('dados/saae-contratos-antigos.json').then(function (d) { ANTIGOS = d; return d; }).catch(function () { return {}; }); }
+
+    function render() {
+      var ano = +sel.value, a = H.filter(function (x) { return x.ano === ano; })[0], parcial = a.ate_mes < 12;
+      var ateTxt = parcial ? ' (até ' + MESES[a.ate_mes - 1] + ')' : '';
+      $('#h1-ano').textContent = ano;
+      $('#hero-nota').textContent = parcial ? 'Ano em andamento: dados até ' + MESES[a.ate_mes - 1] + ' de ' + ano + '.' : '';
+      history.replaceState(null, '', ano === cur.ano ? location.pathname : '?ano=' + ano);
+      ['res-ano', 'onde-ano', 'forn-ano', 'contr-ano'].forEach(function (id) { $('#' + id).textContent = ano + (parcial ? ' até ' + MESES[a.ate_mes - 1] : ''); });
+
+      // Resumo
+      var res = (a.arrecadado || 0) - a.gasto;
+      var obrasAno = O.reduce(function (s, o) { return s + o.partes.reduce(function (t, p) { return t + ((p.pago_por_ano || {})[ano] || 0); }, 0); }, 0);
+      var pesAno = P ? P.serie.filter(function (x) { return x.mes.slice(0, 4) === String(ano); }).pop() : null;
+      $('#kpis-saae').innerHTML =
+        '<div class="kpi"><b>' + (a.arrecadado ? mi(a.arrecadado) : '—') + '</b><span>arrecadado' + ateTxt + '</span><small>contas de água, esgoto e lixo e outras receitas</small></div>' +
+        '<div class="kpi' + (!parcial && res < -5e5 ? ' kpi-alerta' : '') + '"><b>' + mi(a.gasto) + '</b><span>gasto' + ateTxt + '</span><small>' + (a.arrecadado ? (res < 0 ? 'gastou ' + mil(-res) + ' a mais do que arrecadou' : 'arrecadou ' + mil(res) + ' a mais do que gastou') : '') + '</small></div>' +
+        '<div class="kpi"><b>' + mi(obrasAno) + '</b><span>pagos nas obras de esgoto' + ateTxt + '</span><small>' + mi(pagoObras) + ' desde 2021 · veja as obras abaixo</small></div>' +
+        (pesAno ? '<div class="kpi"><b>' + pesAno.total + '</b><span>funcionários</span><small>em ' + mesAno(pesAno.mes + '-01') + '</small></div>' : '');
+
+      // Para onde vai
       barras($('#barras-destino'), Object.keys(a.grupos).filter(function (k) { return a.grupos[k] > 1e3; }).map(function (k) {
         return [k, a.grupos[k], COR[k], mil(a.grupos[k]) + ' · ' + Math.round(100 * a.grupos[k] / a.gasto) + '%'];
       }));
-    }
-    sel.addEventListener('change', destino); destino();
 
-    // Pessoas
+      // Fornecedores: portal (2025 em diante) ou arquivos do TCE (anos anteriores)
+      var linhaF = function (f) {
+        return '<tr><td>' + esc(f.nome) + (f.principal ? '<br><small>' + esc(f.principal) + '</small>' : '') + '</td><td class="r">' + mil(f.empenhado) + '</td><td class="r ' + (f.sem_licitacao > f.empenhado * 0.5 && f.empenhado > 3e5 ? 'cel-atencao' : '') + '">' + (f.sem_licitacao > 1e3 ? mil(f.sem_licitacao) : '—') + '</td></tr>';
+      };
+      if (anosP.indexOf(ano) >= 0) {
+        j('dados/saae-' + ano + '.json').then(function (d) {
+          $('#tab-forn-saae').innerHTML = d.gastos.fornecedores.slice(0, 15).map(linhaF).join('');
+          $('#forn-nota').textContent = 'Fonte: Portal da Transparência (entidade SAAE).';
+          $('#lista-contr-saae').innerHTML = contratosHtml(d.contratos);
+          $('#contr-nota').textContent = d.contratos.length + ' contratos assinados no ano. Clique para abrir o documento.';
+        });
+      } else {
+        $('#tab-forn-saae').innerHTML = (a.fornecedores || []).map(linhaF).join('');
+        $('#forn-nota').textContent = 'Fonte: arquivos que o município entrega ao TCE-SP. O SAAE só passou a publicar no Portal da Transparência em 2025.';
+        antigos().then(function (d) {
+          var cs = d[String(ano)] || [];
+          $('#lista-contr-saae').innerHTML = cs.length ? contratosHtml(cs) : '<p class="sub">O portal não traz contratos do SAAE assinados neste ano.</p>';
+          $('#contr-nota').textContent = cs.length ? cs.length + ' contratos assinados no ano. Clique para abrir o documento, quando disponível.' : '';
+        });
+      }
+
+      // Funcionários (portal, a partir de 2025)
+      if (P && pesAno) {
+        $('#pessoas').hidden = false;
+        $('#pes-mes').textContent = mesAno(P.competencia + '-01');
+      } else if (P) { $('#pessoas').hidden = true; }
+    }
+    function contratosHtml(lista) {
+      return lista.slice().sort(function (a, b) { return b.valor_total - a.valor_total; }).map(function (c) {
+        return '<a class="pub' + (c.sem_licitacao && c.valor_total > 3e5 ? ' pub-dest' : '') + '" href="' + esc(c.pdf || '#') + '" rel="noopener"><span class="pub-meta">' + esc(c.numero) + ' · ' + esc(c.modalidade || '') + (c.sem_licitacao ? ' · sem licitação' : '') + '</span><strong>' + esc(c.contratado) + ' · ' + mil(c.valor_total) + '</strong><span class="pub-res">' + esc(c.objeto) + ' Vigência: ' + dt(c.inicio) + ' a ' + dt(c.fim) + (c.ajustes && c.ajustes.length ? ' · ' + c.ajustes.length + ' aditivo(s)' : '') + '</span></a>';
+      }).join('');
+    }
+
+    // Funcionários: retrato mais recente (o portal não guarda o detalhe de meses antigos)
     if (P) {
-      $('#pes-mes').textContent = mesAno(P.competencia + '-01');
       var com = (P.por_tipo.filter(function (x) { return /comiss/.test(x[0]); })[0] || [0, 0])[1];
       var chef = (P.por_tipo.filter(function (x) { return /Chefias/.test(x[0]); })[0] || [0, 0])[1];
       $('#kpis-pes').innerHTML = '<div class="kpi"><b>' + P.total + '</b><span>funcionários ativos</span></div>' +
@@ -113,26 +163,6 @@
       barras($('#pes-local'), P.por_local.map(function (x) { return [x[0], x[1]]; }));
       barras($('#pes-cargo'), P.por_cargo.slice(0, 10).map(function (x) { return [x[0].toLowerCase().replace(/^./, function (c) { return c.toUpperCase(); }), x[1]]; }));
     }
-
-    // Fornecedores e contratos (portal, 2025 em diante)
-    var anosP = IDX ? IDX.anos.filter(function (a) { return a.empenhado > 0; }).map(function (a) { return a.ano; }) : [];
-    if (!anosP.length) return;
-    var ultimoP = anosP[anosP.length - 1];
-    j('dados/saae-' + ultimoP + '.json').then(function (d) {
-      $('#forn-ano').textContent = ultimoP;
-      $('#tab-forn-saae').innerHTML = d.gastos.fornecedores.slice(0, 15).map(function (f) {
-        return '<tr><td>' + esc(f.nome) + (f.principal ? '<br><small>' + esc(f.principal) + '</small>' : '') + '</td><td class="r">' + mil(f.empenhado) + '</td><td class="r ' + (f.sem_licitacao > f.empenhado * 0.5 && f.empenhado > 3e5 ? 'cel-atencao' : '') + '">' + (f.sem_licitacao > 1e3 ? mil(f.sem_licitacao) : '—') + '</td></tr>';
-      }).join('');
-    });
-    var sc = $('#sel-contr-saae');
-    sc.innerHTML = anosP.slice().reverse().map(function (a) { return '<option>' + a + '</option>'; }).join('');
-    function contratos() {
-      j('dados/saae-' + sc.value + '.json').then(function (d) {
-        $('#lista-contr-saae').innerHTML = d.contratos.slice().sort(function (a, b) { return b.valor_total - a.valor_total; }).map(function (c) {
-          return '<a class="pub' + (c.sem_licitacao && c.valor_total > 3e5 ? ' pub-dest' : '') + '" href="' + esc(c.pdf || '#') + '" rel="noopener"><span class="pub-meta">' + esc(c.numero) + ' · ' + esc(c.modalidade) + (c.sem_licitacao ? ' · sem licitação' : '') + '</span><strong>' + esc(c.contratado) + ' · ' + mil(c.valor_total) + '</strong><span class="pub-res">' + esc(c.objeto) + ' Vigência: ' + dt(c.inicio) + ' a ' + dt(c.fim) + (c.ajustes && c.ajustes.length ? ' · ' + c.ajustes.length + ' aditivo(s)' : '') + '</span></a>';
-        }).join('');
-      });
-    }
-    sc.addEventListener('change', contratos); contratos();
+    sel.addEventListener('change', render); render();
   });
 })();
