@@ -414,3 +414,4 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .bs-bar{background:#EFECE8;border-radius:4px;height:14px;overflow:hidden}
 .bs-bar span{display:block;height:100%;border-radius:4px}
 .bs-val{font-variant-numeric:tabular-nums;white-space:nowrap}
+.obra-antes{background:#FFF4EC;border-left:4px solid #f47230;padding:8px 12px;border-radius:6px;font-size:14px;margin:8px 0}

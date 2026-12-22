@@ -139,6 +139,8 @@ def obras(pasta):
         return
     lista = json.load(open(caminho, encoding="utf-8"))
     regs = [(o, [re.compile(b) for b in o.get("busca", [])]) for o in lista]
+    por_contr = {}  # (obra, numero) -> total pago
+    regs_c = [((o["id"], c["numero"]), [re.compile(b) for b in c.get("busca", [])]) for o in lista for c in o["contratos"] if c.get("busca")]
     acum = {o["id"]: {} for o in lista}
     ultimo = {o["id"]: "" for o in lista}
     for n in sorted(os.listdir(pasta)):
@@ -151,6 +153,9 @@ def obras(pasta):
                 if ORGAO not in x["ds_orgao"].upper() or x["tp_despesa"] != "Valor Pago":
                     continue
                 nome = x["ds_despesa"].upper().strip()
+                for k, rr in regs_c:
+                    if any(r.search(nome) for r in rr):
+                        por_contr[k] = por_contr.get(k, 0) + float(x["vl_despesa"].replace(",", "."))
                 for o, rr in regs:
                     if any(r.search(nome) for r in rr):
                         acum[o["id"]][a] = acum[o["id"]].get(a, 0) + float(x["vl_despesa"].replace(",", "."))
@@ -159,6 +164,9 @@ def obras(pasta):
                             ultimo[o["id"]] = max(ultimo[o["id"]], d[6:10] + "-" + d[3:5] + "-" + d[0:2])
                         break
     for o in lista:
+        for c in o["contratos"]:
+            if (o["id"], c["numero"]) in por_contr:
+                c["pago_total"] = round(por_contr[(o["id"], c["numero"])], 2)
         ant = o.get("pago_por_ano", {})
         ant.update({k: round(v, 2) for k, v in acum[o["id"]].items()})
         o["pago_por_ano"] = dict(sorted(ant.items()))

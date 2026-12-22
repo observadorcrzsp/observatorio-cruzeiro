@@ -110,33 +110,7 @@
  {
   "id": "ete-mata-atlantica",
   "nome": "ETE Compacta Mata Atlântica",
-  "resumo": "Estação compacta de tratamento de esgoto do bairro Mata Atlântica.",
-  "contratos": [
-   {
-    "numero": "9/2021",
-    "assinatura": "2021-03-30",
-    "fim": "2022-12-30",
-    "valor": 2625118.79,
-    "valor_inicial": 2625118.79,
-    "aditivos": 2,
-    "situacao_portal": "Em andamento",
-    "contratado": "SANEX SOLUÇÕES EIRELI",
-    "pdf": null
-   }
-  ],
-  "busca": [
-   "SANEX"
-  ],
-  "pago_por_ano": {
-   "2022": 245282.76
-  },
-  "pago_total": 245282.76,
-  "ultimo_pagamento": "2022-08-03"
- },
- {
-  "id": "ete-compacta-2026",
-  "nome": "ETE Compacta (2026)",
-  "resumo": "Nova estação compacta de tratamento de esgoto, contratada em 2026.",
+  "resumo": "Estação compacta de tratamento de esgoto do bairro Mata Atlântica. Contratada em 2021, a obra não foi concluída; em 2026 o SAAE fez nova licitação para a mesma estação.",
   "contratos": [
    {
     "numero": "2/2026",
@@ -147,16 +121,38 @@
     "aditivos": 1,
     "situacao_portal": "Em andamento",
     "contratado": "DQO-X ENGENHARIA E SANEAMENTO LTDA",
-    "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2838"
+    "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2838",
+    "busca": [
+     "DQO-X"
+    ],
+    "pago_total": 706699.68
+   },
+   {
+    "numero": "9/2021",
+    "assinatura": "2021-03-30",
+    "fim": "2022-12-30",
+    "valor": 2625118.79,
+    "valor_inicial": 2625118.79,
+    "aditivos": 2,
+    "situacao_portal": "Em andamento",
+    "contratado": "SANEX SOLUÇÕES EIRELI",
+    "pdf": null,
+    "fase": "anterior",
+    "busca": [
+     "SANEX"
+    ],
+    "pago_total": 245282.76
    }
   ],
   "busca": [
+   "SANEX",
    "DQO-X"
   ],
   "pago_por_ano": {
+   "2022": 245282.76,
    "2026": 706699.68
   },
-  "pago_total": 706699.68,
+  "pago_total": 951982.44,
   "ultimo_pagamento": "2026-10-26"
  }
 ]
