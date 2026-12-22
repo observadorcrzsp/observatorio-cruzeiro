@@ -835,6 +835,11 @@ def main():
             contratos_resumo.main()
         except Exception as e:  # noqa: BLE001
             print(f"ERRO ranking de contratos: {e}", file=sys.stderr)
+        for mod in ("estagiarios", "remuneracoes"):
+            try:
+                __import__(mod).main()
+            except Exception as e:  # noqa: BLE001
+                print(f"ERRO {mod}: {e}", file=sys.stderr)
         try:
             import saae_tce
             saae_tce.pessoal()

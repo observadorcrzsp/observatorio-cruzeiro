@@ -32,9 +32,21 @@
       }).join('');
       $('#nota-fg').innerHTML = 'Com a nova estrutura, o gasto com gratificação por função <b>mais que dobrou</b>: cerca de R$ 0,5 milhão por ano até 2024 e R$ 1,06 milhão em 2025. * 2026: janeiro a outubro. Observação: a própria lei traz valores diferentes para as funções gratificadas. A tabela do Anexo VII (acima) fixa R$ 1.500, R$ 1.000 e R$ 500; o estudo de impacto financeiro (Anexo VIII) calculou o custo com R$ 500, R$ 300 e R$ 150. Fonte dos pagamentos: dados que a Prefeitura entrega ao TCE-SP.';
     }
-    $('#tab-com').innerHTML = d.lei.map(function (l) {
-      var acima = l.vagas != null && l.portal > l.vagas;
-      return '<tr><td>' + l.cargo + '</td><td class="r">' + (l.vagas == null ? '—' : l.vagas) + '</td><td class="r' + (l.vagas != null && l.sistema > l.vagas ? ' cel-atencao' : '') + '">' + l.sistema + '</td><td class="r' + (acima ? ' cel-alerta' : '') + '">' + l.portal + (acima ? ' (+' + (l.portal - l.vagas) + ')' : '') + '</td><td class="r">' + l.concursados + '</td></tr>';
-    }).join('');
+    var tabCom = function (sal) {
+      $('#tab-com').innerHTML = d.lei.map(function (l) {
+        var acima = l.vagas != null && l.portal > l.vagas;
+        return '<tr><td>' + l.cargo + '</td><td class="r">' + (l.vagas == null ? '—' : l.vagas) + '</td><td class="r' + (l.vagas != null && l.sistema > l.vagas ? ' cel-atencao' : '') + '">' + l.sistema + '</td><td class="r' + (acima ? ' cel-alerta' : '') + '">' + l.portal + (acima ? ' (+' + (l.portal - l.vagas) + ')' : '') + '</td><td class="r">' + l.concursados + '</td><td class="r">' + (sal[l.cargo] || '—') + '</td></tr>';
+      }).join('');
+    };
+    tabCom({});
+    var MAPA = { 'Assessor de Secretário': 'Assessor de Secretário', 'Diretor de Departamento': 'Diretor', 'Subsecretário': 'Subsecretário', 'Secretário': 'Secretário' };
+    fetch('dados/remuneracoes.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (R) {
+      var L = R.orgaos.prefeitura.comissionados.linhas, sal = {};
+      Object.keys(MAPA).forEach(function (c) {
+        var l = L.filter(function (x) { return x.funcao === MAPA[c]; })[0];
+        if (l) sal[c] = 'R$ ' + l.min.toLocaleString('pt-BR', { minimumFractionDigits: 2 }) + (l.max !== l.min ? ' a ' + l.max.toLocaleString('pt-BR', { minimumFractionDigits: 2 }) : '');
+      });
+      tabCom(sal);
+    }).catch(function () {});
   });
 })();

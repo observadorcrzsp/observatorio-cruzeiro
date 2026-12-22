@@ -210,7 +210,7 @@
     if (P) {
       var com = (P.por_tipo.filter(function (x) { return /comiss/.test(x[0]); })[0] || [0, 0])[1];
       var chef = (P.por_tipo.filter(function (x) { return /Chefias/.test(x[0]); })[0] || [0, 0])[1];
-      $('#kpis-pes').innerHTML = '<div class="kpi"><b>' + P.total + '</b><span>funcionários ativos</span></div>' +
+      $('#kpis-pes').innerHTML = '<div class="kpi"><b>' + P.total + '</b><span>funcionários ativos</span><small>sem contar os estagiários (<a href="#estagiarios">ver abaixo</a>)</small></div>' +
         '<div class="kpi"><b>' + com + '</b><span>cargos em comissão</span><small>assessores, diretores, procurador e controlador</small></div>' +
         '<div class="kpi"><b>' + chef + '</b><span>chefias de seção e encarregados</span></div>';
       barras($('#pes-local'), P.por_local.map(function (x) { return [x[0], x[1]]; }));
