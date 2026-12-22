@@ -513,3 +513,15 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .graf-caixa{overflow-x:auto}.graf-caixa svg{min-width:620px}
 .selo-atencao{background:#fff4ec;color:#b4501a;border:1px solid #f47230}
 .hero-lado .hero-icone{flex:none;width:100%;height:auto;aspect-ratio:auto}
+.em-card{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.em-card h3{margin:2px 0 10px;font-size:19px}.em-card h3 small{font-weight:400;color:#666;font-size:14px}
+.nd{color:#777;font-weight:400;font-style:italic}
+.etapas{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:8px 0}
+.et{border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;border:1px solid #e6e3dc;background:#faf9f6}
+.et-rot{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:#555}
+.et b{font-size:17px}.et small{font-size:12.5px;color:#555}
+.et-ok{background:#eef7eb;border-color:#b9dcae}.et-ok b{color:#237A16}
+.et-nao{background:#fff4ec;border-color:#f6b48d}.et-nao b{color:#b4501a}
+.et-nd b{color:#888}
+.btn-mais{margin:8px 0 18px;background:#fff;border:1px solid #237A16;color:#237A16;border-radius:8px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer}
+.contagem{font-weight:600;margin:6px 0 10px}
