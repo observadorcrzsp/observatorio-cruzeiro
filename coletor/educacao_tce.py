@@ -387,6 +387,8 @@ def processar_pasta(pasta):
         saae_tce.orgaos_totais(pasta)
         import emendas_tce
         emendas_tce.main(pasta)
+        import frota
+        frota.main(pasta)
     except Exception as e:  # noqa: BLE001
         print(f"orcamento (fontes): {e}", file=sys.stderr)
     anos = sorted({int(m.group(1)) for n in os.listdir(pasta) for m in [re.match(r"despesas-cruzeiro-(\d{4})\.csv$", n)] if m})

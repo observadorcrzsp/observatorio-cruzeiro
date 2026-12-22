@@ -565,3 +565,14 @@ body{padding-bottom:64px}
 @media (max-width:900px){.cards-temas{grid-template-columns:1fr 1fr}.cards-temas>a.card{grid-row:auto;grid-column:1/-1}}
 @media (max-width:520px){.cards-temas{grid-template-columns:1fr}}
 .cards-temas{align-items:stretch}
+/* Frota */
+.fr-barra{display:flex;gap:2px;height:14px;align-items:stretch}
+.fr-barra i{display:block;border-radius:3px;min-width:2px}
+.leg-q{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:baseline}
+.fr-forn{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.fr-forn>div{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:14px 16px}
+.fr-forn h4{margin:0 0 8px;font-size:15px}
+.fr-forn ol{margin:0;padding-left:20px;font-size:14px}
+.fr-forn li{margin:4px 0}
+.fr-forn li span{display:inline}
+.fr-forn li b{float:right;margin-left:8px}

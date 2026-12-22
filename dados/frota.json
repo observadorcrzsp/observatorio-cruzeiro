@@ -1,0 +1,3699 @@
+{
+ "atualizado": "2026-12-22",
+ "categorias": [
+  [
+   "combustivel",
+   "Combustível"
+  ],
+  [
+   "pecas",
+   "Peças e pneus"
+  ],
+  [
+   "manutencao",
+   "Oficina (manutenção)"
+  ],
+  [
+   "locacao",
+   "Aluguel de veículos e máquinas"
+  ],
+  [
+   "compra",
+   "Compra de veículos"
+  ]
+ ],
+ "fonte_veiculos": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/materiais/patrimonios",
+ "veiculos": [
+  {
+   "plaqueta": "060619",
+   "descricao": "VOLKSWAGEN TERA MPI 2026",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Seguranca Publica",
+   "aquisicao": "17/07/2026",
+   "valor": 103800.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "060076",
+   "descricao": "MICRO ONIBUS AZUL MODELO - VW NEOBUS TH PLUS FR",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "18/05/2026",
+   "valor": 584600.0,
+   "incorporacao": "Doação",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "060143",
+   "descricao": "VAN RENAULT MASTER ALTER L1A",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "19/12/2025",
+   "valor": 289000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "000665",
+   "descricao": "HB20s 1.0 COMFORT PLUS",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal Da Mulher E De Direitos Humanos",
+   "aquisicao": "11/06/2025",
+   "valor": 99000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "060386",
+   "descricao": "VW SAVEIRO CSRB 1.6 BRANCO 2024/2024 ALC/GAS",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "13/01/2025",
+   "valor": 105900.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "000394",
+   "descricao": "NEW HB20S 1.0 LIMITED PLUS",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "04/10/2024",
+   "valor": 99000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "000758",
+   "descricao": "RENAULT MASTER VERSAO: FGT 1 323 M6 (NOVA RENAULT MASTER EXTRA FURGAO)",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "21/12/2023",
+   "valor": 208414.5,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "000494",
+   "descricao": "FIAT NOVA STRADA ENDURANCE CP 1.4",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "06/07/2023",
+   "valor": 102975.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "000490",
+   "descricao": "FIAT NOVA STRADA ENDURANCE CP 1.4",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "30/05/2023",
+   "valor": 102975.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "000486",
+   "descricao": "FIAT NOVA STRADA ENDURANCE CP 1.4",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "30/05/2023",
+   "valor": 102975.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001799",
+   "descricao": "marca renault/kwid zen",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Educacao",
+   "aquisicao": "20/12/2022",
+   "valor": 72160.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001732",
+   "descricao": "veiculo renault/kwid zen",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Educacao",
+   "aquisicao": "20/12/2022",
+   "valor": 72160.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001701",
+   "descricao": "Caminhao Bau KIA/BONGO",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Sec De Educacao",
+   "aquisicao": "19/12/2022",
+   "valor": 255000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001746",
+   "descricao": "marca renault/kwid zen",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Educacao",
+   "aquisicao": "20/12/2022",
+   "valor": 72160.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001699",
+   "descricao": "TRATOR AGRICOLA MF5710C 4CYL CABINADO",
+   "tipo": "Máquina pesada",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "13/12/2022",
+   "valor": 283400.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001782",
+   "descricao": "VEICULO NOVO FIAT FIORINO ENDURANCE 1.4 FAB 22 MOD23 BRANCO-CHASSI 9BD2651PAP9226906-MOTOR 463506274805583",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Sec De Educacao",
+   "aquisicao": "25/11/2022",
+   "valor": 107700.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001738",
+   "descricao": "veiculo novo fiat fiorino endurance",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Educacao",
+   "aquisicao": "25/11/2022",
+   "valor": 107700.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001774",
+   "descricao": "HYUNDAI HD80 E6141 CHASSI 95 PGA 18FPPB001281 NUM MOTOR FICE3481C7313282 LOTACAO 03 TIPO CAMINHO ESPECIE CARGA",
+   "tipo": "Caminhão",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "21/10/2022",
+   "valor": 290000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001731",
+   "descricao": "onix plus premier rfa",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Educacao",
+   "aquisicao": "26/10/2022",
+   "valor": 118500.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001733",
+   "descricao": "mercedes benz",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Educacao",
+   "aquisicao": "04/10/2022",
+   "valor": 331835.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001504",
+   "descricao": "CHASSI:8AP359ACDNU211305",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Desenvolvimento Social",
+   "aquisicao": "17/07/2022",
+   "valor": 87880.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001503",
+   "descricao": "CHASSI:8AP359ACDNU218433",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Desenvolvimento Social",
+   "aquisicao": "17/07/2022",
+   "valor": 87820.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001505",
+   "descricao": "chassi:8ap359acdnu211409",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Desenvolvimento Social",
+   "aquisicao": "17/07/2022",
+   "valor": 87820.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001800",
+   "descricao": "caminhao vw/17.190 crm",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "23/06/2022",
+   "valor": 316000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001657",
+   "descricao": "RETRO ESCAVADEIRA 310L JOHN DEER E CONSTRUCTION CHASI 1BZ310LATND007367",
+   "tipo": "Máquina pesada",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "30/06/2022",
+   "valor": 479900.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001849",
+   "descricao": "veiculo novo mitsubish",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Seguranca Publica",
+   "aquisicao": "17/03/2022",
+   "valor": 242900.09,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001793",
+   "descricao": "VEICULO 0KM SEDAN CHEV CRUZES LTNBAT",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Financas",
+   "aquisicao": "03/01/2022",
+   "valor": 136790.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001895",
+   "descricao": "Chevrolet/S10 LS",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Seguranca Publica",
+   "aquisicao": "03/01/2022",
+   "valor": 235102.27,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001661",
+   "descricao": "MOTONIVELADORA GR1803BR-CHASSI N XUG01803KMPB00976",
+   "tipo": "Máquina pesada",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "04/01/2022",
+   "valor": 550.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "001662",
+   "descricao": "PA CARREGADEIRA MARCA XCMG MODELO LW300KV CHASSI N XUG0300VJMPB00894",
+   "tipo": "Máquina pesada",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "04/01/2022",
+   "valor": 325000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002506",
+   "descricao": "RENAULT MODELO: KWID",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Procon",
+   "aquisicao": "19/08/2021",
+   "valor": 52535.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002595",
+   "descricao": "VEICULO 0KM SEDAN1/CHEV CRUZES LT NB AT M.108662",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Gabinete",
+   "aquisicao": "10/08/2021",
+   "valor": 136790.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002596",
+   "descricao": "MOTONIVELADORA GR 1803BR-CHASSISN XUG 01803KMPB00976",
+   "tipo": "Máquina pesada",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "16/08/2021",
+   "valor": 550000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002247",
+   "descricao": "EX01 RENEGADE STD 1.8 AT FLEX 05 PASSAGEIROS 004 CILINDROS-0KM FAB 2021 MOD-2021 -COR BRANCO PLACA/GBE5H51",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "MOD-2021",
+   "local": "Conselho Tutelar",
+   "aquisicao": "19/07/2021",
+   "valor": 67490.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002600",
+   "descricao": "CARRO KWID ZEN 1.0 12V",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Cultura",
+   "aquisicao": "25/06/2021",
+   "valor": 49900.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002678",
+   "descricao": "CHEVROLET S10 PRETO/MODELO 2022",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Cerest",
+   "aquisicao": "22/04/2021",
+   "valor": 14674.67,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002699",
+   "descricao": "PA CARREGADORA XCMG",
+   "tipo": "Máquina pesada",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "23/04/2021",
+   "valor": 325000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002679",
+   "descricao": "MINIBUS IVECO DAILY/MODELO 2016",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Educacao",
+   "aquisicao": "25/04/2021",
+   "valor": 169000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002698",
+   "descricao": "CAMINHAO IVECO TECTOR CABINE CURTA",
+   "tipo": "Caminhão",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "31/03/2021",
+   "valor": 355000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002609",
+   "descricao": "CHEV/SPIN 18L MT PREMIER M.M 104677 ZERO KM/ PLACA BR GIW1D26",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "GIW-1D26",
+   "local": "Educacao",
+   "aquisicao": "17/03/2021",
+   "valor": 94950.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003093",
+   "descricao": "VEICULO AUTO MOTOR EQUIPADO PARA PINTURA E DEMARCACAO VIARIA",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Departamento De Transito",
+   "aquisicao": "23/10/2020",
+   "valor": 143800.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003169",
+   "descricao": "DUSTER OROCH EXPRESS 1,6 SCE M79 YO KC2 JH 2020 PLACA CUB6J04",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "CUB-6J04",
+   "local": "Departamento De Transito",
+   "aquisicao": "05/10/2020",
+   "valor": 67900.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003092",
+   "descricao": "REBOQUE P/PINTURA R/DISEGNA PR 1.5",
+   "tipo": "Reboque",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Departamento De Transito",
+   "aquisicao": "23/10/2020",
+   "valor": 5000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003352",
+   "descricao": "YAMAHA/ XTZ 150 CROSSER VERSAO S PLACA EBY1D31",
+   "tipo": "Moto",
+   "ambulancia": false,
+   "placa": "EBY-1D31",
+   "local": "Secretaria De Financas",
+   "aquisicao": "02/09/2020",
+   "valor": 17950.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003211",
+   "descricao": "YAMAHA/ XTZ 150 CROSSER VERSAO S PLACA FPD5J71",
+   "tipo": "Moto",
+   "ambulancia": false,
+   "placa": "FPD-5J71",
+   "local": "Sec. De Financas",
+   "aquisicao": "02/09/2020",
+   "valor": 17950.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003354",
+   "descricao": "YAMAHA/ XTZ 150 CROSSER VERSAO S PLACA EQS1J21",
+   "tipo": "Moto",
+   "ambulancia": false,
+   "placa": "EQS-1J21",
+   "local": "Sec. De Financas",
+   "aquisicao": "02/09/2020",
+   "valor": 17950.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003353",
+   "descricao": "YAMAHA/ XTZ 150 CROSSER VERSAO S PLACA GJN8F51",
+   "tipo": "Moto",
+   "ambulancia": false,
+   "placa": "GJN-8F51",
+   "local": "Sec. De Financas",
+   "aquisicao": "02/09/2020",
+   "valor": 17950.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002923",
+   "descricao": "PA CARREGADEIRA 422 ZXMOTOR JCB TURBO 4 CILINDROS CABINE FECHADA COM AR COND",
+   "tipo": "Máquina pesada",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "29/09/2020",
+   "valor": 307000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003386",
+   "descricao": "CARRO KWID ZEN 10B L6 20/21 BRANCO PLACA FOU9J72",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "FOU-9J72",
+   "local": "Sec. De Financas",
+   "aquisicao": "14/08/2020",
+   "valor": 40495.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003330",
+   "descricao": "NOVA FIAT TORO FREEDOM 1.8 1 5 PASSAGEROS PLACA FMZ7D51",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "FMZ-7D51",
+   "local": "Bombeiro",
+   "aquisicao": "17/08/2020",
+   "valor": 121000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003358",
+   "descricao": "KWID ZEN 1.0 CHASSI 93TRBB002MJ494388 FABRICACAO 2020 MODELO 2021 PLACA GHI0H52",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "GHI-0H52",
+   "local": "Secretaria De Financas",
+   "aquisicao": "18/08/2020",
+   "valor": 40495.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003355",
+   "descricao": "VW/GOL 1.6 MB5 CHASSI 9BWAB45U7MT044766 MODELO 2021 FABRICACAO 2020 PLACA EUZ7F69",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "EUZ-7F69",
+   "local": "Secretaria De Financas",
+   "aquisicao": "31/08/2020",
+   "valor": 59990.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "003677",
+   "descricao": "FIAT ESTRADA HARD WORKING CD 04 PASSAGEIROSCABINE DUPLA COR BRANCA",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Meio Ambiente",
+   "aquisicao": "19/02/2020",
+   "valor": 60800.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004227",
+   "descricao": "FOX 1.6 CONNECT",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Assistencia E Desenvolvimento Social",
+   "aquisicao": "15/01/2020",
+   "valor": 53500.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "002477",
+   "descricao": "A CHASSIS:1BZJ10LAL.JD001539 RETRO310L 4X4 CABINE ABERTA-JONH DEERE ANO FB:2018,ANO MODELO:2018 COR:AMARELO,COMBUS,:DIESEL,RESOLUCAO DO SENADO FEDERAL N13/12:FCT 597EA91F-BAE4-45C6-EGF371D2EC73",
+   "tipo": "Máquina pesada",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria De Plan E Obras",
+   "aquisicao": "03/01/2020",
+   "valor": 158000.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004686",
+   "descricao": "AMBULANCIA /MONTANA/MARIMAR EJI-5620",
+   "tipo": "Ambulância",
+   "ambulancia": true,
+   "placa": "EJI-5620",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "042114",
+   "descricao": "AMBULANCIA MASTER DKI-5820",
+   "tipo": "Ambulância",
+   "ambulancia": true,
+   "placa": "DKI-5820",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "046660",
+   "descricao": "AMBULANCIAI/PEGEOUT EXPERT ALLT EBE-9046",
+   "tipo": "Ambulância",
+   "ambulancia": true,
+   "placa": "EBE-9046",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004918",
+   "descricao": "AMBULANCIA I/PEGEOUT EXPERT ALLT EWW-0921",
+   "tipo": "Ambulância",
+   "ambulancia": true,
+   "placa": "EWW-0921",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "041119",
+   "descricao": "CAMINHAO CHEVROLET BPZ-7342",
+   "tipo": "Caminhão",
+   "ambulancia": false,
+   "placa": "BPZ-7342",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "042378",
+   "descricao": "CAMINHAO VW 15.180 EURO WORKER",
+   "tipo": "Caminhão",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004699",
+   "descricao": "CAMINHAO 9.160 DRC 4X2 PLACA GFB-0890",
+   "tipo": "Caminhão",
+   "ambulancia": false,
+   "placa": "GFB-0890",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "035042",
+   "descricao": "CAMINHAO VW 13.180 CQH-0812",
+   "tipo": "Caminhão",
+   "ambulancia": false,
+   "placa": "CQH-0812",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004787",
+   "descricao": "CAMINHAO ACCELO 815 GAW-9676",
+   "tipo": "Caminhão",
+   "ambulancia": false,
+   "placa": "GAW-9676",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004632",
+   "descricao": "CAMINHAO FORD DER-0472",
+   "tipo": "Caminhão",
+   "ambulancia": false,
+   "placa": "DER-0472",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "035066",
+   "descricao": "CAMINHAO VW 13.180 DMN-0650",
+   "tipo": "Caminhão",
+   "ambulancia": false,
+   "placa": "DMN-0650",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004809",
+   "descricao": "CAMINHAO FORD BFW-3821",
+   "tipo": "Caminhão",
+   "ambulancia": false,
+   "placa": "BFW-3821",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004789",
+   "descricao": "FIESTA 1.6 SEDAN FLEX PLACA DMN-0640",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DMN-0640",
+   "local": "Gabinete",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": "15/7/2021"
+  },
+  {
+   "plaqueta": "090118",
+   "descricao": "JUMPER M33M 23S",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": "15/7/2021"
+  },
+  {
+   "plaqueta": "004697",
+   "descricao": "CELTA 4 PORTAS BPZ-7345",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "BPZ-7345",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": "15/7/2021"
+  },
+  {
+   "plaqueta": "039303",
+   "descricao": "DOBLO ELX 1.8 FLEX DMN-7774",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DMN-7774",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": "15/7/2021"
+  },
+  {
+   "plaqueta": "035079",
+   "descricao": "CELTA 2 PORTAS DMN-7779",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DMN-7779",
+   "local": "Secretaria Municipal De Cultura",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "020047",
+   "descricao": "GOL PATRULHEIRO 1.6 PLACA DMN-0638",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DMN-0638",
+   "local": "Desenvolvimento Urbano E Rural",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004807",
+   "descricao": "KANGOO EXPRES 16 DMN-7786",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DMN-7786",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "035064",
+   "descricao": "CELTA 4 PORTAS DMN-7778",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DMN-7778",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004788",
+   "descricao": "FIESTA 1.6 SEDAN FLEX DMN-0472",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DMN-0472",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004696",
+   "descricao": "LOGAN EXP 16 DKI-5808",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DKI-5808",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "026425",
+   "descricao": "SANDERO EXP 16 GBF-5320",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "GBF-5320",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004920",
+   "descricao": "SANDEIRO AUTH 10 BTZ-1388",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "BTZ-1388",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "093016",
+   "descricao": "ASTRA SEDAN ADVENTAGE PLACA DKI-5812",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DKI-5812",
+   "local": "Gabinete",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "901180",
+   "descricao": "JUMPER GEM-7783",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "GEM-7783",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "043552",
+   "descricao": "GOL 1.0 GIV DKI-5824",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DKI-5824",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004919",
+   "descricao": "GRAND LIVINA 18SL FZG-0688",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "FZG-0688",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "043872",
+   "descricao": "GOL 1.0 GIV PLACA DKI-5840",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DKI-5840",
+   "local": "Gabinete",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004674",
+   "descricao": "GRAN LIVINA 18SL DKI-5861",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DKI-5861",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004791",
+   "descricao": "SPIN 1.8L MT LT FXW-1434",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "FXW-1434",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004943",
+   "descricao": "TORO FREEDOM MT D4 FWP-7182",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "FWP-7182",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004664",
+   "descricao": "TORO FREEDOM MT D4 GJH-4508",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "GJH-4508",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "090115",
+   "descricao": "LOGAN ALT 10 GAL-6694",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "GAL-6694",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004963",
+   "descricao": "LOGAN AUTH 10",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": null,
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004656",
+   "descricao": "SPIN 1.8L MT LT EWE-9350",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "EWE-9350",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "090116",
+   "descricao": "LOGAN AUTH 10 FWX-7713",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "FWX-7713",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "043553",
+   "descricao": "GOL 1.0 GIV DKI-5833",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DKI-5833",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "043873",
+   "descricao": "GOL 1.0 GIV DKI-5839",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DKI-5839",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004690",
+   "descricao": "GOL DFI-6771",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DFI-6771",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004944",
+   "descricao": "FIORINO DKI-5811",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DKI-5811",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "046361",
+   "descricao": "CELTA 4 PORTAS PLACA DKI-5807",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DKI-5807",
+   "local": "Secretaria De Administracao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "035080",
+   "descricao": "CELTA 2 PORTAS PLACA DMN-7780",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DMN-7780",
+   "local": "Secretaria De Administracao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004917",
+   "descricao": "GOL 1.0 GIV PLACA DKI-5837",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "DKI-5837",
+   "local": "Desenvolvimento Social",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004811",
+   "descricao": "SANDERO AUTH PLACA FVX-4873",
+   "tipo": "Carro / utilitário",
+   "ambulancia": false,
+   "placa": "FVX-4873",
+   "local": "Desenvolvimento Social",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004802",
+   "descricao": "KOMBI PLACA DKI-5814",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": "DKI-5814",
+   "local": "Desenvolvimento Urbano E Rural",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": "15/7/2021"
+  },
+  {
+   "plaqueta": "004655",
+   "descricao": "KOMBI JKH-6763",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": "JKH-6763",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004657",
+   "descricao": "KOMBI DKI-5816",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": "DKI-5816",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "035152",
+   "descricao": "KOMBI DHS-3889",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": "DHS-3889",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004921",
+   "descricao": "MICRO ONIBUS BUSSCAR MICRUSS O DMN-7787",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": "DMN-7787",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004793",
+   "descricao": "MOTO SPEED 150 BFX-2491",
+   "tipo": "Moto",
+   "ambulancia": false,
+   "placa": "BFX-2491",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": "15/7/2021"
+  },
+  {
+   "plaqueta": "044317",
+   "descricao": "MOTO SPEED 150 PLACA BFX-2465",
+   "tipo": "Moto",
+   "ambulancia": false,
+   "placa": "BFX-2465",
+   "local": "Desenvolvimento Social",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004675",
+   "descricao": "MOTO CG 150 FAW ESI DAT-5676",
+   "tipo": "Moto",
+   "ambulancia": false,
+   "placa": "DAT-5676",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004805",
+   "descricao": "MOTO NXR 160 BROS ESDD 2017 PLACA GCT-2112",
+   "tipo": "Moto",
+   "ambulancia": false,
+   "placa": "GCT-2112",
+   "local": "Desenvolvimento Urbano E Rural",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004803",
+   "descricao": "MOTO NXR 160 BROS ESDD 2018 PLACA GJQ-4043",
+   "tipo": "Moto",
+   "ambulancia": false,
+   "placa": "GJQ-4043",
+   "local": "Desenvolvimento Urbano E Rural",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004806",
+   "descricao": "ONIBUS MASCARELLO GRAN VIA E O FPO-1891",
+   "tipo": "Ônibus",
+   "ambulancia": false,
+   "placa": "FPO-1891",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": 67500.0,
+   "incorporacao": "Aquisição",
+   "baixado_em": "15/7/2021"
+  },
+  {
+   "plaqueta": "004695",
+   "descricao": "MICRO ONIBUS CITY CLASS 70 C17 PLACA FEW-4379",
+   "tipo": "Ônibus",
+   "ambulancia": false,
+   "placa": "FEW-4379",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": "15/7/2021"
+  },
+  {
+   "plaqueta": "096301",
+   "descricao": "ONIBUS INDUSCAR FOZ U DKI-5806",
+   "tipo": "Ônibus",
+   "ambulancia": false,
+   "placa": "DKI-5806",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004689",
+   "descricao": "ONIBUS VOLARE FMX-9370",
+   "tipo": "Ônibus",
+   "ambulancia": false,
+   "placa": "FMX-9370",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004792",
+   "descricao": "ONIBUS MASCA GRANVIA DJP-9855",
+   "tipo": "Ônibus",
+   "ambulancia": false,
+   "placa": "DJP-9855",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "039302",
+   "descricao": "ONIBUS INDUSCAR FOZ HD DKI-5805",
+   "tipo": "Ônibus",
+   "ambulancia": false,
+   "placa": "DKI-5805",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004700",
+   "descricao": "ONIBUS MASCARELLO GRAN VIA PLACA FRR-2854",
+   "tipo": "Ônibus",
+   "ambulancia": false,
+   "placa": "FRR-2854",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004692",
+   "descricao": "ONIBUS 15.190 EOD FKD-9380",
+   "tipo": "Ônibus",
+   "ambulancia": false,
+   "placa": "FKD-9380",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "036288",
+   "descricao": "MOTONIVELADORA OGK-5507",
+   "tipo": "Máquina pesada",
+   "ambulancia": false,
+   "placa": "OGK-5507",
+   "local": "Secretaria Municipal De Governo",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004694",
+   "descricao": "VAN MASTER MBUS EXL-7360",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": "EXL-7360",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004691",
+   "descricao": "JUMPER MARIMAR A GAC-8401",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": "GAC-8401",
+   "local": "Secretaria Municipal De Saude",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  },
+  {
+   "plaqueta": "004698",
+   "descricao": "JUMPER M33M 223S PLACA FEM-3068",
+   "tipo": "Van / micro-ônibus",
+   "ambulancia": false,
+   "placa": "FEM-3068",
+   "local": "Secretaria Municipal De Educacao",
+   "aquisicao": "20/07/2009",
+   "valor": null,
+   "incorporacao": "Aquisição",
+   "baixado_em": null
+  }
+ ],
+ "gastos": {
+  "2017": {
+   "ate_mes": 12,
+   "orgaos": {
+    "camara": {
+     "manutencao": 1057.0,
+     "combustivel": 12795.06,
+     "pecas": 2763.43,
+     "compra": 78500.0
+    },
+    "prefeitura": {
+     "combustivel": 649975.52,
+     "manutencao": 156755.6,
+     "pecas": 163445.9,
+     "compra": 516700.0,
+     "locacao": 481168.1
+    },
+    "saae": {
+     "manutencao": 12635.38,
+     "pecas": 27286.42,
+     "combustivel": 100439.49
+    }
+   },
+   "fornecedores": {
+    "camara|manutencao": [
+     [
+      "L & L OFICINA E AUTO CENTER LTDA ME - ROBERTÃO",
+      750.0
+     ],
+     [
+      "BARBOSA & BARBOSA LTDA. - ME.",
+      168.0
+     ],
+     [
+      "CHEMARAUTO VEÍCULOS LTDA.",
+      139.0
+     ]
+    ],
+    "camara|combustivel": [
+     [
+      "F.J.M. BORGES & CIA. LTDA. - POSTO QUATRO",
+      7510.46
+     ],
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      5054.6
+     ],
+     [
+      "M.J.R. COMÉRCIO DE COMBUSTÍVEIS LTDA - POSTO SETE",
+      230.0
+     ]
+    ],
+    "camara|pecas": [
+     [
+      "L & L OFICINA E AUTO CENTER LTDA ME - ROBERTÃO",
+      1130.0
+     ],
+     [
+      "Luiz Antonio Lopes Cruzeiro - ME",
+      760.0
+     ],
+     [
+      "ALVARO VINICIUS SARMENTO BRIDGES - ME",
+      380.0
+     ],
+     [
+      "M.J.R. COMÉRCIO DE COMBUSTÍVEIS LTDA - POSTO SETE",
+      155.0
+     ],
+     [
+      "R. B. G. CORSO AUTO PEÇAS - ME",
+      150.0
+     ]
+    ],
+    "prefeitura|combustivel": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      647365.36
+     ],
+     [
+      "MARCIO THIMOTEO ZANIN ME",
+      2213.0
+     ],
+     [
+      "MJR COMERCIO DE COMBUSTIVEIS LTDA.",
+      397.16
+     ]
+    ],
+    "prefeitura|manutencao": [
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      91535.8
+     ],
+     [
+      "ALMIR CARLOS DOS SANTOS - ME",
+      41033.0
+     ],
+     [
+      "MARCIO THIMOTEO ZANIN ME",
+      18570.8
+     ],
+     [
+      "PAULO PERES BARBOSA",
+      2420.0
+     ],
+     [
+      "ITAVEMA JAPAN VEICULOS",
+      1548.0
+     ]
+    ],
+    "prefeitura|pecas": [
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      96972.08
+     ],
+     [
+      "MUNDIAL PNEUS ITABERÁ - EIRELLI -EPP",
+      49742.0
+     ],
+     [
+      "PIONEIRA INDÚSTRIA DE EQUIPAMENTOS DE LIMPEZA LTDA",
+      7686.0
+     ],
+     [
+      "ALMIR CARLOS DOS SANTOS - ME",
+      5634.8
+     ],
+     [
+      "TORKDIESEL BOMBAS INJETORAS ELETRONICA DIESEL LTDA - ME",
+      2360.0
+     ]
+    ],
+    "camara|compra": [
+     [
+      "BELABRU COMÉRCIO E REPRESENTAÇÕES LTDA",
+      78500.0
+     ]
+    ],
+    "prefeitura|compra": [
+     [
+      "S3 EMPREENDIMENTOS COMERCIO E LOCAÇÕES - EIRELLI - EPP",
+      301390.0
+     ],
+     [
+      "BRUNISA COMERCIO E SERVIÇOS PARA TRANSITO E TRANSPORTE LTDA - ME",
+      149800.0
+     ],
+     [
+      "DE NIGRIS DISTRIBUIDORA DE VEÍCULOS LTDA",
+      36510.0
+     ],
+     [
+      "GUIOMOTO LTDA",
+      29000.0
+     ]
+    ],
+    "saae|manutencao": [
+     [
+      "A.DE CAMARGO SANTOS BORRACHARIA - ME.",
+      1665.0
+     ],
+     [
+      "SETA VEICULOS LTDA - ME",
+      1630.0
+     ],
+     [
+      "HELIO CELSO DE CARVALHO -ME.",
+      1450.0
+     ],
+     [
+      "BRAGA HIDRAULICA LTDA - ME",
+      1385.38
+     ],
+     [
+      "COMERCIO DE BATERIAS MDL LTDA-ME.",
+      1081.0
+     ]
+    ],
+    "saae|pecas": [
+     [
+      "AUTO-MAQUINAS, REP. \"GROSSI\" LTDA",
+      4404.0
+     ],
+     [
+      "L.M.DAS N.DE ALMEIDA PRADO - ME.",
+      4160.0
+     ],
+     [
+      "JÓIA DIESEL COMÉRCIO DE AUTO PEÇAS LTDA.",
+      3960.47
+     ],
+     [
+      "TAUBADIESEL COM. DE PEÇAS E MANUT. DE VEÍCULOS AUTOM. LTDA.",
+      2673.41
+     ],
+     [
+      "OCA VEICULOS LTDA",
+      2520.0
+     ]
+    ],
+    "saae|combustivel": [
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      59147.49
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      25811.82
+     ],
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      14985.18
+     ],
+     [
+      "MJR COMÉRCIO DE COMBUSTÍVEIS LTDA.",
+      495.0
+     ]
+    ],
+    "prefeitura|locacao": [
+     [
+      "TRANSCAP TRANSPORTES LTDA - EPP",
+      263962.44
+     ],
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      208205.66
+     ],
+     [
+      "EMPRESA DE TRANSPORTE E TURISMO N.S. DE LOURDES LTDA EPP",
+      4500.0
+     ],
+     [
+      "ARIES TRANSPORTE E TURISMO LTDA - EPP",
+      4500.0
+     ]
+    ]
+   }
+  },
+  "2018": {
+   "ate_mes": 12,
+   "orgaos": {
+    "saae": {
+     "combustivel": 104785.19,
+     "pecas": 127788.72,
+     "manutencao": 15168.6
+    },
+    "prefeitura": {
+     "combustivel": 891077.64,
+     "pecas": 120076.5,
+     "manutencao": 283696.86,
+     "locacao": 170971.2,
+     "compra": 467000.0
+    },
+    "camara": {
+     "combustivel": 11760.9,
+     "pecas": 669.75,
+     "manutencao": 90.0
+    }
+   },
+   "fornecedores": {
+    "saae|combustivel": [
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      41432.3
+     ],
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      41066.92
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      22285.97
+     ]
+    ],
+    "saae|pecas": [
+     [
+      "RODA BRASIL COMERCIO DE PEÇAS PARA VEICULOS LTDA",
+      25252.0
+     ],
+     [
+      "PARTS LUB DISTRIBUIDORA E SERVIÇOS EIRELLI",
+      13690.82
+     ],
+     [
+      "CPA - COMERCIAL E IMPORTADORA DE PNEUS LTDA",
+      12969.81
+     ],
+     [
+      "EL ELYON PNEUS EIRELI - ME",
+      11885.06
+     ],
+     [
+      "JÓIA DIESEL COMÉRCIO DE AUTO PEÇAS LTDA.",
+      9291.44
+     ]
+    ],
+    "prefeitura|combustivel": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      837518.84
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      38444.8
+     ],
+     [
+      "AB2F COMERCIO E SERVIÇOS LTDA",
+      11800.0
+     ],
+     [
+      "MARCIO THIMOTEO ZANIN ME",
+      3314.0
+     ]
+    ],
+    "saae|manutencao": [
+     [
+      "LUIZ ANTONIO LOPES CRUZEIRO - ME",
+      3900.0
+     ],
+     [
+      "VGM SERVICOS DE MANUTENCAO LTDA EPP",
+      2870.0
+     ],
+     [
+      "HELIO CELSO DE CARVALHO -ME.",
+      2660.0
+     ],
+     [
+      "MARIA APARECIDA SANTANA PEREIRA GARCIA [CPF omitido]",
+      1370.0
+     ],
+     [
+      "COMERCIO DE BATERIAS MDL LTDA-ME.",
+      1139.0
+     ]
+    ],
+    "camara|combustivel": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      7248.37
+     ],
+     [
+      "F.J.M. BORGES & CIA. LTDA. - POSTO QUATRO",
+      4512.53
+     ]
+    ],
+    "prefeitura|pecas": [
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      98492.31
+     ],
+     [
+      "GIULIA TAMBORRNO COMERCIO IMPORTAÇÃO E EXPORTAÇÃO EIRELLI - EPP",
+      8572.0
+     ],
+     [
+      "TIETE VEICULOS S/A",
+      5596.94
+     ],
+     [
+      "MARCIO THIMOTEO ZANIN ME",
+      3475.25
+     ],
+     [
+      "CARLOS ALEXANDRE LIMA DE SANTANA [CPF omitido]",
+      2116.0
+     ]
+    ],
+    "prefeitura|manutencao": [
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      169549.63
+     ],
+     [
+      "MARCIO THIMOTEO ZANIN ME",
+      39475.74
+     ],
+     [
+      "T.L. CHAVES & GUIMARAES TRANSPORTES LTDA- ME",
+      31084.37
+     ],
+     [
+      "TRANS ORAX TRANSPORTE & FRETAMENTO EIRELI - ME",
+      22879.13
+     ],
+     [
+      "LOBO E OLIVEIRA LTDA - ME",
+      14565.49
+     ]
+    ],
+    "prefeitura|locacao": [
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      86819.2
+     ],
+     [
+      "CARFILUB LOGISTICA E TRANSPORTE LTDA",
+      60762.0
+     ],
+     [
+      "LOBO E OLIVEIRA LTDA - ME",
+      13000.0
+     ],
+     [
+      "ACCETUR - AGENCIA DE TURISMO E LOCAÇAO DE VEICULOS LTDA",
+      3790.0
+     ],
+     [
+      "JOSÉ BENEDITO",
+      3600.0
+     ]
+    ],
+    "camara|pecas": [
+     [
+      "CHEMARAUTO VEÍCULOS LTDA.",
+      488.71
+     ],
+     [
+      "M.J.R. COMÉRCIO DE COMBUSTÍVEIS LTDA - POSTO SETE",
+      160.0
+     ],
+     [
+      "SERGIO MARQUES ODORIZI ME",
+      21.04
+     ]
+    ],
+    "prefeitura|compra": [
+     [
+      "S3 EMPREENDIMENTOS COMERCIO E LOCAÇÕES - EIRELLI - EPP",
+      212000.0
+     ],
+     [
+      "BRAVO - COMÉRCIO E LOCAÇÃO EIRELLI - EPP",
+      120000.0
+     ],
+     [
+      "CALLIS VEÍCULOS PEÇAS E SERVIÇOS LTDA",
+      97000.0
+     ],
+     [
+      "RODA BRASIL - REPRESENTAÇÕES COMERCIO E SERVIÇOS LTDA -EPP",
+      38000.0
+     ]
+    ],
+    "camara|manutencao": [
+     [
+      "CHEMARAUTO VEÍCULOS LTDA.",
+      90.0
+     ]
+    ]
+   }
+  },
+  "2019": {
+   "ate_mes": 12,
+   "orgaos": {
+    "saae": {
+     "locacao": 23200.0,
+     "manutencao": 60478.34,
+     "pecas": 79286.7,
+     "combustivel": 138600.57
+    },
+    "prefeitura": {
+     "combustivel": 994604.73,
+     "pecas": 248376.86,
+     "manutencao": 174090.63,
+     "compra": 377899.0,
+     "locacao": 660361.1
+    },
+    "camara": {
+     "combustivel": 9815.02,
+     "manutencao": 2169.5,
+     "pecas": 6435.31
+    }
+   },
+   "fornecedores": {
+    "saae|locacao": [
+     [
+      "NORTEMINAS ENGENHARIA LTDA",
+      15600.0
+     ],
+     [
+      "VACOON COM. E SERV. DE SANEAMENTO LTDA.",
+      7600.0
+     ]
+    ],
+    "prefeitura|combustivel": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      657834.2
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      312457.08
+     ],
+     [
+      "JADE AZ COMERCIAL DE ALIMENTOS LTDA -EPP",
+      18440.0
+     ],
+     [
+      "UNIMAQUINAS FERRAMENTAS E EQUIPAMENTOS EIRELI",
+      2425.0
+     ],
+     [
+      "RICAR LUBE COMERCIO DE PEÇASS EIRELLI",
+      1736.3
+     ]
+    ],
+    "camara|combustivel": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      9815.02
+     ]
+    ],
+    "prefeitura|pecas": [
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      169580.23
+     ],
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      28715.87
+     ],
+     [
+      "VILAR GUIMARÃES COMERCIO DE PNEUS LTDA - EPP",
+      13240.0
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      10046.3
+     ],
+     [
+      "GIULIA TAMBORRNO COMERCIO IMPORTAÇÃO E EXPORTAÇÃO EIRELLI - EPP",
+      8480.0
+     ]
+    ],
+    "prefeitura|manutencao": [
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      146723.69
+     ],
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      10315.0
+     ],
+     [
+      "CHEMARAUTO VEICULOS LTDA",
+      3187.5
+     ],
+     [
+      "GUARA MOTOR S.A",
+      2819.8
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      2745.0
+     ]
+    ],
+    "prefeitura|compra": [
+     [
+      "INOV9 COMERCIAL E SERVIÇOS EIRELI - ME",
+      186899.0
+     ],
+     [
+      "SMART COMERCIO DE VEICULOS LTDA",
+      146000.0
+     ],
+     [
+      "BELABRU COMÉRCIO E REPRESENTAÇÕES - LTDA -EPP",
+      22500.0
+     ],
+     [
+      "RODA BRASIL - REPRESENTAÇÕES COMERCIO E SERVIÇOS LTDA -EPP",
+      22500.0
+     ]
+    ],
+    "prefeitura|locacao": [
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      432180.0
+     ],
+     [
+      "CENTER LESTE SERVIÇOS E COMERCIO LTDA",
+      194850.0
+     ],
+     [
+      "AMAZÔNIA AMBIENTAL CONSERVAÇÃO SERVIÇOS E CONSTRUÇÕES EIRELI",
+      33331.1
+     ]
+    ],
+    "saae|manutencao": [
+     [
+      "MÁRCIO THIMÓTEO ZANIN - ME.",
+      12900.0
+     ],
+     [
+      "SIBRAVAC MECANICA SALTENSE LTDA.",
+      10925.0
+     ],
+     [
+      "MANOEL AMORIM NETTO PEÇAS E ACESSÓRIOS",
+      5160.0
+     ],
+     [
+      "VACOON COM. E SERV. DE SANEAMENTO LTDA.",
+      3800.0
+     ],
+     [
+      "A.DE CAMARGO SANTOS BORRACHARIA - ME.",
+      2671.0
+     ]
+    ],
+    "saae|pecas": [
+     [
+      "SIBRAVAC MECANICA SALTENSE LTDA.",
+      17620.4
+     ],
+     [
+      "ESKELSEN SUPER RECAP DE PNEUS COM. E SERVIÇOS LTDA.",
+      15718.0
+     ],
+     [
+      "JÓIA DIESEL COMÉRCIO DE AUTO PEÇAS LTDA.",
+      12219.64
+     ],
+     [
+      "MÁRCIO THIMÓTEO ZANIN - ME.",
+      6344.0
+     ],
+     [
+      "EVERALDINO FERREIRA - ME",
+      5798.6
+     ]
+    ],
+    "camara|manutencao": [
+     [
+      "ITAVEMA FRANCE (TAU) VEIC. LTDA.",
+      1124.6
+     ],
+     [
+      "CHEMARAUTO VEÍCULOS LTDA.",
+      1044.9
+     ]
+    ],
+    "camara|pecas": [
+     [
+      "ITAVEMA FRANCE (TAU) VEIC. LTDA.",
+      3779.9
+     ],
+     [
+      "CHEMARAUTO VEÍCULOS LTDA.",
+      2124.41
+     ],
+     [
+      "L & L OFICINA E AUTO CENTER LTDA ME - ROBERTÃO",
+      465.0
+     ],
+     [
+      "SERGIO MARQUES ODORIZI ME",
+      66.0
+     ]
+    ],
+    "saae|combustivel": [
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      68630.97
+     ],
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      35779.81
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      32719.55
+     ],
+     [
+      "AUTO POSTO ESQUINA 3 LTDA.",
+      1470.24
+     ]
+    ]
+   }
+  },
+  "2020": {
+   "ate_mes": 12,
+   "orgaos": {
+    "saae": {
+     "manutencao": 82835.01,
+     "pecas": 87115.15,
+     "locacao": 61316.0,
+     "combustivel": 73322.01
+    },
+    "camara": {
+     "combustivel": 3208.83,
+     "pecas": 385.0
+    },
+    "prefeitura": {
+     "manutencao": 264806.94,
+     "combustivel": 1006172.09,
+     "pecas": 461439.9,
+     "locacao": 1042891.27,
+     "compra": 394580.0
+    }
+   },
+   "fornecedores": {
+    "saae|manutencao": [
+     [
+      "L & L OFICINA E AUTO CENTER LTDA. ME.",
+      38526.51
+     ],
+     [
+      "MANDELA SOLUÇÕES LTDA",
+      8575.5
+     ],
+     [
+      "ANTONIO CARLOS DA SILVA",
+      8000.0
+     ],
+     [
+      "HELIO CELSO DE CARVALHO -ME.",
+      7100.0
+     ],
+     [
+      "JORGE ROMÃO - ME.",
+      4800.0
+     ]
+    ],
+    "saae|pecas": [
+     [
+      "NOVA DIESEL COMERCIO DE PEÇAS AUTOMOTIVAS LTDA",
+      20766.18
+     ],
+     [
+      "L & L OFICINA E AUTO CENTER LTDA. ME.",
+      9082.74
+     ],
+     [
+      "MANDELA SOLUÇÕES LTDA",
+      8791.03
+     ],
+     [
+      "DENAC COMÉRCIO DE PEÇAS PARA TRATORES LTDA",
+      8789.86
+     ],
+     [
+      "V. C. DA CUNHA PECAS E SERVICOS PARA TRATORES",
+      6623.9
+     ]
+    ],
+    "camara|combustivel": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      3208.83
+     ]
+    ],
+    "prefeitura|manutencao": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      146845.58
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      80870.01
+     ],
+     [
+      "WEB RAST LTDA - ME",
+      21688.0
+     ],
+     [
+      "M M LUZ RODRIGUES CAMARGO EPP",
+      4504.0
+     ],
+     [
+      "LA VILLETTE DISTRIBUIDORA DE VEICULOS LTI",
+      3778.27
+     ]
+    ],
+    "prefeitura|combustivel": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      497669.39
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      419507.1
+     ],
+     [
+      "IBG - INDUSTRIA BRASILEIRA DE GASES LTDA",
+      71880.0
+     ],
+     [
+      "UNIMAQUINAS FERRAMENTAS E EQUIPAMENTOS EIRELI",
+      12448.0
+     ],
+     [
+      "MARIA CRISTINA PERAZZA TAMBORRINO IMPORTAÇÃO E EXPORTAÇÃO EPP",
+      4346.0
+     ]
+    ],
+    "prefeitura|pecas": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      225448.16
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      175124.89
+     ],
+     [
+      "MARIA CRISTINA PERAZZA TAMBORRINO IMPORTAÇÃO E EXPORTAÇÃO EPP",
+      22524.0
+     ],
+     [
+      "LA VILLETTE DISTRIBUIDORA DE VEICULOS LTI",
+      7884.84
+     ],
+     [
+      "CHEMARAUTO VEICULOS LTDA",
+      7424.72
+     ]
+    ],
+    "prefeitura|locacao": [
+     [
+      "ECO RIO SOLUÇÕES AMBIENTAIS EIRELI",
+      474939.0
+     ],
+     [
+      "AMAZÔNIA AMBIENTAL CONSERVAÇÃO SERVIÇOS E CONSTRUÇÕES EIRELI",
+      183322.14
+     ],
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      158666.86
+     ],
+     [
+      "C. G. T. TERRAPLENAGEM E TRANSPORTES LTDA",
+      153000.0
+     ],
+     [
+      "EQUILIBRIO SERVIÇOS ESPECIALIZADOS EIRELI",
+      49500.0
+     ]
+    ],
+    "saae|locacao": [
+     [
+      "JR TRANSPORTES E LOCAÇÃO DE VEICULOS E EQUIPAMENTOS",
+      57316.0
+     ],
+     [
+      "VACOON COM. E SERV. DE SANEAMENTO LTDA.",
+      4000.0
+     ]
+    ],
+    "saae|combustivel": [
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      60277.72
+     ],
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      11051.29
+     ],
+     [
+      "AUTO POSTO ESQUINA 3 LTDA.",
+      1993.0
+     ]
+    ],
+    "prefeitura|compra": [
+     [
+      "ARTHA EMPREENDIMENTOS, COMERCIO E LOCACOES - EIRELI - EPP",
+      192800.0
+     ],
+     [
+      "R & M COMÉRCIO DE VEÍCULOS EIRELI",
+      80990.0
+     ],
+     [
+      "RODA BRASIL - REPRESENTAÇÕES COMERCIO E SERVIÇOS LTDA -EPP",
+      60800.0
+     ],
+     [
+      "SMART COMERCIO DE VEICULOS LTDA",
+      59990.0
+     ]
+    ],
+    "camara|pecas": [
+     [
+      "ANDERSSON APARECIDO GALVÃO DA SILVA",
+      385.0
+     ]
+    ]
+   }
+  },
+  "2021": {
+   "ate_mes": 12,
+   "orgaos": {
+    "saae": {
+     "manutencao": 47149.22,
+     "pecas": 85086.05,
+     "combustivel": 185483.69,
+     "locacao": 19760.0
+    },
+    "prefeitura": {
+     "combustivel": 1320275.9,
+     "manutencao": 235061.0,
+     "pecas": 769525.7,
+     "locacao": 1507872.1,
+     "compra": 1520140.0
+    },
+    "camara": {
+     "combustivel": 8929.26,
+     "pecas": 1715.0,
+     "manutencao": 715.0
+    }
+   },
+   "fornecedores": {
+    "saae|manutencao": [
+     [
+      "QUIAÇO COMERCIO DE FERRO E AÇO LTDA - EPP.",
+      9342.0
+     ],
+     [
+      "ANTONIO CARLOS DA SILVA [CPF omitido]",
+      8500.0
+     ],
+     [
+      "L & L OFICINA E AUTO CENTER LTDA. ME.",
+      6654.22
+     ],
+     [
+      "EDMARA APARECIDA DE CAMARGO SANTOS CAMPOS [CPF omitido]",
+      4570.0
+     ],
+     [
+      "JOSE ELIEZER DIAS - ME.",
+      3968.0
+     ]
+    ],
+    "saae|pecas": [
+     [
+      "NOVA DIESEL COMERCIO DE PEÇAS AUTOMOTIVAS LTDA",
+      26158.3
+     ],
+     [
+      "L & L OFICINA E AUTO CENTER LTDA. ME.",
+      18509.61
+     ],
+     [
+      "EVERALDINO FERREIRA - ME",
+      6782.47
+     ],
+     [
+      "JÓIA DIESEL COMÉRCIO DE AUTO PEÇAS LTDA.",
+      5667.6
+     ],
+     [
+      "LUIZ ANTONIO LOPES CRUZEIRO - ME",
+      4070.0
+     ]
+    ],
+    "saae|combustivel": [
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      94055.99
+     ],
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      56479.99
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      34947.71
+     ]
+    ],
+    "prefeitura|combustivel": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      619619.73
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      613556.76
+     ],
+     [
+      "UNIÃO INDUSTRIA E COMERCIO DE EMBALAGENS LTDA",
+      25675.0
+     ],
+     [
+      "LILIAN SOARES DOS SANTOS OLIVEIRA",
+      20027.21
+     ],
+     [
+      "UNIMAQUINAS FERRAMENTAS E EQUIPAMENTOS EIRELI",
+      18201.0
+     ]
+    ],
+    "prefeitura|manutencao": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      128901.06
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      78926.7
+     ],
+     [
+      "DAVID & SANTANA FUNILARIA E PINTURA",
+      7699.8
+     ],
+     [
+      "LA VILLETTE DISTRIBUIDORA DE VEICULOS LTI",
+      7286.0
+     ],
+     [
+      "Rio Sena Comercio de Veiculos LTDA",
+      2916.24
+     ]
+    ],
+    "prefeitura|pecas": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      403965.67
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      231365.16
+     ],
+     [
+      "CONSTANTINO PNEUS EIRELI",
+      39433.0
+     ],
+     [
+      "LA VILLETTE DISTRIBUIDORA DE VEICULOS LTI",
+      35107.38
+     ],
+     [
+      "CP COMERCIAL S/A",
+      32760.0
+     ]
+    ],
+    "prefeitura|locacao": [
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      1017124.83
+     ],
+     [
+      "C. G. T. TERRAPLENAGEM E TRANSPORTES LTDA",
+      225897.0
+     ],
+     [
+      "TRANSGUARÁ TRANSPORTE E LOCAÇÃO LTDA EPP",
+      212504.07
+     ],
+     [
+      "ABC RENTAL - LOCAÇÃO E SERVIÇOS EIRELIU",
+      52346.2
+     ]
+    ],
+    "camara|combustivel": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      8929.26
+     ]
+    ],
+    "camara|pecas": [
+     [
+      "VIANA & CARVALHO CENTRO AUTOMOTIVO LTDA",
+      1715.0
+     ]
+    ],
+    "prefeitura|compra": [
+     [
+      "MASON EQUIPAMENTOS LTDA",
+      714000.0
+     ],
+     [
+      "RODONAVES CAMINHOES COMERCIO E SERVICOS LTDA",
+      355500.0
+     ],
+     [
+      "TOP FLEX COMÉRCIO E SERVIÇOS EIRELI",
+      231740.0
+     ],
+     [
+      "RODA BRASIL - REPRESENTAÇÕES COMERCIO E SERVIÇOS LTDA -EPP",
+      169000.0
+     ],
+     [
+      "OPEN VEICULOS LTDA",
+      49900.0
+     ]
+    ],
+    "camara|manutencao": [
+     [
+      "VIANA & CARVALHO CENTRO AUTOMOTIVO LTDA",
+      510.0
+     ],
+     [
+      "SERGIO MARQUES ODORIZI ME",
+      205.0
+     ]
+    ],
+    "saae|locacao": [
+     [
+      "AMAZONIA AMBIENTAL - CONSERVACAO, SERVICOS E CONSTRUCOES EIRELI",
+      19760.0
+     ]
+    ]
+   }
+  },
+  "2022": {
+   "ate_mes": 12,
+   "orgaos": {
+    "saae": {
+     "combustivel": 216050.61,
+     "manutencao": 24868.49,
+     "pecas": 63832.29,
+     "locacao": 16720.0
+    },
+    "prefeitura": {
+     "manutencao": 168904.13,
+     "combustivel": 1895715.54,
+     "locacao": 1212108.9,
+     "pecas": 1087145.04,
+     "compra": 1135700.0
+    },
+    "camara": {
+     "combustivel": 11225.3,
+     "pecas": 4368.0,
+     "manutencao": 548.0
+    }
+   },
+   "fornecedores": {
+    "saae|combustivel": [
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      82872.83
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      57389.32
+     ],
+     [
+      "AUTO POSTO ESQUINA 3 LTDA.",
+      44347.37
+     ],
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      31441.09
+     ]
+    ],
+    "saae|manutencao": [
+     [
+      "L & L OFICINA E AUTO CENTER LTDA. ME.",
+      13525.09
+     ],
+     [
+      "EDMARA APARECIDA DE CAMARGO SANTOS CAMPOS [CPF omitido]",
+      4385.0
+     ],
+     [
+      "HILTON C. F. DOS SANTOS DIR. HIDR. CÂMBIO AUTOMÁTICO - ME.",
+      1580.0
+     ],
+     [
+      "TAUBADIESEL COM. DE PEÇAS E MANUT. DE VEÍCULOS AUTOM. LTDA.",
+      1390.0
+     ],
+     [
+      "EVERALDINO FERREIRA - ME",
+      1185.4
+     ]
+    ],
+    "saae|pecas": [
+     [
+      "L & L OFICINA E AUTO CENTER LTDA. ME.",
+      34999.1
+     ],
+     [
+      "NOVA DIESEL COMERCIO DE PEÇAS AUTOMOTIVAS LTDA",
+      10198.29
+     ],
+     [
+      "PATOLINO AUTO PECAS LTDA",
+      4490.0
+     ],
+     [
+      "JÓIA DIESEL COMÉRCIO DE AUTO PEÇAS LTDA.",
+      3490.2
+     ],
+     [
+      "EVERALDINO FERREIRA - ME",
+      2800.14
+     ]
+    ],
+    "prefeitura|manutencao": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      135221.6
+     ],
+     [
+      "MASON EQUIPAMENTOS LTDA",
+      7888.44
+     ],
+     [
+      "Rio Sena Comercio de Veiculos LTDA",
+      5121.54
+     ],
+     [
+      "MACROMAQ EQUIPAMENTOS LTDA",
+      4516.0
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      3848.08
+     ]
+    ],
+    "prefeitura|combustivel": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      1625550.36
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      239823.89
+     ],
+     [
+      "RICARDO JULIANO FRANK ROSA - ME",
+      12283.8
+     ],
+     [
+      "SUN MILLENIUM MAQUINAS E EQUIPAMENTOS EIRELI",
+      10959.0
+     ],
+     [
+      "LOMBARDI LUBRIFICANTES LTDA",
+      2100.0
+     ]
+    ],
+    "prefeitura|locacao": [
+     [
+      "C. G. T. TERRAPLENAGEM E TRANSPORTES LTDA",
+      821513.0
+     ],
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      159622.18
+     ],
+     [
+      "LUZ FORTE CONSTRUÇÕES ELÉTRICAS LTDA",
+      114915.72
+     ],
+     [
+      "TRANSGUARÁ TRANSPORTE E LOCAÇÃO LTDA EPP",
+      111864.0
+     ],
+     [
+      "TRANSVALE TURISMO, FRETAMENTO E LOCAÇÕES LTDA - ME",
+      4194.0
+     ]
+    ],
+    "prefeitura|pecas": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      591425.98
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      200346.99
+     ],
+     [
+      "BENICIO PNEUS EIRELI",
+      162554.32
+     ],
+     [
+      "MM RODRIGUES COMÉRCIO E PRESTADOR DE SERVIÇO",
+      69055.52
+     ],
+     [
+      "Rio Sena Comercio de Veiculos LTDA",
+      10982.83
+     ]
+    ],
+    "camara|combustivel": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      11225.3
+     ]
+    ],
+    "camara|pecas": [
+     [
+      "COMERCIAL AUTOMOTIVA LTDA.",
+      1972.0
+     ],
+     [
+      "VIANA & CARVALHO CENTRO AUTOMOTIVO LTDA",
+      1190.0
+     ],
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      716.0
+     ],
+     [
+      "B & B COMERCIO DE BATERIALS LTDA ME.",
+      490.0
+     ]
+    ],
+    "saae|locacao": [
+     [
+      "AMAZONIA AMBIENTAL - CONSERVACAO, SERVICOS E CONSTRUCOES EIRELI",
+      16720.0
+     ]
+    ],
+    "camara|manutencao": [
+     [
+      "COMERCIAL AUTOMOTIVA LTDA.",
+      328.0
+     ],
+     [
+      "Luiz Antonio Lopes Cruzeiro - ME",
+      220.0
+     ]
+    ],
+    "prefeitura|compra": [
+     [
+      "CALLIS VEÍCULOS PEÇAS E SERVIÇOS LTDA",
+      516000.0
+     ],
+     [
+      "Bem Estar Hospitalar, Comércio de Equipamentos Médicos e Materiais para Saúde",
+      232400.0
+     ],
+     [
+      "P EQUIPAMENTOS E SERVIÇO LTDA",
+      141600.0
+     ],
+     [
+      "AUTO ZEMA LIMITADA",
+      140000.0
+     ],
+     [
+      "T. L. CIPOLI VEICULOS LTDA",
+      105700.0
+     ]
+    ]
+   }
+  },
+  "2023": {
+   "ate_mes": 12,
+   "orgaos": {
+    "saae": {
+     "combustivel": 244862.51,
+     "manutencao": 21274.0,
+     "pecas": 63419.66,
+     "compra": 89900.0,
+     "locacao": 20974.8
+    },
+    "camara": {
+     "combustivel": 17786.6,
+     "pecas": 3614.94,
+     "manutencao": 1620.0,
+     "compra": 148390.0
+    },
+    "prefeitura": {
+     "manutencao": 255731.76,
+     "combustivel": 1660916.68,
+     "pecas": 837972.59,
+     "locacao": 1078820.25,
+     "compra": 228278.4
+    }
+   },
+   "fornecedores": {
+    "saae|combustivel": [
+     [
+      "AUTO POSTO ESQUINA 3 LTDA.",
+      144305.9
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      62438.52
+     ],
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      38118.09
+     ]
+    ],
+    "camara|combustivel": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      17786.6
+     ]
+    ],
+    "prefeitura|manutencao": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      215788.3
+     ],
+     [
+      "GUARA MOTOR S.A",
+      8043.0
+     ],
+     [
+      "Rio Sena Comercio de Veiculos LTDA",
+      7511.0
+     ],
+     [
+      "CHEMARAUTO VEICULOS LTDA",
+      6954.2
+     ],
+     [
+      "M M LUZ RODRIGUES CAMARGO EPP",
+      5246.18
+     ]
+    ],
+    "prefeitura|combustivel": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      888336.28
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      656443.37
+     ],
+     [
+      "AUTO POSTO ESQUINA 3 LTDA",
+      74868.26
+     ],
+     [
+      "PIRACAIA COMERCIO DE PRODUTOS ELETRO ELETRONICOS LTDA",
+      24704.17
+     ],
+     [
+      "J.MARANGONI COMERCIAL IMPORTAÇÃO E EXPORTAÇÃO LTDA - EPP",
+      10890.0
+     ]
+    ],
+    "prefeitura|pecas": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      687750.21
+     ],
+     [
+      "AURORA E-COMERCE LTDA",
+      71250.98
+     ],
+     [
+      "CHEMARAUTO VEICULOS LTDA",
+      21136.63
+     ],
+     [
+      "MGB PNEUS IMPORTACAO E DISTRIBUICAO EIRELI",
+      16855.68
+     ],
+     [
+      "Rio Sena Comercio de Veiculos LTDA",
+      9882.13
+     ]
+    ],
+    "saae|manutencao": [
+     [
+      "LUIZ ANTONIO LOPES CRUZEIRO - ME",
+      8970.0
+     ],
+     [
+      "EDMARA APARECIDA DE CAMARGO SANTOS CAMPOS [CPF omitido]",
+      5680.0
+     ],
+     [
+      "ANTONIO CARLOS DA SILVA [CPF omitido]",
+      3700.0
+     ],
+     [
+      "SETA VEICULOS LTDA - ME",
+      1000.0
+     ],
+     [
+      "EVERALDINO FERREIRA - ME",
+      584.0
+     ]
+    ],
+    "saae|pecas": [
+     [
+      "NOVA DIESEL COMERCIO DE PEÇAS AUTOMOTIVAS LTDA",
+      16684.18
+     ],
+     [
+      "COMERCIO DE BATERIAS MDL LTDA-ME.",
+      5960.0
+     ],
+     [
+      "LUIZ ANTONIO LOPES CRUZEIRO - ME",
+      5083.0
+     ],
+     [
+      "YOUCARE INDUSTRIA E COMERCIO DE EQUIPAMENTO DE MEDICAO E MONITORAMENTO EIRELI",
+      4782.56
+     ],
+     [
+      "HIDROSUDESTE COMÉRCIO DE MATERIAIS HIDRÁULICOS LTDA. ME.",
+      3750.0
+     ]
+    ],
+    "prefeitura|locacao": [
+     [
+      "C. G. T. TERRAPLENAGEM E TRANSPORTES LTDA",
+      793812.08
+     ],
+     [
+      "TRANSVALE TURISMO, FRETAMENTO E LOCAÇÕES LTDA - ME",
+      132987.87
+     ],
+     [
+      "LUZ FORTE CONSTRUÇÕES ELÉTRICAS LTDA",
+      59645.41
+     ],
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      58311.03
+     ],
+     [
+      "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+      34063.86
+     ]
+    ],
+    "camara|pecas": [
+     [
+      "CHEMARAUTO VEÍCULOS LTDA.",
+      3166.34
+     ],
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      410.6
+     ],
+     [
+      "SERGIO MARQUES ODORIZI ME",
+      38.0
+     ]
+    ],
+    "camara|manutencao": [
+     [
+      "CHEMARAUTO VEÍCULOS LTDA.",
+      1620.0
+     ]
+    ],
+    "prefeitura|compra": [
+     [
+      "MILAZZO-VEICULOS, PECAS E SERVICOS LTDA",
+      228278.4
+     ]
+    ],
+    "saae|compra": [
+     [
+      "TOTAL COMERCIO E SERVIÇO DE VEICULÇOS LTDA",
+      89900.0
+     ]
+    ],
+    "camara|compra": [
+     [
+      "MAGGI MOTORS LTDA",
+      148390.0
+     ]
+    ],
+    "saae|locacao": [
+     [
+      "PROTEX MULTISERVICOS E SANEAMENTO LTDA",
+      20974.8
+     ]
+    ]
+   }
+  },
+  "2024": {
+   "ate_mes": 12,
+   "orgaos": {
+    "prefeitura": {
+     "combustivel": 2006862.72,
+     "locacao": 1731830.17,
+     "manutencao": 289293.88,
+     "pecas": 629456.28,
+     "compra": 464646.6
+    },
+    "camara": {
+     "combustivel": 24683.97,
+     "manutencao": 10030.52,
+     "pecas": 5084.74
+    },
+    "saae": {
+     "combustivel": 234671.81,
+     "locacao": 47596.47,
+     "manutencao": 26124.8,
+     "pecas": 43861.72
+    }
+   },
+   "fornecedores": {
+    "prefeitura|combustivel": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      1173217.99
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      814512.3
+     ],
+     [
+      "PIRACAIA COMERCIO DE PRODUTOS ELETRO ELETRONICOS LTDA",
+      19132.43
+     ]
+    ],
+    "prefeitura|locacao": [
+     [
+      "C. G. T. TERRAPLENAGEM E TRANSPORTES LTDA",
+      1166301.5
+     ],
+     [
+      "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+      198877.58
+     ],
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      193525.82
+     ],
+     [
+      "EXPRESSO REALTUR TRANSPORTES LTDA.",
+      173125.27
+     ]
+    ],
+    "camara|combustivel": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      24683.97
+     ]
+    ],
+    "saae|combustivel": [
+     [
+      "AUTO POSTO ESQUINA 3 LTDA.",
+      196500.11
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      25328.94
+     ],
+     [
+      "B. T. LUBRIFICANTES LTDA.",
+      12842.76
+     ]
+    ],
+    "saae|locacao": [
+     [
+      "PROTEX MULTISERVICOS E SANEAMENTO LTDA",
+      37225.2
+     ],
+     [
+      "AGREGUE MULTISERVICOS LTDA",
+      8940.0
+     ],
+     [
+      "PROATIVA MULTISERVICOS LTDA",
+      1431.27
+     ]
+    ],
+    "prefeitura|manutencao": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      182126.22
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      64216.89
+     ],
+     [
+      "GUARA MOTOR S A",
+      19490.4
+     ],
+     [
+      "JOSE LADISLAU IRENE MENDES - ME",
+      9970.6
+     ],
+     [
+      "Rio Sena Comercio de Veiculos LTDA",
+      4040.07
+     ]
+    ],
+    "prefeitura|pecas": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      469736.18
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      90565.67
+     ],
+     [
+      "MGB PNEUS IMPORTACAO E DISTRIBUICAO EIRELI",
+      15896.5
+     ],
+     [
+      "GUARA MOTOR S A",
+      12007.39
+     ],
+     [
+      "CHEMARAUTO VEICULOS LTDA",
+      11094.9
+     ]
+    ],
+    "camara|manutencao": [
+     [
+      "MARIA MARGARIDA LUZ RODRIGUES CRUZEIRO ME-OFICINA ROBERTÃO",
+      8716.0
+     ],
+     [
+      "CHEMARAUTO VEICULOS LTDA",
+      750.0
+     ],
+     [
+      "ORIGINAL TOKYO COMERCIO DE VEICULOS S A",
+      364.52
+     ],
+     [
+      "THIAGO DE CARVALHO MATOS SARMENTO",
+      150.0
+     ],
+     [
+      "28.435.308 JULIO CESAR GUIMARAES",
+      50.0
+     ]
+    ],
+    "camara|pecas": [
+     [
+      "CHEMARAUTO VEICULOS LTDA",
+      2483.76
+     ],
+     [
+      "ORIGINAL TOKYO COMERCIO DE VEICULOS S A",
+      1210.98
+     ],
+     [
+      "THIAGO DE CARVALHO MATOS SARMENTO",
+      900.0
+     ],
+     [
+      "ANDERSON APARECIDO GALVAO DA SILVA",
+      490.0
+     ]
+    ],
+    "saae|manutencao": [
+     [
+      "EDMARA APARECIDA DE CAMARGO SANTOS CAMPOS [CPF omitido]",
+      12435.0
+     ],
+     [
+      "LUIZ ANTONIO LOPES CRUZEIRO - ME",
+      5100.0
+     ],
+     [
+      "53.964.580 DJALMA FERNANDO DE SOUZA",
+      2200.0
+     ],
+     [
+      "SETA VEICULOS LTDA - ME",
+      1860.0
+     ],
+     [
+      "SOS PASSA QUATRO SERVIÇOS DE REBOQUES LTDA.",
+      1800.0
+     ]
+    ],
+    "prefeitura|compra": [
+     [
+      "CKS COMÉRCIO DE VEÍCULOS LTDA",
+      285000.0
+     ],
+     [
+      "ARTHA EMPREENDIMENTOS, COMERCIO E LOCACOES - EIRELI - EPP",
+      99000.0
+     ],
+     [
+      "MILAZZO-VEICULOS, PECAS E SERVICOS LTDA",
+      80646.6
+     ]
+    ],
+    "saae|pecas": [
+     [
+      "NOVA DIESEL COMERCIO DE PEÇAS AUTOMOTIVAS LTDA",
+      13529.8
+     ],
+     [
+      "THIAGO DE CARVALHO MATOS SARMENTO",
+      4459.0
+     ],
+     [
+      "LUIZ ANTONIO LOPES CRUZEIRO - ME",
+      4457.9
+     ],
+     [
+      "ALFREDAO COMERCIO AUTO PECAS EM GERAL LTDA",
+      4385.02
+     ],
+     [
+      "SÉRGIO MARQUES ODORIZI - ME.",
+      3301.1
+     ]
+    ]
+   }
+  },
+  "2025": {
+   "ate_mes": 12,
+   "orgaos": {
+    "prefeitura": {
+     "manutencao": 232689.44,
+     "pecas": 455969.98,
+     "combustivel": 1295891.4,
+     "locacao": 2938911.64,
+     "compra": 198000.0
+    },
+    "camara": {
+     "combustivel": 32633.61,
+     "manutencao": 15478.44,
+     "pecas": 9580.12
+    },
+    "saae": {
+     "manutencao": 18267.0,
+     "combustivel": 254628.23,
+     "pecas": 101622.92,
+     "locacao": 152843.68
+    }
+   },
+   "fornecedores": {
+    "prefeitura|manutencao": [
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      116320.53
+     ],
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      45215.92
+     ],
+     [
+      "VIRAGE COMERCIO DE VEICULOS LTDA",
+      29738.96
+     ],
+     [
+      "Rio Sena Comercio de Veiculos LTDA",
+      26048.94
+     ],
+     [
+      "M M LUZ RODRIGUES CAMARGO EPP",
+      5436.0
+     ]
+    ],
+    "camara|combustivel": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      32633.61
+     ]
+    ],
+    "camara|manutencao": [
+     [
+      "ALMIR CARLOS DOS SANTOS - ME",
+      9737.12
+     ],
+     [
+      "ORIGINAL TOKYO COMERCIO DE VEICULOS S A",
+      3405.83
+     ],
+     [
+      "COMERCIAL AUTOMOTIVA LTDA.",
+      1503.49
+     ],
+     [
+      "ALLCAR AUTOPECAS LTDA",
+      532.0
+     ],
+     [
+      "C. HENRIQUE PINTO",
+      300.0
+     ]
+    ],
+    "camara|pecas": [
+     [
+      "ORIGINAL TOKYO COMERCIO DE VEICULOS S A",
+      5163.61
+     ],
+     [
+      "COMERCIAL AUTOMOTIVA LTDA.",
+      4416.51
+     ]
+    ],
+    "prefeitura|pecas": [
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      339997.43
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      55574.88
+     ],
+     [
+      "Rio Sena Comercio de Veiculos LTDA",
+      17842.3
+     ],
+     [
+      "PIETRO E-COMMERCE LTDA.",
+      17241.86
+     ],
+     [
+      "CHEMARAUTO VEICULOS LTDA",
+      9016.97
+     ]
+    ],
+    "prefeitura|combustivel": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      692646.68
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      603244.72
+     ]
+    ],
+    "prefeitura|locacao": [
+     [
+      "C. G. T. TERRAPLENAGEM E TRANSPORTES LTDA",
+      1833896.8
+     ],
+     [
+      "EXPRESSO REALTUR TRANSPORTES LTDA.",
+      1075993.39
+     ],
+     [
+      "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+      29021.45
+     ]
+    ],
+    "saae|manutencao": [
+     [
+      "CAROLINA RODRIGUES DE SOUZA - ME.",
+      8250.0
+     ],
+     [
+      "JOCIMIR VIEIRA NUNES",
+      5400.0
+     ],
+     [
+      "PIMENTEL DISTRIBUIDORA DE PECAS LTDA",
+      2205.0
+     ],
+     [
+      "EDMARA APARECIDA DE CAMARGO SANTOS CAMPOS [CPF omitido]",
+      1425.0
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      520.0
+     ]
+    ],
+    "saae|combustivel": [
+     [
+      "AUTO POSTO ESQUINA 3 LTDA",
+      246164.23
+     ],
+     [
+      "OESTE PAULISTA PECAS AUTOMOTIVAS EIRELII -me",
+      5000.0
+     ],
+     [
+      "WEST PARTS PECAS E LUBRIFICANTES EIRELI",
+      3464.0
+     ]
+    ],
+    "saae|pecas": [
+     [
+      "M R SERVICOS AUTOMOTIVOS LTDA",
+      62625.77
+     ],
+     [
+      "NOVA DIESEL COMERCIO DE PECAS AUTOMOTIVAS LTDA",
+      8298.0
+     ],
+     [
+      "LINCETRACTOR COMERCIO, IMPORTACAO E EXPORTACAO LTDA",
+      5914.48
+     ],
+     [
+      "PROATIVA COMERCIO DE PECAS E ACESSORIOS AUTOMOTORES LTDA",
+      4961.85
+     ],
+     [
+      "BUONO VEICULOS COMERCIO DE PEÇAS LTDA",
+      4432.47
+     ]
+    ],
+    "saae|locacao": [
+     [
+      "SOLUCOES D AGUA LTDA",
+      126991.68
+     ],
+     [
+      "LOCADORA DE VEICULOS AUTHANA LTDA",
+      25252.0
+     ],
+     [
+      "SOS PASSA QUATRO SERVICOS DE REBOQUES LTDA",
+      600.0
+     ]
+    ],
+    "prefeitura|compra": [
+     [
+      "ARTHA EMPREENDIMENTOS, COMERCIO E LOCACOES - EIRELI - EPP",
+      198000.0
+     ]
+    ]
+   }
+  },
+  "2026": {
+   "ate_mes": 10,
+   "orgaos": {
+    "camara": {
+     "combustivel": 24282.03,
+     "manutencao": 12751.32,
+     "pecas": 18764.01,
+     "compra": 176990.0
+    },
+    "saae": {
+     "locacao": 226867.38,
+     "combustivel": 266787.34,
+     "pecas": 194198.05,
+     "manutencao": 3335.0
+    },
+    "prefeitura": {
+     "combustivel": 1002024.58,
+     "pecas": 383975.35,
+     "manutencao": 134628.85,
+     "locacao": 2192924.95,
+     "compra": 103800.0
+    }
+   },
+   "fornecedores": {
+    "camara|combustivel": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      24282.03
+     ]
+    ],
+    "saae|locacao": [
+     [
+      "LOCADORA DE VEICULOS AUTHANA LTDA",
+      146979.88
+     ],
+     [
+      "SOLUCOES D AGUA LTDA",
+      79887.5
+     ]
+    ],
+    "saae|combustivel": [
+     [
+      "AUTO POSTO ESQUINA 3 LTDA",
+      265774.04
+     ],
+     [
+      "F9 PARTS COMERCIO ATACADISTA DE PECAS E ACESSORIOS PARA VEICULOS AUTOMOTORES LTDA",
+      1013.3
+     ]
+    ],
+    "camara|manutencao": [
+     [
+      "ORIGINAL TOKYO COMERCIO DE VEICULOS S A",
+      6876.5
+     ],
+     [
+      "ALMIR CARLOS DOS SANTOS - ME",
+      3948.0
+     ],
+     [
+      "COMERCIAL AUTOMOTIVA LTDA.",
+      807.82
+     ],
+     [
+      "58.952.785 YURI PAIVA SATURNO",
+      580.0
+     ],
+     [
+      "C DA M BASTOS ACESSORIOS",
+      539.0
+     ]
+    ],
+    "camara|pecas": [
+     [
+      "ORIGINAL TOKYO COMERCIO DE VEICULOS S A",
+      14785.59
+     ],
+     [
+      "COMERCIAL AUTOMOTIVA LTDA.",
+      3588.42
+     ],
+     [
+      "C DA M BASTOS ACESSORIOS",
+      350.0
+     ],
+     [
+      "MANOEL AMORIM NETTO PECAS E ACESSORIOS",
+      40.0
+     ]
+    ],
+    "prefeitura|combustivel": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      494892.49
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      431211.3
+     ],
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      72934.59
+     ],
+     [
+      "NELIANE APARECIDA NASCIMENTO A. L. BARBETA",
+      2986.2
+     ]
+    ],
+    "prefeitura|pecas": [
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      161261.25
+     ],
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      112101.33
+     ],
+     [
+      "CORSO COMERCIO DE PECAS E SERVICOS LTDA",
+      69196.2
+     ],
+     [
+      "RAVI E-COMMERCE LTDA.",
+      29088.0
+     ],
+     [
+      "Rio Sena Comercio de Veiculos LTDA",
+      7338.3
+     ]
+    ],
+    "prefeitura|manutencao": [
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      68619.61
+     ],
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      27040.64
+     ],
+     [
+      "CORSO COMERCIO DE PECAS E SERVICOS LTDA",
+      19494.1
+     ],
+     [
+      "M M LUZ RODRIGUES CAMARGO EPP",
+      11251.2
+     ],
+     [
+      "Rio Sena Comercio de Veiculos LTDA",
+      4817.7
+     ]
+    ],
+    "saae|pecas": [
+     [
+      "M R SERVICOS AUTOMOTIVOS LTDA",
+      190051.26
+     ],
+     [
+      "MARCIA ALVES PECAS AUTOMOTIVAS CRUZEIRO LTDA.",
+      4146.79
+     ]
+    ],
+    "saae|manutencao": [
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      3335.0
+     ]
+    ],
+    "prefeitura|locacao": [
+     [
+      "C. G. T. TERRAPLENAGEM E TRANSPORTES LTDA",
+      1487539.25
+     ],
+     [
+      "EXPRESSO REALTUR TRANSPORTES LTDA.",
+      503111.47
+     ],
+     [
+      "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+      202274.23
+     ]
+    ],
+    "camara|compra": [
+     [
+      "GANESHA VEICULOS E INOVACOES LTDA",
+      176990.0
+     ]
+    ],
+    "prefeitura|compra": [
+     [
+      "RECREIO B. H. VEICULOS S.A.",
+      103800.0
+     ]
+    ]
+   }
+  }
+ }
+}
