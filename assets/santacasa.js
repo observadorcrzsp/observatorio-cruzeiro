@@ -1,7 +1,7 @@
 /* Desempenho ano a ano: gráficos de linha da aba Santa Casa. */
 (function () {
   var caixa = document.getElementById('graficos-sc'); if (!caixa) return;
-  var VERDE = '#237A16', LAR = '#3B6FD4', SC = '2024691', VIZ = ['2087111', '2081512', '2083051'];
+  var VERDE = '#237A16', LAR = '#3B6FD4', ROSA = '#B0337A', SC = '2024691', VIZ = ['2087111', '2081512', '2083051'];
   var INTERV = 2015.75; // 1/10/2015
   // Pagos pela Prefeitura (TCE-SP), corrigidos pelo IPCA para preços de 2025. R$ milhões.
   var PAGO = { 2014: 27.76, 2015: 23.88, 2016: 23.89, 2017: 27.40, 2018: 29.87, 2019: 31.57, 2020: 44.15, 2021: 59.46, 2022: 56.72, 2023: 52.50, 2024: 57.07, 2025: 65.04 };
@@ -13,7 +13,7 @@
   function teto(v) { var p = Math.pow(10, Math.floor(Math.log10(v))); return [1, 1.5, 2, 3, 4, 5, 6, 8, 10].map(function (k) { return k * p; }).filter(function (k) { return k >= v; })[0]; }
 
   function grafico(c) {
-    var W = Math.max(290, Math.min(520, caixa.clientWidth - 50)), H = 250, L = 50, R = 18, T = 26, B = 30, A0 = 2012, A1 = c.fim;
+    var W = Math.max(290, Math.min(c.largo ? 1060 : 520, caixa.clientWidth - 50)), H = c.largo ? 380 : 250, L = 50, R = c.largo ? 56 : 18, T = 26, B = 30, A0 = 2012, A1 = c.fim;
     var max = teto(Math.max.apply(null, c.series.map(function (s) { return Math.max.apply(null, s.p.map(function (q) { return q[1]; })); })));
     var x = function (a) { return L + (a - A0) / (A1 - A0) * (W - L - R); }, y = function (v) { return H - B - v / max * (H - T - B); };
     var s = '';
@@ -27,9 +27,10 @@
     c.series.forEach(function (r) {
       s += '<path d="' + r.p.map(function (q, i) { return (i ? 'L' : 'M') + x(q[0]).toFixed(1) + ' ' + y(q[1]).toFixed(1); }).join('') + '" fill="none" stroke="' + r.cor + '" stroke-width="2.5" stroke-linejoin="round"' + (r.cor === LAR ? ' stroke-dasharray="7 4"' : '') + '/>';
       var u = r.p[r.p.length - 1]; s += '<circle cx="' + x(u[0]) + '" cy="' + y(u[1]) + '" r="5" fill="' + r.cor + '" stroke="#fff" stroke-width="2"/>';
+      if (c.largo) s += '<text x="' + (x(u[0]) + 9) + '" y="' + (y(u[1]) + (r.dy || 5)) + '" font-size="15" font-weight="600" fill="#151515">' + c.fmt(u[1]) + '</text>';
     });
     s += '<g class="mira" visibility="hidden"><line y1="' + T + '" y2="' + (H - B) + '" stroke="#4A4A4A"/></g><rect x="' + L + '" y="0" width="' + (W - L - R) + '" height="' + H + '" fill="transparent"/>';
-    var el = document.createElement('div'); el.className = 'painel-box sc-graf';
+    var el = document.createElement('div'); el.className = 'painel-box sc-graf' + (c.largo ? ' sc-largo' : '');
     var anos = {}; c.series.forEach(function (r) { r.p.forEach(function (q) { anos[q[0]] = 1; }); }); anos = Object.keys(anos).map(Number);
     var val = function (r, a) { var q = r.p.filter(function (z) { return z[0] === a; })[0]; return q ? c.fmt(q[1]) : '—'; };
     el.innerHTML = '<h3>' + c.t + '</h3><p class="sc-sub">' + c.sub + '</p>' +
@@ -56,8 +57,11 @@
     var serie = function (f) { return anos.map(function (a) { return [a, f(a)]; }); };
     var mi = function (v) { return 'R$ ' + br(v, 1) + ' mi'; }, pc = function (v) { return br(v, 1) + '%'; }, n = function (v) { return br(v, 0); };
     var F = Math.max(fim, 2025);
+    var tot = function (k) { return serie(function (a) { return h(a, SC)[k]; }); };
+    grafico({ largo: 1, fim: F, t: 'Internados, transferidos e mortes', sub: 'Número de internações pelo SUS na Santa Casa em cada ano e como terminaram.', fmt: n, series: [
+      { n: 'Internados', cor: VERDE, p: tot('n') }, { n: 'Transferidos', cor: LAR, p: tot('transf'), dy: -6 }, { n: 'Mortes', cor: ROSA, p: tot('mortes'), dy: 17 }],
+      nota: '2021 foi o pior ano da pandemia. O número de mortes depende da idade e da gravidade de quem é internado: levando isso em conta, as mortes de 2025 ficaram dentro do esperado para o estado de São Paulo (cálculo do Observatório).' });
     grafico({ fim: F, t: 'Quanto a Prefeitura pagou', sub: 'Em R$ milhões, com a inflação já descontada (preços de 2025).', fmt: mi, series: [{ n: 'Pago', cor: VERDE, p: pts(PAGO) }], nota: 'Inclui verba da União e do Estado. Dados do TCE-SP começam em 2014.' });
-    grafico({ fim: F, t: 'Internações pelo SUS', sub: 'Total de internações por ano na Santa Casa.', fmt: n, series: [{ n: 'Internações', cor: VERDE, p: serie(function (a) { return h(a, SC).n; }) }], nota: 'O dinheiro da Prefeitura também paga pronto-socorro, ambulatório e hemodiálise, que não entram nesta conta.' });
     grafico({ fim: F, t: 'Pacientes transferidos para outro hospital', sub: 'De cada 100 internados, quantos saíram por transferência.', fmt: pc, series: [
       { n: 'Santa Casa de Cruzeiro', cor: VERDE, p: serie(function (a) { return 100 * h(a, SC).transf / h(a, SC).n; }) },
       { n: 'Lorena, Guaratinguetá e Aparecida', cor: LAR, p: serie(function (a) { var t = 0, m = 0; VIZ.forEach(function (c) { t += h(a, c).transf || 0; m += h(a, c).n || 0; }); return 100 * t / m; }) }],
