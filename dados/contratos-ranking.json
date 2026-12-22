@@ -1,0 +1,2222 @@
+{
+ "prefeitura": {
+  "desde": 2008,
+  "empresas": [
+   {
+    "nome": "GODOY ARTEFATOS DE CIMENTO LTDA",
+    "n": 21,
+    "valor": 5685450.78,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2008,
+     2010,
+     2011,
+     2013,
+     2015,
+     2020,
+     2021,
+     2022
+    ],
+    "contratos": [
+     {
+      "ano": 2022,
+      "numero": "25/2022",
+      "objeto": "Contratação de Mão de Obra e Fornecimento de Material para a execução de obra do Programa PEM: Reforma/Revitalização de Praças – Parque Linear na Avenida Cachoeira Paulista, no bairro Vila Romana, com área total de…",
+      "valor": 119372.04,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=924"
+     },
+     {
+      "ano": 2022,
+      "numero": "18/2022",
+      "objeto": "Contratação de Mão de Obra e Fornecimento de Material para a execução de obra para Infraestrutura Urbana – Calçadas no Residencial dos Metalúrgicos, com área total de calçada de 2.122,78m², localizada no bairro…",
+      "valor": 120141.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=925"
+     },
+     {
+      "ano": 2021,
+      "numero": "30/2021",
+      "objeto": "Contratação de empresa especializada com o fornecimento de material e mão de obra para execução de obras de infraestrutura urbana, pavimentação no Bairro Lagoa Dourada - Rua Sebastião Martins",
+      "valor": 339596.09,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=834"
+     },
+     {
+      "ano": 2021,
+      "numero": "27/2021",
+      "objeto": "Contratação de empresa especializada com o fornecimento de material e mão de obra para execução dobras de infraestrutura urbana, pavimentação em blocos de concreto intertravado 16 faces na Avenida Cachoeira Paulista –…",
+      "valor": 240885.05,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=837"
+     },
+     {
+      "ano": 2021,
+      "numero": "26/2021",
+      "objeto": "Contratação de empresa especializada com o fornecimento de material e mão de obra para execução dobras de infraestrutura urbana, pavimentação em blocos de concreto intertravado 16 faces na Rua Geraldo Pereira da Silva,…",
+      "valor": 150450.32,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=836"
+     },
+     {
+      "ano": 2021,
+      "numero": "25/2021",
+      "objeto": "Contratação de empresa especializada com o fornecimento de material e mão de obra para execução dobras de infraestrutura urbana, pavimentação em blocos de concreto intertravado 16 faces na Rua Antônio Senne, no Bairro…",
+      "valor": 378973.35,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=835"
+     },
+     {
+      "ano": 2021,
+      "numero": "12/2021",
+      "objeto": "CONTRATAÇÃO DE MÃO DE OBRA E FORNECIMENTO DE MATERIAL PARA EXECUÇÃO DE OBRAS DE PARQUE LINEAR E REVITALIZAÇÃO DE ÁREA",
+      "valor": 296096.99,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1118"
+     },
+     {
+      "ano": 2020,
+      "numero": "95/2020",
+      "objeto": "Contratação de empresa especializada para pavimentação em blocos de concreto 16 faces para as Ruas Itanhandu e Rua São Lourenço no Bairro Vila Romana, Cruzeiro/SP",
+      "valor": 130823.67,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=673"
+     },
+     {
+      "ano": 2020,
+      "numero": "136A/2020",
+      "objeto": "PAVIMENTAÇÃO EM BLOCOS DE CONCRETO NAS RUAS JOÃO MADUREIRA DE BARROS, LIGIA N. DE LUCA, ANTONIO PEREZ CAMPELO NO BAIRRO ITAGAÇABA E PARTE DA RUA SANTO ANTONIO NO BAIRRO JARDIM SÃO JOSÉ, CRUZEIRO/SP.",
+      "valor": 233382.15,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=985"
+     },
+     {
+      "ano": 2020,
+      "numero": "136/2020",
+      "objeto": "PAVIMENTAÇÃO EM BLOCOS DE CONCRETO PARA RUA CAPITÃO FIRMO, ARSÊNIO FRANCESCO P. A. BERTONE E JOSÉ ANTÔNIO R. TETAL NO BAIRRO DO ITAGAÇABA E RUA SÃO BENEDITO NO BAIRRO JARDIM SÃO JOSÉ.",
+      "valor": 682161.96,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1103"
+     },
+     {
+      "ano": 2020,
+      "numero": "133/2020",
+      "objeto": "PRESTAÇÃO DE SERVIÇO DE MÃO DE OBRA E FORNECIMENTO DE MATERIAL PARA A EXECUÇÃO DE PAVIMENTAÇÃO EM BLOCOS DE CONCRETO INTER TRAVADOS DE 16 FACES NAS RUAS: ALFREDO FERRÃO, JOSE PEREIRA DA ROSA, SARGENTO JOSE DE FREITAS…",
+      "valor": 321850.97,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=957"
+     },
+     {
+      "ano": 2015,
+      "numero": "26/2015",
+      "objeto": "Contratação de empresa especializada para execução de obra de PAVIMENTAÇÃO NA RUA HENRIQUE DOS SANTOS MIRANDA, VILA PAULISTA, Cruzeiro-SP, com fornecimento de material e mão de obra, conforme especificações constantes…",
+      "valor": 109942.75,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2013,
+      "numero": "1/2013",
+      "objeto": "CALÇAMENTO EM EM BLOCO SEXTAVADO NO PÁTIO DA ESCOLA CAIC, LOCALIZADA NA AV. ROTARY CLUBE, CRUZEIRO, CONSTANTE NA TOMADA E PREÇO Nº 2/2012.",
+      "valor": 107211.58,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2011,
+      "numero": "17/2011",
+      "objeto": "EXECUÇÃO DE OBRAS DE PAVIMENTAÇÃO EM BLOCO DE CONCRETO E DE GUIA, SARGETA ESTRUSADAS, EM DIVERSAS RUAS DO MUNICIPIO DE CRUZEIRO (SP), CONFORME CONSTA DOS LOTES : I, II E III DA CONCORRÊNCIA PUBLICA Nº004/2010, SUAS…",
+      "valor": 531200.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2011,
+      "numero": "08/2011",
+      "objeto": "EXECUÇÃO DAS OBRAS DE PAVIMENTAÇÃO EM BLOCO DE CONCRETO E DE GUIA, SARJETA E SINALIZAÇÃO, EM DIVERSAS RUAS DO MUNICIPIO DE CRUZEIRO - SP, CONFORME CONSTA DOS LOTES : I E II, CONSTANTE DA CONCORRENCIA PUBLICA Nº003/2010,…",
+      "valor": 128210.15,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "39/2010",
+      "objeto": "O presente instrumento tem por objeto a contratação de empresa especializada para execução das obras de pavimentação em bloco de concreto e de guia, sarjeta e sinalização, em diversas Ruas do Municipio Cruzeiro (SP),…",
+      "valor": 635245.85,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "93/2008",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA PAVIMENTAÇÃO DE VIAS PUBLICAS (JARDIM PARAISO, VILA BIONDI, II RETIRO DA MANTIQUEIRA E VILA RITA LUCRECIA PINTO - CONVÊNIO 274/08).",
+      "valor": 431952.03,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "92/2008",
+      "objeto": "CONTRATAÇÃO DA EMPRESA PARA PAVIMENTAÇÃO DE VIAS PUBLICAS (LAGOA DOURADA - CONVÊNIO 272/08).",
+      "valor": 184980.89,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "91/2008",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA PAVIMENTAÇÃO DE VIAS PUBLICAS (VILA BIONDI - CONVÊNIO 235/08).",
+      "valor": 121498.76,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "28/2008",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS DE PAVIMENTAÇÃO EM VIAS PÚBLICAS.",
+      "valor": 209693.58,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "139/2008",
+      "objeto": "CONTRATAÇÃO DA EMPRESA PARA PAVIMENTAÇÃO DE VIAS PUBLICAS - CONVÊNIO 449/08.",
+      "valor": 211781.6,
+      "sem_licitacao": null,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "CELESTE CONSTRUTORA LTDA - ME",
+    "n": 19,
+    "valor": 2943945.11,
+    "sem": 3,
+    "estimado": false,
+    "anos": [
+     2019,
+     2020
+    ],
+    "contratos": [
+     {
+      "ano": 2020,
+      "numero": "80/2020",
+      "objeto": "Contratação de empresa especializada para execução de obras de melhorias da infraestrutura turística no Santo Cruzeiro localizado na Rua Vereador Severino Virgílio da Silva – Praça XXIII – Jardim América – Cruzeiro-SP",
+      "valor": 0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=655"
+     },
+     {
+      "ano": 2020,
+      "numero": "75/2020",
+      "objeto": "CONTRATAÇÃO DE MÃO-DE-OBRA E FORNECIMENTO DE MATERIAL PARA EXECUÇÃO DE OBRAS DE PAVIMENTAÇÃO EM BLOCOS DE CONCRETO INTERTRAVADOS DE 16 FACES NA RUA VEREADOR AURÉLIO GARCEZ NOVAES. VIGENCIA: 90 DIAS A PARTIR DA EXPEDIÇÃO…",
+      "valor": 354488.72,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=421"
+     },
+     {
+      "ano": 2020,
+      "numero": "59/2020",
+      "objeto": "CONTRATAÇÃO DE MÃO-DE-OBRA E FORNECIMENTO DE MATERIAL PARA A EXECUÇÃO DE PAVIMENTAÇÃO EM BLOCOS DE CONCRETO INTERTRAVADOS DE 16 FACES NA RUA SÃO VICENTE NO JARDIM SÃO JOSÉ.",
+      "valor": 0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=425"
+     },
+     {
+      "ano": 2020,
+      "numero": "32/2020",
+      "objeto": "JUSTIFICATIVA CONFORME REQUISIÇÃO Nº 38/2020, PROTOCOLO Nº 852/2020. CONTRATAÇÃO DE EMPRESA PARA REFORMA DO TELHADO DO PRÉDIO DR. ARNOLFO AZEVEDO, PARA SANAR OS PROBLEMAS COM INFILTRAÇÃO DE ÁGUA PLUVIAL NO PRÉDIO DA…",
+      "valor": 31790.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=437"
+     },
+     {
+      "ano": 2020,
+      "numero": "31/2020",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REFORMA E READEQUAÇÃO DO CENTRO DE PREVENÇÃO, APOIO E TRATAMENTO - CEPAT, COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA, CONFORME ESPECIFICAÇÕES E DEMAIS INFORMAÇÕES CONSTANTES DOS…",
+      "valor": 184581.91,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=438"
+     },
+     {
+      "ano": 2020,
+      "numero": "30/2020",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA REFORMA DE TELHADO DO PRÉDIO AMBULATÓRIO REGIONAL DE ESPECIALIDADES (ARE) E DO PRÉDIO DOM/CEO, CONFORME DECRETO DE SITUAÇÃO EMERGÊNCIA N° 5.",
+      "valor": 64665.88,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=439"
+     },
+     {
+      "ano": 2020,
+      "numero": "14/2020",
+      "objeto": "Contratação de empresa especializada para construção da UBS da ubs da Av Theodoro Quartim Barbosa, 3538, Retiro da Mantiqueira, Cruzeiro/SP, com fornecimento de material e mão de obra. Ordem de Serviço: 23/03/2020",
+      "valor": 54668.37,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=441"
+     },
+     {
+      "ano": 2020,
+      "numero": "107/2020",
+      "objeto": "Contratação de empresa especializada para pavimentação em blocos de concreto 16 faces para as Ruas Capitão Firmo, Arsênio Francesco P. A. Bertone e José Antônio R. Tetal no Bairro do Itagaçaba e Rua São Benedito no…",
+      "valor": 0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=677"
+     },
+     {
+      "ano": 2020,
+      "numero": "058/2020",
+      "objeto": "CONTRATAÇÃO DE MÃO-DE-OBRA E FORNECIMENTO DE MATERIAL PARA A EXECUÇÃO DE PAVIMENTAÇÃO EM BLOCOS DE CONCRETO INTERTRAVADOS DE 16 FACES NAS RUAS ALFREDO FERRÃO, JOSÉ PEREIRA DA ROSA, SARGENTO JOSÉ DE FREITAS JÚNIOR,…",
+      "valor": 302812.71,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=445"
+     },
+     {
+      "ano": 2020,
+      "numero": "030/2020",
+      "objeto": "A CONTRATAÇÃO DE QUE TRATA O PRESENTE INSTRUMENTO CONTRATUAL É DE MANUTENÇÃO DO TELHADO DO ARE E DOM PARA ATENDER AS NECESSIDADES DO DECRETO N°005/2020",
+      "valor": 64665.88,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=448"
+     },
+     {
+      "ano": 2019,
+      "numero": "90/2019",
+      "objeto": "O Presente instrumento tem por objeto a contratação de empresa especilaizada para a READEQUAÇÃO DO REFEITORIO DA EMEF \" DR ARNOLFO AZEVEDO\" , situado na Av. major novaes, 126, centro, com fornecimento de material de mão…",
+      "valor": 37039.63,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=358"
+     },
+     {
+      "ano": 2019,
+      "numero": "73/2019",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS E FORNECIMENTO DE MATERIAL PARA REFORMA E READEQUAÇÃO DA EMEIEF LIONS NA VILA PONTILHÃO. Ordem de Serviço: 05/11/2019.",
+      "valor": 356419.25,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=400"
+     },
+     {
+      "ano": 2019,
+      "numero": "72/2019",
+      "objeto": "O Presente instrumento tem por objeto a contratação de empresa especializada para a ampliação e redequação da UBS ma rua Artemio do Amaral, Vila Pontilhão, Km 4, Cruzeiro-SP, com fornecimento de material e mão de obra.…",
+      "valor": 324698.43,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=347"
+     },
+     {
+      "ano": 2019,
+      "numero": "114/2019",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA AMPLIAÇÃO E READEQUAÇÃO DA UNIDADE BÁSICA DE SAÚDE - UBS NOVA CRUZEIRO, RUA EURIDES MARTINS DE SOUZA, Nº 725, NOVA CRUZEIRO, CRUZEIRO/SP, COM FORNECIMENTO DE MATERIAL E MÃO DE…",
+      "valor": 116576.55,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=652"
+     },
+     {
+      "ano": 2019,
+      "numero": "113/2019",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA AMPLIAÇÃO E READEQUAÇÃO DA UNIDADE BÁSICA DE SAÚDE - UBS VILA PAULA/VILA LOYELO, RUA FIORI BIONDI, Nº 104, VILA PAULO ROMEU/ VILA LOYELO, CRUZEIRO/SP, COM FORNECIMENTO DE…",
+      "valor": 259099.46,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1650"
+     },
+     {
+      "ano": 2019,
+      "numero": "110/2019",
+      "objeto": "O Presente instrumento tem por objeto a cnontratação de empresa especializada para PAVIMENTAÇÃO EM BLOCOS DE CONCRETO, NAS RUAS JOÃO MADUREIRA DE BARROS; LIGIA N. DE LUCA; ANTONIO PEREZ CAMPELO NO BAIRRO DO ITAGAÇABA E…",
+      "valor": 445122.57,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=361"
+     },
+     {
+      "ano": 2019,
+      "numero": "107/2019",
+      "objeto": "O Presente instrumento tem por objeto a contratação de emppresa especializada para COBERTURA DA QUADRA POLIESPORTIVA DA ESCOLA LIONS, KM 4, VILA PONTILHÃO, CRUZEIRO/SP, COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA. OBS:…",
+      "valor": 102093.49,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=650"
+     },
+     {
+      "ano": 2019,
+      "numero": "106/2019",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA PAVIMENTAÇÃO EM BLOCOS DE CONCRETO, PARTE DA RUA STO. ANTONIO, JARDIM SÃO JOSÉ, CRUZEIRO/SP, COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA, CONFORME ESPECIFICAÇÕES E DEMAIS INFORMAÇÕES…",
+      "valor": 94653.96,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=649"
+     },
+     {
+      "ano": 2019,
+      "numero": "105/2019",
+      "objeto": "Contratação de empresa especializada para execução da obra de recuperação de equipamentos ferroviários (Rotunda, Pátio da Estação e Via Permanente, Estação Central e Oficina Primitiva). PRAZO: 365 DIAS APÓS A PRIMEIRA…",
+      "valor": 150568.3,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=482"
+     }
+    ]
+   },
+   {
+    "nome": "D.A. COMÉRCIO E SERVIÇOS DE INFORMÁTICA EIRELLI",
+    "n": 16,
+    "valor": 245843.48,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2009,
+     2010,
+     2013,
+     2017,
+     2018
+    ],
+    "contratos": [
+     {
+      "ano": 2018,
+      "numero": "111/2018",
+      "objeto": "O Presente insrumento tem por objeto a contratação de empresa especializada para SERVIÇO DE CONEXÃO À INTERNET DE TECNOLOGIA VIA RÁDIO PARA SECRETARIA DE EDUCAÇÃO DESTINADO A GARAGEM DA SEMEC - RUA BERTOLINO CIPRIANO…",
+      "valor": 15468.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=174"
+     },
+     {
+      "ano": 2018,
+      "numero": "101/2018",
+      "objeto": "CONTRATAÇÃO DE SERVIÇOS DE INTERNET, COM USO DE LINK DEDICADO DE 20MBPS PARA INSTALAÇÃO DO POLO DA UNIVESP.",
+      "valor": 10000.0,
+      "sem_licitacao": null,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=282"
+     },
+     {
+      "ano": 2017,
+      "numero": "2106/2017",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇO DE CONEXÃO À INTERNET DE TECNOLOGIA VIA RÁDIO PARA A SECRETARIA MUNICIPAL DE SAÚDE, DE ACORDO COM ESPECIFICAÇÕES CONSTANTES NO ANEXO I DO EDITAL. CONTRATO Nº 45/2017.",
+      "valor": 120000.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2013,
+      "numero": "44/2013",
+      "objeto": "SERVIÇO DE CONEXÃO À INTERNET DE TECNOLOGIA VIA RÁDIO.",
+      "valor": 66264.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "249/2010",
+      "objeto": "SERVIÇO DE CONEXÃO A REDE INTERNET PARA FARMÁCIA NA RUA CAPITÃO AVELINO BASTOS, 954 - CENTRO.",
+      "valor": 298.8,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "248/2010",
+      "objeto": "SERVIÇO DE CONEXÃO A REDE INTERNET PARA A FARMÁCIA NA RUA CAPITÃO OTAVIO RAMOS, 281 - CENTRO.",
+      "valor": 2280.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "247/2010",
+      "objeto": "PRESTAÇÃO DE SERVIÇO DE CONEXÃO A REDE INTERNET NA MODALIDADE PROVEDORA PARA SECRETARIA DE FINANÇAS.",
+      "valor": 814.44,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "246/2010",
+      "objeto": "SERVIÇO DE CONEXÃO A REDE INTERNET PARA O ARE - AVENIDA MINAS GERAIS , 500 - II RETIRO.",
+      "valor": 9072.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "245/2010",
+      "objeto": "SERVIÇO DE CONEXÃO A REDE INTERNET PARA O CEPAT/DST/AIDS.",
+      "valor": 2280.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "244/2010",
+      "objeto": "SERVIÇO DE CONEXÃO A REDE INTERNET - CRST.",
+      "valor": 1320.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "182/2009",
+      "objeto": "SERVIÇO DE CONEXÃO A REDE INTERNET NA MODALIDADE WIRELESS BUSINESS 300 KBIT/S PARA A FARMACIA POPULAR...",
+      "valor": 2280.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "181/2009",
+      "objeto": "SERVIÇO DE CONEXÃO A REDE INTERNET NA MODALIDADE PROVEDORA - SECRETARIA DE FINANÇAS...",
+      "valor": 814.44,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "180/2009",
+      "objeto": "SERVIÇO DE CONEXÃO A REDE INTERNET , NA MODALIDADE WIRELESS BUSINESS 300 KBITS PARA OOS SETORES DO CEPAT/DST/AIDS..",
+      "valor": 2280.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "179/2009",
+      "objeto": "SERVIÇO DE CONEXÃO A REDE INTERNET NA MODALIDADE PROVEDORA PARA A FARMACIA MUNICIPAL..",
+      "valor": 2280.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "178/2009",
+      "objeto": "SERVIÇO DE CONEXÃO A REDE INTERNET NA MODALIDADE WIRELESS BUSINNESS KBITS PARA O ARE - AMBULATORIO REGIONAL ESPECIALIDADES - SEC. SAUDE..",
+      "valor": 9072.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "177/2009",
+      "objeto": "SERVIÇO DE CONEXÃO À REDE INTERNET PARA O SETOR DO CEREST - SEC. DE SAUDE..",
+      "valor": 1319.8,
+      "sem_licitacao": null,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "IPEN ENGENHARIA CONSTRUÇÕES LTDA",
+    "n": 15,
+    "valor": 3362181.65,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2008,
+     2009,
+     2010,
+     2011
+    ],
+    "contratos": [
+     {
+      "ano": 2011,
+      "numero": "29/2011",
+      "objeto": "A EXECUÇÃO DA OBRA DE CONSTRUÇÃO DE UMA UNIDADE BÁSICA DE SAÚDE (UBS), COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA, LOCALIZADA NA RUA PADRE NATAL DE ROSAS ESQUINA COM A RUA BENEDITO JOSÉ AMORIM, LAGOA DOURADA, CRUZEIRO -…",
+      "valor": 328204.36,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "62/2010",
+      "objeto": "O Presente Contrato tem por objeto a contratação da empresa especializada para execução de obras de reforma e ampliação do prédio da unidade basica de saúde, localizada na Rua Joaquim do Prado, 91, Centro, Cruzeiro…",
+      "valor": 201921.92,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "34/2010",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REALIZAÇÃO DAS OBRAS DE AMPLIAÇÃO E REFORMA UNIDADE BASICA DE SAUDE - USB NOVA CRUZEIRO, LOCALIZADA NA RUA EUCLIDES MARTINS DE SOUSA, BAIRRO NOVA CRUZEIRO, CRUZEIRO SP, CONTANTE…",
+      "valor": 155629.4,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "32/2010",
+      "objeto": "CONTRATAÇÃO DA EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DS OBRAS DE RECONSTRUÇÃO DE UMA PONTE SOBRE O RIO PIQUETE NA ESTRADA MUNICIPAL CRZ 339, CRUZEIRO SP.",
+      "valor": 260723.46,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "28/2010",
+      "objeto": "O presente instrumento tem por objeto a contratação de empresa especializada para execução das obras de melhoria no teatro Capitolio, localizado na Rua Engenheiro Antonio Penido, Nº 636, Centro, Cruzeiro, constantes da…",
+      "valor": 124500.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "252/2008",
+      "objeto": "CONTRATAÇÃO PARA PAVIMENTAÇÃO DE VIAS PUBLICAS - RUA RODRIGUES ALVES SOBRINHO.",
+      "valor": 22584.42,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "76/2008",
+      "objeto": "CONTRATAÇÃO DE MÃO DE OBRA E FORNECIMENTO DE MATERIAL PARA EXECUÇÃO DE OBRA DE AMPLIAÇÃO NAS EMEI PROF. MARCINIO PEREIRA DE CASTRO - JARDIM PARAISO E EMEIEF JOSÉ RIBEIRO DA SILVA - PARQUE PRIMAVERA.",
+      "valor": 290195.79,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "29/2008",
+      "objeto": "CONTRATAÇÃO DE MÃO DE OBRA E FORNECIMENTO DE MATERIAL PARA EXECUÇÃO DE MURO DE ARRIMO NA RIA DOS JASMINS.",
+      "valor": 263766.17,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "251/2008",
+      "objeto": "CONTRATAÇÃO DE MÃO DE OBRA E FORNECIMENTO DE MATERIAL PARA CONSTRUÇÃO DO MURO DE ARRIMO NA RUA DOS JASMINS.",
+      "valor": 263766.17,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "250/2008",
+      "objeto": "CONTRATAÇÃO DE MÃO DE OBRA E FORNECIMENTO DE MATERIAL PARA EXECUÇÃO DA OBRA DA EMEIEF BAIRRO SANTA LUZIA .",
+      "valor": 456929.81,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "146/2008",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE OBRA DE PINTURA E REFORMA NO CAIC DR. JOSÉ DIEGO BASTOS.",
+      "valor": 233003.75,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "145/2008",
+      "objeto": "CONTRATAÇÃO DA EMPRESA PARA EXECUÇÃO DE OBRA DE PINTURA E REFORMA NA EMEIEF JOSÉ RIBEIRO DA SILVA.",
+      "valor": 51774.24,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "138/2008",
+      "objeto": "CONTRATAÇÃO DE MÃO DE OBRA E FORNECIMENTO DE MATERIAL PARA A EXECUÇÃO DE OBRA DA EMEIEF BO BAIRRO SANTA LUZIA. AREA A CONSTRUIR = 439,74M2.",
+      "valor": 452923.38,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "105/2008",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA PAVIMENTAÇÃO DE VIAS PUBLICAS - RUA RODRIGUES ALVES - CENTRO.",
+      "valor": 199358.78,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "103/2008",
+      "objeto": "FORNECIMENTO DE MATERIAL E MÃO DE OBRA COM REFORMA NA COZINHA PILOTO.",
+      "valor": 56900.0,
+      "sem_licitacao": null,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "RESIDENCIAL SENIOR SOLAR AMOR E VIDA LTDA",
+    "n": 14,
+    "valor": 663100.0,
+    "sem": 14,
+    "estimado": false,
+    "anos": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "contratos": [
+     {
+      "ano": 2026,
+      "numero": "63/2026",
+      "objeto": "Acolhimento Institucional de Longa Permanência para Sueli Celina Soares Campos, grau lI de dependência, conforme decisão proferida no processo nº 1002201-91.2025.8.26.0156.",
+      "valor": 45000.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=3254"
+     },
+     {
+      "ano": 2026,
+      "numero": "29/2026",
+      "objeto": "Acolhimento Institucional de Longa Permanência para Antônio Cassiano Ricardo, grau I de dependência, conforme decisão proferida no processo nº 1000440-88.2026.8.26.0156.",
+      "valor": 40800.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2934"
+     },
+     {
+      "ano": 2026,
+      "numero": "25/2026",
+      "objeto": "Acolhimento Institucional de Longa Permanência para Júlio Marcos Janúncio, grau I de dependência, conforme decisão proferida no processo nº 1501698-47.2024.8.26.0156.",
+      "valor": 40800.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2885"
+     },
+     {
+      "ano": 2026,
+      "numero": "17/2026",
+      "objeto": "Acolhimento Institucional de Longa Permanência",
+      "valor": 62400.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2795"
+     },
+     {
+      "ano": 2026,
+      "numero": "15/2026",
+      "objeto": "Acolhimento Institucional de Longa Permanência para Washington Luiz Barbosa, grau III de dependência.",
+      "valor": 69600.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2746"
+     },
+     {
+      "ano": 2026,
+      "numero": "11/2026",
+      "objeto": "Acolhimento Institucional de Longa Permanência para Shirley Leite Martins Venancio portadora do CID: F 03.1, grau III de dependência.",
+      "valor": 31200.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2707"
+     },
+     {
+      "ano": 2025,
+      "numero": "9/2025",
+      "objeto": "Prestação de serviços para acolhimento Institucional de Longa permanência para Maria Glória Vieira Ribeiro.",
+      "valor": 62400.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2240"
+     },
+     {
+      "ano": 2025,
+      "numero": "66/2025",
+      "objeto": "Acolhimento Institucional de Longa Permanência para Edmar Mário da Silva, portador do CID F19 (transtornos mentais e comportamentais devido ao uso de múltiplas drogas e de outras substâncias psicoativas) e HAS…",
+      "valor": 60000.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2601"
+     },
+     {
+      "ano": 2025,
+      "numero": "44/2025",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇO PARA ACOLHIMENTO INSTITUCIONAL PARA PESSOA COM DEFICIÊNCIA GRAU II, EM CARÁTER EMERGENCIAL, NA MODALIDADE RESIDÊNCIA INCLUSIVA PARA GILBERTO CARLOS DE JESUS JANÚNCIO.",
+      "valor": 20000.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2492"
+     },
+     {
+      "ano": 2025,
+      "numero": "33/2025",
+      "objeto": "Acolhimento Institucional de Longa Permanência para Sérgio do Nascimento.",
+      "valor": 20000.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2424"
+     },
+     {
+      "ano": 2024,
+      "numero": "62/2024",
+      "objeto": "Acolhimento Institucional de Longa Duração de Forma Emergencial para a Senhora Edméia de Souza. A referida Sra. encontra-se acolhida na Clínica de Repouso para Idosos Irmandade Sênior, porém a mesma foi interditada pela…",
+      "valor": 4500.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2112"
+     },
+     {
+      "ano": 2023,
+      "numero": "23/2023",
+      "objeto": "Acolhimento Institucional de forma emergencial para a Sra. Nilza Hélio Dias da Cruz.",
+      "valor": 108000.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1495"
+     },
+     {
+      "ano": 2022,
+      "numero": "52/2022",
+      "objeto": "Acolhimento institucional de longa duração de forma emergencial para o Sr. Rubens Barroso Pereira.",
+      "valor": 50400.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1065"
+     },
+     {
+      "ano": 2021,
+      "numero": "45/2021",
+      "objeto": "Acolhimento institucional de longa duração de forma emergencial para Sra. Dirce de Mattos Carvalho.",
+      "valor": 48000.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1107"
+     }
+    ]
+   },
+   {
+    "nome": "DETROIT CONSTRUTORA  LTDA - EPP",
+    "n": 11,
+    "valor": 1037945.67,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015
+    ],
+    "contratos": [
+     {
+      "ano": 2015,
+      "numero": "45/2015",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REFORMA E ADEQUAÇÃO DA CRECHE Sta. LUZIA, Av. Dr. ADRIANO MARREY JÚNIOR, CRUZEIRO/SP, COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA.",
+      "valor": 46372.68,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2015,
+      "numero": "44/2015",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO DE ACESSIBILIDADE E ADEQUAÇÃO DA ESCOLA LUCIENE GLÓRIA, RUA Dr. OTHON BARCELOS, CRUZEIRO/ SP, COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA.",
+      "valor": 113643.04,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2015,
+      "numero": "30/2015",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA PARA REFORMA DO PRÉDIO DA FÁRMACIA MUNICIPAL NO POSTO DE SAÚDE DA RUA 10, EMPREITADA POR PREÇO UNITÁRIO, LOCALIZADO NA RUA JOAQUIM DO PRADO, Nº 91, CENTRO,…",
+      "valor": 86706.15,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2014,
+      "numero": "6/2014",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS COM EXECUÇÃO DE OBRA DE APLICAÇÃO E REFORMA DA UNIDADE BÁSICA DE SAÚDE (UBS), NA RUA MONS. FRANCISCO DE ASSIS CARVALHO, 01, JARDIM AMÉRICA, CRUZEIRO/SP , COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA,…",
+      "valor": 259054.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2013,
+      "numero": "23/2013",
+      "objeto": "CONSTRUÇÃO DE MURO DE FECHAMENTO NA E.M. \"PROFª MARIA GERALDINA R. GOSLING\", AV. CRUZEIRO, 500, VILA ROMANA, CRUZEIRO/SP, COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA.",
+      "valor": 147170.45,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2012,
+      "numero": "08/2012",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRAS NO BOSQUE MUNICIPAL DE ÁREA ADMINISTRATIVA E BASE PARA GUARDA MUNICIPAL, COM 116,09 m², LOCALIZADO NO RETIRO DA MANTIQUEIRA, CRUZEIRO SP, COM FORNECIMENTO DE…",
+      "valor": 148800.01,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2011,
+      "numero": "20/2011",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DOS SERVIÇOS DE REFORÇO DA LAJE HALL DE ENTRADA DO PRÉDIO DA ESEFIC, LOCALIZADA NO MUNICIPIO DE CRUZEIRO SP, COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA.",
+      "valor": 44217.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2011,
+      "numero": "02/2011",
+      "objeto": "CONTRATAÇÃO DA EMPRESA ESPECIALIZADA PARA EXECUÇÃO DAS OBRAS DE BEFEITORIAS E MANUTENÇÃO CORRETIVA NA EMEIEF PROF JOAQUIM DE PAULA GUIMARÃES; EMEF PADRE FRANCISCO DE ASSIS CARVALHO; E NA EMEI HELOISA QUINTANILHA DE…",
+      "valor": 110782.34,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "53/2010",
+      "objeto": "O Presente instrumento tem por objeto a contratação de empresa especializada para execusão de obras de construção de muro de proteção na EMEIEF \" José Ribeiro da Silva \", localizada na Rua Francisco Vaz de Paula Nº 26,…",
+      "valor": 24000.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "18/2010",
+      "objeto": "O presente instrumento tem por objeto contratação de empresa especializada para execução das obras de reforma, ampliação na Escola Municipal EMEI módulos I e II, Heloisa Quintanilha de Barros, localizada na Rua Embaú ,…",
+      "valor": 28600.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "018/2010",
+      "objeto": "EXECUÇÃO DAS OBRAS DE REFORMA, AMPLIAÇÃO NA ESCOLA MUNICIPAL EMEI MODULOS I E II, HELOISA QUINTANILHA DE BARROS, COM O FORNECIMENTO DE MATERIAL E MÃO DE OBRA - CARTA CONVITE Nº 008/2010.",
+      "valor": 28600.0,
+      "sem_licitacao": null,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "TECNOCLEAN COMÉRCIO E DEDETIZAÇÃO LTDA - ME",
+    "n": 10,
+    "valor": 274487.5,
+    "sem": 1,
+    "estimado": false,
+    "anos": [
+     2008,
+     2009,
+     2013,
+     2020
+    ],
+    "contratos": [
+     {
+      "ano": 2020,
+      "numero": "140/2020",
+      "objeto": "CONTRATAÇÃO DE SERVIÇOS DE FUMACÊ PARA O COMBATE À DENGUE, NO MUNICÍPIO DE CRUZEIRO.",
+      "valor": 64000.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=735"
+     },
+     {
+      "ano": 2013,
+      "numero": "20/2013",
+      "objeto": "SERVIÇOS DE DEDETIZAÇÃO, CONTROLE DE PRAGAS E LIMPEZA DE CAIXA D'ÁGUA PARA UNIDADES ESCOLARES, DE ACORDO COM ESPECIFICAÇÕES CONSTANTES NO ANEXO I DO EDITAL DO PREGÃO PRESENCIAL 45/2013.",
+      "valor": 12487.5,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "222/2009",
+      "objeto": "EXECUÇÃO DE SERVIÇOS TERMONEBULIZAÇÃO(FUMACÊ) PARA COMBATE AO AEDES AEGYPTI E PREVENÇÃO DA DENGUE, NO MUNICIPIO COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA, CARTA CONVITE Nº 046/2009.",
+      "valor": 20000.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "188/2009",
+      "objeto": "PRESTAÇÃO DE SERVIÇO COM CONTROLE DE ROEDORES E BARATAS NAS GALERIAS E BUEIROS.",
+      "valor": 48000.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "161/2009",
+      "objeto": "CONTRATAÇÃO DA EMPRESA VOLTADA A AÇÕES DE TERMONEBULIZAÇÃO (FUMACÊ) PARA O COMBATE AO AEDES AEGYPTI E PREVENÇÃO DA DENGUE.",
+      "valor": 20000.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2009,
+      "numero": "160/2009",
+      "objeto": "CONTRATAÇÃO DA EMPRESA PARA REALIZAÇÃO DE SERVIÇO DE CONTROLE DE LARVAS DO MOSQUITO AEDES AEGYPTI (MOSQUITO DA DENGUE).",
+      "valor": 25000.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "18/2008",
+      "objeto": "PRESTAÇÃO DE SERVIÇO DE TERMONEBULIZAÇÃO (FUMACÊ) PARA COMBATE AO AEDES AEGYPTI E PREVENÇÃO DA DENGUE. CARTA CONVITE Nº 14/2008.",
+      "valor": 20000.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "17/2008",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS DE TERMONEBULIZAÇÃO (FUMACÊ) PARA COMBATE AO AEDES AEGYPTI E PREVENÇÃO DA DENGUE. CARTA CONVITE Nº 02/2008.",
+      "valor": 20000.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "16/2008",
+      "objeto": "PRESTAÇÃO DE SERVIÇO DE DEDETIZAÇÃO COM PRODUTO QUIMICO. CARTA CONVITE Nº 17/2008.",
+      "valor": 25000.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "131/2008",
+      "objeto": "CONTRATAÇÃO DA EMPRESA VOLTADA A AÇÕES DE TERMONEBULIZAÇÃO (FUMACÊ) PARA O COMBATE AO AEDES AEGYPTI E PREVENÇÃO DA DENGUE, CONFORME ESPECIFICAÇÕES NOS ANEXOS.",
+      "valor": 20000.0,
+      "sem_licitacao": null,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "MC LOCACOES E SERVICOS LTDA",
+    "n": 10,
+    "valor": 267700.0,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2018,
+     2021,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "contratos": [
+     {
+      "ano": 2026,
+      "numero": "67/2026",
+      "objeto": "OUTORGA ONEROSA DE PERMISSÃO DE USO, EM CARÁTER TEMPORÁRIO E PRECÁRIO, DE ÁREAS PÚBLICAS DELIMITADAS, DESTINADAS À EXPLORAÇÃO COMERCIAL DE PRAÇA DE ALIMENTAÇÃO E PARQUE DE DIVERSÕES DURANTE O EVENTO ‘CRUZEIRO EM FESTA…",
+      "valor": 2800.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=3277"
+     },
+     {
+      "ano": 2026,
+      "numero": "52/2026",
+      "objeto": "OUTORGA ONEROSA E TEMPORÁRIA DE USO DE ESPAÇO PÚBLICO MUNICIPAL PARA EXPLORAÇÃO COMERCIAL DURANTE AS FESTIVIDADES EM COMEMORAÇÃO AO 125º ANIVERSÁRIO DA CIDADE DE CRUZEIRO, A SEREM REALIZADAS DE 01 A 04 DE OUTUBRO DE…",
+      "valor": 25500.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=3045"
+     },
+     {
+      "ano": 2025,
+      "numero": "62/2025",
+      "objeto": "Concessão de espaço público, a título precário, destinado á exploraçao e comercializaçao para praça de alimentação e parque infantil, no evento “Cruzeiro em Festa”, conforme condições estabelecidas no instrumento…",
+      "valor": 0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2557"
+     },
+     {
+      "ano": 2025,
+      "numero": "41/2025",
+      "objeto": "Concessão de uso de espaço público, a título oneroso, destinado a exploração e comercialização para praça de alimentação e parque de diversão, no evento destinados à Realização do Aniversário de 124° anos da Cidade de…",
+      "valor": 43000.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2479"
+     },
+     {
+      "ano": 2024,
+      "numero": "66/2024",
+      "objeto": "Concessão de uso de espaço público, a título precário, destinado à exploração e comercialização para praça de alimentação e parque infantil, no evento \"Cruzeiro em Festa\", conforme condições estabelecidas no instrumento…",
+      "valor": 0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2132"
+     },
+     {
+      "ano": 2024,
+      "numero": "43/2024",
+      "objeto": "Contratação de Empresa Especializada para Prestação de Serviços e Locação de palco, camarins, sonorização, Iluminação, geradores e agentes de apoio, destinados à Realização do Evento de Aniversário de 123° anos da…",
+      "valor": 72800.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2034"
+     },
+     {
+      "ano": 2023,
+      "numero": "59/2023",
+      "objeto": "Contratação de Empresa para Permissão e Exploração de Uso, a Título Precário, de Espaço Público para a realização do evento denominado \"CRUZEIRO EM FESTA\".",
+      "valor": 1500.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1809"
+     },
+     {
+      "ano": 2023,
+      "numero": "43/2023",
+      "objeto": "Contratação de empresa para organização das comemorações dos 122 anos da cidade de Cruzeiro, nos dias 29, 30 de setembro e 01, 02 de outubro",
+      "valor": 121000.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1665"
+     },
+     {
+      "ano": 2021,
+      "numero": "75/2021",
+      "objeto": "Contratação de empresa especializada para decoração natalina em alguns pontos da cidade de Cruzeiro/SP: Praça da Bíblia, Praça Antero Neves Arantes e Praça 9 de Julho, conforme especificações e demais informações…",
+      "valor": 0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1161"
+     },
+     {
+      "ano": 2018,
+      "numero": "8/2018",
+      "objeto": "Autorização de pessoa física/jurídica, para uso de espaço público, a permissão, exploração e uso a título precario, do espaço público para realização do evento \"CRUZEIRO EM FESTA\".",
+      "valor": 1100.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=103"
+     }
+    ]
+   },
+   {
+    "nome": "GENTE SEGURADORA SA",
+    "n": 10,
+    "valor": 105018.98,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2017,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "contratos": [
+     {
+      "ano": 2022,
+      "numero": "88/2022",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE SEGURO TOTAL PARA OS VEÍCULOS DE DIVERSAS SECRETARIAS DA PREFEITURA MUNICIPAL DE CRUZEIRO, DE ACORDO COM AS ESPECIFICAÇÕES CONSTANTES NO ANEXO I DO…",
+      "valor": 27784.72,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1227"
+     },
+     {
+      "ano": 2021,
+      "numero": "69/2021",
+      "objeto": "Contratação de serviços de seguro total para os veículos de diversas Secretarias da Prefeitura Municipal de Cruzeiro.",
+      "valor": 792.52,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=805"
+     },
+     {
+      "ano": 2021,
+      "numero": "68/2021",
+      "objeto": "Contratação de serviços de seguro total para os veículos de diversas Secretarias da Prefeitura Municipal de Cruzeiro.",
+      "valor": 692.01,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=814"
+     },
+     {
+      "ano": 2021,
+      "numero": "67/2021",
+      "objeto": "Contratação de serviços de seguro total para os veículos de diversas Secretarias da Prefeitura Municipal de Cruzeiro.",
+      "valor": 4423.89,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=816"
+     },
+     {
+      "ano": 2021,
+      "numero": "66/2021",
+      "objeto": "Contratação de serviços de seguro total para os veículos de diversas Secretarias da Prefeitura Municipal de Cruzeiro.",
+      "valor": 2125.16,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=813"
+     },
+     {
+      "ano": 2021,
+      "numero": "65/2021",
+      "objeto": "Contratação de serviços de seguro total para os veículos de diversas Secretarias da Prefeitura Municipal de Cruzeiro.",
+      "valor": 884.78,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=815"
+     },
+     {
+      "ano": 2021,
+      "numero": "64/2021",
+      "objeto": "Contratação de serviços de seguro total para os veículos de diversas Secretarias da Prefeitura Municipal de Cruzeiro.",
+      "valor": 3131.45,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=812"
+     },
+     {
+      "ano": 2020,
+      "numero": "154/2020",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA VISANDO O SEGURO TOTAL PARA OS VEÍCULOS DE DIVERSAS SECRETARIAS DA PREFEITURA MUNICIPAL DE CRUZEIRO.",
+      "valor": 2970.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=865"
+     },
+     {
+      "ano": 2019,
+      "numero": "111/2019",
+      "objeto": "Prestação de serviço de seguro para os veículos da Secretaria de Saúde atender a demanda do transporte.",
+      "valor": 5969.1,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=636"
+     },
+     {
+      "ano": 2017,
+      "numero": "116/2017",
+      "objeto": "PROVIDENCIAR O SEGURO TOTAL DOS VEICULOS OFICIAIS DA FROTA DA PREFEITURA MUNICIPAL DE CRUZEIRO, CONFORME PREGÃO N. 133/2017.",
+      "valor": 56245.35,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=90"
+     }
+    ]
+   },
+   {
+    "nome": "PRODESP - COMPANHIA PROCESSAM.DADOS DO ESTADO DE SÃO PAULO",
+    "n": 9,
+    "valor": 2823880.0,
+    "sem": 3,
+    "estimado": false,
+    "anos": [
+     2008,
+     2010,
+     2015,
+     2017,
+     2018,
+     2021,
+     2023,
+     2024,
+     2026
+    ],
+    "contratos": [
+     {
+      "ano": 2026,
+      "numero": "20/2026",
+      "objeto": "Contratação de serviços técnicos de inormática para acessar banco de dados DETRAN.",
+      "valor": 103104.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2836"
+     },
+     {
+      "ano": 2024,
+      "numero": "75/2024",
+      "objeto": "Contratação de Empresa Especializada para a prestação de serviços de informática, abrangendo os serviços técnicos de informática relativos à cessão de informações do banco de dados do DETRAN para o processamento de…",
+      "valor": 38664.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2228"
+     },
+     {
+      "ano": 2023,
+      "numero": "56/2023",
+      "objeto": "Contratação de Empresa Especializada para a prestação de serviços de informática, abrangendo os serviços técnicos de informática relativos à cessão de informações do banco de dados do DETRAN para o processamento de…",
+      "valor": 38664.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1786"
+     },
+     {
+      "ano": 2021,
+      "numero": "028/2021",
+      "objeto": "Prestação de serviços de publicidade legal detodos os atos de interesse da Contratante, pelo serviço on-line, nos respectivos cadernos do \"Diário Oficial do Estado de São Paulo\".",
+      "valor": 2305000.0,
+      "sem_licitacao": null,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1110"
+     },
+     {
+      "ano": 2018,
+      "numero": "110/2018",
+      "objeto": "O Presente instrumento tem por objeto a contratação de empresa especializada na PRESTAÇÃO DE SERVIÇOS TÉCNICOS DE INFORMÁTICA RELATIVOS À CESSÃO DE INFORMAÇÕES DO BANCO DE DADOS DO DETRAN PARA O PROCESSAMENTO DE MULTAS…",
+      "valor": 187044.0,
+      "sem_licitacao": null,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=600"
+     },
+     {
+      "ano": 2017,
+      "numero": "64/2017",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS TÉCNICOS DE INFOMÁTICA RELATIVOS À CESSÃO DE INFORMAÇÕES DO BANCO DE DADOS DO DETRAN PARA O PROCESSAMENTO DE MULTAS DE TRÂNSITO REFERENRES AO MUNICIPIO DE CRUZEIRO.",
+      "valor": 25770.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2015,
+      "numero": "35/2015",
+      "objeto": "Constitui objeto do presente contrato a prestação dos serviços técnicos de informatica relativos à cessão de informações do banco de Detran para o processamento de multas de trânsito referentes ao municipio de Cruzeiro…",
+      "valor": 29190.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2010,
+      "numero": "41/2010",
+      "objeto": "Constitui objeto do presente contrato a prestação dos serviços técnicos de informatica relativos á cessão de informações do banco de Detran para o processamento de multas de transito referentes ao municipio de Cruzeiro…",
+      "valor": 77892.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "168/2008",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS TECNICOS DE INFORMATICA RELATIVOS Á CESSÃO DE INFORMAÇÕES DO BANCO DE DADOS DO DETRAN PARA O PROCESSAMENTO DE MULTAS DE TRANSITO REFERENTES AO MUNICIPIO DE CRUZEIRO.periodo",
+      "valor": 18552.0,
+      "sem_licitacao": null,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "LIVE UP PRODUÇÕES LTDA - ME",
+    "n": 9,
+    "valor": 439900.0,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2017,
+     2018,
+     2019,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "contratos": [
+     {
+      "ano": 2026,
+      "numero": "60/2026",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A REALIZAÇÃO DA PARADA DE NATAL, INTEGRANTE DA PROGRAMAÇÃO DAS FESTIVIDADES NATALINAS DO EVENTO “CRUZEIRO EM FESTA 2026”, NO MUNICÍPIO DE CRUZEIRO/SP, CONFORME ESPECIFICAÇÕES,…",
+      "valor": 90000.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=3211"
+     },
+     {
+      "ano": 2025,
+      "numero": "65/2025",
+      "objeto": "Contratação de empresa especializada para realização da Parada de Natal, integrada às Festividades Natalinas do evento “CRUZEIRO EM FESTA 2025”, a ser realizado no dia 17 de dezembro 2025.",
+      "valor": 90000.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2596"
+     },
+     {
+      "ano": 2024,
+      "numero": "68/2024",
+      "objeto": "Contratação de empresa especializada para \"PARADA DE NATAL\", desfile com duração de 2 horas com o tema natalino com carros alegóricos, figurantes, equipe de apoio, equipe técnica, seguranças e coordenadores percorrendo…",
+      "valor": 55000.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2178"
+     },
+     {
+      "ano": 2023,
+      "numero": "58/2023",
+      "objeto": "Contratação de empresa especializada para \"PARADA DE NATAL\", desfile com duração de 2 horas com o tema natalino com carros alegóricos, figurantes, equipe de apoio, equipe técnica, seguranças e coordenadores percorrendo…",
+      "valor": 45000.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1740"
+     },
+     {
+      "ano": 2022,
+      "numero": "96/2022",
+      "objeto": "Contratação de empresa especializada para \"PARADA DE NATAL\", desfile com duração de 2 horas com o tema natalino com carros alegóricos, figurantes, equipe de apoio, equipe técnica, seguranças e coordenadores percorrendo…",
+      "valor": 40000.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1230"
+     },
+     {
+      "ano": 2021,
+      "numero": "77/2021",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM FESTIVIDADES PARA O EVENTO PARADA DE NATAL, NESTE MUNICIPIO, DE ACORDO COM ESPECIFICAÇÕES CONSTANTES NO ANEXO I DO EDITAL.",
+      "valor": 34900.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2019,
+      "numero": "108/2019",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM FESTIVIDADES PARA O EVENTO PARADA DE NATAL, NESTE MUNICIPIO, DE ACORDO COM ESPECIFICAÇÕES CONSTANTES NO ANEXO I DO EDITAL",
+      "valor": 30000.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=651"
+     },
+     {
+      "ano": 2018,
+      "numero": "109/2018",
+      "objeto": "O Presente instrumento tem como objeto a CONTRATAÇÃO DE EMPRESA ESPECILAIZADA PARA O EVENTO \" PARADA DE NATAL\", CONTENDO 06(SEIS) CARROS TEMATICOS, 04(QUATRO) COORDENADORES, 10(DEZ) PESSOAS PARA EQUIPE DE APOIO E…",
+      "valor": 30000.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=173"
+     },
+     {
+      "ano": 2017,
+      "numero": "117/2017",
+      "objeto": "Contratação da empresa especializada para a realização do evento \"Parada de Natal\".",
+      "valor": 25000.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=92"
+     }
+    ]
+   },
+   {
+    "nome": "ABC TRANSPORTES COLETIVOS LTDA",
+    "n": 8,
+    "valor": 12631382.46,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2017,
+     2018,
+     2019,
+     2025,
+     2026
+    ],
+    "contratos": [
+     {
+      "ano": 2026,
+      "numero": "33/2026",
+      "objeto": "Contratação de empresa especializada para a prestação de serviços de transporte escolar, incluindo o fornecimento de veículos, combustível, condutor, monitor e a manutenção completa da frota contratada, com a finalidade…",
+      "valor": 2108901.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2945"
+     },
+     {
+      "ano": 2025,
+      "numero": "13/2025",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DOS SERVIÇOS DE TRANSPORTE ESCOLAR, COM O FORNECIMENTO DE VEÍCULOS, CUSTOS COM COMBUSTÍVEL, CONDUTOR, MONITOR, E MANUTENÇÃO DA FROTA CONTRATADA, PARA ATENDER OS ALUNOS…",
+      "valor": 912690.81,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2252"
+     },
+     {
+      "ano": 2019,
+      "numero": "16/2019",
+      "objeto": "O Presente contrato tem por objeto a AQUISIÇÃO DE PASSES ESCOLARES PARA 80(OITENTA) ALUNOS DA REDE DE ENSINO MUNICIPAL E ESTADUAL - EDUCAÇÃO DE JOVENS E ADULTOS (EJA). Periodo noturno: Escola Arnolfo Azevedo; e periodo…",
+      "valor": 104544.0,
+      "sem_licitacao": null,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=214"
+     },
+     {
+      "ano": 2018,
+      "numero": "010/2018",
+      "objeto": "O Presente instrumento tem por objeto a contratação de EMPRESA ESPECIALIZADA NO SERVIÇO DE TRANSPORTE ESCOLAR PARA ATENDER ALUNOS DA REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE CRUZEIRO. EVOVALE E MATA ATLÂNTICA",
+      "valor": 6854372.94,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=96"
+     },
+     {
+      "ano": 2018,
+      "numero": "01/2018",
+      "objeto": "Contratação da empresa para prestar serviços de transporte público coletivo de passageiros urbano e rural no município de Cruzeiro, por auto-ônibus.",
+      "valor": 1414285.71,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=95"
+     },
+     {
+      "ano": 2017,
+      "numero": "93/2017",
+      "objeto": "Aquisição de passe integral ( Cartão Comum) para transporte Urbano/Cruzeiro com destino à escola SENAI de Cruzeiro, ida e volta, para atender os adolescentes e/ou familiares em cumprimento das medidas socioeducativas…",
+      "valor": 10080.0,
+      "sem_licitacao": null,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=71"
+     },
+     {
+      "ano": 2017,
+      "numero": "86/2017",
+      "objeto": "AQUISIÇÃO DE PASSES ESCOLARES PARA 130 ALUNOS DO ENSINO REGULAR, PERÍODO VESPERTINO DA ZONA RURAL - ESCOLA ESTADUAL MAJOR HERMÓGENES E ALUNOS DA EDUCAÇÃO DE JOVENS E ADULTOS NO PERIODO NOTURNO DA ESCOLA ESTADUAL MARIO…",
+      "valor": 24948.0,
+      "sem_licitacao": null,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=66"
+     },
+     {
+      "ano": 2017,
+      "numero": "47/2017",
+      "objeto": "Contratação de empresa para prestar serviços de transporte público coletivo e passageiros urbano e rural no município de Cruzeiro, por auto-ônibus.",
+      "valor": 1201560.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=180"
+     }
+    ]
+   },
+   {
+    "nome": "EMBRAS EMPRESA BRASILEIRA DE TECNOLOGIA LIMITADA",
+    "n": 8,
+    "valor": 8141680.51,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2008,
+     2011,
+     2017,
+     2018,
+     2023
+    ],
+    "contratos": [
+     {
+      "ano": 2023,
+      "numero": "52/2023",
+      "objeto": "Contratação de serviços técnicos especializados de tecnologia da informação, divididos em lotes, para a Prefeitura Municipal de Cruzeiro, Câmara Municipal de Cruzeiro, Serviço Autônomo de Água e Esgoto de Cruzeiro -…",
+      "valor": 4369249.63,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1723"
+     },
+     {
+      "ano": 2018,
+      "numero": "22/2018",
+      "objeto": "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS PARA FORNECIMENTO DE SISTEMAS INTEGRADOS DE INFORMÁTICA DESTINADA À GESTÃO PÚBLICA MUNICIPAL, ACOMPANHADOS DE ASSESSORIA TÉCNICA, IMPLANTAÇÃO CAPACITAÇÃO DO QUADRO DE…",
+      "valor": 2519230.88,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=118"
+     },
+     {
+      "ano": 2017,
+      "numero": "0102/2017",
+      "objeto": "PRESTAÇÃO DE SERVIÇO DE INFORMÁTICA VISANDO E LICENCIAMENTO DE SOFTWARES INTEGRADOS DESTINADOS AO MUNICIPIO DE CRUZEIRO, NAS ÁREAS DE ORÇAMENTO PÚBLICO, CONTABILIDADE PÚBLICA E TESOURARIA, RECURSOS HUMANOS E…",
+      "valor": 187620.0,
+      "sem_licitacao": null,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=177"
+     },
+     {
+      "ano": 2011,
+      "numero": "23/2011",
+      "objeto": "PRESTAÇÃO DE SERVIÇO DE INFORMÁTICA E LICENCIAMENTO DE SOFTWARES INTEGRADOS NAS AREAS DE ORÇAMENTO, CONTABILIDADE, TESOURARIA, RECURSOS HUMANOS, DEPARTAMENTO PESSOAL, COMPRAS DE MATERIAIS E SERVIÇOS, LICITAÇÕES,…",
+      "valor": 826780.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "40/2008",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS CONTABEIS E FINANCEIROS DAS MOVIMENTAÇÕES ENTRE OS MESES DE JANEIRO A ABRIL DE 2008.",
+      "valor": 36000.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "133/2008",
+      "objeto": "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE CONSULTORIA PARA FINS DE REALIZAÇÃO DE PESQUISA DE LEVANTAMENTO JUNTO AO BANCO DE DADOS DOS EXERCICIOS CORRESPONDENTES AOS PERÍODOS DE 2003 A 2008 PARA FINS DE…",
+      "valor": 79200.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "124/2008",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS TECNICOS ESPECIALIZADOS EMERGENCIAIS DE CONSULTORIA PARA FINS DE REALIZAÇÃO DE PESQUISAS E LEVANTAMENTO JUNTO AO BANCO DE DADOS DOS EXERCICIOS CORRESPONDENTES AOS PERIODOS DE 2003 A 2008 PARA FINS…",
+      "valor": 79200.0,
+      "sem_licitacao": null,
+      "pdf": null
+     },
+     {
+      "ano": 2008,
+      "numero": "05/2008",
+      "objeto": "SISTEMA DE GESTÃO TRIBUTARIA, SISTEMA DE ELABORAÇÃO E PROGAMAÇÃO ORÇAMENTARIA, EXECUÇÃO ORÇAMENTARIA, FINANCEIRA E CONTABIL, GESTÃO DAS COMPRAS E LICITAÇÕES, GESTÃO DE PATRIMONIO, FOLHA DE PAGAMENTO E RECURSOS HUMANOS,…",
+      "valor": 44400.0,
+      "sem_licitacao": null,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "VIACAO VADEVAN LOCACAO E FRETAMENTO LTDA",
+    "n": 8,
+    "valor": 6338258.63,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2018,
+     2019,
+     2020
+    ],
+    "contratos": [
+     {
+      "ano": 2020,
+      "numero": "12/2020",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS DE TRANSPORTE ESCOLAR PARA ATENDER A DEMANDA DE ALUNOS DAS REDES MUNICIPAL E ESTADUAL DE ENSINO COM MONITOR - PREGÃO 81/2017 - ROTA 8",
+      "valor": 537541.4,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=1327"
+     },
+     {
+      "ano": 2019,
+      "numero": "53A/2019",
+      "objeto": "Contratação de empresa especializada em serviços de transporte para atender a demanda de pacientes da Secretaria Municipal de Saúde que fazem tratamentos e/ou consultas nos hospitais de referência da região de Cruzeiro.…",
+      "valor": 1275401.05,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=336"
+     },
+     {
+      "ano": 2019,
+      "numero": "16A/2019",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA TRANSPORTE DE MERENDA ESCOLAR DO MUNICÍPIO DE CRUZEIRO, COM FORNECIMENTO DE MOTORISTAS E COMBUSTÍVEL, de acordo com especificações constantes no Anexo I do Edital do Pregão…",
+      "valor": 915877.2,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=420"
+     },
+     {
+      "ano": 2019,
+      "numero": "019/2019",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS DE TRANSPORTE ESCOLAR PARA ATENDER A DEMANDA DE ALUNOS DAS REDES MUNICIPAL E ESTADUAL DE ENSINO COM MONITOR, de acordo com especificações constantes no Anexo I do Edital do Pregão Presencial nº…",
+      "valor": 3343419.2,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=316"
+     },
+     {
+      "ano": 2018,
+      "numero": "45/2018",
+      "objeto": "O Presente instrumento tem por objeto a LOCAÇÃO DE LINHAS DE TRANSPORTE ESCOLAR PARA ATENDER A DEMANDA DE ALUNOS DAS REDES MUNICIPAIS E ESTADUAIS DE ENSINO E CLASSE ESPECIAL (COM MONITOR), tudo de acordo com as…",
+      "valor": 39975.21,
+      "sem_licitacao": null,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=109"
+     },
+     {
+      "ano": 2018,
+      "numero": "43/2018",
+      "objeto": "O Presente tem por objeto a CONTRATAÇÃO/LOCAÇÃO DE 02(DOIS) VEÍCULOS - TIPO FURGÃO PARA TRANSPORTE DE MERENDA ESCOLAR DO MUNICIPIO DE CRUZEIRO, COM FORNENCIMENTO DE MOTORISTA E COMBUSTIVEL, DE ACORDO COM ESPECIFICAÇÕES…",
+      "valor": 76380.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=108"
+     },
+     {
+      "ano": 2018,
+      "numero": "12/2018",
+      "objeto": "O Presente instrumento tem como objeto a LOCAÇÃO DE LINHAS (rota 04 e 13) DE TRANSPORTES ESCOLAR PARA ATENDER A DEMANDA DE ALUNOS DAS REDES MUNICIPAIS DE ENSINO E CLASSE ESPECIAL (COM MONITOR), de acordo com as…",
+      "valor": 71837.37,
+      "sem_licitacao": null,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=107"
+     },
+     {
+      "ano": 2018,
+      "numero": "009/2018",
+      "objeto": "O Presente tem por objeto a CONTRATAÇÃO/LOCAÇÃO DE 02(DOIS) VEÍCULOS - TIPO FURGÃO PARA TRANSPORTE DE MERENDA ESCOLAR DO MUNICIPIO DE CRUZEIRO, COM FORNECIMENTO DE MOTORISTAS, AJUDANTES E COMBUSTÍVEL, DE ACORDO COM…",
+      "valor": 77827.2,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=105"
+     }
+    ]
+   },
+   {
+    "nome": "FERA CONSTRUTORA GEOTECNIA E FUNDAÇOES LTDA",
+    "n": 8,
+    "valor": 5156244.34,
+    "sem": 2,
+    "estimado": false,
+    "anos": [
+     2015,
+     2018,
+     2020
+    ],
+    "contratos": [
+     {
+      "ano": 2020,
+      "numero": "73/2020",
+      "objeto": "O Presente instrumento tem por objeto a contratação de empresa especializada para ADAPTAÇÃO SANITÁRIA, AMPLIAÇÃO E ADEQUAÇÃO PARA O HOSPITAL DE CAMPANHA (COVID-19), COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA.",
+      "valor": 977170.24,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=402"
+     },
+     {
+      "ano": 2020,
+      "numero": "073/2020",
+      "objeto": "Adaptação sanitária, ampliação e adequação para o Hospital de Campanha (COVID-19)",
+      "valor": 977170.24,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=457"
+     },
+     {
+      "ano": 2018,
+      "numero": "042/2018",
+      "objeto": "O Presente instrumento tem por objeto a contratação de empresa ESPECIALIZADA PARA A REFORMA E READEQUAÇÃO DO \" SOLAR DOS ROSETTI \", situado na rua Capitão Avelino Bastos, nº 597, Centro, Cruzeiro-SP, com fornecimento de…",
+      "valor": 520514.2,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=136"
+     },
+     {
+      "ano": 2018,
+      "numero": "008/2018",
+      "objeto": "O Presente instrumento tem por objeto a contratação de empresa especializada para reforma do Posto de Saúde, localzado na Rua Joaquim do Prado(Rua 10), Centro, Cruzeiro -SP, com fornecimento de material e mão de obra,…",
+      "valor": 381746.53,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=102"
+     },
+     {
+      "ano": 2015,
+      "numero": "48/2015",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REFORMA DA EMEIEF \"ARNOLFO AZEVEDO, RUA MAJOR NOVAES,126, CENTRO, CRUZEIRO/SP.",
+      "valor": 150706.9,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2015,
+      "numero": "46/2015",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REFORMA DA COZINHA PILOTO, RUA S. JUDAS ESQUINA COM RUA IPIRANGA, BAIRRO S. JUDAS TADEU, CRUZEIRO/SP.",
+      "valor": 181989.65,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2015,
+      "numero": "43/2015",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA AMPLIAÇÃO DA CRECHE Pe. FRANCISCO, JARDIM PARAÍSO, CRUZEIRO/SP, COM FORNECIMENTO DE MATERIAL E MÃO DE OBRA.",
+      "valor": 727672.94,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2015,
+      "numero": "42/2015",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA CONSTRUÇÃO DE CRECHE EM PAINEIS PRÉ-MOLDADOS DO BAIRRO ITAGAÇABA, CRUZEIRO/SP, COM FORNECIMENTO DE MATERIAL A MÃO DE OBRA.",
+      "valor": 1239273.64,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   }
+  ]
+ },
+ "saae": {
+  "desde": 2019,
+  "empresas": [
+   {
+    "nome": "VALLENGE CONSULTORIA PROJETOS E OBRAS LTDA",
+    "n": 6,
+    "valor": 5500816.52,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2026
+    ],
+    "contratos": [
+     {
+      "ano": 2026,
+      "numero": "15/2026",
+      "objeto": "Contratação de serviços técnicos especializados destinados à elaboração de estudos, projetos, licenciamento ambiental e adequação das unidades operacionais do SAAE de Cruzeiro/SP.",
+      "valor": 1158477.3,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=3286"
+     },
+     {
+      "ano": 2022,
+      "numero": "29/2022",
+      "objeto": "Contratação de empresa especializada em projetos de engenharia.",
+      "valor": 387773.61,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2021,
+      "numero": "44/2021",
+      "objeto": "Contratação de empresa para prestação de serviços de engenharia consultiva.",
+      "valor": 1826166.1,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2020,
+      "numero": "51/2020",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE ENGENHARIA CONSULTIVA PARA GERENCIAMENTO E FISCALIZAÇÃO DAS OBRAS DE CONSTRUÇÃO DA 1ª ETAPA DA ESTAÇÃO DE TRATAMENTO DE ESGOTOS DE CRUZEIRO.",
+      "valor": 1554039.06,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2019,
+      "numero": "59/2019",
+      "objeto": "SERVIÇOS DE CONSULTORIA.",
+      "valor": 280409.63,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2019,
+      "numero": "35/2019",
+      "objeto": "SERVIÇOS DE CONSULTORIA ESPECIALIZADA NA ELABORAÇÃO DE LICENCIAMENTO AMBIENTAL.",
+      "valor": 293950.82,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "CLMT TRANSPORTES, SERVIÇOS E COMÉRCIO LTDA ME",
+    "n": 6,
+    "valor": 3090853.02,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "contratos": [
+     {
+      "ano": 2023,
+      "numero": "24/2023",
+      "objeto": "AQUISIÇÃO DE CESTAS BÁSICAS, INCLUINDO ENTREGA PORTA A PORTA.",
+      "valor": 1573838.02,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2022,
+      "numero": "24/2022",
+      "objeto": "AQUISIÇÃO DE 2.000 UNIDADES DE CESTAS BÁSICAS, INCLUINDO A ENTREGA PORTA A PORTA.",
+      "valor": 775000.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2021,
+      "numero": "29/2021",
+      "objeto": "AQUISIÇÃO DE 2.000 UNIDADES DE CESTAS BÁSICAS COM ENTREGA PARCELADA E FRETE PORTA A PORTA.",
+      "valor": 703000.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2021,
+      "numero": "24/2021",
+      "objeto": "AQUISIÇÃO DE INSUMOS PARA CAFÉ.",
+      "valor": 21945.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2020,
+      "numero": "33/2020",
+      "objeto": "AQUISIÇÃO DE INSUMOS PARA CAFÉ.",
+      "valor": 14790.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2019,
+      "numero": "24/2019",
+      "objeto": "AQUISIÇÃO DE INSUMOS PARA CAFÉ.",
+      "valor": 2280.0,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "ALVAREZ & MACIEL PADARIA LTDA",
+    "n": 5,
+    "valor": 370504.6,
+    "sem": 1,
+    "estimado": false,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2023,
+     2025
+    ],
+    "contratos": [
+     {
+      "ano": 2025,
+      "numero": "6/2025",
+      "objeto": "Contratação de empresa especializada para prestação de serviços de para fornecimento de gêneros alimentos para desjejum dos servidores do SAAE de Cruzeiro.",
+      "valor": 17199.6,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2346"
+     },
+     {
+      "ano": 2023,
+      "numero": "18/2023",
+      "objeto": "INSUMOS PARA CAFÉ.",
+      "valor": 176300.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2021,
+      "numero": "23/2021",
+      "objeto": "AQUISIÇÃO DE INSUMOS PARA CAFÉ.",
+      "valor": 86550.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2020,
+      "numero": "32/2020",
+      "objeto": "AQUISIÇÃO DE INSUMOS PARA CAFÉ.",
+      "valor": 44890.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2019,
+      "numero": "23/2019",
+      "objeto": "AQUISIÇÃO DE INSUMOS PARA CAFÉ.",
+      "valor": 45565.0,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "ELECTRA PAVIMENTAÇÃO E CONSTRUÇÃO CIVIL",
+    "n": 3,
+    "valor": 23746546.96,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2020,
+     2021,
+     2022
+    ],
+    "contratos": [
+     {
+      "ano": 2022,
+      "numero": "1/2022",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO, IMPLANTAÇÃO, TROCA E EXTENSÃO DE REDES EM DIVERSOS LOCAIS DO MUNICÍPIO VOLTADAS AO ABASTECIMENTO DE ÁGUA E COLETA DE ESGOTO, CONFORME TERMO…",
+      "valor": 7545438.04,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2021,
+      "numero": "16/2021",
+      "objeto": "SV DE COLETA E TRANSPORTE DE RESÍDUOS SÓLIDOS E VARRIÇÃO MECANIZADA.",
+      "valor": 11053941.54,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2020,
+      "numero": "1/2020",
+      "objeto": "CONTRATAÇÃO DE SERVIÇO DE LEITURA DE HIDROMETROS E OUTROS SERVIÇOS RELACIONADOS.",
+      "valor": 5147167.38,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "M A S FONSECA DISTRIBUIDORA",
+    "n": 3,
+    "valor": 59800.0,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2021,
+     2022,
+     2023
+    ],
+    "contratos": [
+     {
+      "ano": 2023,
+      "numero": "20/2023",
+      "objeto": "INSUMOS PARA CAFÉ.",
+      "valor": 14700.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2022,
+      "numero": "20/2022",
+      "objeto": "AQUISIÇÃO DE INSUMOS PARA CAFÉ, CONFORME EDITAL E SEUS ANEXOS.",
+      "valor": 40860.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2021,
+      "numero": "25/2021",
+      "objeto": "AQUISIÇÃO DE INSUMOS PARA CAFÉ.",
+      "valor": 4240.0,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "G99 COMERCIAL ATACADO E VAREJO LTDA",
+    "n": 3,
+    "valor": 25120.0,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2019,
+     2020,
+     2023
+    ],
+    "contratos": [
+     {
+      "ano": 2023,
+      "numero": "19/2023",
+      "objeto": "INSUMOS PARA CAFÉ.",
+      "valor": 6560.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2020,
+      "numero": "34/2020",
+      "objeto": "AQUISIÇÃO DE INSUMOS PARA CAFÉ.",
+      "valor": 3240.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2019,
+      "numero": "25/2019",
+      "objeto": "AQUISIÇÃO DE INSUMOS PARA CAFÉ.",
+      "valor": 15320.0,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "MDA MEDICOES E CONCESSAO LTDA",
+    "n": 2,
+    "valor": 1819450.0,
+    "sem": 1,
+    "estimado": false,
+    "anos": [
+     2025
+    ],
+    "contratos": [
+     {
+      "ano": 2025,
+      "numero": "10/2025",
+      "objeto": "“CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS SIMULTÂNEOS DE LEITURA DE HIDRÔMETROS, IMPRESSÃO DE FATURAS E COMUNICADOS, ATENDIMENTO AO USUÁRIO NO ATO DA LEITURA, EQUIPAMENTOS ELETRÔNICOS E SOFTWARE…",
+      "valor": 1789092.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=3199"
+     },
+     {
+      "ano": 2025,
+      "numero": "1/2025",
+      "objeto": "\"Contratação de empresa para locação de sistema informatizado de faturamento, equipamentos, e fornecimento de insumos, com implantação do sistema, treinamento, suporte e manutenção, conforme condições, quantidades e…",
+      "valor": 30358.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2343"
+     }
+    ]
+   },
+   {
+    "nome": "CVS COMERCIO DE ALIMENTOS E SERVIÇOS DE CARTOES EIRELI",
+    "n": 2,
+    "valor": 1117500.0,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2019,
+     2020
+    ],
+    "contratos": [
+     {
+      "ano": 2020,
+      "numero": "29/2020",
+      "objeto": "Aquisição de 2000 unidades de cestas básicas, com frete porta a porta.",
+      "valor": 537500.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2019,
+      "numero": "16/2019",
+      "objeto": "AQUISIÇÃO DE 2.000 UNIDADES DE CESTAS BÁSICAS, COM FRETE PORTA A PORTA.",
+      "valor": 580000.0,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "LOCADORA DE VEICULOS AUTHANA LTDA",
+    "n": 2,
+    "valor": 670957.44,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2025
+    ],
+    "contratos": [
+     {
+      "ano": 2025,
+      "numero": "9/2025",
+      "objeto": "“CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE VEÍCULOS LEVES, SEM MOTORISTA”, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS”.",
+      "valor": 329977.44,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2925"
+     },
+     {
+      "ano": 2025,
+      "numero": "15/2025",
+      "objeto": "Contratação de empresa especializada para a locação mensal de caminhão novo (0 km) ou com até 5 anos de uso, conforme as especificações do termo de referência.",
+      "valor": 340980.0,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=3273"
+     }
+    ]
+   },
+   {
+    "nome": "TRACTOR TERRA TERRAPLENAGEM TRANSP. E CONSTR. CIVIL LTDA.",
+    "n": 2,
+    "valor": 590514.84,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2019,
+     2020
+    ],
+    "contratos": [
+     {
+      "ano": 2020,
+      "numero": "42/2020",
+      "objeto": "Contratação de empresa especializada na prestação de serviços de escavação e recomposição do solo para assentamento de interceptor de esgoto dos Bairros Jardim São José e Jardim Europa, conforme, justificativa, memorial…",
+      "valor": 305913.41,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2019,
+      "numero": "55/2019",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE ENGENHARIA.",
+      "valor": 284601.43,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "AUTO POSTO LIDER CRUZEIRO LTDA",
+    "n": 2,
+    "valor": 533741.0,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2019,
+     2020
+    ],
+    "contratos": [
+     {
+      "ano": 2020,
+      "numero": "26/2020",
+      "objeto": "AQUISIÇÃO DE COMBUSTIVEIS PARA A FROTA DA AUTARQUIA.",
+      "valor": 400751.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2019,
+      "numero": "7/2019",
+      "objeto": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA DO SAAE.",
+      "valor": 132990.0,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "AUDIPAM-AUD. PROC. ADM. MUN. EIRELI EPP",
+    "n": 2,
+    "valor": 456472.0,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2020,
+     2024
+    ],
+    "contratos": [
+     {
+      "ano": 2024,
+      "numero": "20/2024",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS CONTÍNUOS ESPECIALIZADOS, DE NATUREZA PREDOMINANTEMENTE INTELECTUAL, PARA A ORIENTAÇÃO DE AGENTES PÚBLICOS, DE FORMA PREVENTIVA E CONSULTIVA, DAS ÁREAS DE…",
+      "valor": 371520.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2020,
+      "numero": "50/2020",
+      "objeto": "Sv. Reestruturação Administrativa.",
+      "valor": 84952.0,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "GEMPI GESTAO EMPRESARIAL & INFORMATICA LTDA",
+    "n": 2,
+    "valor": 409871.0,
+    "sem": 1,
+    "estimado": false,
+    "anos": [
+     2020,
+     2024
+    ],
+    "contratos": [
+     {
+      "ano": 2024,
+      "numero": "15/2024",
+      "objeto": "Fornecimento de licença, Assistência Continuada e Suporte Técnico mensal do sistema WEB e de gestão de rede externa de água e esgoto.",
+      "valor": 115160.0,
+      "sem_licitacao": true,
+      "pdf": null
+     },
+     {
+      "ano": 2020,
+      "numero": "36/2020",
+      "objeto": "AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA E SOFTWARE PARA IMPLEMENTAÇÃO DO CCO.",
+      "valor": 294711.0,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "NINE DIGITAL - CERTIFICACAO DIGITAL E SOLUCOES EMPRESARIAIS LTDA",
+    "n": 2,
+    "valor": 138320.0,
+    "sem": 0,
+    "estimado": false,
+    "anos": [
+     2020,
+     2023
+    ],
+    "contratos": [
+     {
+      "ano": 2023,
+      "numero": "21/2023",
+      "objeto": "INSUMOS PARA CAFÉ.",
+      "valor": 76320.0,
+      "sem_licitacao": false,
+      "pdf": null
+     },
+     {
+      "ano": 2020,
+      "numero": "35/2020",
+      "objeto": "AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA E SOFTWARE PARA IMPLEMENTAÇÃO DO CCO.",
+      "valor": 62000.0,
+      "sem_licitacao": false,
+      "pdf": null
+     }
+    ]
+   },
+   {
+    "nome": "ATOS COMUNICAÇÃO E IMPRESSO EIRELI",
+    "n": 2,
+    "valor": 12099.95,
+    "sem": 1,
+    "estimado": false,
+    "anos": [
+     2025,
+     2026
+    ],
+    "contratos": [
+     {
+      "ano": 2026,
+      "numero": "7/2026",
+      "objeto": "Contratação de empresa especializada para a prestação de serviços de publicação de atos administrativos (avisos de licitação, homologações e extratos de contratos) em jornal de grande circulação, visando atender às…",
+      "valor": 6899.95,
+      "sem_licitacao": false,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2849"
+     },
+     {
+      "ano": 2025,
+      "numero": "2/2025",
+      "objeto": "Contratação de jornal de grande circulação regional no estado de São Paulo visando assegurar a ampla comunicação de atos oficiais, editais, licitações e outros documentos de interesse público para a população”.",
+      "valor": 5200.0,
+      "sem_licitacao": true,
+      "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2344"
+     }
+    ]
+   }
+  ]
+ }
+}

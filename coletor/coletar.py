@@ -826,6 +826,11 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"ERRO CAUC: {e}", file=sys.stderr)
         try:
+            import contratos_resumo
+            contratos_resumo.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO ranking de contratos: {e}", file=sys.stderr)
+        try:
             import saae_tce
             saae_tce.pessoal()
         except Exception as e:  # noqa: BLE001
