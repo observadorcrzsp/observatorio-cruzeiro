@@ -415,3 +415,10 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .bs-bar span{display:block;height:100%;border-radius:4px}
 .bs-val{font-variant-numeric:tabular-nums;white-space:nowrap}
 .obra-antes{background:#FFF4EC;border-left:4px solid #f47230;padding:8px 12px;border-radius:6px;font-size:14px;margin:8px 0}
+.obra-bloco{margin:18px 0 34px;padding-top:8px;border-top:1px solid var(--borda)}
+.obra-titulo{font-size:24px;margin:8px 0 4px}
+.obra-barra-bloco{margin:12px 0}
+.obra-rot{margin:0 0 6px;font-size:15px}
+.barra-seg{display:flex;gap:2px;height:22px;border-radius:5px;overflow:hidden;background:#EFECE8}
+.barra-seg .seg{display:block;height:100%}
+.leg-obra{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:6px;font-size:14px}

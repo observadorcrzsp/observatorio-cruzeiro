@@ -22,7 +22,7 @@
 
     // Resumo
     var res = F.arrecadado - F.gasto;
-    var pagoObras = O.filter(function (o) { return /^ete/.test(o.id); }).reduce(function (s, o) { return s + (o.pago_total || 0); }, 0);
+    var pagoObras = O.reduce(function (s, o) { return s + o.partes.reduce(function (t, p) { return t + (p.pago_total || 0); }, 0); }, 0);
     $('#res-ano').textContent = F.ano;
     $('#kpis-saae').innerHTML =
       '<div class="kpi"><b>' + mi(F.arrecadado) + '</b><span>arrecadado em ' + F.ano + '</span><small>contas de água, esgoto e lixo e outras receitas</small></div>' +
@@ -30,32 +30,43 @@
       '<div class="kpi kpi-alerta"><b>' + mi(pagoObras) + '</b><span>pagos nas obras de esgoto desde 2021</span><small>veja abaixo a situação de cada estação</small></div>' +
       (P ? '<div class="kpi"><b>' + P.total + '</b><span>funcionários</span><small>em ' + mesAno(P.competencia + '-01') + '</small></div>' : '');
 
-    // Obras
+    // Obras: por obra, barra do que já foi pago por contrato, barra feito/falta e um card por contrato
+    var CORES = ['#D4A72C', '#3E7CC4', '#237A16', '#8C6D1F'];
     $('#obras-ate').textContent = mesAno(cur.ano + '-' + String(cur.ate_mes).padStart(2, '0') + '-01');
-    $('#lista-obras').innerHTML = O.map(function (o) {
-      var atuais = o.contratos.filter(function (k) { return k.fase !== 'anterior'; }), antes = o.contratos.filter(function (k) { return k.fase === 'anterior'; });
-      var c = atuais.slice().sort(function (a, b) { return a.fim < b.fim ? 1 : -1; })[0], ini = atuais.reduce(function (s, k) { return s + (k.valor_inicial || 0); }, 0), tot = atuais.reduce(function (s, k) { return s + (k.valor || 0); }, 0);
-      var anoMin = Math.min.apply(null, o.contratos.map(function (k) { return +k.assinatura.slice(0, 4); }));
-      var porAno = {}, pago = 0; Object.keys(o.pago_por_ano || {}).forEach(function (a) { if (+a >= anoMin) { porAno[a] = o.pago_por_ano[a]; pago += o.pago_por_ano[a]; } });
-      var vencido = c.fim < hoje, adit = atuais.reduce(function (s, k) { return s + k.aditivos; }, 0);
-      var alertas = [];
-      if (antes.length) alertas.push('Obra contratada pela primeira vez em ' + antes[0].assinatura.slice(0, 4) + ' e não concluída; esta é a ' + (antes.length + 1) + 'ª contratação');
-      if (vencido) alertas.push('Prazo do contrato terminou em ' + dt(c.fim) + (c.situacao_portal === 'Em andamento' ? ', mas o portal ainda mostra "em andamento"' : ''));
-      if (o.ultimo_pagamento && +o.ultimo_pagamento.slice(0, 4) < cur.ano) alertas.push(+o.ultimo_pagamento.slice(0, 4) === cur.ano - 1 ? 'Nenhum pagamento em ' + cur.ano + (cur.ate_mes < 12 ? ' (dados até ' + MESES[cur.ate_mes - 1] + ')' : '') + '; o último foi em ' + dt(o.ultimo_pagamento) : 'Nenhum pagamento desde ' + dt(o.ultimo_pagamento));
+    function cardParte(p, cor) {
+      var cs = p.contratos, c = cs.slice().sort(function (a, b) { return a.fim < b.fim ? 1 : -1; })[0];
+      var ini = cs.reduce(function (s, k) { return s + (k.valor_inicial || 0); }, 0), tot = cs.reduce(function (s, k) { return s + (k.valor || 0); }, 0);
+      var adit = cs.reduce(function (s, k) { return s + k.aditivos; }, 0), pago = p.pago_total || 0;
+      var vencido = cs.every(function (k) { return k.fim < hoje; }), alertas = [];
+      if (vencido) alertas.push((p.encerrado ? 'Encerrado sem a obra pronta. ' : '') + 'Prazo terminou em ' + dt(c.fim) + (cs.some(function (k) { return k.situacao_portal === 'Em andamento'; }) ? ', mas o portal ainda mostra "em andamento"' : ''));
+      if (!p.encerrado && p.ultimo_pagamento && +p.ultimo_pagamento.slice(0, 4) < cur.ano) alertas.push('Nenhum pagamento em ' + cur.ano + (cur.ate_mes < 12 ? ' (dados até ' + MESES[cur.ate_mes - 1] + ')' : '') + '; o último foi em ' + dt(p.ultimo_pagamento));
+      if (p.encerrado && p.ultimo_pagamento) alertas.push('Último pagamento em ' + dt(p.ultimo_pagamento));
       if (tot > ini * 1.1) alertas.push('Valor subiu ' + Math.round(100 * (tot / ini - 1)) + '% com aditivos');
-      var maxA = Math.max.apply(null, Object.values(porAno).concat([1]));
-      var anos = []; for (var a = anoMin; a <= cur.ano; a++) anos.push(a);
-      var mini = '<div class="mini-anos">' + anos.map(function (a) { var v = porAno[a] || 0; return '<span title="' + a + ': ' + mil(v) + '"><i style="height:' + Math.max(v ? 3 : 0, 46 * v / maxA).toFixed(0) + 'px"></i><small>' + String(a).slice(2) + '</small></span>'; }).join('') + '</div>';
-      var grave = vencido || antes.length > 0 || alertas.length > 1;
-      return '<article class="obra' + (grave ? ' obra-alerta' : '') + '"><h3>' + esc(o.nome) + '</h3><p class="sub">' + esc(o.resumo) + '</p>' +
+      var anoMin = Math.min.apply(null, cs.map(function (k) { return +k.assinatura.slice(0, 4); }));
+      var porAno = p.pago_por_ano || {}, maxA = Math.max.apply(null, Object.values(porAno).concat([1])), anos = [];
+      for (var a = anoMin; a <= cur.ano; a++) anos.push(a);
+      var mini = '<div class="mini-anos">' + anos.map(function (a) { var v = porAno[a] || 0; return '<span title="' + a + ': ' + mil(v) + '"><i style="background:' + cor + ';height:' + Math.max(v ? 3 : 0, 46 * v / maxA).toFixed(0) + 'px"></i><small>' + String(a).slice(2) + '</small></span>'; }).join('') + '</div>';
+      return '<article class="obra' + (alertas.length > 1 || vencido ? ' obra-alerta' : '') + '" style="border-top:6px solid ' + cor + '"><p class="pub-meta">' + esc(p.fase) + '</p><h3>' + esc(p.rotulo) + '</h3>' +
         (alertas.length ? '<ul class="obra-alertas">' + alertas.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '') +
         '<dl class="obra-num"><div><dt>Contratado</dt><dd>' + mi(tot) + (tot > ini * 1.01 ? '<small>era ' + mi(ini) + '</small>' : '') + '</dd></div>' +
-        (antes.length ? '<div><dt>Pago no contrato atual</dt><dd>' + mi(c.pago_total || 0) + '<small>' + Math.round(100 * (c.pago_total || 0) / tot) + '% do contratado</small></dd></div>' : '<div><dt>Pago até agora</dt><dd>' + mi(pago) + '<small>' + Math.round(100 * pago / tot) + '% do contratado</small></dd></div>') +
+        '<div><dt>Pago</dt><dd>' + mi(pago) + '<small>' + Math.round(100 * pago / tot) + '% do contratado</small></dd></div>' +
         '<div><dt>Alterações</dt><dd>' + adit + ' aditivo' + (adit === 1 ? '' : 's') + '</dd></div>' +
-        '<div><dt>Prazo atual</dt><dd>' + dt(c.fim) + '</dd></div></dl>' +
-        (antes.length ? antes.map(function (k) { return '<div class="obra-antes"><b>Contratação anterior (' + k.assinatura.slice(0, 4) + '):</b> ' + esc(k.contratado) + ', ' + mi(k.valor) + '. O prazo terminou em ' + dt(k.fim) + ' sem a obra pronta' + (k.situacao_portal === 'Em andamento' ? ', mas o portal ainda mostra o contrato "em andamento"' : '') + '. Foram pagos ' + mi(k.pago_total || 0) + ' (' + Math.round(100 * (k.pago_total || 0) / k.valor) + '%).</div>'; }).join('') + '<p class="nota-mini">Total já pago na obra, somando as duas contratações: <b>' + mi(pago) + '</b>.</p>' : '') +
+        '<div><dt>Prazo</dt><dd>' + dt(c.fim) + '</dd></div></dl>' +
         '<p class="nota-mini">Pago por ano:</p>' + mini +
-        '<p class="nota-mini">Contrato' + (o.contratos.length > 1 ? 's' : '') + ': ' + o.contratos.map(function (k) { return (k.pdf ? '<a href="' + esc(k.pdf) + '" rel="noopener">' : '') + esc(k.numero) + (k.pdf ? '</a>' : '') + ' (' + esc(k.contratado) + ', assinado em ' + dt(k.assinatura) + ')'; }).join('; ') + '.</p></article>';
+        '<p class="nota-mini">' + cs.map(function (k) { return (k.pdf ? '<a href="' + esc(k.pdf) + '" rel="noopener">' : '') + 'Contrato ' + esc(k.numero) + (k.pdf ? '</a>' : '') + ' · ' + esc(k.contratado) + ' · assinado em ' + dt(k.assinatura); }).join('<br>') + '</p></article>';
+    }
+    $('#lista-obras').innerHTML = O.map(function (o) {
+      var pagoTot = o.partes.reduce(function (s, p) { return s + (p.pago_total || 0); }, 0);
+      // custo previsto = o que já foi pago nos contratos encerrados + valor dos contratos em vigor
+      var previsto = o.partes.reduce(function (s, p) { return s + (p.encerrado ? (p.pago_total || 0) : p.contratos.reduce(function (t, k) { return t + k.valor; }, 0)); }, 0);
+      var feito = Math.min(1, pagoTot / previsto);
+      var seg = o.partes.map(function (p, i) { var v = p.pago_total || 0; return v ? '<span class="seg" style="width:' + (100 * v / pagoTot).toFixed(2) + '%;background:' + CORES[i] + '" title="' + esc(p.rotulo) + ': ' + mi(v) + '"></span>' : ''; }).join('');
+      var leg = o.partes.map(function (p, i) { return '<span class="lc-item"><span class="lq" style="background:' + CORES[i] + '"></span>' + esc(p.rotulo) + ' (' + esc(p.fase) + '): <b>' + mi(p.pago_total || 0) + '</b></span>'; }).join('');
+      return '<div class="obra-bloco"><h3 class="obra-titulo">' + esc(o.nome) + '</h3><p class="sub">' + esc(o.resumo) + '</p>' +
+        '<div class="obra-barra-bloco"><p class="obra-rot">Quanto já foi gasto: <b>' + mi(pagoTot) + '</b> em ' + o.partes.length + ' contratações</p><div class="barra-seg">' + seg + '</div><div class="leg-obra">' + leg + '</div></div>' +
+        '<div class="obra-barra-bloco"><p class="obra-rot">Execução financeira: <b>' + Math.round(100 * feito) + '% pago</b>, falta ' + Math.round(100 * (1 - feito)) + '%</p><div class="barra-seg"><span class="seg" style="width:' + (100 * feito).toFixed(1) + '%;background:#3E7CC4"></span><span class="seg" style="width:' + (100 * (1 - feito)).toFixed(1) + '%;background:#d9534f"></span></div>' +
+        '<p class="nota-mini">Pago em relação ao custo previsto da obra (o que foi pago nos contratos encerrados mais o valor dos contratos em vigor). Não é a medição da obra no local: o portal não publica o percentual físico executado.</p></div>' +
+        '<div class="obras-lista">' + o.partes.map(function (p, i) { return cardParte(p, CORES[i]); }).join('') + '</div></div>';
     }).join('');
 
     // Ano a ano

@@ -133,16 +133,14 @@ def pessoal():
 
 
 def obras(pasta):
-    """Soma o que foi pago (Valor Pago, TCE) a cada obra de dados/saae-obras.json, por ano."""
+    """Soma o que foi pago (Valor Pago, TCE) a cada parte (contrato) das obras de dados/saae-obras.json, por ano."""
     caminho = os.path.join(RAIZ, "dados", "saae-obras.json")
     if not os.path.exists(caminho):
         return
     lista = json.load(open(caminho, encoding="utf-8"))
-    regs = [(o, [re.compile(b) for b in o.get("busca", [])]) for o in lista]
-    por_contr = {}  # (obra, numero) -> total pago
-    regs_c = [((o["id"], c["numero"]), [re.compile(b) for b in c.get("busca", [])]) for o in lista for c in o["contratos"] if c.get("busca")]
-    acum = {o["id"]: {} for o in lista}
-    ultimo = {o["id"]: "" for o in lista}
+    partes = [(p, [re.compile(b) for b in p.get("busca", [])]) for o in lista for p in o["partes"]]
+    acum = [{} for _ in partes]
+    ult = ["" for _ in partes]
     for n in sorted(os.listdir(pasta)):
         m = re.match(r"despesas-cruzeiro-(\d{4})\.csv$", n)
         if not m:
@@ -153,24 +151,18 @@ def obras(pasta):
                 if ORGAO not in x["ds_orgao"].upper() or x["tp_despesa"] != "Valor Pago":
                     continue
                 nome = x["ds_despesa"].upper().strip()
-                for k, rr in regs_c:
+                for i, (p, rr) in enumerate(partes):
                     if any(r.search(nome) for r in rr):
-                        por_contr[k] = por_contr.get(k, 0) + float(x["vl_despesa"].replace(",", "."))
-                for o, rr in regs:
-                    if any(r.search(nome) for r in rr):
-                        acum[o["id"]][a] = acum[o["id"]].get(a, 0) + float(x["vl_despesa"].replace(",", "."))
+                        acum[i][a] = acum[i].get(a, 0) + float(x["vl_despesa"].replace(",", "."))
                         d = x.get("dt_emissao_despesa") or ""
                         if len(d) >= 10:
-                            ultimo[o["id"]] = max(ultimo[o["id"]], d[6:10] + "-" + d[3:5] + "-" + d[0:2])
+                            ult[i] = max(ult[i], d[6:10] + "-" + d[3:5] + "-" + d[0:2])
                         break
-    for o in lista:
-        for c in o["contratos"]:
-            if (o["id"], c["numero"]) in por_contr:
-                c["pago_total"] = round(por_contr[(o["id"], c["numero"])], 2)
-        ant = o.get("pago_por_ano", {})
-        ant.update({k: round(v, 2) for k, v in acum[o["id"]].items()})
-        o["pago_por_ano"] = dict(sorted(ant.items()))
-        o["pago_total"] = round(sum(o["pago_por_ano"].values()), 2)
-        if ultimo[o["id"]]:
-            o["ultimo_pagamento"] = max(ultimo[o["id"]], o.get("ultimo_pagamento", ""))
+    for i, (p, _) in enumerate(partes):
+        ant = p.get("pago_por_ano", {})
+        ant.update({k: round(v, 2) for k, v in acum[i].items()})
+        p["pago_por_ano"] = dict(sorted(ant.items()))
+        p["pago_total"] = round(sum(p["pago_por_ano"].values()), 2)
+        if ult[i]:
+            p["ultimo_pagamento"] = max(ult[i], p.get("ultimo_pagamento", ""))
     json.dump(lista, open(caminho, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
