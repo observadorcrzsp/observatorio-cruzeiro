@@ -1,0 +1,118 @@
+{
+ "camara": {
+  "2017": {
+   "gasto": 6363528.98,
+   "ate_mes": 12,
+   "arrecadado": 0.0
+  },
+  "2018": {
+   "gasto": 6302758.88,
+   "ate_mes": 12,
+   "arrecadado": 0.0
+  },
+  "2019": {
+   "gasto": 6631857.53,
+   "ate_mes": 12,
+   "arrecadado": 0.0
+  },
+  "2020": {
+   "gasto": 6112545.71,
+   "ate_mes": 12,
+   "arrecadado": 0.0
+  },
+  "2021": {
+   "gasto": 6292541.44,
+   "ate_mes": 12,
+   "arrecadado": 0.0
+  },
+  "2022": {
+   "gasto": 7810150.8,
+   "ate_mes": 12,
+   "arrecadado": 0.0
+  },
+  "2023": {
+   "gasto": 9690124.64,
+   "ate_mes": 12,
+   "arrecadado": 0.0
+  },
+  "2024": {
+   "gasto": 10255598.54,
+   "ate_mes": 12,
+   "arrecadado": 0.0
+  },
+  "2025": {
+   "gasto": 12070255.99,
+   "ate_mes": 12,
+   "arrecadado": 0.0
+  },
+  "2026": {
+   "gasto": 11425489.25,
+   "ate_mes": 10,
+   "arrecadado": 0.0
+  },
+  "2015": {
+   "arrecadado": 0.0
+  },
+  "2016": {
+   "arrecadado": 0.0
+  }
+ },
+ "esc": {
+  "2017": {
+   "gasto": 4370427.02,
+   "ate_mes": 12,
+   "arrecadado": 4489662.4
+  },
+  "2018": {
+   "gasto": 4769134.51,
+   "ate_mes": 12,
+   "arrecadado": 4467886.63
+  },
+  "2019": {
+   "gasto": 4843717.39,
+   "ate_mes": 12,
+   "arrecadado": 3879797.28
+  },
+  "2020": {
+   "gasto": 4620415.0,
+   "ate_mes": 12,
+   "arrecadado": 3822619.34
+  },
+  "2021": {
+   "gasto": 4357974.08,
+   "ate_mes": 12,
+   "arrecadado": 3703529.29
+  },
+  "2022": {
+   "gasto": 4514932.55,
+   "ate_mes": 12,
+   "arrecadado": 3948444.97
+  },
+  "2023": {
+   "gasto": 83678.22,
+   "ate_mes": 12,
+   "arrecadado": 86448.54
+  },
+  "2024": {
+   "gasto": 29448.78,
+   "ate_mes": 12,
+   "arrecadado": 45391.57
+  },
+  "2025": {
+   "gasto": 19176.34,
+   "ate_mes": 12,
+   "arrecadado": 46958.28
+  },
+  "2026": {
+   "gasto": 9649.32,
+   "ate_mes": 10,
+   "arrecadado": 22350.59
+  },
+  "2015": {
+   "arrecadado": 3264672.31
+  },
+  "2016": {
+   "arrecadado": 4189196.34
+  }
+ }
+}

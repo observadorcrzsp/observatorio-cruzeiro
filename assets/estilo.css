@@ -467,3 +467,5 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .fc-detalhes{margin:6px 0 10px;padding-left:20px;font-size:14px}
 .fc-detalhes li{margin:4px 0}
 .card-foto.card-foto-cor{filter:none!important}
+.aviso-dev{border-left:4px solid #f47230;background:#fff4ec}
+.lista-dev{padding-left:20px}.lista-dev li{margin:6px 0}

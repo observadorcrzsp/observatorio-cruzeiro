@@ -177,3 +177,41 @@ def obras(pasta):
         if ult[i]:
             p["ultimo_pagamento"] = max(ult[i], p.get("ultimo_pagamento", ""))
     json.dump(lista, open(caminho, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def orgaos_totais(pasta):
+    """Gasto (empenhado) e arrecadação por ano da Câmara e da ESC, pelos arquivos do TCE. Grava dados/orgaos-tce.json."""
+    alvo = {"camara": "CÂMARA MUNICIPAL", "esc": "ESCOLA SUPERIOR"}
+    destino = os.path.join(RAIZ, "dados", "orgaos-tce.json")
+    try:
+        saida = json.load(open(destino, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        saida = {k: {} for k in alvo}
+    for n in sorted(os.listdir(pasta)):
+        m = re.match(r"(despesas|receitas)-cruzeiro-(\d{4})\.csv$", n)
+        if not m:
+            continue
+        tipo, a = m.groups()
+        tot = {k: 0.0 for k in alvo}
+        mes = 0
+        with open(os.path.join(pasta, n), encoding="latin-1") as fh:
+            for x in csv.DictReader(fh, delimiter=";"):
+                org = x["ds_orgao"].upper()
+                k = next((k for k, v in alvo.items() if v in org), None)
+                if not k:
+                    continue
+                if tipo == "despesas":
+                    if x["tp_despesa"] not in ("Empenhado", "Reforço", "Anulação"):
+                        continue
+                    v = float(x["vl_despesa"].replace(",", ".")) * (-1 if x["tp_despesa"] == "Anulação" else 1)
+                else:
+                    v = float(x["vl_arrecadacao"].replace(",", "."))
+                tot[k] += v
+                mes = max(mes, int(x["mes_referencia"]))
+        for k in alvo:
+            d = saida.setdefault(k, {}).setdefault(a, {})
+            d["gasto" if tipo == "despesas" else "arrecadado"] = round(tot[k], 2)
+            if tipo == "despesas":
+                d["ate_mes"] = mes
+    json.dump(saida, open(destino, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return saida

@@ -65,29 +65,29 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <span class="card-cnd" data-cnd="prefeitura">CNDs: <b>—</b></span>
 </a>
 
-<a class="card" href="#orgaos">
+<a class="card" href="saae.html">
 <div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div>
-<div class="card-h"><strong>SAAE</strong><span class="selo breve">Em breve</span></div>
+<div class="card-h"><strong>SAAE</strong><span class="selo">No ar</span></div>
 <p>Água e esgoto: quanto entra e quanto sai.</p>
-<div class="num"><b>R$ —</b><small>em despesas em 2026</small></div>
+<div class="num"><b data-total="saae">R$ —</b><small data-total-rot="saae">gastos em 2026</small></div>
 <span class="entrar">Entrar →</span>
 <span class="card-cnd" data-cnd="saae">CNDs: <b>—</b></span>
 </a>
 
-<a class="card" href="#orgaos">
+<a class="card" href="camara.html">
 <div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M14 14.3c.6-.2 1.3-.3 2-.3 3.3 0 6 2.7 6 6"/></svg></div>
-<div class="card-h"><strong>Câmara</strong><span class="selo breve">Em breve</span></div>
+<div class="card-h"><strong>Câmara</strong><span class="selo breve">Em desenvolvimento</span></div>
 <p>O que cada vereador faz e quanto a Câmara gasta.</p>
-<div class="num"><b>—</b><small>proposituras em 2026</small></div>
+<div class="num"><b data-total="camara">R$ —</b><small data-total-rot="camara">gastos em 2026</small></div>
 <span class="entrar">Entrar →</span>
 <span class="card-cnd" data-cnd="camara">CNDs: <b>—</b></span>
 </a>
 
-<a class="card" href="#orgaos">
+<a class="card" href="esc.html">
 <img class="card-foto card-foto-cor" src="assets/img/card-esc.jpg" alt="Logotipos da Escola Superior de Cruzeiro: ESC e a ave dos 55 anos" loading="lazy" width="1080" height="540">
-<div class="card-h"><strong>ESC</strong><span class="selo breve">Em breve</span></div>
+<div class="card-h"><strong>ESC</strong><span class="selo breve">Em desenvolvimento</span></div>
 <p>A faculdade municipal de 55 anos que foi fechada.</p>
-<div class="num"><b>—</b><small>último ano de funcionamento</small></div>
+<div class="num"><b>2022</b><small>último ano de funcionamento</small></div>
 <span class="entrar">Entrar →</span>
 <span class="card-cnd" data-cnd="esc">CNDs: <b>—</b></span>
 </a>
@@ -128,6 +128,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <p><a class="btn-sec" href="publicacoes.html">Ver todas as publicações</a></p>
 </section>
 <script src="assets/publicacoes.js?v=__V__"></script>
+<script src="assets/orgao.js?v=__V__"></script>
 <script src="assets/cauc.js?v=__V__"></script>
 
 <section class="wrap sec" id="observador">

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Câmara · Observatório Cidadão de Cruzeiro</title>
+<meta name="description" content="Câmara Municipal de Cruzeiro: quanto gasta ano a ano, sessões e o que vem por aí.">
+<link rel="icon" type="image/png" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css?v=__V__">
+<script>
+/* Se o navegador mostrar uma versão guardada do site, recarrega com a nova. */
+(function(){var v='__V__';if(v.indexOf('__')===0)return;
+fetch('versao.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(n){n=n.trim();
+if(n&&n!==v&&sessionStorage.getItem('rec')!==n){try{sessionStorage.setItem('rec',n)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toString());}}).catch(function(){});})();
+</script>
+</head>
+<body>
+
+<header>
+<div class="wrap top">
+<a class="marca" href="./"><img src="assets/icone.png" alt=""><span>Observatório Cidadão<br>de Cruzeiro</span></a>
+<nav aria-label="Principal" class="nav-grupos">
+<div class="ng"><span class="ng-rot">Órgãos</span><a href="prefeitura.html">Prefeitura</a><a href="saae.html">SAAE</a><a href="camara.html" aria-current="page">Câmara</a><a href="esc.html">ESC</a></div>
+<div class="ng"><span class="ng-rot">Temas</span><a href="orcamento.html">Orçamento</a><a href="educacao.html">Educação</a><span class="ng-breve" title="Em breve">Saúde</span><span class="ng-breve" title="Em breve">Obras</span></div>
+<div class="ng"><span class="ng-rot">Acompanhamento</span><a href="publicacoes.html">Publicações</a><a href="licitacoes.html">Licitações</a><a href="casos.html">Casos</a><a href="controle.html">MP e TCE</a><a href="agenda.html">Agenda</a><a class="btn" href="index.html#observador">Seja um observador</a></div>
+</nav>
+</div>
+</header>
+
+<section class="hero hero-painel">
+<div class="wrap">
+<div class="hero-txt">
+<p class="eyebrow-claro">Câmara Municipal de Cruzeiro</p>
+<h1>O que a Câmara faz e quanto custa</h1>
+<p>A Câmara aprova as leis da cidade, vota o orçamento e fiscaliza a Prefeitura. Aqui você vai acompanhar o trabalho e os gastos dela.</p>
+</div>
+<a class="hero-logo" href="./" aria-label="Início"><img src="assets/icone.png" alt=""></a>
+</div>
+</section>
+<main>
+<section class="wrap sec"><div class="aviso-anos aviso-dev"><b>Página em desenvolvimento.</b> Estamos preparando os dados de projetos, votações e gastos detalhados da Câmara. Os números abaixo já são oficiais e se atualizam sozinhos.</div></section>
+
+<section class="wrap sec" aria-labelledby="t-anos">
+<h2 id="t-anos">Quanto a Câmara gasta, ano a ano</h2>
+<p class="sub">O gasto da Câmara quase dobrou: de R$ 6,3 milhões em 2018 para R$ 12,1 milhões em 2025.</p>
+<div id="serie-orgao" data-orgao="camara"></div>
+<p class="nota-mini">Fonte: arquivos que o município entrega ao Tribunal de Contas do Estado (TCE-SP). Gasto = empenhado no ano, sem correção pela inflação.</p>
+</section>
+<section class="wrap sec">
+<h2>Sessões</h2>
+<p>As sessões da Câmara que divulgamos estão na <a href="agenda.html">Agenda</a>.</p>
+</section>
+<section class="wrap sec">
+<h2>O que vem por aí</h2>
+<ul class="lista-dev"><li>Projetos de lei apresentados e aprovados, com o andamento de cada um.</li><li>Quem votou como nas votações importantes.</li><li>Gastos detalhados: salários, diárias, assessores e contratos.</li></ul>
+</section>
+<script src="assets/orgao.js?v=__V__"></script>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="col">
+<img src="assets/logo.png" alt="Observatório Cidadão de Cruzeiro">
+<span>Iniciativa cidadã independente. Sem vínculo com a Prefeitura nem com a Câmara.</span>
+</div>
+<div class="links">
+<a href="#fonte">Como fazemos</a>
+<a class="social" href="https://instagram.com/observatoriocruzeiro" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>@observatoriocruzeiro</span></a>
+<a class="social" href="https://www.facebook.com/observatoriocruzeiro" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg><span>Facebook</span></a>
+</div>
+</div>
+</footer>
+
+</body>
+</html>
