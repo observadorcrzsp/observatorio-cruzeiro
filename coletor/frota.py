@@ -68,11 +68,11 @@ def veiculos():
         plaqueta, texto = (m.group(1), m.group(2)) if m else ("", desc)
         baixa = re.search(r"\(ITEM DESINCORPORADO EM ([\d/]+)\)?", texto)
         texto_limpo = re.sub(r"\s*\(ITEM DESINCORPORADO.*$", "", texto).strip()
-        placa = next((m for m in re.finditer(r"\b([A-Z]{3})-?(\d[A-Z0-9]\d{2})\b", texto_limpo.upper()) if m.group(1) not in ("MOD", "FAB", "ANO", "EXP", "MPI", "CEP")), None)
+        placa = re.search(r"\b([A-Z]{3})-?(\d[A-Z0-9]\d{2})\b", texto_limpo.upper())
         out.append({
             "plaqueta": plaqueta, "descricao": texto_limpo, "tipo": SUBTIPOS[st],
             "ambulancia": bool(re.search(r"AMBUL", st + " " + texto_limpo, re.I)),
-            "placa": (placa.group(1) + ("-" if placa.group(2).isdigit() else "") + placa.group(2)) if placa else None,
+            "placa": (placa.group(1) + "-" + placa.group(2)) if placa else None,
             "local": re.sub(r"\s+", " ", (x.get("localizacao") or "")).strip().title(),
             "aquisicao": x.get("data_aquisicao"), "valor": num((x.get("vl_aquisicao") or "").replace("R$", "").strip()) or None,
             "incorporacao": x.get("tipo_incorporacao"), "baixado_em": baixa.group(1) if baixa else None,
@@ -92,24 +92,15 @@ def gastos(pasta, anterior):
     for ano in anos:
         tot = defaultdict(lambda: defaultdict(float))
         forn = defaultdict(lambda: defaultdict(float))
-        mensal = defaultdict(lambda: [0.0] * 12)
         ate = 0
         with open(os.path.join(pasta, f"despesas-cruzeiro-{ano}.csv"), encoding="latin-1", newline="") as fh:
             for x in csv.DictReader(fh, delimiter=";"):
-                tp = x.get("tp_despesa")
+                if x.get("tp_despesa") != "Valor Pago":
+                    continue
                 org = ORGAOS.get((x.get("ds_orgao") or "").strip())
-                if not org or tp not in ("Valor Pago", "Valor Liquidado"):
+                if not org:
                     continue
                 el = (x.get("ds_elemento") or "").strip()
-                if tp == "Valor Liquidado":
-                    if el.startswith("33903001"):
-                        try:
-                            mes = int(x.get("mes_referencia") or 0)
-                        except ValueError:
-                            mes = 0
-                        if 1 <= mes <= 12:
-                            mensal[org][mes - 1] += num(x.get("vl_despesa"))
-                    continue
                 h = (x.get("historico_despesa") or "").upper()
                 for chave, _, f in CATEG:
                     if f(el, h):
@@ -127,11 +118,7 @@ def gastos(pasta, anterior):
             continue
         res[ano] = {"ate_mes": ate, "orgaos": {o: {c: round(v, 2) for c, v in d.items()} for o, d in tot.items()},
                     "fornecedores": {f"{o}|{c}": [[n, round(v, 2)] for n, v in sorted(d.items(), key=lambda t: -t[1])[:5]]
-                                     for (o, c), d in forn.items()},
-                    # combustível: todos os postos (para o ranking de todos os anos) e o liquidado mês a mês
-                    "postos": {o: [[n, round(v, 2)] for n, v in sorted(forn[(o, "combustivel")].items(), key=lambda t: -t[1])]
-                               for o in tot if forn.get((o, "combustivel"))},
-                    "combustivel_mensal": {o: [round(v, 2) for v in m] for o, m in mensal.items()}}
+                                     for (o, c), d in forn.items()}}
     return {str(k): res[k] for k in sorted(res)}
 
 
