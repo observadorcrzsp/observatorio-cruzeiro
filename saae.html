@@ -106,8 +106,22 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 
 <section class="wrap sec" aria-labelledby="t-contr" id="contratos">
 <h2 id="t-contr">Contratos assinados <span class="selo-ano" id="contr-ano"></span></h2>
-<p class="sub" id="contr-nota"></p>
-<div id="lista-contr-saae" class="pub-lista"></div>
+<p class="sub" id="contr-nota">Cada contrato tem link para o documento assinado, direto do portal oficial.</p>
+<div class="filtros">
+<label>Buscar
+<input type="search" id="busca-contr" placeholder="Empresa, objeto ou número"></label>
+<label>Como foi contratado
+<select id="filtro-mod">
+<option value="">Todos</option>
+<option value="com">Com licitação</option>
+<option value="sem">Sem licitação (dispensa ou inexigibilidade)</option>
+</select></label>
+<label>Setor
+<select id="filtro-sec"><option value="">Todos</option></select></label>
+</div>
+<p class="contagem" id="contagem-contr" aria-live="polite"></p>
+<div id="lista-contr" class="lista-contr"></div>
+<button type="button" class="mais" id="mais-contr">Ver mais contratos</button>
 </section>
 
 <section class="wrap sec" id="fonte">

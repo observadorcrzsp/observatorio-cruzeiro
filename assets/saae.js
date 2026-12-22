@@ -134,16 +134,14 @@
         j('dados/saae-' + ano + '.json').then(function (d) {
           $('#tab-forn-saae').innerHTML = d.gastos.fornecedores.slice(0, 15).map(linhaF).join('');
           $('#forn-nota').textContent = 'Fonte: Portal da Transparência (entidade SAAE).';
-          $('#lista-contr-saae').innerHTML = contratosHtml(d.contratos);
-          $('#contr-nota').textContent = d.contratos.length + ' contratos assinados no ano. Clique para abrir o documento.';
+          setContr(d.contratos);
         });
       } else {
         $('#tab-forn-saae').innerHTML = (a.fornecedores || []).map(linhaF).join('');
         $('#forn-nota').textContent = 'Fonte: arquivos que o município entrega ao TCE-SP. O SAAE só passou a publicar no Portal da Transparência em 2025.';
         antigos().then(function (d) {
           var cs = d[String(ano)] || [];
-          $('#lista-contr-saae').innerHTML = cs.length ? contratosHtml(cs) : '<p class="sub">O portal não traz contratos do SAAE assinados neste ano.</p>';
-          $('#contr-nota').textContent = cs.length ? cs.length + ' contratos assinados no ano. Clique para abrir o documento, quando disponível.' : '';
+          setContr(cs);
         });
       }
 
@@ -153,11 +151,58 @@
         $('#pes-mes').textContent = mesAno(P.competencia + '-01');
       } else if (P) { $('#pessoas').hidden = true; }
     }
-    function contratosHtml(lista) {
-      return lista.slice().sort(function (a, b) { return b.valor_total - a.valor_total; }).map(function (c) {
-        return '<a class="pub' + (c.sem_licitacao && c.valor_total > 3e5 ? ' pub-dest' : '') + '" href="' + esc(c.pdf || '#') + '" rel="noopener"><span class="pub-meta">' + esc(c.numero) + ' · ' + esc(c.modalidade || '') + (c.sem_licitacao ? ' · sem licitação' : '') + '</span><strong>' + esc(c.contratado) + ' · ' + mil(c.valor_total) + '</strong><span class="pub-res">' + esc(c.objeto) + ' Vigência: ' + dt(c.inicio) + ' a ' + dt(c.fim) + (c.ajustes && c.ajustes.length ? ' · ' + c.ajustes.length + ' aditivo(s)' : '') + '</span></a>';
-      }).join('');
+    // Contratos: mesmo formato da página da Prefeitura
+    var PORTAL = 'https://pmcruzeiro.geosiap.net.br/portal-transparencia';
+    var brl2 = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
+    var CONTR = [], mostrandoC = 12;
+    function semAcento(t) { return String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+    function setContr(lista) {
+      CONTR = lista || []; mostrandoC = 12;
+      var secs = Array.from(new Set(CONTR.map(function (c) { return c.secretaria; }))).filter(Boolean).sort();
+      $('#filtro-sec').innerHTML = '<option value="">Todos</option>' + secs.map(function (s) { return '<option>' + esc(s) + '</option>'; }).join('');
+      desenharContr();
     }
+    function desenharContr() {
+      var q = semAcento($('#busca-contr').value).trim(), mod = $('#filtro-mod').value, sec = $('#filtro-sec').value;
+      var lista = CONTR.filter(function (c) {
+        if (mod === 'sem' && c.sem_licitacao !== true) return false;
+        if (mod === 'com' && c.sem_licitacao !== false) return false;
+        if (sec && c.secretaria !== sec) return false;
+        if (q && semAcento([c.contratado, c.objeto, c.numero, c.cnpj].join(' ')).indexOf(q) < 0) return false;
+        return true;
+      }).sort(function (a, b) { return (b.assinatura || '') < (a.assinatura || '') ? -1 : 1; });
+      var soma = lista.reduce(function (a, c) { return a + (c.valor_total || 0); }, 0);
+      $('#contagem-contr').textContent = CONTR.length ? lista.length + (lista.length === 1 ? ' contrato' : ' contratos') + ' · ' + brl2.format(soma) : '';
+      var btnC = $('#mais-contr'); btnC.hidden = mostrandoC >= lista.length;
+      btnC.textContent = 'Ver mais contratos (' + (lista.length - mostrandoC) + ' restantes)';
+      $('#lista-contr').innerHTML = lista.slice(0, mostrandoC).map(function (c) {
+        var aj = c.ajustes || [], aditivos = aj.length, mudou = Math.abs(c.valor_total - c.valor_inicial) > 0.5;
+        var selos = (c.sem_licitacao === true ? '<span class="selo selo-sem">Sem licitação</span>' : c.sem_licitacao === false ? '<span class="selo">Com licitação</span>' : '<span class="selo selo-neutro">Modalidade não informada</span>') +
+          (aditivos ? '<span class="selo selo-neutro">' + aditivos + (aditivos === 1 ? ' aditivo' : ' aditivos') + '</span>' : '') +
+          (c.situacao && c.situacao !== 'Em andamento' ? '<span class="selo selo-neutro">' + esc(c.situacao) + '</span>' : '');
+        var ajh = aditivos ? '<h4>Aditivos e ajustes</h4><ul class="ajustes">' + aj.map(function (a) {
+          return '<li><b>' + esc(a.tipo || 'Ajuste') + (a.numero ? ' nº ' + esc(a.numero) : '') + '</b> · ' + dt(a.data) + (a.valor ? ' · ' + brl2.format(a.valor) : '') + (a.movimento ? ' · ' + esc(a.movimento) : '') + (a.objeto && a.objeto !== a.movimento ? '<br><span>' + esc(a.objeto) + '</span>' : '') + '</li>';
+        }).join('') + '</ul>' : '';
+        var obj = c.objeto || '';
+        return '<details class="contrato"><summary>' +
+          '<div class="c-topo"><span class="c-num">Contrato ' + esc(c.numero) + '</span>' + selos + '</div>' +
+          '<div class="c-linha"><div class="c-quem"><strong>' + esc(c.contratado) + '</strong><span>' + esc(obj.length > 150 ? obj.slice(0, 150) + '…' : obj) + '</span></div>' +
+          '<div class="c-valor"><b>' + brl2.format(c.valor_total) + '</b>' + (mudou ? '<small>inicial ' + brl2.format(c.valor_inicial) + '</small>' : '') + '</div></div>' +
+          '</summary><div class="c-corpo"><p>' + esc(obj) + '</p>' +
+          '<dl><dt>Contratado</dt><dd>' + esc(c.contratado) + (c.cnpj ? ' · CNPJ ' + esc(c.cnpj) : ' · pessoa física') + '</dd>' +
+          '<dt>Setor</dt><dd>' + esc(c.secretaria || '—') + '</dd>' +
+          '<dt>Modalidade</dt><dd>' + esc(c.modalidade || '—') + '</dd>' +
+          '<dt>Processo</dt><dd>' + esc(c.processo || '—') + '</dd>' +
+          '<dt>Assinatura</dt><dd>' + dt(c.assinatura) + '</dd>' +
+          '<dt>Vigência</dt><dd>' + dt(c.inicio) + ' a ' + dt(c.fim) + '</dd>' +
+          '<dt>Situação</dt><dd>' + esc(c.situacao || '—') + '</dd>' +
+          '<dt>Valor</dt><dd>inicial ' + brl2.format(c.valor_inicial) + ' · atual ' + brl2.format(c.valor_total) + '</dd></dl>' + ajh +
+          '<p class="c-links">' + (c.pdf ? '<a href="' + esc(c.pdf) + '" rel="noopener">Abrir o contrato assinado (PDF) →</a>' : '') +
+          '<a href="' + PORTAL + '/licitacoes/contratos" rel="noopener">Ver no Portal da Transparência →</a></p></div></details>';
+      }).join('') || '<p>' + (CONTR.length ? 'Nenhum contrato com esses filtros.' : 'O portal não traz contratos do SAAE assinados neste ano.') + '</p>';
+    }
+    ['#busca-contr', '#filtro-mod', '#filtro-sec'].forEach(function (s) { $(s).addEventListener('input', function () { mostrandoC = 12; desenharContr(); }); });
+    $('#mais-contr').addEventListener('click', function () { mostrandoC += 20; desenharContr(); });
 
     // Funcionários: retrato mais recente (o portal não guarda o detalhe de meses antigos)
     if (P) {
