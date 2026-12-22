@@ -10,8 +10,8 @@
   var alvo = $('#est-box') || $('#rem-com');
   if (!alvo) return;
   var org = alvo.getAttribute('data-orgao');
-  Promise.all([j('dados/remuneracoes.json').catch(function () { return null; }), j('dados/estagiarios.json').catch(function () { return null; })]).then(function (r) {
-    var R = r[0] && r[0].orgaos[org], E = r[1] && r[1].orgaos[org], link = r[0] && r[0].consulta;
+  Promise.all([j('dados/remuneracoes.json').catch(function () { return null; }), j('dados/estagiarios.json').catch(function () { return null; }), j('dados/remuneracoes-lei.json').catch(function () { return null; })]).then(function (r) {
+    var LEI = r[2] && r[2][org], R = r[0] && r[0].orgaos[org], E = r[1] && r[1].orgaos[org], link = r[0] && r[0].consulta;
     var fonte = ' <a href="' + link + '" rel="noopener">Conferir no Portal da Transparência →</a>';
 
     // Agentes políticos
@@ -24,12 +24,29 @@
     // Cargos em comissão: salário na mesma linha
     if (R && $('#rem-com')) {
       var C = R.comissionados;
-      $('#rem-com').innerHTML = '<div class="tabela-box"><table class="tabela"><thead><tr><th>Cargo em comissão</th><th>Nível</th><th class="r">Quantos</th><th class="r">Salário/mês</th><th class="r">Custo/mês</th></tr></thead><tbody>' +
+      var VL = LEI ? LEI.valores : null;
+      var colLei = VL ? '<th class="r">Valor na lei</th>' : '';
+      $('#rem-com').innerHTML = '<div class="tabela-box"><table class="tabela"><thead><tr><th>Cargo em comissão</th><th>Nível</th><th class="r">Quantos</th>' + colLei + '<th class="r">Pago no mês</th><th class="r">Custo/mês</th></tr></thead><tbody>' +
         C.linhas.map(function (l) {
           var sal = l.min === l.max ? brl(l.max) : brl(l.min) + ' a ' + brl(l.max);
-          return '<tr><td>' + l.funcao + '</td><td>' + l.nivel + '</td><td class="r">' + l.qtd + '</td><td class="r">' + sal + '</td><td class="r">' + brl(l.total) + '</td></tr>';
+          var lei = '';
+          if (VL) {
+            var v = VL[l.funcao];
+            lei = '<td class="r">' + (v ? brl(v) + (l.min > v + 1 ? '<br><small class="dif-lei">+' + ((l.min / v - 1) * 100).toFixed(2).replace('.', ',') + '%</small>' : '') : '—') + '</td>';
+          }
+          return '<tr><td>' + l.funcao + '</td><td>' + l.nivel + '</td><td class="r">' + l.qtd + '</td>' + lei + '<td class="r">' + sal + '</td><td class="r">' + brl(l.total) + '</td></tr>';
         }).join('') +
-        '<tr><td><b>Total</b></td><td></td><td class="r"><b>' + C.qtd + '</b></td><td></td><td class="r"><b>' + brl(C.custo_mes) + '</b></td></tr></tbody></table></div>' +
+        '<tr><td><b>Total</b></td><td></td><td class="r"><b>' + C.qtd + '</b></td>' + (VL ? '<td></td>' : '') + '<td></td><td class="r"><b>' + brl(C.custo_mes) + '</b></td></tr></tbody></table></div>' +
+        (VL ? '<p class="nota-fonte"><b>Valor na lei:</b> ' + LEI.fonte + '. O Secretário não está nessa tabela: o valor do cargo vem de outra lei. Onde o valor pago é maior que o da lei, a diferença é a mesma para todos os cargos (8,87%), o que indica um reajuste geral posterior à lei; se houver lei de reajuste, ela explica a diferença.</p>' : '') +
+        (LEI && LEI.estudo_impacto ? (function (E) {
+          var certo = 0, linhas = E.linhas.map(function (x) {
+            var c = x.valor ? x.valor * x.qtd : x.total_na_lei; certo += c;
+            var erro = Math.abs(c - x.total_na_lei) > 1;
+            return '<tr><td>' + x.cargo + '</td><td class="r">' + (x.valor ? brl(x.valor) : '—') + '</td><td class="r">' + x.qtd + '</td><td class="r' + (erro ? ' cel-alerta' : '') + '">' + brl(x.total_na_lei) + '</td><td class="r">' + brl(c) + '</td></tr>';
+          }).join('');
+          return '<div class="explica"><b>As contas do estudo de impacto não fecham.</b> Toda lei que cria despesa com pessoal precisa de um estudo de impacto (Lei de Responsabilidade Fiscal, art. 16). No da Lei 5.448/2024 (Anexo VIII), três linhas não batem com valor × quantidade. O total mensal informado foi ' + brl(E.total_na_lei) + '; refazendo a conta com os próprios valores e quantidades do anexo, dá ' + brl(certo) + ', ou seja, <b>' + brl(certo - E.total_na_lei) + ' por mês a mais</b> do que o estudo apresentou à Câmara.' +
+            '<div class="tabela-box"><table class="tabela"><thead><tr><th>Linha do Anexo VIII</th><th class="r">Valor</th><th class="r">Qtd.</th><th class="r">Total na lei</th><th class="r">Valor × qtd.</th></tr></thead><tbody>' + linhas + '</tbody></table></div></div>';
+        })(LEI.estudo_impacto) : '') +
         '<p class="nota-fonte">Valor bruto que o órgão publica para cada pessoa no mês (' + lbl(R.competencia) + '), agrupado por cargo: não mostramos nomes. ' +
         (org === 'saae' ? 'No SAAE o valor publicado muda de um mês para outro, porque inclui adicionais, horas extras, férias e atrasados. ' : '') +
         'Por ano, isso dá cerca de <b>' + mil(C.custo_mes * 13) + '</b> (12 salários + 13º), sem encargos.' + fonte + '</p>';

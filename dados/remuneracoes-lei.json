@@ -1,0 +1,25 @@
+{
+ "prefeitura": {
+  "fonte": "Lei Municipal 5.448, de 27/12/2024 — Anexo VI (tabela de referência salarial dos cargos em comissão) e Anexo VIII (estudo de impacto)",
+  "valores": {
+   "Subsecretário": 5521.26,
+   "Chefe de Gabinete Vice-prefeito": 5521.26,
+   "Assessor de Controladoria": 5521.26,
+   "Diretor": 3723.40,
+   "Assessor de Secretário": 3395.91,
+   "Chefe Gabinete": 10800.00
+  },
+  "estudo_impacto": {
+   "linhas": [
+    {"cargo": "Chefe de Gabinete", "valor": 10800.00, "qtd": 1, "total_na_lei": 3101.29},
+    {"cargo": "Chefe de Gabinete do Vice", "valor": 5521.26, "qtd": 1, "total_na_lei": 5521.26},
+    {"cargo": "Subsecretário", "valor": 5521.26, "qtd": 19, "total_na_lei": 71776.38},
+    {"cargo": "Diretor", "valor": 3723.40, "qtd": 69, "total_na_lei": 89361.60},
+    {"cargo": "Assessor de Secretário", "valor": 3395.91, "qtd": 69, "total_na_lei": 234317.79},
+    {"cargo": "Assessor de Controladoria", "valor": 5521.26, "qtd": 1, "total_na_lei": 5521.26},
+    {"cargo": "Funções gratificadas e chefias (5 linhas)", "valor": null, "qtd": 92, "total_na_lei": 29500.00}
+   ],
+   "total_na_lei": 439099.58
+  }
+ }
+}
