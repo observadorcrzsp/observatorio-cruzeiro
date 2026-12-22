@@ -466,3 +466,4 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 @media(max-width:760px){.ng-rot{flex-basis:auto!important;width:fit-content}}
 .fc-detalhes{margin:6px 0 10px;padding-left:20px;font-size:14px}
 .fc-detalhes li{margin:4px 0}
+.card-foto.card-foto-cor{filter:none!important}
