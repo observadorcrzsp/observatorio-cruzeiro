@@ -4,11 +4,26 @@
   function lbl(m) { var p = m.split('-'); return MES[+p[1] - 1] + '/' + p[0].slice(2); }
   fetch('dados/comissionados.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
     var M = d.meses, ult = M[M.length - 1], ini = M[0];
+    var NOMES = { 'SECRETARIO': ['secretário', 'secretários'], 'PREFEITO': ['prefeito', 'prefeitos'], 'CHEFE GABINETE': ['chefe de gabinete', 'chefes de gabinete'], 'VICE PREFEITO': ['vice-prefeito', 'vice-prefeitos'] };
+    function politicos(o) {
+      return Object.keys(o || {}).map(function (k) { var n = NOMES[k]; return o[k] + ' ' + (n ? n[o[k] === 1 ? 0 : 1] : k.toLowerCase()); }).join(', ');
+    }
     var dez24 = M.filter(function (x) { return x.m === '2024-12'; })[0];
     $('#kpis-com').innerHTML =
       '<div class="kpi kpi-atencao"><b>' + ult.comissionados + '</b><span>comissionados em ' + lbl(ult.m) + '</span><small>eram ' + ini.comissionados + ' em ' + lbl(ini.m) + ' (+' + Math.round((ult.comissionados / ini.comissionados - 1) * 100) + '%)</small></div>' +
       '<div class="kpi"><b>' + ult.servidores.toLocaleString('pt-BR') + '</b><span>servidores ativos no total</span><small>eram ' + ini.servidores.toLocaleString('pt-BR') + ' em ' + lbl(ini.m) + ' (+' + Math.round((ult.servidores / ini.servidores - 1) * 100) + '%)</small></div>' +
-      '<div class="kpi"><b>' + (dez24 ? '+' + (ult.comissionados - dez24.comissionados) : '') + '</b><span>desde a nova estrutura</span><small>Lei 5.448, de dezembro de 2024</small></div>';
+      '<div class="kpi"><b>' + (dez24 ? '+' + (ult.comissionados - dez24.comissionados) : '') + '</b><span>desde a nova estrutura</span><small>Lei 5.448, de dezembro de 2024</small></div>' +
+      (ult.agentes_politicos != null ? '<div class="kpi"><b>' + ult.agentes_politicos + '</b><span>agentes políticos em ' + lbl(ult.m) + '</span><small>' + politicos(d.atual_agentes_politicos) + '; eram ' + ini.agentes_politicos + ' em ' + lbl(ini.m) + '. Contados à parte dos comissionados</small></div>' : '');
+    var brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    var pct = function (v) { return v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '%'; };
+    if (ult.gasto != null && ult.folha) {
+      $('#kpis-com-folha').innerHTML =
+        '<div class="kpi kpi-atencao"><b>' + brl.format(ult.gasto) + '</b><span>pagos a comissionados em ' + lbl(ult.m) + '</span><small>valor bruto, antes dos descontos' + (ini.gasto != null ? '; eram ' + brl.format(ini.gasto) + ' em ' + lbl(ini.m) : '') + '</small></div>' +
+        '<div class="kpi"><b>' + pct(ult.pct_folha) + '</b><span>da folha de pagamento</span><small>a folha de ' + lbl(ult.m) + ' somou ' + brl.format(ult.folha) + (ini.pct_folha != null ? '; em ' + lbl(ini.m) + ' eram ' + pct(ini.pct_folha) : '') + '</small></div>' +
+        '<div class="kpi"><b>' + pct(ult.pct_servidores) + '</b><span>dos servidores ativos</span><small>' + ult.comissionados + ' de ' + ult.servidores.toLocaleString('pt-BR') + (ini.pct_servidores != null ? '; em ' + lbl(ini.m) + ' eram ' + pct(ini.pct_servidores) : '') + '</small></div>' +
+        '<div class="kpi"><b>' + brl.format(ult.horas_extras) + '</b><span>em horas extras para comissionados</span><small>no mesmo mês, a Prefeitura toda pagou ' + brl.format(ult.horas_extras_folha) + ' em horas extras e jornada adicional</small></div>' +
+        (ult.gasto_agentes_politicos != null ? '<div class="kpi"><b>' + brl.format(ult.gasto_agentes_politicos) + '</b><span>pagos a agentes políticos em ' + lbl(ult.m) + '</span><small>' + ult.agentes_politicos + ' pessoas, fora da conta dos comissionados; ' + pct(100 * ult.gasto_agentes_politicos / ult.folha) + ' da folha</small></div>' : '');
+    } else { $('#bloco-com-folha').hidden = true; }
     var W = 480, H = 230, pl = 30, pb = 26, pt = 10, max = 200;
     var x = function (i) { return pl + i * (W - pl - 8) / (M.length - 1); };
     var y = function (v) { return pt + (H - pt - pb) * (1 - v / max); };
@@ -18,8 +33,10 @@
     M.forEach(function (p, i) { if (p.m.slice(5) === '01') g += '<text x="' + x(i) + '" y="' + (H - 6) + '" font-size="13" fill="#6B6660" text-anchor="middle">' + p.m.slice(0, 4) + '</text>'; });
     var pts = M.map(function (p, i) { return '<circle cx="' + x(i) + '" cy="' + y(p.comissionados) + '" r="7" fill="transparent"><title>' + lbl(p.m) + ': ' + p.comissionados + ' comissionados</title></circle>'; }).join('');
     $('#graf-com').innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" role="img" aria-label="Comissionados por mês, de ' + ini.comissionados + ' a ' + ult.comissionados + '">' + g +
+      (ult.agentes_politicos != null ? '<path d="' + M.map(function (p, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(p.agentes_politicos || 0).toFixed(1); }).join('') + '" fill="none" stroke="#6B6660" stroke-width="2" stroke-dasharray="5 4"/>' +
+        '<text x="' + (x(M.length - 1) - 4) + '" y="' + (y(ult.agentes_politicos) - 8) + '" text-anchor="end" font-size="12" font-weight="700" fill="#6B6660">' + ult.agentes_politicos + ' agentes políticos</text>' : '') +
       '<path d="' + path + '" fill="none" stroke="#C2560C" stroke-width="2.5"/>' + pts +
-      '<text x="' + (x(M.length - 1) - 4) + '" y="' + (y(ult.comissionados) - 8) + '" text-anchor="end" font-size="12" font-weight="700" fill="#1A1A1A">' + ult.comissionados + '</text></svg>';
+      '<text x="' + (x(M.length - 1) - 4) + '" y="' + (y(ult.comissionados) - 8) + '" text-anchor="end" font-size="12" font-weight="700" fill="#1A1A1A">' + ult.comissionados + (ult.agentes_politicos != null ? ' comissionados' : '') + '</text></svg>';
 
     if (d.fg) {
       var nf = function (v) { return 'R$ ' + (v / 1e6 >= 1 ? (v / 1e6).toFixed(2).replace('.', ',') + ' mi' : Math.round(v / 1e3) + ' mil'); };

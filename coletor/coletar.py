@@ -806,6 +806,12 @@ def main():
             print(f"ERRO pessoal da educação: {e}", file=sys.stderr)
         try:
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import comissionados
+            comissionados.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO comissionados: {e}", file=sys.stderr)
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import controle_mp
             controle_mp.main()
         except Exception as e:  # noqa: BLE001
