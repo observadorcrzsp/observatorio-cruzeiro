@@ -16,8 +16,8 @@
   var hoje = new Date().toISOString().slice(0, 10);
 
   Promise.all([j('dados/saae-historico.json'), j('dados/saae-obras.json'), j('dados/saae-pessoal.json').catch(function () { return null; }),
-    j('dados/saae-anos.json').catch(function () { return null; })]).then(function (R) {
-    var H = R[0], O = R[1], P = R[2], IDX = R[3];
+    j('dados/saae-anos.json').catch(function () { return null; }), j('dados/saae-divida.json').catch(function () { return { anos: [] }; })]).then(function (R) {
+    var H = R[0], O = R[1], P = R[2], IDX = R[3], DIV = {}; R[4].anos.forEach(function (x) { DIV[x.ano] = x; });
     var cur = H[H.length - 1];
     var pagoObras = O.reduce(function (s, o) { return s + o.partes.reduce(function (t, p) { return t + (p.pago_total || 0); }, 0); }, 0);
 
@@ -80,11 +80,17 @@
       });
       s += '<text x="' + (pl + i * gw + gw / 2) + '" y="' + (Ht - 8) + '" text-anchor="middle" font-size="13" fill="#4A4A4A">' + a.ano + (a.ate_mes < 12 ? '*' : '') + '</text>';
     });
+    var pts = H.map(function (a, i) { return DIV[a.ano] ? [pl + i * gw + gw / 2, y(DIV[a.ano].valor), a.ano, DIV[a.ano].valor] : null; }).filter(Boolean);
+    if (pts.length) {
+      s += '<polyline points="' + pts.map(function (p) { return p[0] + ',' + p[1]; }).join(' ') + '" fill="none" stroke="#f47230" stroke-width="2.5"/>';
+      pts.forEach(function (p) { s += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="5" fill="#f47230" stroke="#fff" stroke-width="2"><title>' + p[2] + ': dívida de curto prazo ' + mi(p[3]) + '</title></circle>'; });
+      var lp = pts[pts.length - 1]; s += '<text x="' + (lp[0] + 8) + '" y="' + (lp[1] - 8) + '" font-size="13" font-weight="700" fill="#b4531d" stroke="#fff" stroke-width="4" paint-order="stroke">' + mi(lp[3]) + '</text>';
+    }
     $('#graf-saae').innerHTML = '<svg viewBox="0 0 ' + W + ' ' + Ht + '" width="100%" role="img" aria-label="Arrecadado e gasto pelo SAAE por ano. Valores na tabela abaixo.">' + s + '</svg>' +
       (cur.ate_mes < 12 ? '<p class="nota-mini">* ' + cur.ano + ': até ' + MESES[cur.ate_mes - 1] + '.</p>' : '');
     $('#tab-saae-anos').innerHTML = H.slice().reverse().map(function (a) {
       var r = (a.arrecadado || 0) - a.gasto, fechado = a.ate_mes === 12;
-      return '<tr><td><b>' + a.ano + '</b>' + (fechado ? '' : '<br><small>até ' + MESES[a.ate_mes - 1] + '</small>') + '</td><td class="r">' + (a.arrecadado ? mi(a.arrecadado) : '—') + '</td><td class="r">' + mi(a.gasto) + '</td><td class="r ' + (a.arrecadado && r < 0 ? 'cel-alerta' : '') + '">' + (a.arrecadado ? (r < 0 ? '−' : '+') + mi(Math.abs(r)) : '—') + '</td></tr>';
+      return '<tr><td><b>' + a.ano + '</b>' + (fechado ? '' : '<br><small>até ' + MESES[a.ate_mes - 1] + '</small>') + '</td><td class="r">' + (a.arrecadado ? mi(a.arrecadado) : '—') + '</td><td class="r">' + mi(a.gasto) + '</td><td class="r">' + (DIV[a.ano] ? '<a href="' + DIV[a.ano].pdf + '" rel="noopener">' + mi(DIV[a.ano].valor) + '</a>' : '—') + '</td><td class="r ' + (a.arrecadado && r < 0 ? 'cel-alerta' : '') + '">' + (a.arrecadado ? (r < 0 ? '−' : '+') + mi(Math.abs(r)) : '—') + '</td></tr>';
     }).join('');
 
     // Seletor de ano (topo): vale para resumo, destino, funcionários, fornecedores e contratos

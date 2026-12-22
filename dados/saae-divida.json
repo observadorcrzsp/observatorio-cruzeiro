@@ -1,0 +1,45 @@
+{
+ "fonte": "TCE-SP, relatórios de instrução das contas do SAAE (item GF52 – Dívida de Curto Prazo), saldo no fim de cada ano",
+ "anos": [
+  {
+   "ano": 2018,
+   "valor": 4250216.52,
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/5797670.pdf"
+  },
+  {
+   "ano": 2019,
+   "valor": 4985169.71,
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/7282340.pdf"
+  },
+  {
+   "ano": 2020,
+   "valor": 5054470.85,
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/9581144.pdf"
+  },
+  {
+   "ano": 2021,
+   "valor": 5435296.72,
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/11203112.pdf"
+  },
+  {
+   "ano": 2022,
+   "valor": 7363712.07,
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/12971901.pdf"
+  },
+  {
+   "ano": 2023,
+   "valor": 8107820.1,
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/15554750.pdf"
+  },
+  {
+   "ano": 2024,
+   "valor": 9878876.19,
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/16598992.pdf"
+  },
+  {
+   "ano": 2025,
+   "valor": 10902533.34,
+   "pdf": "https://audesp.tce.sp.gov.br/instrucoes/18878988.pdf"
+  }
+ ]
+}
