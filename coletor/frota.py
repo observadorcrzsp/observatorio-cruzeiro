@@ -92,15 +92,24 @@ def gastos(pasta, anterior):
     for ano in anos:
         tot = defaultdict(lambda: defaultdict(float))
         forn = defaultdict(lambda: defaultdict(float))
+        mensal = defaultdict(lambda: [0.0] * 12)
         ate = 0
         with open(os.path.join(pasta, f"despesas-cruzeiro-{ano}.csv"), encoding="latin-1", newline="") as fh:
             for x in csv.DictReader(fh, delimiter=";"):
-                if x.get("tp_despesa") != "Valor Pago":
-                    continue
+                tp = x.get("tp_despesa")
                 org = ORGAOS.get((x.get("ds_orgao") or "").strip())
-                if not org:
+                if not org or tp not in ("Valor Pago", "Valor Liquidado"):
                     continue
                 el = (x.get("ds_elemento") or "").strip()
+                if tp == "Valor Liquidado":
+                    if el.startswith("33903001"):
+                        try:
+                            mes = int(x.get("mes_referencia") or 0)
+                        except ValueError:
+                            mes = 0
+                        if 1 <= mes <= 12:
+                            mensal[org][mes - 1] += num(x.get("vl_despesa"))
+                    continue
                 h = (x.get("historico_despesa") or "").upper()
                 for chave, _, f in CATEG:
                     if f(el, h):
@@ -118,7 +127,11 @@ def gastos(pasta, anterior):
             continue
         res[ano] = {"ate_mes": ate, "orgaos": {o: {c: round(v, 2) for c, v in d.items()} for o, d in tot.items()},
                     "fornecedores": {f"{o}|{c}": [[n, round(v, 2)] for n, v in sorted(d.items(), key=lambda t: -t[1])[:5]]
-                                     for (o, c), d in forn.items()}}
+                                     for (o, c), d in forn.items()},
+                    # combustível: todos os postos (para o ranking de todos os anos) e o liquidado mês a mês
+                    "postos": {o: [[n, round(v, 2)] for n, v in sorted(forn[(o, "combustivel")].items(), key=lambda t: -t[1])]
+                               for o in tot if forn.get((o, "combustivel"))},
+                    "combustivel_mensal": {o: [round(v, 2) for v in m] for o, m in mensal.items()}}
     return {str(k): res[k] for k in sorted(res)}
 
 

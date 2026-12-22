@@ -1725,6 +1725,98 @@
       4500.0
      ]
     ]
+   },
+   "postos": {
+    "camara": [
+     [
+      "F.J.M. BORGES & CIA. LTDA. - POSTO QUATRO",
+      7510.46
+     ],
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      5054.6
+     ],
+     [
+      "M.J.R. COMÉRCIO DE COMBUSTÍVEIS LTDA - POSTO SETE",
+      230.0
+     ]
+    ],
+    "prefeitura": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      647365.36
+     ],
+     [
+      "MARCIO THIMOTEO ZANIN ME",
+      2213.0
+     ],
+     [
+      "MJR COMERCIO DE COMBUSTIVEIS LTDA.",
+      397.16
+     ]
+    ],
+    "saae": [
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      59147.49
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      25811.82
+     ],
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      14985.18
+     ],
+     [
+      "MJR COMÉRCIO DE COMBUSTÍVEIS LTDA.",
+      495.0
+     ]
+    ]
+   },
+   "combustivel_mensal": {
+    "camara": [
+     0.0,
+     1305.01,
+     1381.54,
+     1651.99,
+     946.06,
+     1879.21,
+     0.0,
+     671.01,
+     1113.17,
+     1049.02,
+     1038.88,
+     1759.17
+    ],
+    "prefeitura": [
+     12676.98,
+     25927.52,
+     76156.1,
+     64589.88,
+     93865.15,
+     94663.12,
+     79434.47,
+     95211.44,
+     46970.25,
+     127169.84,
+     62807.06,
+     68675.73
+    ],
+    "saae": [
+     0.0,
+     3177.54,
+     7914.11,
+     8704.55,
+     12055.18,
+     11616.45,
+     8376.54,
+     9952.6,
+     6316.92,
+     14308.26,
+     10624.42,
+     11528.62
+    ]
    }
   },
   "2018": {
@@ -1938,6 +2030,94 @@
       "CHEMARAUTO VEÍCULOS LTDA.",
       90.0
      ]
+    ]
+   },
+   "postos": {
+    "saae": [
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      41432.3
+     ],
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      41066.92
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      22285.97
+     ]
+    ],
+    "prefeitura": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      837518.84
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      38444.8
+     ],
+     [
+      "AB2F COMERCIO E SERVIÇOS LTDA",
+      11800.0
+     ],
+     [
+      "MARCIO THIMOTEO ZANIN ME",
+      3314.0
+     ]
+    ],
+    "camara": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      7248.37
+     ],
+     [
+      "F.J.M. BORGES & CIA. LTDA. - POSTO QUATRO",
+      4512.53
+     ]
+    ]
+   },
+   "combustivel_mensal": {
+    "saae": [
+     4726.11,
+     6783.49,
+     5077.06,
+     7186.85,
+     6060.64,
+     13660.18,
+     10998.8,
+     11659.3,
+     11590.56,
+     10844.8,
+     11709.53,
+     7222.87
+    ],
+    "prefeitura": [
+     11941.19,
+     71624.7,
+     68658.29,
+     78021.37,
+     103712.58,
+     108194.07,
+     105061.91,
+     135044.75,
+     49381.79,
+     143838.38,
+     69386.19,
+     110676.61
+    ],
+    "camara": [
+     0.0,
+     189.1,
+     1041.44,
+     1861.43,
+     1420.56,
+     1316.26,
+     758.9,
+     1065.48,
+     1105.49,
+     693.16,
+     978.0,
+     1331.08
     ]
    }
   },
@@ -2168,6 +2348,106 @@
       1470.24
      ]
     ]
+   },
+   "postos": {
+    "saae": [
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      68630.97
+     ],
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      35779.81
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      32719.55
+     ],
+     [
+      "AUTO POSTO ESQUINA 3 LTDA.",
+      1470.24
+     ]
+    ],
+    "prefeitura": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      657834.2
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      312457.08
+     ],
+     [
+      "JADE AZ COMERCIAL DE ALIMENTOS LTDA -EPP",
+      18440.0
+     ],
+     [
+      "UNIMAQUINAS FERRAMENTAS E EQUIPAMENTOS EIRELI",
+      2425.0
+     ],
+     [
+      "RICAR LUBE COMERCIO DE PEÇASS EIRELLI",
+      1736.3
+     ],
+     [
+      "MANDELA SOLUÇÕES LTDA - ME",
+      1044.15
+     ],
+     [
+      "CASA DE CARNE ITAJUBA LTDA -EPP",
+      668.0
+     ]
+    ],
+    "camara": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      9815.02
+     ]
+    ]
+   },
+   "combustivel_mensal": {
+    "prefeitura": [
+     12454.33,
+     133761.59,
+     87882.26,
+     89371.39,
+     101263.43,
+     98614.67,
+     121447.92,
+     119565.22,
+     105768.31,
+     82814.37,
+     114123.7,
+     110178.26
+    ],
+    "camara": [
+     0.0,
+     414.72,
+     663.61,
+     571.93,
+     1398.77,
+     954.86,
+     1064.5,
+     187.11,
+     955.89,
+     479.91,
+     1764.63,
+     1359.09
+    ],
+    "saae": [
+     0.0,
+     0.0,
+     0.0,
+     9721.04,
+     19152.06,
+     12435.38,
+     15100.08,
+     14895.44,
+     14745.55,
+     11503.07,
+     24607.94,
+     16440.01
+    ]
    }
   },
   "2020": {
@@ -2377,6 +2657,98 @@
       "ANDERSSON APARECIDO GALVÃO DA SILVA",
       385.0
      ]
+    ]
+   },
+   "postos": {
+    "saae": [
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      60277.72
+     ],
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      11051.29
+     ],
+     [
+      "AUTO POSTO ESQUINA 3 LTDA.",
+      1993.0
+     ]
+    ],
+    "camara": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      3208.83
+     ]
+    ],
+    "prefeitura": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      497669.39
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      419507.1
+     ],
+     [
+      "IBG - INDUSTRIA BRASILEIRA DE GASES LTDA",
+      71880.0
+     ],
+     [
+      "UNIMAQUINAS FERRAMENTAS E EQUIPAMENTOS EIRELI",
+      12448.0
+     ],
+     [
+      "MARIA CRISTINA PERAZZA TAMBORRINO IMPORTAÇÃO E EXPORTAÇÃO EPP",
+      4346.0
+     ],
+     [
+      "PATRICIA CAMPOS COSTA E SILVA",
+      321.6
+     ]
+    ]
+   },
+   "combustivel_mensal": {
+    "prefeitura": [
+     23583.6,
+     206665.64,
+     92780.0,
+     73012.31,
+     39280.39,
+     73271.23,
+     81024.12,
+     82644.3,
+     80404.09,
+     95568.84,
+     110232.69,
+     76099.63
+    ],
+    "saae": [
+     1993.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     11051.29,
+     14745.41,
+     12073.18,
+     11080.03,
+     9655.93,
+     12723.17
+    ],
+    "camara": [
+     0.0,
+     213.53,
+     1143.4,
+     0.0,
+     0.0,
+     109.31,
+     195.77,
+     358.43,
+     213.22,
+     409.19,
+     171.21,
+     394.77
     ]
    }
   },
@@ -2594,6 +2966,110 @@
       "AMAZONIA AMBIENTAL - CONSERVACAO, SERVICOS E CONSTRUCOES EIRELI",
       19760.0
      ]
+    ]
+   },
+   "postos": {
+    "saae": [
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      94055.99
+     ],
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      56479.99
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      34947.71
+     ]
+    ],
+    "prefeitura": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      619619.73
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      613556.76
+     ],
+     [
+      "UNIÃO INDUSTRIA E COMERCIO DE EMBALAGENS LTDA",
+      25675.0
+     ],
+     [
+      "LILIAN SOARES DOS SANTOS OLIVEIRA",
+      20027.21
+     ],
+     [
+      "UNIMAQUINAS FERRAMENTAS E EQUIPAMENTOS EIRELI",
+      18201.0
+     ],
+     [
+      "RICARDO JULIANO FRANK ROSA - ME",
+      16060.0
+     ],
+     [
+      "L&L OFICINA E AUTO CENTER LTDA - ME",
+      3172.58
+     ],
+     [
+      "SUZUPAPER COMÉRCIO DE PAPELARIA LTDA EPP",
+      3115.22
+     ],
+     [
+      "CASA DE CARNE ITAJUBA LTDA -EPP",
+      848.4
+     ]
+    ],
+    "camara": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      8929.26
+     ]
+    ]
+   },
+   "combustivel_mensal": {
+    "prefeitura": [
+     70773.87,
+     105081.61,
+     68579.56,
+     112713.1,
+     121081.84,
+     153981.67,
+     113727.84,
+     142515.87,
+     161624.58,
+     143149.27,
+     108270.53,
+     82974.45
+    ],
+    "saae": [
+     11318.55,
+     17409.98,
+     11672.82,
+     14758.9,
+     8323.69,
+     20147.33,
+     15719.97,
+     15059.62,
+     19305.49,
+     21224.05,
+     12188.92,
+     19392.35
+    ],
+    "camara": [
+     0.0,
+     221.75,
+     984.7,
+     738.95,
+     486.49,
+     601.32,
+     413.2,
+     773.74,
+     606.12,
+     617.33,
+     1237.43,
+     2248.23
     ]
    }
   },
@@ -2832,6 +3308,114 @@
       105700.0
      ]
     ]
+   },
+   "postos": {
+    "saae": [
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      82872.83
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      57389.32
+     ],
+     [
+      "AUTO POSTO ESQUINA 3 LTDA.",
+      44347.37
+     ],
+     [
+      "F.J.M. BORGES & CIA LTDA.",
+      31441.09
+     ]
+    ],
+    "prefeitura": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      1625550.36
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      239823.89
+     ],
+     [
+      "RICARDO JULIANO FRANK ROSA - ME",
+      12283.8
+     ],
+     [
+      "SUN MILLENIUM MAQUINAS E EQUIPAMENTOS EIRELI",
+      10959.0
+     ],
+     [
+      "LOMBARDI LUBRIFICANTES LTDA",
+      2100.0
+     ],
+     [
+      "RODRIGO MARTINEZ TARELHO",
+      1802.1
+     ],
+     [
+      "CARLOS EDUARDO DIAS",
+      1800.0
+     ],
+     [
+      "ROSELI APARECIDA FONSECA NOGUEIRA",
+      961.39
+     ],
+     [
+      "UNIMAQUINAS FERRAMENTAS E EQUIPAMENTOS EIRELI",
+      435.0
+     ]
+    ],
+    "camara": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      11225.3
+     ]
+    ]
+   },
+   "combustivel_mensal": {
+    "prefeitura": [
+     126633.96,
+     122033.65,
+     211431.55,
+     160184.53,
+     240332.48,
+     236787.88,
+     181251.63,
+     190505.82,
+     240678.66,
+     202247.2,
+     144146.98,
+     162868.66
+    ],
+    "saae": [
+     13668.77,
+     16346.41,
+     17627.9,
+     21540.23,
+     16279.99,
+     9742.51,
+     20650.04,
+     26889.59,
+     21598.31,
+     19882.37,
+     16932.67,
+     14891.82
+    ],
+    "camara": [
+     0.0,
+     298.43,
+     821.2,
+     1192.65,
+     1769.29,
+     1113.44,
+     2244.78,
+     0.0,
+     1234.84,
+     554.37,
+     563.86,
+     1432.44
+    ]
    }
   },
   "2023": {
@@ -3054,6 +3638,106 @@
       "PROTEX MULTISERVICOS E SANEAMENTO LTDA",
       20974.8
      ]
+    ]
+   },
+   "postos": {
+    "saae": [
+     [
+      "AUTO POSTO ESQUINA 3 LTDA.",
+      144305.9
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      62438.52
+     ],
+     [
+      "AUTO POSTO LIDER CRUZEIRO LTDA.",
+      38118.09
+     ]
+    ],
+    "camara": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      17786.6
+     ]
+    ],
+    "prefeitura": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      888336.28
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      656443.37
+     ],
+     [
+      "AUTO POSTO ESQUINA 3 LTDA",
+      74868.26
+     ],
+     [
+      "PIRACAIA COMERCIO DE PRODUTOS ELETRO ELETRONICOS LTDA",
+      24704.17
+     ],
+     [
+      "J.MARANGONI COMERCIAL IMPORTAÇÃO E EXPORTAÇÃO LTDA - EPP",
+      10890.0
+     ],
+     [
+      "UNIMAQUINAS FERRAMENTAS E EQUIPAMENTOS EIRELI",
+      2175.0
+     ],
+     [
+      "JAVERT ANTONIO DA EIRELI",
+      2050.0
+     ],
+     [
+      "Engemaq Componentes para Tratores LTDA",
+      1449.6
+     ]
+    ]
+   },
+   "combustivel_mensal": {
+    "prefeitura": [
+     68940.55,
+     118656.83,
+     129870.12,
+     197531.06,
+     194712.1,
+     154324.29,
+     187439.96,
+     178129.45,
+     201797.97,
+     199515.04,
+     190354.28,
+     147062.29
+    ],
+    "camara": [
+     293.7,
+     700.17,
+     1554.53,
+     1742.47,
+     1174.44,
+     1275.95,
+     1384.93,
+     1468.77,
+     0.0,
+     1954.36,
+     2398.6,
+     3838.68
+    ],
+    "saae": [
+     19404.24,
+     18633.85,
+     23213.15,
+     22752.35,
+     11446.36,
+     17552.9,
+     21968.58,
+     19433.34,
+     24998.33,
+     22929.81,
+     19719.22,
+     22810.38
     ]
    }
   },
@@ -3288,6 +3972,86 @@
       3301.1
      ]
     ]
+   },
+   "postos": {
+    "prefeitura": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      1173217.99
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      814512.3
+     ],
+     [
+      "PIRACAIA COMERCIO DE PRODUTOS ELETRO ELETRONICOS LTDA",
+      19132.43
+     ]
+    ],
+    "camara": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      24683.97
+     ]
+    ],
+    "saae": [
+     [
+      "AUTO POSTO ESQUINA 3 LTDA.",
+      196500.11
+     ],
+     [
+      "AUTO POSTO VILA RICA SAO CRISTOVAO LTDA",
+      25328.94
+     ],
+     [
+      "B. T. LUBRIFICANTES LTDA.",
+      12842.76
+     ]
+    ]
+   },
+   "combustivel_mensal": {
+    "prefeitura": [
+     100027.63,
+     209357.48,
+     157056.34,
+     208972.87,
+     211604.72,
+     220955.07,
+     200411.1,
+     208258.5,
+     183963.95,
+     212189.65,
+     159858.82,
+     129101.43
+    ],
+    "camara": [
+     2319.83,
+     993.55,
+     820.23,
+     2355.17,
+     2482.89,
+     2944.1,
+     1429.82,
+     1855.21,
+     2138.36,
+     2085.17,
+     2221.68,
+     3037.96
+    ],
+    "saae": [
+     16907.84,
+     16778.86,
+     20852.31,
+     35935.79,
+     16392.79,
+     14310.75,
+     21428.94,
+     21538.42,
+     17893.06,
+     18827.71,
+     17738.6,
+     16066.74
+    ]
    }
   },
   "2025": {
@@ -3497,6 +4261,82 @@
       198000.0
      ]
     ]
+   },
+   "postos": {
+    "prefeitura": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      692646.68
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      603244.72
+     ]
+    ],
+    "camara": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      32633.61
+     ]
+    ],
+    "saae": [
+     [
+      "AUTO POSTO ESQUINA 3 LTDA",
+      246164.23
+     ],
+     [
+      "OESTE PAULISTA PECAS AUTOMOTIVAS EIRELII -me",
+      5000.0
+     ],
+     [
+      "WEST PARTS PECAS E LUBRIFICANTES EIRELI",
+      3464.0
+     ]
+    ]
+   },
+   "combustivel_mensal": {
+    "camara": [
+     3348.95,
+     2059.34,
+     3882.79,
+     1979.78,
+     2329.03,
+     2854.27,
+     1914.93,
+     2668.89,
+     3367.38,
+     2632.02,
+     1861.92,
+     3734.31
+    ],
+    "saae": [
+     17480.23,
+     22935.48,
+     18064.29,
+     26301.2,
+     11149.96,
+     17077.56,
+     20037.83,
+     20355.99,
+     21546.6,
+     23417.18,
+     29883.47,
+     26378.44
+    ],
+    "prefeitura": [
+     0.0,
+     93210.58,
+     133162.72,
+     133332.26,
+     139182.55,
+     140821.12,
+     164258.51,
+     153276.24,
+     150124.91,
+     107759.5,
+     140033.48,
+     105036.61
+    ]
    }
   },
   "2026": {
@@ -3692,6 +4532,86 @@
       "RECREIO B. H. VEICULOS S.A.",
       103800.0
      ]
+    ]
+   },
+   "postos": {
+    "camara": [
+     [
+      "AUTO POSTO VILA RICA - SAO CRISTOVAO.",
+      24282.03
+     ]
+    ],
+    "saae": [
+     [
+      "AUTO POSTO ESQUINA 3 LTDA",
+      265774.04
+     ],
+     [
+      "F9 PARTS COMERCIO ATACADISTA DE PECAS E ACESSORIOS PARA VEICULOS AUTOMOTORES LTDA",
+      1013.3
+     ]
+    ],
+    "prefeitura": [
+     [
+      "AUTO POSTO VILA RICA SÃO CRISTOVÃO LTDA",
+      494892.49
+     ],
+     [
+      "F.J.M BORGES $ CIA. LTDA.",
+      431211.3
+     ],
+     [
+      "JESSICA FARIA LINO ABDALA ME",
+      72934.59
+     ],
+     [
+      "NELIANE APARECIDA NASCIMENTO A. L. BARBETA",
+      2986.2
+     ]
+    ]
+   },
+   "combustivel_mensal": {
+    "prefeitura": [
+     0.0,
+     84001.74,
+     39108.63,
+     137748.37,
+     179876.72,
+     169685.36,
+     153671.15,
+     188519.92,
+     117858.16,
+     248056.89,
+     0.0,
+     0.0
+    ],
+    "camara": [
+     3263.82,
+     1011.71,
+     2395.77,
+     2546.1,
+     3263.23,
+     1967.69,
+     2453.57,
+     2992.74,
+     3227.64,
+     1159.76,
+     0.0,
+     0.0
+    ],
+    "saae": [
+     24063.54,
+     24869.77,
+     25748.94,
+     33298.85,
+     15369.03,
+     25099.51,
+     28892.91,
+     29557.36,
+     31718.9,
+     40294.53,
+     0.0,
+     0.0
     ]
    }
   }

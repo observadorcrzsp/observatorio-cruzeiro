@@ -23,6 +23,7 @@
       });
     });
     gastos();
+    combustivel();
     ambulancias();
     veiculos();
   });
@@ -61,6 +62,62 @@
       if (!l.length) return '';
       return '<div><h4><span class="leg-q" style="background:' + COR[c[0]] + '"></span>' + c[1] + '</h4><ol>' + l.map(function (f) { return '<li><span>' + esc(f[0]) + '</span><b>' + curto(f[1]) + '</b></li>'; }).join('') + '</ol></div>';
     }).join('') + '</div>';
+  }
+
+  // período de campanha (Lei 9.504/97, art. 36: propaganda a partir de 16/08; em 2020, adiada para 27/09 pela EC 107)
+  var CAMP = { 2018: [8, 10], 2020: [9, 11], 2022: [8, 10], 2024: [8, 10], 2026: [8, 10] };
+  var ELEI = { 2018: 'eleição geral (7/out)', 2020: 'eleição municipal (15/nov)', 2022: 'eleição geral (2/out)', 2024: 'eleição municipal (6/out)', 2026: 'eleição geral (4/out)' };
+  function camp(a, m) { var c = CAMP[a]; return c && m >= c[0] && m <= c[1]; }
+  function combustivel() {
+    var anos = Object.keys(D.gastos).sort().filter(function (a) { return D.gastos[a].combustivel_mensal && D.gastos[a].combustivel_mensal.prefeitura; });
+    var pts = [];
+    anos.forEach(function (a) {
+      var g = D.gastos[a], m = g.combustivel_mensal.prefeitura;
+      for (var i = 0; i < (g.ate_mes || 12); i++) pts.push({ a: +a, m: i + 1, v: m[i] || 0 });
+    });
+    var W = 1000, H = 260, pl = 54, pb = 28, pt = 18, n = pts.length;
+    var mx = Math.max.apply(null, pts.map(function (p) { return p.v; }));
+    var top = Math.ceil(mx / 50000) * 50000, bw = (W - pl - 8) / n;
+    var x = function (i) { return pl + i * bw; }, y = function (v) { return pt + (H - pt - pb) * (1 - v / top); };
+    var g = '';
+    pts.forEach(function (p, i) { if (camp(p.a, p.m)) g += '<rect x="' + x(i) + '" y="' + pt + '" width="' + bw + '" height="' + (H - pt - pb) + '" fill="#FBE3CF"/>'; });
+    for (var v = 0; v <= top; v += 50000) g += '<line x1="' + pl + '" x2="' + W + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="#E2DED9"/><text x="' + (pl - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end" font-size="12" fill="#6B6660">' + (v / 1000) + ' mil</text>';
+    pts.forEach(function (p, i) {
+      if (p.m === 1) g += '<line x1="' + x(i) + '" x2="' + x(i) + '" y1="' + pt + '" y2="' + (H - pb) + '" stroke="#D6D1CB" stroke-dasharray="2 3"/><text x="' + (x(i) + 3) + '" y="' + (H - 8) + '" font-size="12" fill="#6B6660">' + p.a + '</text>';
+      g += '<rect x="' + (x(i) + 1) + '" y="' + y(p.v) + '" width="' + Math.max(bw - 2, 1) + '" height="' + (H - pb - y(p.v)) + '" rx="1.5" fill="' + (camp(p.a, p.m) ? '#C2560C' : '#9A938C') + '"><title>' + MES[p.m] + '/' + p.a + ': ' + brl(p.v) + (camp(p.a, p.m) ? ' — campanha eleitoral' : '') + '</title></rect>';
+    });
+    $('#fr-linha').innerHTML = '<div class="graf-com"><svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" role="img" aria-label="Gasto mensal com combustível da Prefeitura, 2017 a 2026">' + g + '</svg></div>' +
+      '<p class="leg-linha"><span class="leg-q" style="background:#C2560C"></span>meses de campanha eleitoral <span class="leg-q" style="background:#9A938C;margin-left:14px"></span>demais meses</p>';
+    // seletor de ano
+    var sel = $('#fr-cano');
+    sel.innerHTML = anos.slice().reverse().map(function (a) { return '<option value="' + a + '">' + a + (ELEI[a] ? ' — ' + ELEI[a] : '') + '</option>'; }).join('');
+    sel.addEventListener('change', meses);
+    meses();
+    // ranking dos postos
+    var t = {};
+    anos.forEach(function (a) { (D.gastos[a].postos.prefeitura || []).forEach(function (f) { t[f[0]] = (t[f[0]] || 0) + f[1]; }); });
+    var R = Object.keys(t).map(function (k) { return [k, t[k]]; }).sort(function (a, b) { return b[1] - a[1]; });
+    var tot = R.reduce(function (s, r) { return s + r[1]; }, 0);
+    $('#fr-postos').innerHTML = '<div class="tabela-box"><table class="tabela"><thead><tr><th>#</th><th>Estabelecimento</th><th class="r">Pago ' + anos[0] + '–' + anos[anos.length - 1] + '</th><th class="r">% do total</th></tr></thead><tbody>' +
+      R.slice(0, 10).map(function (r, i) { return '<tr><td>' + (i + 1) + 'º</td><td>' + esc(r[0]) + '</td><td class="r">' + brl(r[1]) + '</td><td class="r">' + (r[1] / tot * 100).toFixed(1).replace('.', ',') + '%</td></tr>'; }).join('') +
+      '<tr><td></td><td><b>Total pago com combustível</b></td><td class="r"><b>' + brl(tot) + '</b></td><td></td></tr></tbody></table></div>';
+    $('#fr-nota-comb').innerHTML = 'Mês a mês: valor <b>liquidado</b> (quando a Prefeitura reconhece que recebeu o combustível), que fica mais perto do consumo do que a data do pagamento. Ranking: valor pago. Fonte: despesas da Prefeitura entregues ao TCE-SP, elemento "combustíveis e lubrificantes automotivos". Período de campanha: a propaganda eleitoral começa em 16 de agosto (Lei 9.504/1997, art. 36); em 2020 começou em 27 de setembro, com a eleição adiada para novembro (Emenda Constitucional 107/2020).';
+  }
+  function meses() {
+    var a = $('#fr-cano').value, g = D.gastos[a], m = g.combustivel_mensal.prefeitura, ate = g.ate_mes || 12;
+    var outros = Object.keys(D.gastos).filter(function (k) { return k !== a && !ELEI[k] && D.gastos[k].combustivel_mensal && D.gastos[k].combustivel_mensal.prefeitura && D.gastos[k].ate_mes === 12; });
+    var media = [];
+    for (var i = 0; i < 12; i++) media.push(outros.length ? outros.reduce(function (s, k) { return s + (D.gastos[k].combustivel_mensal.prefeitura[i] || 0); }, 0) / outros.length : 0);
+    var mx = Math.max.apply(null, m.concat(media)) || 1;
+    var h = '<div class="fr-meses">';
+    for (i = 0; i < 12; i++) {
+      var v = i < ate ? m[i] : null, c = camp(+a, i + 1);
+      h += '<div class="fm' + (c ? ' fm-camp' : '') + '"><div class="fm-col"><i class="fm-med" style="bottom:' + (media[i] / mx * 100).toFixed(1) + '%" title="Média dos anos sem eleição: ' + brl(media[i]) + '"></i>' + (v != null ? '<b style="height:' + (v / mx * 100).toFixed(1) + '%" title="' + MES[i + 1] + '/' + a + ': ' + brl(v) + '"></b>' : '') + '</div><span class="fm-v">' + (v != null ? curto(v) : '—') + '</span><span class="fm-m">' + MES[i + 1] + '</span></div>';
+    }
+    var tot = m.slice(0, ate).reduce(function (s, x) { return s + x; }, 0);
+    h += '</div><p class="leg-linha"><span class="leg-q" style="background:#C2560C"></span>meses de campanha <span class="leg-q" style="background:#9A938C;margin-left:14px"></span>demais meses <span class="fm-leg-med"></span>média do mesmo mês nos anos sem eleição (' + outros.sort().join(', ') + ')</p>' +
+      '<p class="nota-fonte">Total de ' + a + (ate < 12 ? ' (até ' + MES[ate] + ')' : '') + ': <b>' + brl(tot) + '</b>.</p>';
+    $('#fr-meses').innerHTML = h;
   }
 
   function ambulancias() {
