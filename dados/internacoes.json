@@ -27,7 +27,6 @@
      "partos": 942,
      "cirurgicas": 1100,
      "mortes_esperadas": 280.2,
-     "mortes_esperadas_sem_uti": 284.8,
      "idade_media": 42.2
     },
     "2087111": {
@@ -39,10 +38,9 @@
      "transf": 37,
      "60mais": 1175,
      "urg": 4960,
-     "partos": 1086,
+     "partos": 1085,
      "cirurgicas": 1466,
      "mortes_esperadas": 307.7,
-     "mortes_esperadas_sem_uti": 272.3,
      "idade_media": 37.8
     },
     "2081512": {
@@ -57,7 +55,6 @@
      "partos": 704,
      "cirurgicas": 1554,
      "mortes_esperadas": 362.5,
-     "mortes_esperadas_sem_uti": 334.4,
      "idade_media": 43.5
     },
     "2083051": {
@@ -69,10 +66,9 @@
      "transf": 57,
      "60mais": 863,
      "urg": 2942,
-     "partos": 684,
+     "partos": 671,
      "cirurgicas": 1487,
      "mortes_esperadas": 131.4,
-     "mortes_esperadas_sem_uti": 173.3,
      "idade_media": 37.8
     },
     "2081644": {
@@ -87,7 +83,6 @@
      "partos": 18,
      "cirurgicas": 234,
      "mortes_esperadas": 292.1,
-     "mortes_esperadas_sem_uti": 168.5,
      "idade_media": 59.4
     },
     "2024772": {
@@ -99,10 +94,9 @@
      "transf": 48,
      "60mais": 251,
      "urg": 1035,
-     "partos": 292,
+     "partos": 290,
      "cirurgicas": 191,
      "mortes_esperadas": 47.8,
-     "mortes_esperadas_sem_uti": 59.6,
      "idade_media": 37.1
     },
     "2079518": {
@@ -117,7 +111,6 @@
      "partos": 220,
      "cirurgicas": 290,
      "mortes_esperadas": 102.9,
-     "mortes_esperadas_sem_uti": 126.9,
      "idade_media": 47.8
     }
    },
@@ -147,270 +140,256 @@
    }
   },
   "2013": {
-   "meses": 12,
+   "meses": 11,
    "hospitais": {
     "2024691": {
-     "n": 4016,
-     "mortes": 336,
-     "dias": 19675.0,
-     "valor": 3165964.48,
-     "uti": 219,
-     "transf": 68,
-     "60mais": 1282,
-     "urg": 3728,
-     "partos": 891,
-     "cirurgicas": 765,
-     "mortes_esperadas": 259.3,
-     "mortes_esperadas_sem_uti": 257.5,
-     "idade_media": 42.1
+     "n": 3602,
+     "mortes": 290,
+     "dias": 17473.0,
+     "valor": 2779652.16,
+     "uti": 197,
+     "transf": 58,
+     "60mais": 1114,
+     "urg": 3326,
+     "partos": 815,
+     "cirurgicas": 703,
+     "mortes_esperadas": 226.2,
+     "idade_media": 41.6
     },
     "2087111": {
-     "n": 5017,
-     "mortes": 219,
-     "dias": 21273.0,
-     "valor": 4701413.53,
-     "uti": 370,
-     "transf": 30,
-     "60mais": 1236,
-     "urg": 4604,
-     "partos": 1107,
-     "cirurgicas": 1077,
-     "mortes_esperadas": 293.1,
-     "mortes_esperadas_sem_uti": 273.6,
-     "idade_media": 38.9
+     "n": 4590,
+     "mortes": 199,
+     "dias": 19533.0,
+     "valor": 4323980.7,
+     "uti": 336,
+     "transf": 26,
+     "60mais": 1126,
+     "urg": 4216,
+     "partos": 1015,
+     "cirurgicas": 973,
+     "mortes_esperadas": 266.9,
+     "idade_media": 38.8
     },
     "2081512": {
-     "n": 5187,
-     "mortes": 222,
-     "dias": 25589.0,
-     "valor": 5215576.64,
-     "uti": 519,
-     "transf": 79,
-     "60mais": 1565,
-     "urg": 4597,
-     "partos": 721,
-     "cirurgicas": 1641,
-     "mortes_esperadas": 351.1,
-     "mortes_esperadas_sem_uti": 315.1,
-     "idade_media": 44.2
+     "n": 4745,
+     "mortes": 209,
+     "dias": 23656.0,
+     "valor": 4807714.5,
+     "uti": 482,
+     "transf": 71,
+     "60mais": 1414,
+     "urg": 4224,
+     "partos": 677,
+     "cirurgicas": 1472,
+     "mortes_esperadas": 324.3,
+     "idade_media": 44.1
     },
     "2083051": {
-     "n": 4180,
-     "mortes": 166,
-     "dias": 11560.0,
-     "valor": 2663585.68,
+     "n": 3874,
+     "mortes": 156,
+     "dias": 10708.0,
+     "valor": 2487424.31,
      "uti": 0,
-     "transf": 60,
-     "60mais": 872,
-     "urg": 2892,
-     "partos": 724,
-     "cirurgicas": 1978,
-     "mortes_esperadas": 121.6,
-     "mortes_esperadas_sem_uti": 164.0,
-     "idade_media": 39.3
+     "transf": 52,
+     "60mais": 806,
+     "urg": 2662,
+     "partos": 671,
+     "cirurgicas": 1840,
+     "mortes_esperadas": 112.0,
+     "idade_media": 39.2
     },
     "2081644": {
-     "n": 1285,
-     "mortes": 142,
-     "dias": 6851.0,
-     "valor": 2246652.39,
-     "uti": 521,
+     "n": 1163,
+     "mortes": 128,
+     "dias": 6252.0,
+     "valor": 2013515.46,
+     "uti": 457,
      "transf": 4,
-     "60mais": 678,
-     "urg": 1157,
+     "60mais": 607,
+     "urg": 1050,
      "partos": 20,
-     "cirurgicas": 229,
-     "mortes_esperadas": 247.8,
-     "mortes_esperadas_sem_uti": 140.6,
-     "idade_media": 59.4
+     "cirurgicas": 207,
+     "mortes_esperadas": 219.4,
+     "idade_media": 59.2
     },
     "2024772": {
-     "n": 998,
-     "mortes": 44,
-     "dias": 3215.0,
-     "valor": 443038.05,
+     "n": 950,
+     "mortes": 39,
+     "dias": 3058.0,
+     "valor": 426728.58,
      "uti": 0,
-     "transf": 45,
-     "60mais": 243,
-     "urg": 898,
-     "partos": 232,
+     "transf": 39,
+     "60mais": 231,
+     "urg": 853,
+     "partos": 223,
      "cirurgicas": 86,
-     "mortes_esperadas": 48.7,
-     "mortes_esperadas_sem_uti": 59.6,
-     "idade_media": 38.9
+     "mortes_esperadas": 46.4,
+     "idade_media": 39.0
     },
     "2079518": {
-     "n": 1420,
-     "mortes": 73,
-     "dias": 5004.0,
-     "valor": 760571.27,
+     "n": 1308,
+     "mortes": 68,
+     "dias": 4578.0,
+     "valor": 698168.77,
      "uti": 0,
-     "transf": 83,
-     "60mais": 528,
-     "urg": 1259,
-     "partos": 209,
-     "cirurgicas": 237,
-     "mortes_esperadas": 93.3,
-     "mortes_esperadas_sem_uti": 114.6,
-     "idade_media": 48.2
+     "transf": 74,
+     "60mais": 487,
+     "urg": 1162,
+     "partos": 187,
+     "cirurgicas": 216,
+     "mortes_esperadas": 85.8,
+     "idade_media": 48.1
     }
    },
    "moradores_cruzeiro": {
-    "internacoes": 3756,
-    "em_cruzeiro": 3012,
+    "internacoes": 3382,
+    "em_cruzeiro": 2691,
     "por_cidade": {
-     "351340": 3012,
-     "355410": 404,
-     "355030": 113,
-     "351840": 112,
-     "354990": 46,
-     "352720": 15,
+     "351340": 2691,
+     "355410": 374,
+     "355030": 107,
+     "351840": 106,
+     "354990": 39,
+     "352720": 14,
      "350250": 10,
-     "350950": 9
+     "350950": 8
     },
     "por_hospital": {
-     "2024691": 3012,
-     "3126838": 337,
-     "2081644": 106,
-     "2749319": 67,
-     "2748029": 28,
-     "2080575": 27,
-     "2077485": 21,
+     "2024691": 2691,
+     "3126838": 312,
+     "2081644": 100,
+     "2749319": 62,
+     "2080575": 25,
+     "2748029": 21,
+     "2077485": 20,
      "5869412": 16
     }
    }
   },
   "2014": {
-   "meses": 12,
+   "meses": 11,
    "hospitais": {
     "2024691": {
-     "n": 2458,
-     "mortes": 132,
-     "dias": 10845.0,
-     "valor": 1523077.91,
-     "uti": 81,
-     "transf": 47,
-     "60mais": 545,
-     "urg": 2399,
-     "partos": 752,
-     "cirurgicas": 374,
-     "mortes_esperadas": 122.4,
-     "mortes_esperadas_sem_uti": 132.2,
-     "idade_media": 36.2
+     "n": 2337,
+     "mortes": 122,
+     "dias": 10192.0,
+     "valor": 1459048.71,
+     "uti": 77,
+     "transf": 44,
+     "60mais": 507,
+     "urg": 2279,
+     "partos": 724,
+     "cirurgicas": 365,
+     "mortes_esperadas": 113.6,
+     "idade_media": 35.8
     },
     "2087111": {
-     "n": 4956,
-     "mortes": 223,
-     "dias": 22300.0,
-     "valor": 4558612.14,
-     "uti": 267,
-     "transf": 24,
-     "60mais": 1205,
-     "urg": 4749,
-     "partos": 1163,
-     "cirurgicas": 1076,
-     "mortes_esperadas": 266.0,
-     "mortes_esperadas_sem_uti": 276.2,
+     "n": 4562,
+     "mortes": 196,
+     "dias": 20566.0,
+     "valor": 4122362.84,
+     "uti": 232,
+     "transf": 23,
+     "60mais": 1101,
+     "urg": 4375,
+     "partos": 1059,
+     "cirurgicas": 981,
+     "mortes_esperadas": 242.1,
      "idade_media": 38.2
     },
     "2081512": {
-     "n": 5378,
-     "mortes": 218,
-     "dias": 25814.0,
-     "valor": 5001050.99,
-     "uti": 475,
-     "transf": 55,
-     "60mais": 1648,
-     "urg": 4613,
-     "partos": 781,
-     "cirurgicas": 1725,
-     "mortes_esperadas": 353.5,
-     "mortes_esperadas_sem_uti": 324.7,
+     "n": 4941,
+     "mortes": 200,
+     "dias": 23835.0,
+     "valor": 4575113.88,
+     "uti": 432,
+     "transf": 52,
+     "60mais": 1517,
+     "urg": 4263,
+     "partos": 727,
+     "cirurgicas": 1561,
+     "mortes_esperadas": 326.8,
      "idade_media": 44.0
     },
     "2083051": {
-     "n": 4520,
-     "mortes": 157,
-     "dias": 14559.0,
-     "valor": 2769721.02,
+     "n": 4112,
+     "mortes": 149,
+     "dias": 12832.0,
+     "valor": 2514499.23,
      "uti": 0,
-     "transf": 68,
-     "60mais": 1030,
-     "urg": 2809,
-     "partos": 556,
-     "cirurgicas": 2273,
-     "mortes_esperadas": 131.1,
-     "mortes_esperadas_sem_uti": 178.9,
-     "idade_media": 40.8
+     "transf": 67,
+     "60mais": 958,
+     "urg": 2529,
+     "partos": 488,
+     "cirurgicas": 2083,
+     "mortes_esperadas": 120.6,
+     "idade_media": 41.1
     },
     "2081644": {
-     "n": 1245,
-     "mortes": 151,
-     "dias": 7061.0,
-     "valor": 2952257.91,
-     "uti": 659,
-     "transf": 6,
-     "60mais": 707,
-     "urg": 1172,
-     "partos": 25,
-     "cirurgicas": 189,
-     "mortes_esperadas": 286.8,
-     "mortes_esperadas_sem_uti": 143.1,
-     "idade_media": 58.6
+     "n": 1158,
+     "mortes": 141,
+     "dias": 6651.0,
+     "valor": 2816565.11,
+     "uti": 613,
+     "transf": 5,
+     "60mais": 670,
+     "urg": 1090,
+     "partos": 20,
+     "cirurgicas": 172,
+     "mortes_esperadas": 268.9,
+     "idade_media": 58.9
     },
     "2024772": {
-     "n": 588,
-     "mortes": 46,
-     "dias": 2116.0,
-     "valor": 203443.99,
+     "n": 547,
+     "mortes": 45,
+     "dias": 1957.0,
+     "valor": 188014.21,
      "uti": 0,
-     "transf": 61,
-     "60mais": 215,
-     "urg": 586,
-     "partos": 25,
+     "transf": 58,
+     "60mais": 202,
+     "urg": 545,
+     "partos": 23,
      "cirurgicas": 0,
-     "mortes_esperadas": 42.4,
-     "mortes_esperadas_sem_uti": 51.9,
-     "idade_media": 45.7
+     "mortes_esperadas": 39.8,
+     "idade_media": 45.9
     },
     "2079518": {
-     "n": 1391,
-     "mortes": 69,
-     "dias": 4598.0,
-     "valor": 744745.98,
+     "n": 1260,
+     "mortes": 65,
+     "dias": 4181.0,
+     "valor": 680130.88,
      "uti": 0,
-     "transf": 64,
-     "60mais": 489,
-     "urg": 1089,
-     "partos": 192,
-     "cirurgicas": 349,
-     "mortes_esperadas": 84.1,
-     "mortes_esperadas_sem_uti": 103.9,
+     "transf": 54,
+     "60mais": 441,
+     "urg": 977,
+     "partos": 174,
+     "cirurgicas": 326,
+     "mortes_esperadas": 75.5,
      "idade_media": 48.2
     }
    },
    "moradores_cruzeiro": {
-    "internacoes": 2596,
-    "em_cruzeiro": 1804,
+    "internacoes": 2438,
+    "em_cruzeiro": 1712,
     "por_cidade": {
-     "351340": 1804,
-     "355410": 473,
-     "355030": 108,
-     "350250": 60,
-     "351840": 46,
-     "354990": 39,
-     "352720": 26,
+     "351340": 1712,
+     "355410": 426,
+     "355030": 100,
+     "350250": 57,
+     "351840": 43,
+     "354990": 38,
+     "352720": 24,
      "352260": 7
     },
     "por_hospital": {
-     "2024691": 1804,
-     "3126838": 371,
-     "2749319": 102,
-     "2083051": 60,
-     "2081644": 42,
+     "2024691": 1712,
+     "3126838": 337,
+     "2749319": 89,
+     "2083051": 57,
+     "2081644": 40,
      "2080575": 29,
-     "2078015": 26,
-     "2087111": 26
+     "2078015": 24,
+     "2087111": 24
     }
    }
   },
@@ -429,7 +408,6 @@
      "partos": 940,
      "cirurgicas": 773,
      "mortes_esperadas": 221.5,
-     "mortes_esperadas_sem_uti": 228.6,
      "idade_media": 40.1
     },
     "2087111": {
@@ -441,10 +419,9 @@
      "transf": 47,
      "60mais": 1384,
      "urg": 5436,
-     "partos": 1432,
+     "partos": 1429,
      "cirurgicas": 1101,
      "mortes_esperadas": 322.4,
-     "mortes_esperadas_sem_uti": 326.2,
      "idade_media": 38.6
     },
     "2081512": {
@@ -456,10 +433,9 @@
      "transf": 47,
      "60mais": 1407,
      "urg": 3184,
-     "partos": 245,
+     "partos": 244,
      "cirurgicas": 1275,
      "mortes_esperadas": 297.9,
-     "mortes_esperadas_sem_uti": 274.9,
      "idade_media": 49.3
     },
     "2083051": {
@@ -471,10 +447,9 @@
      "transf": 96,
      "60mais": 869,
      "urg": 2560,
-     "partos": 504,
+     "partos": 501,
      "cirurgicas": 1977,
      "mortes_esperadas": 122.3,
-     "mortes_esperadas_sem_uti": 165.4,
      "idade_media": 40.4
     },
     "2081644": {
@@ -486,10 +461,9 @@
      "transf": 143,
      "60mais": 1692,
      "urg": 3849,
-     "partos": 532,
+     "partos": 526,
      "cirurgicas": 858,
      "mortes_esperadas": 530.1,
-     "mortes_esperadas_sem_uti": 340.4,
      "idade_media": 48.1
     },
     "2024772": {
@@ -504,7 +478,6 @@
      "partos": 2,
      "cirurgicas": 0,
      "mortes_esperadas": 17.4,
-     "mortes_esperadas_sem_uti": 21.3,
      "idade_media": 48.0
     },
     "2079518": {
@@ -519,7 +492,6 @@
      "partos": 137,
      "cirurgicas": 459,
      "mortes_esperadas": 90.1,
-     "mortes_esperadas_sem_uti": 111.4,
      "idade_media": 50.0
     }
    },
@@ -563,7 +535,6 @@
      "partos": 839,
      "cirurgicas": 440,
      "mortes_esperadas": 226.9,
-     "mortes_esperadas_sem_uti": 218.9,
      "idade_media": 41.8
     },
     "2087111": {
@@ -578,7 +549,6 @@
      "partos": 1280,
      "cirurgicas": 948,
      "mortes_esperadas": 324.5,
-     "mortes_esperadas_sem_uti": 335.7,
      "idade_media": 39.2
     },
     "2081512": {
@@ -593,7 +563,6 @@
      "partos": 0,
      "cirurgicas": 1144,
      "mortes_esperadas": 350.6,
-     "mortes_esperadas_sem_uti": 304.6,
      "idade_media": 55.3
     },
     "2083051": {
@@ -605,10 +574,9 @@
      "transf": 84,
      "60mais": 852,
      "urg": 2473,
-     "partos": 532,
+     "partos": 529,
      "cirurgicas": 1352,
      "mortes_esperadas": 150.3,
-     "mortes_esperadas_sem_uti": 166.3,
      "idade_media": 41.6
     },
     "2081644": {
@@ -620,10 +588,9 @@
      "transf": 237,
      "60mais": 945,
      "urg": 3615,
-     "partos": 813,
+     "partos": 805,
      "cirurgicas": 677,
      "mortes_esperadas": 349.2,
-     "mortes_esperadas_sem_uti": 229.8,
      "idade_media": 38.7
     },
     "2079518": {
@@ -635,10 +602,9 @@
      "transf": 95,
      "60mais": 518,
      "urg": 1032,
-     "partos": 186,
+     "partos": 184,
      "cirurgicas": 435,
      "mortes_esperadas": 86.3,
-     "mortes_esperadas_sem_uti": 105.4,
      "idade_media": 49.2
     }
    },
@@ -668,270 +634,256 @@
    }
   },
   "2017": {
-   "meses": 12,
+   "meses": 11,
    "hospitais": {
     "2024691": {
-     "n": 3931,
-     "mortes": 331,
-     "dias": 20213.0,
-     "valor": 3460313.74,
-     "uti": 223,
-     "transf": 195,
-     "60mais": 1206,
-     "urg": 3792,
-     "partos": 896,
-     "cirurgicas": 725,
-     "mortes_esperadas": 268.6,
-     "mortes_esperadas_sem_uti": 273.8,
-     "idade_media": 41.7
+     "n": 3566,
+     "mortes": 294,
+     "dias": 18266.0,
+     "valor": 3084142.59,
+     "uti": 198,
+     "transf": 187,
+     "60mais": 1091,
+     "urg": 3440,
+     "partos": 807,
+     "cirurgicas": 647,
+     "mortes_esperadas": 241.7,
+     "idade_media": 41.5
     },
     "2087111": {
-     "n": 5942,
-     "mortes": 355,
-     "dias": 28797.0,
-     "valor": 5597978.03,
-     "uti": 392,
-     "transf": 185,
-     "60mais": 1414,
-     "urg": 5714,
-     "partos": 1662,
-     "cirurgicas": 1036,
-     "mortes_esperadas": 339.9,
-     "mortes_esperadas_sem_uti": 346.6,
-     "idade_media": 37.8
+     "n": 5487,
+     "mortes": 324,
+     "dias": 26625.0,
+     "valor": 5186013.19,
+     "uti": 367,
+     "transf": 175,
+     "60mais": 1309,
+     "urg": 5259,
+     "partos": 1511,
+     "cirurgicas": 961,
+     "mortes_esperadas": 314.9,
+     "idade_media": 37.9
     },
     "2081512": {
-     "n": 4661,
-     "mortes": 269,
-     "dias": 23261.0,
-     "valor": 5949997.83,
-     "uti": 606,
+     "n": 4319,
+     "mortes": 255,
+     "dias": 21530.0,
+     "valor": 5518883.9,
+     "uti": 564,
      "transf": 2,
-     "60mais": 2179,
-     "urg": 4024,
+     "60mais": 2013,
+     "urg": 3731,
      "partos": 0,
-     "cirurgicas": 1600,
-     "mortes_esperadas": 469.8,
-     "mortes_esperadas_sem_uti": 443.9,
-     "idade_media": 55.8
+     "cirurgicas": 1506,
+     "mortes_esperadas": 432.5,
+     "idade_media": 55.7
     },
     "2083051": {
-     "n": 2031,
-     "mortes": 135,
-     "dias": 9106.0,
-     "valor": 2640359.7,
-     "uti": 338,
-     "transf": 50,
-     "60mais": 659,
-     "urg": 1019,
+     "n": 1825,
+     "mortes": 120,
+     "dias": 8198.0,
+     "valor": 2344764.86,
+     "uti": 295,
+     "transf": 45,
+     "60mais": 574,
+     "urg": 916,
      "partos": 16,
-     "cirurgicas": 1114,
-     "mortes_esperadas": 174.3,
-     "mortes_esperadas_sem_uti": 115.3,
-     "idade_media": 44.1
+     "cirurgicas": 1000,
+     "mortes_esperadas": 152.1,
+     "idade_media": 43.6
     },
     "2081644": {
-     "n": 3181,
-     "mortes": 221,
-     "dias": 12615.0,
-     "valor": 3740930.18,
-     "uti": 571,
-     "transf": 363,
-     "60mais": 543,
-     "urg": 3171,
-     "partos": 1009,
-     "cirurgicas": 569,
-     "mortes_esperadas": 230.6,
-     "mortes_esperadas_sem_uti": 137.4,
-     "idade_media": 32.0
+     "n": 2849,
+     "mortes": 202,
+     "dias": 11357.0,
+     "valor": 3391170.15,
+     "uti": 527,
+     "transf": 325,
+     "60mais": 490,
+     "urg": 2840,
+     "partos": 909,
+     "cirurgicas": 507,
+     "mortes_esperadas": 211.0,
+     "idade_media": 32.4
     },
     "2079518": {
-     "n": 1436,
-     "mortes": 58,
-     "dias": 4190.0,
-     "valor": 759769.84,
+     "n": 1308,
+     "mortes": 50,
+     "dias": 3814.0,
+     "valor": 693811.73,
      "uti": 0,
-     "transf": 89,
-     "60mais": 488,
-     "urg": 1107,
-     "partos": 240,
-     "cirurgicas": 415,
-     "mortes_esperadas": 86.1,
-     "mortes_esperadas_sem_uti": 105.1,
-     "idade_media": 47.1
+     "transf": 77,
+     "60mais": 439,
+     "urg": 1008,
+     "partos": 223,
+     "cirurgicas": 381,
+     "mortes_esperadas": 76.4,
+     "idade_media": 46.7
     },
     "2024772": {
-     "n": 291,
-     "mortes": 28,
-     "dias": 1301.0,
-     "valor": 108703.8,
+     "n": 237,
+     "mortes": 23,
+     "dias": 1017.0,
+     "valor": 87794.69,
      "uti": 0,
-     "transf": 24,
-     "60mais": 183,
+     "transf": 19,
+     "60mais": 145,
      "urg": 0,
      "partos": 0,
      "cirurgicas": 0,
-     "mortes_esperadas": 15.1,
-     "mortes_esperadas_sem_uti": 21.2,
-     "idade_media": 63.5
+     "mortes_esperadas": 11.5,
+     "idade_media": 62.3
     }
    },
    "moradores_cruzeiro": {
-    "internacoes": 4005,
-    "em_cruzeiro": 2911,
+    "internacoes": 3657,
+    "em_cruzeiro": 2648,
     "por_cidade": {
-     "351340": 2911,
-     "355410": 516,
-     "351840": 188,
-     "354990": 135,
-     "355030": 110,
-     "350250": 66,
-     "352720": 39,
+     "351340": 2648,
+     "355410": 481,
+     "351840": 169,
+     "354990": 128,
+     "355030": 100,
+     "350250": 55,
+     "352720": 38,
      "353800": 16
     },
     "por_hospital": {
-     "2024691": 2911,
-     "3126838": 403,
-     "2081512": 185,
-     "2749319": 113,
-     "2748029": 91,
-     "2083051": 66,
-     "2087111": 39,
-     "5869412": 35
+     "2024691": 2648,
+     "3126838": 376,
+     "2081512": 166,
+     "2749319": 105,
+     "2748029": 86,
+     "2083051": 55,
+     "2087111": 38,
+     "5869412": 33
     }
    }
   },
   "2018": {
-   "meses": 12,
+   "meses": 9,
    "hospitais": {
     "2024691": {
-     "n": 4382,
-     "mortes": 340,
-     "dias": 21440.0,
-     "valor": 3809637.06,
-     "uti": 238,
-     "transf": 252,
-     "60mais": 1300,
-     "urg": 4116,
-     "partos": 924,
-     "cirurgicas": 985,
-     "mortes_esperadas": 290.5,
-     "mortes_esperadas_sem_uti": 297.3,
-     "idade_media": 42.1
+     "n": 3273,
+     "mortes": 257,
+     "dias": 16236.0,
+     "valor": 2974719.82,
+     "uti": 190,
+     "transf": 181,
+     "60mais": 959,
+     "urg": 3078,
+     "partos": 719,
+     "cirurgicas": 747,
+     "mortes_esperadas": 217.9,
+     "idade_media": 42.2
     },
     "2087111": {
-     "n": 5915,
-     "mortes": 338,
-     "dias": 31610.0,
-     "valor": 5845777.56,
-     "uti": 488,
-     "transf": 287,
-     "60mais": 1314,
-     "urg": 5487,
-     "partos": 1599,
-     "cirurgicas": 1032,
-     "mortes_esperadas": 342.9,
-     "mortes_esperadas_sem_uti": 325.8,
-     "idade_media": 36.9
+     "n": 4424,
+     "mortes": 258,
+     "dias": 23889.0,
+     "valor": 4405997.04,
+     "uti": 358,
+     "transf": 214,
+     "60mais": 985,
+     "urg": 4098,
+     "partos": 1169,
+     "cirurgicas": 778,
+     "mortes_esperadas": 258.5,
+     "idade_media": 37.3
     },
     "2081512": {
-     "n": 4583,
-     "mortes": 232,
-     "dias": 22580.0,
-     "valor": 6048464.19,
-     "uti": 630,
-     "transf": 14,
-     "60mais": 2099,
-     "urg": 3591,
+     "n": 3404,
+     "mortes": 173,
+     "dias": 16887.0,
+     "valor": 4465108.53,
+     "uti": 477,
+     "transf": 9,
+     "60mais": 1544,
+     "urg": 2698,
      "partos": 0,
-     "cirurgicas": 1782,
-     "mortes_esperadas": 434.9,
-     "mortes_esperadas_sem_uti": 405.1,
-     "idade_media": 55.6
+     "cirurgicas": 1299,
+     "mortes_esperadas": 327.3,
+     "idade_media": 55.5
     },
     "2083051": {
-     "n": 3092,
-     "mortes": 154,
-     "dias": 12142.0,
-     "valor": 4125921.75,
-     "uti": 338,
-     "transf": 57,
-     "60mais": 1158,
-     "urg": 983,
+     "n": 2238,
+     "mortes": 113,
+     "dias": 9035.0,
+     "valor": 2988576.7,
+     "uti": 248,
+     "transf": 50,
+     "60mais": 798,
+     "urg": 738,
      "partos": 0,
-     "cirurgicas": 2230,
-     "mortes_esperadas": 180.9,
-     "mortes_esperadas_sem_uti": 133.4,
-     "idade_media": 50.4
+     "cirurgicas": 1591,
+     "mortes_esperadas": 134.0,
+     "idade_media": 49.6
     },
     "2081644": {
-     "n": 2623,
-     "mortes": 198,
-     "dias": 11562.0,
-     "valor": 3570496.33,
-     "uti": 512,
-     "transf": 151,
-     "60mais": 389,
-     "urg": 2618,
-     "partos": 955,
-     "cirurgicas": 450,
-     "mortes_esperadas": 184.9,
-     "mortes_esperadas_sem_uti": 98.6,
-     "idade_media": 30.3
+     "n": 1967,
+     "mortes": 153,
+     "dias": 8365.0,
+     "valor": 2628555.71,
+     "uti": 381,
+     "transf": 121,
+     "60mais": 297,
+     "urg": 1966,
+     "partos": 727,
+     "cirurgicas": 336,
+     "mortes_esperadas": 141.2,
+     "idade_media": 30.7
     },
     "2024772": {
-     "n": 584,
-     "mortes": 65,
-     "dias": 3388.0,
-     "valor": 235012.26,
+     "n": 467,
+     "mortes": 48,
+     "dias": 2593.0,
+     "valor": 188000.02,
      "uti": 0,
-     "transf": 58,
-     "60mais": 346,
+     "transf": 43,
+     "60mais": 276,
      "urg": 0,
      "partos": 0,
      "cirurgicas": 0,
-     "mortes_esperadas": 32.4,
-     "mortes_esperadas_sem_uti": 43.9,
-     "idade_media": 62.2
+     "mortes_esperadas": 25.8,
+     "idade_media": 62.1
     },
     "2079518": {
-     "n": 1499,
-     "mortes": 65,
-     "dias": 3989.0,
-     "valor": 756189.89,
+     "n": 1134,
+     "mortes": 53,
+     "dias": 3038.0,
+     "valor": 576234.56,
      "uti": 0,
-     "transf": 94,
-     "60mais": 565,
-     "urg": 1171,
-     "partos": 201,
-     "cirurgicas": 442,
-     "mortes_esperadas": 92.9,
-     "mortes_esperadas_sem_uti": 114.1,
-     "idade_media": 48.4
+     "transf": 73,
+     "60mais": 426,
+     "urg": 899,
+     "partos": 166,
+     "cirurgicas": 323,
+     "mortes_esperadas": 70.4,
+     "idade_media": 47.9
     }
    },
    "moradores_cruzeiro": {
-    "internacoes": 4434,
-    "em_cruzeiro": 3254,
+    "internacoes": 3308,
+    "em_cruzeiro": 2430,
     "por_cidade": {
-     "351340": 3254,
-     "355410": 539,
-     "354990": 182,
-     "351840": 155,
-     "350250": 122,
-     "355030": 108,
-     "352720": 28,
-     "353800": 22
+     "351340": 2430,
+     "355410": 401,
+     "354990": 134,
+     "351840": 109,
+     "350250": 90,
+     "355030": 87,
+     "352720": 24,
+     "353800": 16
     },
     "por_hospital": {
-     "2024691": 3254,
-     "3126838": 412,
-     "2081512": 155,
-     "2749319": 127,
-     "2083051": 122,
-     "2748029": 79,
-     "9491252": 79,
-     "2087111": 28
+     "2024691": 2430,
+     "3126838": 311,
+     "2081512": 109,
+     "2749319": 90,
+     "2083051": 90,
+     "2748029": 64,
+     "9491252": 50,
+     "2087111": 24
     }
    }
   },
@@ -947,10 +899,9 @@
      "transf": 348,
      "60mais": 1602,
      "urg": 4642,
-     "partos": 851,
+     "partos": 848,
      "cirurgicas": 1087,
      "mortes_esperadas": 351.6,
-     "mortes_esperadas_sem_uti": 360.2,
      "idade_media": 43.5
     },
     "2087111": {
@@ -965,7 +916,6 @@
      "partos": 1463,
      "cirurgicas": 1066,
      "mortes_esperadas": 349.7,
-     "mortes_esperadas_sem_uti": 339.2,
      "idade_media": 38.6
     },
     "2081512": {
@@ -980,7 +930,6 @@
      "partos": 0,
      "cirurgicas": 1992,
      "mortes_esperadas": 469.2,
-     "mortes_esperadas_sem_uti": 446.9,
      "idade_media": 56.3
     },
     "2083051": {
@@ -995,7 +944,6 @@
      "partos": 0,
      "cirurgicas": 2247,
      "mortes_esperadas": 181.1,
-     "mortes_esperadas_sem_uti": 138.4,
      "idade_media": 53.1
     },
     "2081644": {
@@ -1007,10 +955,9 @@
      "transf": 170,
      "60mais": 469,
      "urg": 3116,
-     "partos": 1008,
+     "partos": 1004,
      "cirurgicas": 588,
      "mortes_esperadas": 220.0,
-     "mortes_esperadas_sem_uti": 114.4,
      "idade_media": 29.7
     },
     "2024772": {
@@ -1025,7 +972,6 @@
      "partos": 0,
      "cirurgicas": 0,
      "mortes_esperadas": 35.3,
-     "mortes_esperadas_sem_uti": 46.1,
      "idade_media": 64.8
     },
     "2079518": {
@@ -1037,10 +983,9 @@
      "transf": 145,
      "60mais": 604,
      "urg": 1259,
-     "partos": 181,
+     "partos": 179,
      "cirurgicas": 328,
      "mortes_esperadas": 105.0,
-     "mortes_esperadas_sem_uti": 127.5,
      "idade_media": 49.2
     }
    },
@@ -1081,10 +1026,9 @@
      "transf": 319,
      "60mais": 1686,
      "urg": 4457,
-     "partos": 817,
+     "partos": 815,
      "cirurgicas": 1011,
      "mortes_esperadas": 408.5,
-     "mortes_esperadas_sem_uti": 417.4,
      "idade_media": 46.1
     },
     "2087111": {
@@ -1099,7 +1043,6 @@
      "partos": 1645,
      "cirurgicas": 668,
      "mortes_esperadas": 402.7,
-     "mortes_esperadas_sem_uti": 396.0,
      "idade_media": 39.9
     },
     "2081512": {
@@ -1114,7 +1057,6 @@
      "partos": 0,
      "cirurgicas": 1556,
      "mortes_esperadas": 395.6,
-     "mortes_esperadas_sem_uti": 358.5,
      "idade_media": 56.0
     },
     "2083051": {
@@ -1129,7 +1071,6 @@
      "partos": 0,
      "cirurgicas": 1151,
      "mortes_esperadas": 212.4,
-     "mortes_esperadas_sem_uti": 185.9,
      "idade_media": 55.6
     },
     "2081644": {
@@ -1141,10 +1082,9 @@
      "transf": 184,
      "60mais": 499,
      "urg": 2654,
-     "partos": 997,
+     "partos": 989,
      "cirurgicas": 482,
      "mortes_esperadas": 247.6,
-     "mortes_esperadas_sem_uti": 131.5,
      "idade_media": 35.0
     },
     "2024772": {
@@ -1159,7 +1099,6 @@
      "partos": 0,
      "cirurgicas": 0,
      "mortes_esperadas": 40.6,
-     "mortes_esperadas_sem_uti": 60.5,
      "idade_media": 61.6
     },
     "2079518": {
@@ -1171,10 +1110,9 @@
      "transf": 116,
      "60mais": 426,
      "urg": 937,
-     "partos": 142,
+     "partos": 140,
      "cirurgicas": 197,
      "mortes_esperadas": 87.2,
-     "mortes_esperadas_sem_uti": 113.5,
      "idade_media": 50.3
     }
    },
@@ -1215,10 +1153,9 @@
      "transf": 309,
      "60mais": 1957,
      "urg": 5196,
-     "partos": 878,
+     "partos": 876,
      "cirurgicas": 1051,
      "mortes_esperadas": 636.3,
-     "mortes_esperadas_sem_uti": 579.8,
      "idade_media": 47.2
     },
     "2087111": {
@@ -1230,10 +1167,9 @@
      "transf": 317,
      "60mais": 1852,
      "urg": 6271,
-     "partos": 1613,
+     "partos": 1612,
      "cirurgicas": 701,
      "mortes_esperadas": 574.4,
-     "mortes_esperadas_sem_uti": 577.9,
      "idade_media": 42.0
     },
     "2081512": {
@@ -1248,7 +1184,6 @@
      "partos": 0,
      "cirurgicas": 1659,
      "mortes_esperadas": 560.1,
-     "mortes_esperadas_sem_uti": 435.3,
      "idade_media": 56.7
     },
     "2083051": {
@@ -1263,7 +1198,6 @@
      "partos": 0,
      "cirurgicas": 1793,
      "mortes_esperadas": 347.3,
-     "mortes_esperadas_sem_uti": 351.4,
      "idade_media": 56.8
     },
     "2081644": {
@@ -1275,10 +1209,9 @@
      "transf": 202,
      "60mais": 558,
      "urg": 2604,
-     "partos": 944,
+     "partos": 926,
      "cirurgicas": 449,
      "mortes_esperadas": 280.9,
-     "mortes_esperadas_sem_uti": 170.5,
      "idade_media": 35.4
     },
     "2024772": {
@@ -1293,7 +1226,6 @@
      "partos": 0,
      "cirurgicas": 0,
      "mortes_esperadas": 59.0,
-     "mortes_esperadas_sem_uti": 90.6,
      "idade_media": 60.7
     },
     "2079518": {
@@ -1308,7 +1240,6 @@
      "partos": 106,
      "cirurgicas": 154,
      "mortes_esperadas": 126.8,
-     "mortes_esperadas_sem_uti": 177.6,
      "idade_media": 53.0
     }
    },
@@ -1349,10 +1280,9 @@
      "transf": 422,
      "60mais": 1904,
      "urg": 4698,
-     "partos": 775,
+     "partos": 772,
      "cirurgicas": 1186,
      "mortes_esperadas": 449.5,
-     "mortes_esperadas_sem_uti": 412.6,
      "idade_media": 45.7
     },
     "2087111": {
@@ -1367,7 +1297,6 @@
      "partos": 1539,
      "cirurgicas": 782,
      "mortes_esperadas": 476.3,
-     "mortes_esperadas_sem_uti": 428.5,
      "idade_media": 42.1
     },
     "2081512": {
@@ -1382,7 +1311,6 @@
      "partos": 65,
      "cirurgicas": 1687,
      "mortes_esperadas": 477.5,
-     "mortes_esperadas_sem_uti": 392.6,
      "idade_media": 57.8
     },
     "2083051": {
@@ -1397,7 +1325,6 @@
      "partos": 0,
      "cirurgicas": 2150,
      "mortes_esperadas": 269.2,
-     "mortes_esperadas_sem_uti": 253.0,
      "idade_media": 56.1
     },
     "2081644": {
@@ -1409,10 +1336,9 @@
      "transf": 129,
      "60mais": 479,
      "urg": 1926,
-     "partos": 662,
+     "partos": 649,
      "cirurgicas": 359,
      "mortes_esperadas": 211.9,
-     "mortes_esperadas_sem_uti": 112.2,
      "idade_media": 35.7
     },
     "2024772": {
@@ -1427,7 +1353,6 @@
      "partos": 0,
      "cirurgicas": 0,
      "mortes_esperadas": 40.6,
-     "mortes_esperadas_sem_uti": 58.2,
      "idade_media": 62.4
     },
     "2079518": {
@@ -1439,10 +1364,9 @@
      "transf": 165,
      "60mais": 515,
      "urg": 1049,
-     "partos": 149,
+     "partos": 148,
      "cirurgicas": 191,
      "mortes_esperadas": 92.6,
-     "mortes_esperadas_sem_uti": 118.5,
      "idade_media": 50.9
     }
    },
@@ -1483,10 +1407,9 @@
      "transf": 415,
      "60mais": 1903,
      "urg": 4725,
-     "partos": 707,
+     "partos": 702,
      "cirurgicas": 1385,
      "mortes_esperadas": 457.3,
-     "mortes_esperadas_sem_uti": 382.4,
      "idade_media": 45.6
     },
     "2087111": {
@@ -1501,7 +1424,6 @@
      "partos": 1606,
      "cirurgicas": 824,
      "mortes_esperadas": 467.5,
-     "mortes_esperadas_sem_uti": 387.5,
      "idade_media": 41.8
     },
     "2081512": {
@@ -1516,7 +1438,6 @@
      "partos": 873,
      "cirurgicas": 2140,
      "mortes_esperadas": 486.7,
-     "mortes_esperadas_sem_uti": 413.7,
      "idade_media": 51.8
     },
     "2083051": {
@@ -1531,7 +1452,6 @@
      "partos": 0,
      "cirurgicas": 2735,
      "mortes_esperadas": 261.6,
-     "mortes_esperadas_sem_uti": 245.5,
      "idade_media": 55.9
     },
     "2081644": {
@@ -1546,7 +1466,6 @@
      "partos": 0,
      "cirurgicas": 247,
      "mortes_esperadas": 133.4,
-     "mortes_esperadas_sem_uti": 70.2,
      "idade_media": 55.6
     },
     "2024772": {
@@ -1561,7 +1480,6 @@
      "partos": 0,
      "cirurgicas": 0,
      "mortes_esperadas": 34.9,
-     "mortes_esperadas_sem_uti": 47.2,
      "idade_media": 64.0
     },
     "2079518": {
@@ -1576,7 +1494,6 @@
      "partos": 128,
      "cirurgicas": 215,
      "mortes_esperadas": 83.8,
-     "mortes_esperadas_sem_uti": 107.3,
      "idade_media": 53.7
     }
    },
@@ -1617,10 +1534,9 @@
      "transf": 494,
      "60mais": 2437,
      "urg": 5194,
-     "partos": 580,
+     "partos": 574,
      "cirurgicas": 1553,
      "mortes_esperadas": 537.8,
-     "mortes_esperadas_sem_uti": 471.0,
      "idade_media": 48.9
     },
     "2087111": {
@@ -1632,10 +1548,9 @@
      "transf": 129,
      "60mais": 1528,
      "urg": 5376,
-     "partos": 1483,
+     "partos": 1482,
      "cirurgicas": 860,
      "mortes_esperadas": 449.2,
-     "mortes_esperadas_sem_uti": 334.8,
      "idade_media": 40.3
     },
     "2081512": {
@@ -1647,10 +1562,9 @@
      "transf": 78,
      "60mais": 3065,
      "urg": 4275,
-     "partos": 744,
+     "partos": 743,
      "cirurgicas": 2451,
      "mortes_esperadas": 535.5,
-     "mortes_esperadas_sem_uti": 459.1,
      "idade_media": 54.1
     },
     "2083051": {
@@ -1665,7 +1579,6 @@
      "partos": 0,
      "cirurgicas": 3129,
      "mortes_esperadas": 249.8,
-     "mortes_esperadas_sem_uti": 228.2,
      "idade_media": 57.3
     },
     "2024772": {
@@ -1680,7 +1593,6 @@
      "partos": 0,
      "cirurgicas": 0,
      "mortes_esperadas": 6.4,
-     "mortes_esperadas_sem_uti": 8.8,
      "idade_media": 64.9
     },
     "2079518": {
@@ -1695,7 +1607,6 @@
      "partos": 146,
      "cirurgicas": 254,
      "mortes_esperadas": 92.0,
-     "mortes_esperadas_sem_uti": 118.7,
      "idade_media": 52.1
     }
    },
@@ -1736,10 +1647,9 @@
      "transf": 495,
      "60mais": 2406,
      "urg": 5160,
-     "partos": 652,
+     "partos": 638,
      "cirurgicas": 1467,
      "mortes_esperadas": 506.1,
-     "mortes_esperadas_sem_uti": 448.5,
      "idade_media": 48.8
     },
     "2087111": {
@@ -1754,7 +1664,6 @@
      "partos": 1500,
      "cirurgicas": 879,
      "mortes_esperadas": 360.3,
-     "mortes_esperadas_sem_uti": 262.5,
      "idade_media": 39.2
     },
     "2081512": {
@@ -1766,10 +1675,9 @@
      "transf": 42,
      "60mais": 2903,
      "urg": 4216,
-     "partos": 824,
+     "partos": 820,
      "cirurgicas": 2587,
      "mortes_esperadas": 460.4,
-     "mortes_esperadas_sem_uti": 398.6,
      "idade_media": 52.9
     },
     "2083051": {
@@ -1784,7 +1692,6 @@
      "partos": 0,
      "cirurgicas": 3067,
      "mortes_esperadas": 303.6,
-     "mortes_esperadas_sem_uti": 264.2,
      "idade_media": 56.0
     },
     "2079518": {
@@ -1796,10 +1703,9 @@
      "transf": 203,
      "60mais": 597,
      "urg": 1048,
-     "partos": 152,
+     "partos": 150,
      "cirurgicas": 403,
      "mortes_esperadas": 91.4,
-     "mortes_esperadas_sem_uti": 117.0,
      "idade_media": 52.8
     },
     "2081644": {
@@ -1814,7 +1720,6 @@
      "partos": 0,
      "cirurgicas": 1,
      "mortes_esperadas": 0.0,
-     "mortes_esperadas_sem_uti": 0.0,
      "idade_media": 12.0
     }
    },
@@ -1855,10 +1760,9 @@
      "transf": 303,
      "60mais": 2006,
      "urg": 3971,
-     "partos": 559,
+     "partos": 556,
      "cirurgicas": 1631,
      "mortes_esperadas": 366.9,
-     "mortes_esperadas_sem_uti": 330.1,
      "idade_media": 48.4
     },
     "2087111": {
@@ -1873,7 +1777,6 @@
      "partos": 1242,
      "cirurgicas": 635,
      "mortes_esperadas": 293.3,
-     "mortes_esperadas_sem_uti": 211.4,
      "idade_media": 39.7
     },
     "2081512": {
@@ -1888,7 +1791,6 @@
      "partos": 0,
      "cirurgicas": 1830,
      "mortes_esperadas": 369.4,
-     "mortes_esperadas_sem_uti": 310.7,
      "idade_media": 60.1
     },
     "2083051": {
@@ -1903,7 +1805,6 @@
      "partos": 0,
      "cirurgicas": 2745,
      "mortes_esperadas": 235.2,
-     "mortes_esperadas_sem_uti": 202.0,
      "idade_media": 55.0
     },
     "2081644": {
@@ -1915,10 +1816,9 @@
      "transf": 196,
      "60mais": 2453,
      "urg": 5128,
-     "partos": 939,
+     "partos": 930,
      "cirurgicas": 3742,
      "mortes_esperadas": 423.3,
-     "mortes_esperadas_sem_uti": 345.8,
      "idade_media": 46.3
     },
     "2079518": {
@@ -1933,7 +1833,6 @@
      "partos": 89,
      "cirurgicas": 312,
      "mortes_esperadas": 72.9,
-     "mortes_esperadas_sem_uti": 93.7,
      "idade_media": 54.8
     },
     "8098107": {
@@ -1948,7 +1847,6 @@
      "partos": 0,
      "cirurgicas": 74,
      "mortes_esperadas": 83.6,
-     "mortes_esperadas_sem_uti": 106.7,
      "idade_media": 55.5
     }
    },
