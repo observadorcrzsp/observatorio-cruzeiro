@@ -821,6 +821,11 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"ERRO orçamento (SICONFI): {e}", file=sys.stderr)
         try:
+            import cauc
+            cauc.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO CAUC: {e}", file=sys.stderr)
+        try:
             import saae_tce
             saae_tce.pessoal()
         except Exception as e:  # noqa: BLE001
