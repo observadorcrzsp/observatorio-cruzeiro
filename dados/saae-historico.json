@@ -1,0 +1,171 @@
+[
+ {
+  "ano": 2017,
+  "ate_mes": 12,
+  "gasto": 12678186.43,
+  "arrecadado": 14867795.09,
+  "grupos": {
+   "Pessoal e encargos": 5646806.69,
+   "Manutenção, materiais e outros serviços": 3643989.57,
+   "Equipamentos e outros investimentos": 1404651.7,
+   "Obras": 683493.0,
+   "Produtos para tratar a água": 541199.0,
+   "Energia elétrica": 487822.74,
+   "Veículos e combustível": 235228.57,
+   "Cobrança pelo uso da água (ANA, SP Águas)": 31685.56,
+   "Coleta e destinação do lixo": 3309.6
+  }
+ },
+ {
+  "ano": 2018,
+  "ate_mes": 12,
+  "gasto": 11511844.42,
+  "arrecadado": 14650237.85,
+  "grupos": {
+   "Pessoal e encargos": 5431397.97,
+   "Manutenção, materiais e outros serviços": 4511068.22,
+   "Energia elétrica": 687483.44,
+   "Produtos para tratar a água": 519860.98,
+   "Equipamentos e outros investimentos": 118862.83,
+   "Obras": 103700.0,
+   "Veículos e combustível": 82119.43,
+   "Cobrança pelo uso da água (ANA, SP Águas)": 57351.55
+  }
+ },
+ {
+  "ano": 2019,
+  "ate_mes": 12,
+  "gasto": 17863752.91,
+  "arrecadado": 16285243.28,
+  "grupos": {
+   "Manutenção, materiais e outros serviços": 7192054.24,
+   "Pessoal e encargos": 6150477.62,
+   "Equipamentos e outros investimentos": 2519840.6,
+   "Obras": 1085503.38,
+   "Energia elétrica": 858637.71,
+   "Cobrança pelo uso da água (ANA, SP Águas)": 41442.6,
+   "Produtos para tratar a água": 15161.83,
+   "Coleta e destinação do lixo": 410.93,
+   "Veículos e combustível": 224.0
+  }
+ },
+ {
+  "ano": 2020,
+  "ate_mes": 12,
+  "gasto": 18915880.51,
+  "arrecadado": 15294303.51,
+  "grupos": {
+   "Manutenção, materiais e outros serviços": 7666847.42,
+   "Pessoal e encargos": 6565054.07,
+   "Coleta e destinação do lixo": 2426221.6,
+   "Energia elétrica": 675376.59,
+   "Obras": 670686.98,
+   "Produtos para tratar a água": 485674.84,
+   "Equipamentos e outros investimentos": 341648.62,
+   "Veículos e combustível": 60277.72,
+   "Cobrança pelo uso da água (ANA, SP Águas)": 24092.67
+  }
+ },
+ {
+  "ano": 2021,
+  "ate_mes": 12,
+  "gasto": 22098184.66,
+  "arrecadado": 17611358.1,
+  "grupos": {
+   "Pessoal e encargos": 6804737.07,
+   "Manutenção, materiais e outros serviços": 6688712.56,
+   "Obras": 3387168.4,
+   "Coleta e destinação do lixo": 2970432.33,
+   "Energia elétrica": 893748.95,
+   "Produtos para tratar a água": 581836.84,
+   "Equipamentos e outros investimentos": 533358.88,
+   "Veículos e combustível": 188796.46,
+   "Cobrança pelo uso da água (ANA, SP Águas)": 49393.17
+  }
+ },
+ {
+  "ano": 2022,
+  "ate_mes": 12,
+  "gasto": 29408029.61,
+  "arrecadado": 23653755.6,
+  "grupos": {
+   "Obras": 7998807.59,
+   "Pessoal e encargos": 7577269.96,
+   "Manutenção, materiais e outros serviços": 6747140.58,
+   "Coleta e destinação do lixo": 4833443.18,
+   "Energia elétrica": 1023520.18,
+   "Produtos para tratar a água": 902705.79,
+   "Veículos e combustível": 222241.14,
+   "Cobrança pelo uso da água (ANA, SP Águas)": 57827.63,
+   "Equipamentos e outros investimentos": 45073.56
+  }
+ },
+ {
+  "ano": 2023,
+  "ate_mes": 12,
+  "gasto": 31248771.05,
+  "arrecadado": 27200415.72,
+  "grupos": {
+   "Pessoal e encargos": 8816104.19,
+   "Obras": 8120760.62,
+   "Manutenção, materiais e outros serviços": 6179929.08,
+   "Coleta e destinação do lixo": 6063127.54,
+   "Energia elétrica": 886639.02,
+   "Produtos para tratar a água": 733621.94,
+   "Veículos e combustível": 245442.25,
+   "Equipamentos e outros investimentos": 182053.91,
+   "Cobrança pelo uso da água (ANA, SP Águas)": 21092.5
+  }
+ },
+ {
+  "ano": 2024,
+  "ate_mes": 12,
+  "gasto": 31441880.15,
+  "arrecadado": 30528882.23,
+  "grupos": {
+   "Pessoal e encargos": 9685025.33,
+   "Manutenção, materiais e outros serviços": 7006977.36,
+   "Coleta e destinação do lixo": 6769540.93,
+   "Obras": 5350858.8,
+   "Energia elétrica": 1203517.43,
+   "Produtos para tratar a água": 934969.3,
+   "Equipamentos e outros investimentos": 258127.58,
+   "Veículos e combustível": 232417.91,
+   "Cobrança pelo uso da água (ANA, SP Águas)": 445.51
+  }
+ },
+ {
+  "ano": 2025,
+  "ate_mes": 12,
+  "gasto": 28310907.61,
+  "arrecadado": 28178579.87,
+  "grupos": {
+   "Pessoal e encargos": 9801252.9,
+   "Manutenção, materiais e outros serviços": 7533047.0,
+   "Coleta e destinação do lixo": 6842235.13,
+   "Obras": 1414338.34,
+   "Produtos para tratar a água": 1152481.62,
+   "Energia elétrica": 1111164.17,
+   "Veículos e combustível": 279259.46,
+   "Equipamentos e outros investimentos": 136186.19,
+   "Cobrança pelo uso da água (ANA, SP Águas)": 40942.8
+  }
+ },
+ {
+  "ano": 2026,
+  "ate_mes": 10,
+  "gasto": 28317385.6,
+  "arrecadado": 26301518.01,
+  "grupos": {
+   "Pessoal e encargos": 9987972.0,
+   "Manutenção, materiais e outros serviços": 6668050.32,
+   "Coleta e destinação do lixo": 5426287.49,
+   "Obras": 3049950.0,
+   "Energia elétrica": 1200360.29,
+   "Produtos para tratar a água": 806931.1,
+   "Veículos e combustível": 573165.67,
+   "Cobrança pelo uso da água (ANA, SP Águas)": 498491.88,
+   "Equipamentos e outros investimentos": 106176.85
+  }
+ }
+]

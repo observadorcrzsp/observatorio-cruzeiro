@@ -1,0 +1,162 @@
+[
+ {
+  "id": "ete-central-1",
+  "nome": "ETE Central – 1ª etapa",
+  "resumo": "Estação de Tratamento de Esgoto Central, contratada com o Consórcio ETE-Cruzeiro.",
+  "contratos": [
+   {
+    "numero": "52C/2020",
+    "assinatura": "2021-03-29",
+    "fim": "2026-03-28",
+    "valor": 18271000.71,
+    "valor_inicial": 12444687.24,
+    "aditivos": 12,
+    "situacao_portal": "Em andamento",
+    "contratado": "CONSORCIO ETE-CRUZEIRO",
+    "pdf": null
+   }
+  ],
+  "busca": [
+   "CONSORCIO ETE-CRUZEIRO$"
+  ],
+  "pago_por_ano": {
+   "2022": 4992811.12,
+   "2023": 3799532.65,
+   "2024": 42998.11,
+   "2025": 244129.04
+  },
+  "pago_total": 9079470.92,
+  "ultimo_pagamento": "2025-12-11"
+ },
+ {
+  "id": "ete-central-lotes",
+  "nome": "ETE Central – lotes contratados em 2020",
+  "resumo": "Antes do consórcio, a ETE Central teve outros contratos, com três empresas. Todas receberam só em 2021.",
+  "contratos": [
+   {
+    "numero": "52A/2020",
+    "assinatura": "2021-03-29",
+    "fim": "2022-09-29",
+    "valor": 4148229.08,
+    "valor_inicial": 4008729.34,
+    "aditivos": 2,
+    "situacao_portal": "Em andamento",
+    "contratado": "CONSTRUTORA MONTE NEGRO EIRELI - EPP",
+    "pdf": null
+   },
+   {
+    "numero": "52B/2020",
+    "assinatura": "2021-03-29",
+    "fim": "2022-11-29",
+    "valor": 4148229.08,
+    "valor_inicial": 4008729.34,
+    "aditivos": 2,
+    "situacao_portal": "Em andamento",
+    "contratado": "DACT ENGENHARIA E CONSULTORIA LTDA",
+    "pdf": null
+   },
+   {
+    "numero": "52/2020",
+    "assinatura": "2020-12-16",
+    "fim": "2027-03-27",
+    "valor": 4008729.35,
+    "valor_inicial": 12026188.04,
+    "aditivos": 3,
+    "situacao_portal": "Em andamento",
+    "contratado": "R&R ENGENHARIA LTDA",
+    "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2861"
+   }
+  ],
+  "busca": [
+   "MONTE NEGRO",
+   "DACT ENGENHARIA",
+   "R & R ENGENHARIA"
+  ],
+  "pago_por_ano": {
+   "2021": 2405346.37
+  },
+  "pago_total": 2405346.37,
+  "ultimo_pagamento": "2021-12-22"
+ },
+ {
+  "id": "ete-central-2",
+  "nome": "ETE Central – 2ª etapa",
+  "resumo": "Segunda etapa da Estação de Tratamento de Esgoto Central.",
+  "contratos": [
+   {
+    "numero": "15/2022",
+    "assinatura": "2022-05-23",
+    "fim": "2027-03-27",
+    "valor": 11642124.26,
+    "valor_inicial": 9085580.01,
+    "aditivos": 8,
+    "situacao_portal": "Em andamento",
+    "contratado": "CONSORCIO ETE-CRUZEIRO II",
+    "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2862"
+   }
+  ],
+  "busca": [
+   "CONSORCIO ETE-CRUZEIRO II"
+  ],
+  "pago_por_ano": {
+   "2022": 1781685.72,
+   "2023": 2692620.94,
+   "2024": 1668948.41,
+   "2025": 435517.36
+  },
+  "pago_total": 6578772.43,
+  "ultimo_pagamento": "2025-12-11"
+ },
+ {
+  "id": "ete-mata-atlantica",
+  "nome": "ETE Compacta Mata Atlântica",
+  "resumo": "Estação compacta de tratamento de esgoto do bairro Mata Atlântica.",
+  "contratos": [
+   {
+    "numero": "9/2021",
+    "assinatura": "2021-03-30",
+    "fim": "2022-12-30",
+    "valor": 2625118.79,
+    "valor_inicial": 2625118.79,
+    "aditivos": 2,
+    "situacao_portal": "Em andamento",
+    "contratado": "SANEX SOLUÇÕES EIRELI",
+    "pdf": null
+   }
+  ],
+  "busca": [
+   "SANEX"
+  ],
+  "pago_por_ano": {
+   "2022": 245282.76
+  },
+  "pago_total": 245282.76,
+  "ultimo_pagamento": "2022-08-03"
+ },
+ {
+  "id": "ete-compacta-2026",
+  "nome": "ETE Compacta (2026)",
+  "resumo": "Nova estação compacta de tratamento de esgoto, contratada em 2026.",
+  "contratos": [
+   {
+    "numero": "2/2026",
+    "assinatura": "2026-02-02",
+    "fim": "2027-06-02",
+    "valor": 3049950.0,
+    "valor_inicial": 3049950.0,
+    "aditivos": 1,
+    "situacao_portal": "Em andamento",
+    "contratado": "DQO-X ENGENHARIA E SANEAMENTO LTDA",
+    "pdf": "https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/licitacoes/contratos/anexos.anexo?id_anexo=2838"
+   }
+  ],
+  "busca": [
+   "DQO-X"
+  ],
+  "pago_por_ano": {
+   "2026": 706699.68
+  },
+  "pago_total": 706699.68,
+  "ultimo_pagamento": "2026-10-26"
+ }
+]

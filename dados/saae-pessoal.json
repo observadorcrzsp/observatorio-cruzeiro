@@ -1,0 +1,336 @@
+{
+ "competencia": "2026-12",
+ "total": 91,
+ "por_local": [
+  [
+   "Sede Operacional",
+   52
+  ],
+  [
+   "Sede",
+   21
+  ],
+  [
+   "ETA 1",
+   5
+  ],
+  [
+   "ETA 3",
+   4
+  ],
+  [
+   "ETA 4",
+   4
+  ],
+  [
+   "Captação Batedor",
+   3
+  ],
+  [
+   "CEDIDO",
+   2
+  ]
+ ],
+ "por_cargo": [
+  [
+   "AJUDANTE GERAL",
+   22
+  ],
+  [
+   "ENCANADOR",
+   6
+  ],
+  [
+   "VIGIA",
+   5
+  ],
+  [
+   "AGENTE OPERACIONAL A3 - JARDINAGEM",
+   5
+  ],
+  [
+   "ESCRITURARIO",
+   4
+  ],
+  [
+   "OPERADOR DE ETA",
+   4
+  ],
+  [
+   "AGENTE OP  CONTROLADOR DE  ACESSO -A4",
+   4
+  ],
+  [
+   "MOTORISTA",
+   4
+  ],
+  [
+   "LEITURISTA",
+   3
+  ],
+  [
+   "AGENTE DE OP TECNICAS TB4 - ENCANADOR",
+   2
+  ],
+  [
+   "AGENTE DE OP TECNICAS TB6 - CALCETEIRO",
+   2
+  ],
+  [
+   "ENCARREGADO GERAL",
+   1
+  ],
+  [
+   "TECNICO EM QUIMICA",
+   1
+  ],
+  [
+   "CONTROLADOR",
+   1
+  ],
+  [
+   "AUXILIAR DE ALMOXARIFE",
+   1
+  ],
+  [
+   "AGENTE ADMINISTRATIVO - C1",
+   1
+  ],
+  [
+   "ASSESSOR INSTITUCIONAL",
+   1
+  ],
+  [
+   "ASSESSOR COMERCIAL",
+   1
+  ],
+  [
+   "CHEFE DE SECAO G.DA TEC.DA INFORMACAO",
+   1
+  ],
+  [
+   "ASSESSOR ORCAMENTARIO",
+   1
+  ],
+  [
+   "ASSESSOR DA DIVIDA ATIVA",
+   1
+  ],
+  [
+   "PROCURADOR JURIDICO",
+   1
+  ],
+  [
+   "CHEFE DE SECAO FINANCAS",
+   1
+  ],
+  [
+   "AGENTE DE OP TECNICAS TB3 - ELETRICISTA",
+   1
+  ],
+  [
+   "CHEFE DE SECAO TRANSPORTE",
+   1
+  ],
+  [
+   "CHEFE DE SECAO AGUA",
+   1
+  ],
+  [
+   "AGENTE DE OP TECNICAS TB2 - PEDREIRO",
+   1
+  ],
+  [
+   "MECANICO DE HIDROMETRO",
+   1
+  ],
+  [
+   "CHEFE DE SECAO MEIO AMBIENTE",
+   1
+  ],
+  [
+   "TECNICO DE SEGURANÇA",
+   1
+  ],
+  [
+   "SERRALHEIRO",
+   1
+  ],
+  [
+   "DIRETOR OPERACIONAL",
+   1
+  ],
+  [
+   "ELETRICISTA",
+   1
+  ],
+  [
+   "TRATORISTA",
+   1
+  ],
+  [
+   "CALCETEIRO",
+   1
+  ],
+  [
+   "AGENTE DE OP. TECNICAS TB7 - SERRALHEIRO",
+   1
+  ],
+  [
+   "AGENTE DE OP TECNICA TB8 - PINTOR",
+   1
+  ],
+  [
+   "PEDREIRO",
+   1
+  ],
+  [
+   "CHEFE DE SECAO RECURSOS HUMANOS",
+   1
+  ],
+  [
+   "AGENTE DE OP TECNICAS TA1 - MOTORISTA",
+   1
+  ],
+  [
+   "CHEFE DE SECAO ENGENHARIA",
+   1
+  ]
+ ],
+ "por_tipo": [
+  [
+   "Demais cargos",
+   76
+  ],
+  [
+   "Chefias de seção e encarregados",
+   8
+  ],
+  [
+   "Cargos em comissão (assessores, diretores, procurador, controlador)",
+   7
+  ]
+ ],
+ "serie": [
+  {
+   "mes": "2025-01",
+   "total": 91,
+   "comissao": 7
+  },
+  {
+   "mes": "2025-02",
+   "total": 90,
+   "comissao": 7
+  },
+  {
+   "mes": "2025-03",
+   "total": 91,
+   "comissao": 7
+  },
+  {
+   "mes": "2025-04",
+   "total": 91,
+   "comissao": 7
+  },
+  {
+   "mes": "2025-05",
+   "total": 91,
+   "comissao": 7
+  },
+  {
+   "mes": "2025-06",
+   "total": 91,
+   "comissao": 12
+  },
+  {
+   "mes": "2025-07",
+   "total": 88,
+   "comissao": 11
+  },
+  {
+   "mes": "2025-08",
+   "total": 84,
+   "comissao": 9
+  },
+  {
+   "mes": "2025-09",
+   "total": 94,
+   "comissao": 9
+  },
+  {
+   "mes": "2025-10",
+   "total": 97,
+   "comissao": 9
+  },
+  {
+   "mes": "2025-11",
+   "total": 97,
+   "comissao": 9
+  },
+  {
+   "mes": "2025-12",
+   "total": 97,
+   "comissao": 9
+  },
+  {
+   "mes": "2026-01",
+   "total": 95,
+   "comissao": 8
+  },
+  {
+   "mes": "2026-02",
+   "total": 95,
+   "comissao": 8
+  },
+  {
+   "mes": "2026-03",
+   "total": 96,
+   "comissao": 8
+  },
+  {
+   "mes": "2026-04",
+   "total": 96,
+   "comissao": 8
+  },
+  {
+   "mes": "2026-05",
+   "total": 96,
+   "comissao": 8
+  },
+  {
+   "mes": "2026-06",
+   "total": 95,
+   "comissao": 8
+  },
+  {
+   "mes": "2026-07",
+   "total": 94,
+   "comissao": 7
+  },
+  {
+   "mes": "2026-08",
+   "total": 95,
+   "comissao": 7
+  },
+  {
+   "mes": "2026-09",
+   "total": 93,
+   "comissao": 7
+  },
+  {
+   "mes": "2026-10",
+   "total": 93,
+   "comissao": 7
+  },
+  {
+   "mes": "2026-11",
+   "total": 92,
+   "comissao": 7
+  },
+  {
+   "mes": "2026-12",
+   "total": 91,
+   "comissao": 7
+  }
+ ]
+}

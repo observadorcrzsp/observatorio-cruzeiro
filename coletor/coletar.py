@@ -23,7 +23,8 @@ PORTAL = "https://pmcruzeiro.geosiap.net.br/portal-transparencia"
 BRT = timezone(timedelta(hours=-3))
 SAIDA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dados")
 
-ENTIDADES = {"prefeitura": {"id": 2, "cnpj_proprio": "46.668.596/0001-01"}}
+ENTIDADES = {"prefeitura": {"id": 2, "cnpj_proprio": "46.668.596/0001-01"},
+             "saae": {"id": 3, "cnpj_proprio": "48.971.139/0001-09"}}
 
 # Órgãos públicos, tributos e encargos: não entram no ranking de fornecedores.
 ORGAO_PUBLICO = re.compile(
@@ -819,6 +820,11 @@ def main():
             orcamento.main()
         except Exception as e:  # noqa: BLE001
             print(f"ERRO orçamento (SICONFI): {e}", file=sys.stderr)
+        try:
+            import saae_tce
+            saae_tce.pessoal()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO pessoal do SAAE: {e}", file=sys.stderr)
         try:
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import educacao_tce
