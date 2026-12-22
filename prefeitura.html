@@ -141,6 +141,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <section class="wrap sec" aria-labelledby="t-contr" id="contratos">
 <h2 id="t-contr">Contratos assinados em <span data-ano>2026</span></h2>
 <p class="sub">Cada contrato tem link para o documento assinado, direto do portal oficial.</p>
+<div class="top-contr" id="top-contr" hidden></div>
 <div class="filtros">
 <label>Buscar
 <input type="search" id="busca-contr" placeholder="Empresa, objeto ou número"></label>
@@ -221,6 +222,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </footer>
 
 <div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="assets/top-contr.js?v=__V__"></script>
 <script src="assets/prefeitura.js?v=__V__"></script>
 <script src="assets/comissionados.js?v=__V__"></script>
 <script>window.goatcounter={path:function(){return location.pathname}};</script>

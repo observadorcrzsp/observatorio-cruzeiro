@@ -157,7 +157,7 @@
     var CONTR = [], mostrandoC = 12;
     function semAcento(t) { return String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
     function setContr(lista) {
-      CONTR = lista || []; mostrandoC = 12;
+      CONTR = lista || []; mostrandoC = 12; topContratos(CONTR, $('#top-contr'));
       var secs = Array.from(new Set(CONTR.map(function (c) { return c.secretaria; }))).filter(Boolean).sort();
       $('#filtro-sec').innerHTML = '<option value="">Todos</option>' + secs.map(function (s) { return '<option>' + esc(s) + '</option>'; }).join('');
       desenharContr();

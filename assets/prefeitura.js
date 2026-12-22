@@ -362,6 +362,7 @@
     var nc = (notas && notas.contratos) || {};
     var secs = Array.from(new Set(contr.map(function (c) { return c.secretaria; }))).filter(Boolean).sort();
     $('#filtro-sec').innerHTML += secs.map(function (s) { return '<option>' + esc(s) + '</option>'; }).join('');
+    topContratos(contr, $('#top-contr'), nc);
     var mostrandoC = 12;
     function desenharContr() {
       var q = semAcento($('#busca-contr').value).trim(), mod = $('#filtro-mod').value, sec = $('#filtro-sec').value;

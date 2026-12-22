@@ -476,3 +476,12 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .hero-home .hero-icone{max-width:190px}
 .hero-home .busca input,.hero-home .busca button{padding-top:11px;padding-bottom:11px}
 .hero-home .hero-lado{gap:10px}
+.top-contr{background:#fff;border:1px solid var(--linha,#ddd);border-radius:12px;padding:18px 20px;margin:16px 0 22px}
+.top-contr h3{margin:0 0 4px;font-size:18px}
+.tc-lin{display:grid;grid-template-columns:minmax(0,2fr) minmax(80px,2fr) auto;gap:14px;align-items:center;width:100%;background:none;border:0;border-top:1px solid #eee;padding:10px 0;font:inherit;text-align:left;cursor:pointer;color:inherit}
+.tc-lin:hover .tc-nome{text-decoration:underline}
+.tc-nome small{display:block;color:#666;font-size:13px}
+.tc-bar{height:10px;background:#f1efe9;border-radius:4px;overflow:hidden}.tc-bar span{display:block;height:100%;background:#237A16;border-radius:0 4px 4px 0}
+.tc-val{font-weight:700;white-space:nowrap}
+@media(max-width:620px){.tc-lin{grid-template-columns:1fr auto}.tc-bar{grid-column:1/-1;grid-row:2}}
+.tc-est{color:#b45309;font-weight:600}
