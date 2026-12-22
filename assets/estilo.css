@@ -469,3 +469,10 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .card-foto.card-foto-cor{filter:none!important}
 .aviso-dev{border-left:4px solid #f47230;background:#fff4ec}
 .lista-dev{padding-left:20px}.lista-dev li{margin:6px 0}
+.hero-home .wrap{padding-top:32px;padding-bottom:30px;gap:28px}
+.hero-home .hero-txt{gap:14px}
+.hero-home h1{font-size:clamp(32px,4vw,48px)}
+.hero-home p{font-size:17px}
+.hero-home .hero-icone{max-width:190px}
+.hero-home .busca input,.hero-home .busca button{padding-top:11px;padding-bottom:11px}
+.hero-home .hero-lado{gap:10px}
