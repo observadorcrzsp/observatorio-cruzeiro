@@ -29,8 +29,8 @@
         etapa(e.recebido > 0.5 ? true : (e.indicado > 0 ? false : null), '2. Chegou à Prefeitura', e.recebido > 0.5 ? curto(e.recebido) : 'ainda não', e.primeiro_recebimento ? 'em ' + mesAno(e.primeiro_recebimento) + ((e.recebimentos || []).length > 1 ? ' (' + e.recebimentos.length + ' parcelas)' : '') : '')) +
       etapa(e.empenhado > 0.5 ? true : (e.indicado > 0 || e.recebido > 0 ? false : null), '3. Empenhada', e.empenhado > 0.5 ? curto(e.empenhado) : 'ainda não', emp.length ? emp.length + (emp.length === 1 ? ' empenho' : ' empenhos') : '') +
       etapa(nPag ? (parcial ? false : true) : (e.empenhado > 0.5 ? false : null), '4. Paga', nPag ? curto(e.pago) : (e.empenhado > 0.5 ? 'ainda não' : '—'), parcial ? 'falta pagar ' + curto(e.empenhado - e.pago) + ' do empenhado' : (e.visto_pago ? 'pagamento visto pelo Observatório em ' + e.visto_pago.split('-').reverse().join('/') : '')) +
-      etapa(null, '5. Entregue', '?', '<a href="index.html#observador">mande uma foto</a>') +
-      '</div>' + (emp.length ? '<details class="fc-detalhes"><summary>Ver os empenhos</summary><ul class="lista-caixa">' + emp.map(linhaEmp).join('') + '</ul></details>' : '') +
+      (e.fotos && e.fotos.length ? etapa(true, '5. Entregue', 'com foto', e.fotos.length + (e.fotos.length === 1 ? ' foto' : ' fotos')) : etapa(null, '5. Entregue', '?', '<a href="#fotos">mande uma foto</a>')) +
+      '</div>' + (e.fotos && e.fotos.length ? '<div class="em-fotos">' + e.fotos.map(function (f) { return '<figure><a href="' + esc(f.arquivo) + '" rel="noopener"><img src="' + esc(f.arquivo) + '" alt="' + esc(f.legenda || 'Foto do objeto da emenda') + '" loading="lazy"></a><figcaption>' + esc(f.legenda || '') + (f.data ? ' · ' + esc(f.data) : '') + (f.enviada_por ? ' · enviada por ' + esc(f.enviada_por) : '') + '</figcaption></figure>'; }).join('') + '</div>' : '') + (emp.length ? '<details class="fc-detalhes"><summary>Ver os empenhos</summary><ul class="lista-caixa">' + emp.map(linhaEmp).join('') + '</ul></details>' : '') +
       (e.rendimentos > 1 ? '<p class="nota-mini">O dinheiro rendeu ' + brl.format(e.rendimentos) + ' parado na conta.</p>' : '') +
       (e.fonte === 'tce' ? '<p class="nota-mini">Esta emenda está nos arquivos enviados ao TCE, mas não aparece no módulo de emendas do portal da Prefeitura. Registro: ' + esc(e.descricao) + '</p>' : '') + '</article>';
   }
@@ -74,7 +74,9 @@
   function dig(t) { return String(t || '').replace(/\D/g, ''); }
   function titulo(n) { n = String(n || ''); if (n !== n.toUpperCase()) return n; return n.toLowerCase().replace(/(^|\s)(\S)/g, function (m, a, b) { return a + b.toUpperCase(); }).replace(/ (De|Da|Do|Dos|Das) /g, function (m) { return m.toLowerCase(); }); }
   Promise.all([fetch('dados/emendas.json?' + Date.now()).then(function (r) { return r.json(); }),
-    fetch('dados/emendas-portal.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { emendas: [] }; }).catch(function () { return { emendas: [] }; })]).then(function (res) {
+    fetch('dados/emendas-portal.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { emendas: [] }; }).catch(function () { return { emendas: [] }; }),
+    fetch('dados/emendas-fotos.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { fotos: {} }; }).catch(function () { return { fotos: {} }; })]).then(function (res) {
+    var FOTOS = (res[2] && res[2].fotos) || {};
     var d = res[0], P = res[1].emendas || [], porNum = {}, usados = {};
     d.emendas.forEach(function (e) { if (e.numero) porNum[dig(e.numero)] = e; });
     var lista = P.map(function (p) {
@@ -82,7 +84,7 @@
       return { esfera: p.esfera, fonte: 'portal', ano: p.ano, numero: p.numero, autor: titulo(p.autor), tipo: p.tipo || (t && t.tipo), situacao: p.situacao,
         indicado: p.indicado, objeto: p.objeto, beneficiario: p.beneficiario, area: p.area, lei: p.lei, prazo: p.prazo,
         recebido: t ? t.recebido : p.repassado, recebimentos: t ? t.recebimentos : [], primeiro_recebimento: t ? t.primeiro_recebimento : null,
-        rendimentos: t ? t.rendimentos : p.rendimento, empenhado: p.empenhado, pago: p.pago, visto_pago: p.visto_pago,
+        rendimentos: t ? t.rendimentos : p.rendimento, empenhado: p.empenhado, pago: p.pago, visto_pago: p.visto_pago, fotos: FOTOS[p.numero] || [],
         empenhos: (p.empenhos || []).map(function (i) { return { data: i.data, credor: i.credor, historico: i.historico, empenhado: i.empenhado, pago: i.pago, empenho: i.empenho }; }),
         destino: t ? t.destino : null, natureza: t ? t.natureza : null, descricao: t ? t.descricao : '' };
     });
