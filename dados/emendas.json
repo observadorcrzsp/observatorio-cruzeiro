@@ -3,7 +3,7 @@
  "fonte": "Arquivos de receitas, despesas e restos a pagar que a Prefeitura de Cruzeiro entrega ao TCE-SP (Audesp).",
  "emendas": [
   {
-   "id": "e85",
+   "id": "e61",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -25,7 +25,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e86",
+   "id": "e62",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -47,7 +47,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e87",
+   "id": "e63",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -69,7 +69,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e69",
+   "id": "e45",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.32",
@@ -91,7 +91,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e70",
+   "id": "e46",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.33",
@@ -113,7 +113,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e71",
+   "id": "e47",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.34",
@@ -135,7 +135,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e72",
+   "id": "e48",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.35",
@@ -157,7 +157,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e73",
+   "id": "e49",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -179,7 +179,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e74",
+   "id": "e50",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -201,7 +201,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e75",
+   "id": "e51",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.07",
@@ -223,7 +223,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e76",
+   "id": "e52",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.08",
@@ -245,7 +245,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e77",
+   "id": "e53",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.03",
@@ -268,7 +268,7 @@
    "coletiva": true
   },
   {
-   "id": "e78",
+   "id": "e54",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.04",
@@ -291,7 +291,7 @@
    "coletiva": true
   },
   {
-   "id": "e79",
+   "id": "e55",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.05",
@@ -314,7 +314,7 @@
    "coletiva": true
   },
   {
-   "id": "e80",
+   "id": "e56",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.06",
@@ -337,7 +337,7 @@
    "coletiva": true
   },
   {
-   "id": "e81",
+   "id": "e57",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.07",
@@ -360,7 +360,7 @@
    "coletiva": true
   },
   {
-   "id": "e82",
+   "id": "e58",
    "esfera": "federal",
    "tipo": "Comissão",
    "codigo_aplicacao": "902.03",
@@ -383,7 +383,7 @@
    "coletiva": true
   },
   {
-   "id": "e83",
+   "id": "e59",
    "esfera": "federal",
    "tipo": "Comissão",
    "codigo_aplicacao": "902.04",
@@ -406,7 +406,7 @@
    "coletiva": true
   },
   {
-   "id": "e84",
+   "id": "e60",
    "esfera": "federal",
    "tipo": "Comissão",
    "codigo_aplicacao": "902.05",
@@ -429,7 +429,7 @@
    "coletiva": true
   },
   {
-   "id": "e62",
+   "id": "e38",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -451,7 +451,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e63",
+   "id": "e39",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -473,7 +473,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e64",
+   "id": "e40",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -495,7 +495,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e65",
+   "id": "e41",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -517,7 +517,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e66",
+   "id": "e42",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -539,7 +539,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e67",
+   "id": "e43",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -561,7 +561,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e68",
+   "id": "e44",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -583,7 +583,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e60",
+   "id": "e36",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.29",
@@ -605,7 +605,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e52",
+   "id": "e28",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.26",
@@ -622,209 +622,12 @@
      "valor": 300000.0
     }
    ],
-   "empenhos": [
-    {
-     "ano": 2025,
-     "empenho": "14048-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "ALLIAGE S/A INDUSTRIAS MEDICO ODONTOLOGICA",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "REEMPENHO DO EMPENHO 11975/2025 - REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMENTOS ODONTOLOGICO PARA ESTRUTURAÇÃO DO CENTRO DE ESPECIALIDADE ODONTOLÓGICA DA SECRETARIA DE SAÚDE",
-     "empenhado": 81900.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14049-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "FERRINI COMERCIO E CONSULTORIA LTDA - ME",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "REEMPENHO DO EMPENHO 11976/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETRODOMESTICOS PARA A SECRETARIA MUNICIPAL DE SAÚDE. PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLOGICO.",
-     "empenhado": 2005.35,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14050-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "FABRICIO RODRIGUES PEREIRA",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "REEMPENHO DO EMPENHO 11977/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETRODOMESTICO PARA A SECRETARIA MUNICIPAL DE SAÚDE. PARA ATENDER A DEMANDA DO DEPARTYAMENTO ODONTOLOGICO.",
-     "empenhado": 2940.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14051-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "SUL MINAS FABRICA DE MOVEIS LTDA",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "REEMPENHO DO EMPENHO 11979/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE MOBILIARIO PARA ESTRUTURAÇÃO DA SECRETARIA MUNICIPAL DE SAÚDE - PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLÓGICO",
-     "empenhado": 9708.5,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14052-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "KLM LTDA ME",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "REEMPENHO DO EMPENHO 11981/2025 - REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMEWNTOS ODONTOLÓGICO PARA ESTRUTURAÇÃO DO CENTRO DE ESPECIALIDADES ODONTOLÓGICA DA SECRETARIA DE SAÚDE",
-     "empenhado": 10454.4,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14053-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "QUALITY ELETROMOVEIS LTDA",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "REEMPENHO DO EMPENHO 11982/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETROPORTATEIS, ELETRODOMESTICOS E ELETRODOMESTICOS PARA ATENDER DIVERSAS SECRETARIAS DO MUNICIPIO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS. PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLÓGICO",
-     "empenhado": 2200.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14054-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "FOX INDUSTRIA METALURGICA LTDA",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "REEMPENHO DO EMPENHO 11980/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE MOBILIARIOS PARA ESTRUTURAÇÃO DA SECRETARIA MUNICIPAL DE SAÚDE",
-     "empenhado": 3540.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14063-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "RS INSUMOS DE SAUDE LTDA",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-     "empenhado": 44940.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14064-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "ALLIAGE S/A INDUSTRIAS MEDICO ODONTOLOGICA",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-     "empenhado": 70200.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14065-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "DENTEMED EQUIPAMENTOS ODONTOLÓGICOS LTDA EPP",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-     "empenhado": 17500.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14066-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "SUL MINAS FABRICA DE MOVEIS LTDA",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-     "empenhado": 6725.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14067-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "SILVIO VIGIDO ME",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-     "empenhado": 18720.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14068-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "KLM LTDA ME",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-     "empenhado": 26361.4,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14069-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "GNATUS PRODUTOS MEDICOS E ODONTOLOGICOS LTDA",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-     "empenhado": 1935.6,
-     "liquidado": 0.0,
-     "pago": 0.0
-    }
-   ],
+   "empenhos": [],
    "primeiro_recebimento": "2025-12",
-   "gasto_pago": 0.0
+   "gasto_pago": 0
   },
   {
-   "id": "e53",
+   "id": "e29",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.27",
@@ -841,97 +644,12 @@
      "valor": 200000.0
     }
    ],
-   "empenhos": [
-    {
-     "ano": 2025,
-     "empenho": "14056-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Contratação de empresa especializada para execução de serviços de obra de readequação do sistema de climatização do ambiente interno do Centro de Especialidades Odontológicas (CEO), visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-     "empenhado": 58508.87,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14057-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Contratação de empresa especializada para execução de obra de finalização dos WCs do Centro de Especialidades Odontológicas (CEO), compreendendo a instalação de divisórias, portas e acabamentos, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-     "empenhado": 21187.08,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14058-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Contratação de empresa especializada para execução de obra na sala de arquivo do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, adequações elétricas, serviços de pintura e substituição de porta, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-     "empenhado": 14410.56,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14059-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Contratação de empresa especializada para execução de obra de reforma geral da sala de coordenação do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, serviços de pintura, adequações elétricas e instalação de porta, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-     "empenhado": 25381.93,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14060-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Contratação de empresa especializada para execução de obra de reforma geral da recepção do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, serviços de pintura, adequações elétricas e instalação de balcão, bem como a instalação de porta de correr, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-     "empenhado": 50703.82,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14061-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-     "area": "Saúde",
-     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-     "historico": "Contratação de empresa especializada para execução de obra de finalização dos WCs do Centro de Especialidades Odontológicas (CEO), compreendendo a instalação de divisórias, portas e serviços de acabamentos, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-     "empenhado": 15217.15,
-     "liquidado": 0.0,
-     "pago": 0.0
-    }
-   ],
+   "empenhos": [],
    "primeiro_recebimento": "2025-12",
-   "gasto_pago": 0.0
+   "gasto_pago": 0
   },
   {
-   "id": "e54",
+   "id": "e30",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.28",
@@ -953,7 +671,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e55",
+   "id": "e31",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.26",
@@ -975,7 +693,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e56",
+   "id": "e32",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.27",
@@ -997,7 +715,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e57",
+   "id": "e33",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.02",
@@ -1019,7 +737,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e58",
+   "id": "e34",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.01",
@@ -1042,7 +760,7 @@
    "coletiva": true
   },
   {
-   "id": "e59",
+   "id": "e35",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.02",
@@ -1065,7 +783,7 @@
    "coletiva": true
   },
   {
-   "id": "e51",
+   "id": "e27",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.01",
@@ -1087,7 +805,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e43",
+   "id": "e19",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.21",
@@ -1109,7 +827,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e44",
+   "id": "e20",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.22",
@@ -1131,7 +849,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e45",
+   "id": "e21",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.23",
@@ -1153,7 +871,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e46",
+   "id": "e22",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.24",
@@ -1170,111 +888,12 @@
      "valor": 500000.0
     }
    ],
-   "empenhos": [
-    {
-     "ano": 2025,
-     "empenho": "11973-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "14/11/2025",
-     "credor": "EXPRESSO REALTUR TRANSPORTES LTDA.",
-     "area": "Saúde",
-     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-     "historico": "Registro de Preços para contratação de empresa especializada em locação de veículo de 07 lugares para atender a demanda de pacientes da Secretaria de Saúde, pelo período de 12 meses, conforme condições estabelecidas no instrumento convocatório e seus anexos.",
-     "empenhado": 148800.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "12136-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "19/11/2025",
-     "credor": "TRANSGUARÁ TRANSPORTE E LOCAÇÃO LTDA EPP",
-     "area": "Saúde",
-     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-     "historico": "Registro de Preços para contratação de empresa especializada em serviço de transporte para atender a demanda de pacientes da Secretaria de Saúde que fazem tratamento e/ou consultas nos hospitais de referência da região de Cruzeiro.",
-     "empenhado": 60760.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14031-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-     "area": "Saúde",
-     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Reinstalação do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de Recepção do Laboratório Municipal.",
-     "empenhado": 900.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14032-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-     "area": "Saúde",
-     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento SPRINGER ACJ 21.000 BTUs Mod ZCA215BB, Localizado na Sala de Triagem do Laboratório Municipal.",
-     "empenhado": 465.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14033-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-     "area": "Saúde",
-     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de HEMATOLOGIA do Laboratório Municipal.",
-     "empenhado": 455.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14034-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-     "area": "Saúde",
-     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de BIOQUIMICA do Laboratório Municipal.",
-     "empenhado": 455.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14035-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-     "area": "Saúde",
-     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento Totaline 12.000 BTUs Mod MQB125BB, Localizado na Sala de Administração do Laboratório Municipal.",
-     "empenhado": 455.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    }
-   ],
+   "empenhos": [],
    "primeiro_recebimento": "2025-10",
-   "gasto_pago": 0.0
+   "gasto_pago": 0
   },
   {
-   "id": "e47",
+   "id": "e23",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.25",
@@ -1291,27 +910,12 @@
      "valor": 200000.0
     }
    ],
-   "empenhos": [
-    {
-     "ano": 2025,
-     "empenho": "11972-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "14/11/2025",
-     "credor": "EXPRESSO REALTUR TRANSPORTES LTDA.",
-     "area": "Saúde",
-     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-     "historico": "Registro de preços para contratação de empresa especializada para prestação de serviço de transporte em veículos com no mínimo 05 lugares de pacientes que realizam consultas/tratamento em hospitais de referência de Cruzeiro, pelo período de 12 meses",
-     "empenhado": 108569.89,
-     "liquidado": 18346.64,
-     "pago": 0.0
-    }
-   ],
+   "empenhos": [],
    "primeiro_recebimento": "2025-10",
-   "gasto_pago": 0.0
+   "gasto_pago": 0
   },
   {
-   "id": "e48",
+   "id": "e24",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.22",
@@ -1333,7 +937,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e49",
+   "id": "e25",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.25",
@@ -1355,7 +959,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e50",
+   "id": "e26",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.28",
@@ -1377,7 +981,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e42",
+   "id": "e18",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.24",
@@ -1399,7 +1003,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e39",
+   "id": "e15",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.20",
@@ -1421,7 +1025,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e40",
+   "id": "e16",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.21",
@@ -1443,7 +1047,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e41",
+   "id": "e17",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -1465,7 +1069,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e35",
+   "id": "e11",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.16",
@@ -1487,7 +1091,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e36",
+   "id": "e12",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.17",
@@ -1509,7 +1113,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e37",
+   "id": "e13",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.18",
@@ -1531,7 +1135,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e38",
+   "id": "e14",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.19",
@@ -1553,7 +1157,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e30",
+   "id": "e6",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.15",
@@ -1570,41 +1174,12 @@
      "valor": 100000.0
     }
    ],
-   "empenhos": [
-    {
-     "ano": 2025,
-     "empenho": "13270-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "15/12/2025",
-     "credor": "NET TELECOM INFORMÁTICA LTDA",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "REEMPENHO DO EMPENHO 12668/2025 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO CONTINUADOS DE TELECOMUNICAÇÕES NO PERÍODO SETEMBRO A DEZEMBRO/2025",
-     "empenhado": 74048.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14070-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "Justifica-se que o empenho seja realizado de forma global, tendo em vista a necessidade de atender todas as unidades vinculadas à Secretaria Municipal de Saúde, contemplando a realização de visitas técnicas periódicas para execução de manutenções corretivas e serviços de higienização dos aparelhos de ar-condicionado, em conformidade com o planejamento do PMOC, garantindo a adequada conservação dos",
-     "empenhado": 25912.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    }
-   ],
+   "empenhos": [],
    "primeiro_recebimento": "2025-06",
-   "gasto_pago": 0.0
+   "gasto_pago": 0
   },
   {
-   "id": "e31",
+   "id": "e7",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.16",
@@ -1621,97 +1196,12 @@
      "valor": 250000.0
     }
    ],
-   "empenhos": [
-    {
-     "ano": 2025,
-     "empenho": "12135-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "19/11/2025",
-     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-     "empenhado": 49560.0,
-     "liquidado": 15985.2,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "12137-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "19/11/2025",
-     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-     "empenhado": 12800.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "12138-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "19/11/2025",
-     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-     "empenhado": 104280.0,
-     "liquidado": 48403.3,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "12139-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "19/11/2025",
-     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-     "empenhado": 15040.0,
-     "liquidado": 4160.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14044-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-     "empenhado": 26070.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "14045-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "31/12/2025",
-     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-     "empenhado": 42000.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    }
-   ],
+   "empenhos": [],
    "primeiro_recebimento": "2025-06",
-   "gasto_pago": 0.0
+   "gasto_pago": 0
   },
   {
-   "id": "e32",
+   "id": "e8",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.17",
@@ -1728,27 +1218,12 @@
      "valor": 100000.0
     }
    ],
-   "empenhos": [
-    {
-     "ano": 2025,
-     "empenho": "12607-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "28/11/2025",
-     "credor": "NET TELECOM INFORMÁTICA LTDA",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "EMPENHO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO CONTINUADOS DE TELECOMUNICAÇÕES NO PERÍODO SETEMBRO A DEZEMBRO/2025",
-     "empenhado": 100000.0,
-     "liquidado": 0.0,
-     "pago": 0.0
-    }
-   ],
+   "empenhos": [],
    "primeiro_recebimento": "2025-06",
-   "gasto_pago": 0.0
+   "gasto_pago": 0
   },
   {
-   "id": "e33",
+   "id": "e9",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.18",
@@ -1765,27 +1240,12 @@
      "valor": 1000000.0
     }
    ],
-   "empenhos": [
-    {
-     "ano": 2025,
-     "empenho": "6558-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "17/06/2025",
-     "credor": "SANTA CASA DE MISERICÓRDIA DE CRUZEIRO",
-     "area": "Saúde",
-     "acao": "ATENÇÃO ESPECIALIZADA - ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-     "historico": "Aplicação na composição de custos e despesas de custeio provisionados em teto variável no convênio 01/2021, especificamente para o transporte em ambulância, UTI e adequação de fluxos P.S Infantil assegurando o acesso. Justifica-se a aplicação da emenda relacionada na composição de despesas do presente objeto, conforme pactuação estabelecida na própria indicação de emenda assegurando assim a assist",
-     "empenhado": 1000000.0,
-     "liquidado": 1000000.0,
-     "pago": 893249.0
-    }
-   ],
+   "empenhos": [],
    "primeiro_recebimento": "2025-06",
-   "gasto_pago": 893249.0
+   "gasto_pago": 0
   },
   {
-   "id": "e34",
+   "id": "e10",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.19",
@@ -1802,78 +1262,12 @@
      "valor": 150000.0
     }
    ],
-   "empenhos": [
-    {
-     "ano": 2025,
-     "empenho": "10712-2025",
-     "esfera": "estadual",
-     "fixo": "801",
-     "data": "09/10/2025",
-     "credor": "SANTA CASA DE MISERICÓRDIA DE CRUZEIRO",
-     "area": "Saúde",
-     "acao": "ATENÇÃO ESPECIALIZADA - ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-     "historico": "Aplicação na composição de custos e despesas de custeio provisionados em teto variável no Convênio 01/2021, especificamente na prestação de serviços prioritariamente no atendimento a terapia renal substitutiva, em situação de urgência, não ambulatoriais, e que aguardam leito ambulatorial e/ou composição de custeio na prestação de serviços de remoção em ambulância UTI para unidade de referência. Te",
-     "empenhado": 150000.0,
-     "liquidado": 147487.5,
-     "pago": 104911.5
-    }
-   ],
+   "empenhos": [],
    "primeiro_recebimento": "2025-06",
-   "gasto_pago": 104911.5
+   "gasto_pago": 0
   },
   {
-   "id": "e27",
-   "esfera": "federal",
-   "tipo": "Individual",
-   "codigo_aplicacao": "800.13",
-   "descricao": "Emenda Parlamentar nº 37170003 - Márcio Alvino - FNS - CAPITAL",
-   "numero": "37170003",
-   "autor": "Márcio Alvino",
-   "destino": "FNS",
-   "natureza": "Capital (investimento)",
-   "recebido": 199950.0,
-   "rendimentos": 0.0,
-   "recebimentos": [
-    {
-     "mes": "2024-12",
-     "valor": 199950.0
-    }
-   ],
-   "empenhos": [
-    {
-     "ano": 2025,
-     "empenho": "9903-2025",
-     "esfera": "federal",
-     "fixo": "800",
-     "data": "30/09/2025",
-     "credor": "BENZER TECNOLOGIA LTDA",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "Registro de Preços para aquisição de câmaras de conservação para acondicionamento de vacinas nas Unidades Básicas de Saúde da Secretaria de Saúde de Cruzeiro. Para atender a Unidade Básica de Saúde Santa Cecília.",
-     "empenhado": 10150.0,
-     "liquidado": 10150.0,
-     "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "9904-2025",
-     "esfera": "federal",
-     "fixo": "800",
-     "data": "30/09/2025",
-     "credor": "BENZER TECNOLOGIA LTDA",
-     "area": "Saúde",
-     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-     "historico": "Registro de Preços para aquisição de câmaras de conservação para acondicionamento de vacinas nas Unidades Básicas de Saúde da Secretaria de Saúde de Cruzeiro, para atender a Unidade Básica de Saúde 2º Retiro da Mantiqueira.",
-     "empenhado": 10150.0,
-     "liquidado": 10150.0,
-     "pago": 0.0
-    }
-   ],
-   "primeiro_recebimento": "2024-12",
-   "gasto_pago": 0.0
-  },
-  {
-   "id": "e28",
+   "id": "e4",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.14",
@@ -1883,7 +1277,7 @@
    "destino": null,
    "natureza": "Capital (investimento)",
    "recebido": 1000000.0,
-   "rendimentos": 2034.77,
+   "rendimentos": 952.43,
    "recebimentos": [
     {
      "mes": "2024-12",
@@ -1895,7 +1289,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e29",
+   "id": "e5",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.15",
@@ -1940,27 +1334,57 @@
      "empenhado": 426262.98,
      "liquidado": 0.0,
      "pago": 0.0
-    },
-    {
-     "ano": 2025,
-     "empenho": "6429-2025",
-     "esfera": "federal",
-     "fixo": "800",
-     "data": "09/06/2025",
-     "credor": "Ourolux Comercial Ltda",
-     "area": "Urbanismo",
-     "acao": "INVESTIMENTO EM OBRAS PUBLICAS",
-     "historico": "TERMO ADITIVO DO CONTRATO Nº 60/2024",
-     "empenhado": 106565.57,
-     "liquidado": 106565.57,
-     "pago": 0.0
     }
    ],
    "primeiro_recebimento": "2024-12",
    "gasto_pago": 0.0
   },
   {
-   "id": "e21",
+   "id": "e64",
+   "esfera": "federal",
+   "tipo": "Individual",
+   "codigo_aplicacao": "800.13",
+   "descricao": "Emenda Parlamentar nº 37170003 - Márcio Alvino - FNS - CAPITAL",
+   "numero": "37170003",
+   "autor": "Márcio Alvino",
+   "destino": "FNS",
+   "natureza": "Capital (investimento)",
+   "recebido": 199950.0,
+   "rendimentos": 0.0,
+   "recebimentos": [
+    {
+     "mes": "2024-12",
+     "valor": 199950.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2024-12",
+   "gasto_pago": 0
+  },
+  {
+   "id": "e3",
+   "esfera": "federal",
+   "tipo": "Individual",
+   "codigo_aplicacao": "800.10",
+   "descricao": "Emenda parlamentar individual Especial - 202443490014 - Delegado Palumbo - CUSTEIO",
+   "numero": "202443490014",
+   "autor": "Delegado Palumbo",
+   "destino": null,
+   "natureza": "Custeio",
+   "recebido": 500000.0,
+   "rendimentos": 13183.05,
+   "recebimentos": [
+    {
+     "mes": "2024-07",
+     "valor": 500000.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2024-07",
+   "gasto_pago": 0
+  },
+  {
+   "id": "e65",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.07",
@@ -1982,7 +1406,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e22",
+   "id": "e66",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.11",
@@ -2019,7 +1443,7 @@
    "gasto_pago": 0.0
   },
   {
-   "id": "e23",
+   "id": "e67",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.12",
@@ -2041,7 +1465,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e24",
+   "id": "e68",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.13",
@@ -2063,7 +1487,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e25",
+   "id": "e69",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.14",
@@ -2085,29 +1509,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e26",
-   "esfera": "federal",
-   "tipo": "Individual",
-   "codigo_aplicacao": "800.10",
-   "descricao": "Emenda parlamentar individual Especial - 202443490014 - Delegado Palumbo - CUSTEIO",
-   "numero": "202443490014",
-   "autor": "Delegado Palumbo",
-   "destino": null,
-   "natureza": "Custeio",
-   "recebido": 500000.0,
-   "rendimentos": 13493.82,
-   "recebimentos": [
-    {
-     "mes": "2024-07",
-     "valor": 500000.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2024-07",
-   "gasto_pago": 0
-  },
-  {
-   "id": "e16",
+   "id": "e70",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.08",
@@ -2129,7 +1531,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e17",
+   "id": "e71",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.09",
@@ -2151,7 +1553,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e18",
+   "id": "e72",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.10",
@@ -2173,7 +1575,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e19",
+   "id": "e73",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.11",
@@ -2183,7 +1585,7 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 2149.88,
+   "rendimentos": 0.0,
    "recebimentos": [
     {
      "mes": "2024-05",
@@ -2195,7 +1597,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e20",
+   "id": "e74",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.12",
@@ -2205,7 +1607,7 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 1896.25,
+   "rendimentos": 0.0,
    "recebimentos": [
     {
      "mes": "2024-05",
@@ -2217,7 +1619,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e15",
+   "id": "e2",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.06",
@@ -2239,7 +1641,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e12",
+   "id": "e75",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.05",
@@ -2261,7 +1663,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e13",
+   "id": "e76",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.09",
@@ -2298,7 +1700,7 @@
    "gasto_pago": 0.0
   },
   {
-   "id": "e14",
+   "id": "e77",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -2349,7 +1751,7 @@
    "gasto_pago": 0.0
   },
   {
-   "id": "e9",
+   "id": "e78",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.04",
@@ -2371,7 +1773,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e10",
+   "id": "e79",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.03",
@@ -2393,7 +1795,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e5",
+   "id": "e80",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.02",
@@ -2415,7 +1817,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e6",
+   "id": "e81",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.03",
@@ -2437,7 +1839,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e7",
+   "id": "e82",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.04",
@@ -2618,7 +2020,7 @@
    "gasto_pago": 1080114.91
   },
   {
-   "id": "e8",
+   "id": "e83",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.05",
@@ -2739,7 +2141,7 @@
    "gasto_pago": 459657.4
   },
   {
-   "id": "e4",
+   "id": "e1",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.01",
@@ -2749,7 +2151,7 @@
    "destino": null,
    "natureza": null,
    "recebido": 1140000.0,
-   "rendimentos": 3797.57,
+   "rendimentos": 3.38,
    "recebimentos": [
     {
      "mes": "2023-06",
@@ -2761,7 +2163,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e3",
+   "id": "e84",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.02",
@@ -2783,7 +2185,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e2",
+   "id": "e85",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.31",
@@ -8072,6 +7474,20 @@
   },
   {
    "ano": 2025,
+   "empenho": "10712-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "09/10/2025",
+   "credor": "SANTA CASA DE MISERICÓRDIA DE CRUZEIRO",
+   "area": "Saúde",
+   "acao": "ATENÇÃO ESPECIALIZADA - ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+   "historico": "Aplicação na composição de custos e despesas de custeio provisionados em teto variável no Convênio 01/2021, especificamente na prestação de serviços prioritariamente no atendimento a terapia renal substitutiva, em situação de urgência, não ambulatoriais, e que aguardam leito ambulatorial e/ou composição de custeio na prestação de serviços de remoção em ambulância UTI para unidade de referência. Te",
+   "empenhado": 150000.0,
+   "liquidado": 147487.5,
+   "pago": 104911.5
+  },
+  {
+   "ano": 2025,
    "empenho": "10720-2025",
    "esfera": "federal",
    "fixo": "800",
@@ -8632,6 +8048,34 @@
   },
   {
    "ano": 2025,
+   "empenho": "11972-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "14/11/2025",
+   "credor": "EXPRESSO REALTUR TRANSPORTES LTDA.",
+   "area": "Saúde",
+   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+   "historico": "Registro de preços para contratação de empresa especializada para prestação de serviço de transporte em veículos com no mínimo 05 lugares de pacientes que realizam consultas/tratamento em hospitais de referência de Cruzeiro, pelo período de 12 meses",
+   "empenhado": 108569.89,
+   "liquidado": 18346.64,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "11973-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "14/11/2025",
+   "credor": "EXPRESSO REALTUR TRANSPORTES LTDA.",
+   "area": "Saúde",
+   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+   "historico": "Registro de Preços para contratação de empresa especializada em locação de veículo de 07 lugares para atender a demanda de pacientes da Secretaria de Saúde, pelo período de 12 meses, conforme condições estabelecidas no instrumento convocatório e seus anexos.",
+   "empenhado": 148800.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
    "empenho": "11991-2025",
    "esfera": "municipal",
    "fixo": "110",
@@ -8670,6 +8114,76 @@
    "historico": "Aquisição de aparelho celular para o Serviço de Atendimento Móvel de Urgência (SAMU), considerando a necessidade de comunicação ágil e eficiente durante os atendimentos de urgência e emergência. O equipamento é fundamental para garantir a integração entre as equipes, o repasse de informações em tempo real e o suporte às demandas operacionais, assegurando maior eficiência no serviço prestado à popu",
    "empenhado": 1630.0,
    "liquidado": 1630.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "12135-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "19/11/2025",
+   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+   "empenhado": 49560.0,
+   "liquidado": 15985.2,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "12136-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "19/11/2025",
+   "credor": "TRANSGUARÁ TRANSPORTE E LOCAÇÃO LTDA EPP",
+   "area": "Saúde",
+   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+   "historico": "Registro de Preços para contratação de empresa especializada em serviço de transporte para atender a demanda de pacientes da Secretaria de Saúde que fazem tratamento e/ou consultas nos hospitais de referência da região de Cruzeiro.",
+   "empenhado": 60760.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "12137-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "19/11/2025",
+   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+   "empenhado": 12800.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "12138-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "19/11/2025",
+   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+   "empenhado": 104280.0,
+   "liquidado": 48403.3,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "12139-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "19/11/2025",
+   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+   "empenhado": 15040.0,
+   "liquidado": 4160.0,
    "pago": 0.0
   },
   {
@@ -8968,6 +8482,20 @@
   },
   {
    "ano": 2025,
+   "empenho": "12607-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "28/11/2025",
+   "credor": "NET TELECOM INFORMÁTICA LTDA",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "EMPENHO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO CONTINUADOS DE TELECOMUNICAÇÕES NO PERÍODO SETEMBRO A DEZEMBRO/2025",
+   "empenhado": 100000.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
    "empenho": "12803-2025",
    "esfera": "federal",
    "fixo": "800",
@@ -9215,6 +8743,20 @@
    "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE",
    "historico": "Registro de preços para contratação de empresa especializada na prestação de serviços de coffee break, conforme condições estabelecidas no instrumento convocatório e seus anexos Para o dia 19 de dezembro de 2025, às 13 h, no auditório da Secretária de Saúde. Av: Minas Gerais nº 500 - 2º Retiro da Mantiqueira - ARE",
    "empenhado": 375.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "13270-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "15/12/2025",
+   "credor": "NET TELECOM INFORMÁTICA LTDA",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "REEMPENHO DO EMPENHO 12668/2025 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO CONTINUADOS DE TELECOMUNICAÇÕES NO PERÍODO SETEMBRO A DEZEMBRO/2025",
+   "empenhado": 74048.0,
    "liquidado": 0.0,
    "pago": 0.0
   },
@@ -9892,6 +9434,76 @@
   },
   {
    "ano": 2025,
+   "empenho": "14031-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+   "area": "Saúde",
+   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Reinstalação do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de Recepção do Laboratório Municipal.",
+   "empenhado": 900.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14032-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+   "area": "Saúde",
+   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento SPRINGER ACJ 21.000 BTUs Mod ZCA215BB, Localizado na Sala de Triagem do Laboratório Municipal.",
+   "empenhado": 465.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14033-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+   "area": "Saúde",
+   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de HEMATOLOGIA do Laboratório Municipal.",
+   "empenhado": 455.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14034-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+   "area": "Saúde",
+   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de BIOQUIMICA do Laboratório Municipal.",
+   "empenhado": 455.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14035-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+   "area": "Saúde",
+   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento Totaline 12.000 BTUs Mod MQB125BB, Localizado na Sala de Administração do Laboratório Municipal.",
+   "empenhado": 455.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
    "empenho": "14037-2025",
    "esfera": "municipal",
    "fixo": "302",
@@ -9901,6 +9513,34 @@
    "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
    "historico": "Em atendimento à emenda Impositiva do Vereador Carlos Alberto Ribeiro, solicita-se aquisição de pás adesivas compatíveis com o desfibrilador modelo Instramed Ion e tirantes para maca de resgate, justifica-se pela necessidade de reposição imediata de insumos essenciais para atendimentos de emergência. Trata-se de itens de uso único e indispensável à continuidade dos serviços de saúde.",
    "empenhado": 8407.5,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14044-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+   "empenhado": 26070.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14045-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+   "empenhado": 42000.0,
    "liquidado": 0.0,
    "pago": 0.0
   },
@@ -9934,6 +9574,104 @@
   },
   {
    "ano": 2025,
+   "empenho": "14048-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "ALLIAGE S/A INDUSTRIAS MEDICO ODONTOLOGICA",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "REEMPENHO DO EMPENHO 11975/2025 - REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMENTOS ODONTOLOGICO PARA ESTRUTURAÇÃO DO CENTRO DE ESPECIALIDADE ODONTOLÓGICA DA SECRETARIA DE SAÚDE",
+   "empenhado": 81900.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14049-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "FERRINI COMERCIO E CONSULTORIA LTDA - ME",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "REEMPENHO DO EMPENHO 11976/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETRODOMESTICOS PARA A SECRETARIA MUNICIPAL DE SAÚDE. PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLOGICO.",
+   "empenhado": 2005.35,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14050-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "FABRICIO RODRIGUES PEREIRA",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "REEMPENHO DO EMPENHO 11977/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETRODOMESTICO PARA A SECRETARIA MUNICIPAL DE SAÚDE. PARA ATENDER A DEMANDA DO DEPARTYAMENTO ODONTOLOGICO.",
+   "empenhado": 2940.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14051-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "SUL MINAS FABRICA DE MOVEIS LTDA",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "REEMPENHO DO EMPENHO 11979/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE MOBILIARIO PARA ESTRUTURAÇÃO DA SECRETARIA MUNICIPAL DE SAÚDE - PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLÓGICO",
+   "empenhado": 9708.5,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14052-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "KLM LTDA ME",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "REEMPENHO DO EMPENHO 11981/2025 - REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMEWNTOS ODONTOLÓGICO PARA ESTRUTURAÇÃO DO CENTRO DE ESPECIALIDADES ODONTOLÓGICA DA SECRETARIA DE SAÚDE",
+   "empenhado": 10454.4,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14053-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "QUALITY ELETROMOVEIS LTDA",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "REEMPENHO DO EMPENHO 11982/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETROPORTATEIS, ELETRODOMESTICOS E ELETRODOMESTICOS PARA ATENDER DIVERSAS SECRETARIAS DO MUNICIPIO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS. PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLÓGICO",
+   "empenhado": 2200.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14054-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "FOX INDUSTRIA METALURGICA LTDA",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "REEMPENHO DO EMPENHO 11980/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE MOBILIARIOS PARA ESTRUTURAÇÃO DA SECRETARIA MUNICIPAL DE SAÚDE",
+   "empenhado": 3540.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
    "empenho": "14055-2025",
    "esfera": "federal",
    "fixo": "800",
@@ -9943,6 +9681,202 @@
    "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE",
    "historico": "REGISTRO DE PREÇOS VISANDO A AQUISIÇÃO DE MATERIAL DE EXPEDIENTE PARA DIVERSAS SECRETARIAS DA PREFEITURA MUNICIPAL DE CRUZEIRO",
    "empenhado": 7507.5,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14056-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Contratação de empresa especializada para execução de serviços de obra de readequação do sistema de climatização do ambiente interno do Centro de Especialidades Odontológicas (CEO), visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+   "empenhado": 58508.87,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14057-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Contratação de empresa especializada para execução de obra de finalização dos WCs do Centro de Especialidades Odontológicas (CEO), compreendendo a instalação de divisórias, portas e acabamentos, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+   "empenhado": 21187.08,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14058-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Contratação de empresa especializada para execução de obra na sala de arquivo do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, adequações elétricas, serviços de pintura e substituição de porta, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+   "empenhado": 14410.56,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14059-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Contratação de empresa especializada para execução de obra de reforma geral da sala de coordenação do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, serviços de pintura, adequações elétricas e instalação de porta, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+   "empenhado": 25381.93,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14060-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Contratação de empresa especializada para execução de obra de reforma geral da recepção do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, serviços de pintura, adequações elétricas e instalação de balcão, bem como a instalação de porta de correr, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+   "empenhado": 50703.82,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14061-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Contratação de empresa especializada para execução de obra de finalização dos WCs do Centro de Especialidades Odontológicas (CEO), compreendendo a instalação de divisórias, portas e serviços de acabamentos, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+   "empenhado": 15217.15,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14063-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "RS INSUMOS DE SAUDE LTDA",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+   "empenhado": 44940.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14064-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "ALLIAGE S/A INDUSTRIAS MEDICO ODONTOLOGICA",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+   "empenhado": 70200.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14065-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "DENTEMED EQUIPAMENTOS ODONTOLÓGICOS LTDA EPP",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+   "empenhado": 17500.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14066-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "SUL MINAS FABRICA DE MOVEIS LTDA",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+   "empenhado": 6725.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14067-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "SILVIO VIGIDO ME",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+   "empenhado": 18720.0,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14068-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "KLM LTDA ME",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+   "empenhado": 26361.4,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14069-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "GNATUS PRODUTOS MEDICOS E ODONTOLOGICOS LTDA",
+   "area": "Saúde",
+   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+   "empenhado": 1935.6,
+   "liquidado": 0.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "14070-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "31/12/2025",
+   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "Justifica-se que o empenho seja realizado de forma global, tendo em vista a necessidade de atender todas as unidades vinculadas à Secretaria Municipal de Saúde, contemplando a realização de visitas técnicas periódicas para execução de manutenções corretivas e serviços de higienização dos aparelhos de ar-condicionado, em conformidade com o planejamento do PMOC, garantindo a adequada conservação dos",
+   "empenhado": 25912.0,
    "liquidado": 0.0,
    "pago": 0.0
   },
@@ -10844,6 +10778,20 @@
   },
   {
    "ano": 2025,
+   "empenho": "6429-2025",
+   "esfera": "federal",
+   "fixo": "800",
+   "data": "09/06/2025",
+   "credor": "Ourolux Comercial Ltda",
+   "area": "Urbanismo",
+   "acao": "INVESTIMENTO EM OBRAS PUBLICAS",
+   "historico": "TERMO ADITIVO DO CONTRATO Nº 60/2024",
+   "empenhado": 106565.57,
+   "liquidado": 106565.57,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
    "empenho": "6463-2025",
    "esfera": "municipal",
    "fixo": "303",
@@ -10939,6 +10887,20 @@
    "empenhado": 17500.0,
    "liquidado": 17500.0,
    "pago": 17500.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "6558-2025",
+   "esfera": "estadual",
+   "fixo": "801",
+   "data": "17/06/2025",
+   "credor": "SANTA CASA DE MISERICÓRDIA DE CRUZEIRO",
+   "area": "Saúde",
+   "acao": "ATENÇÃO ESPECIALIZADA - ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+   "historico": "Aplicação na composição de custos e despesas de custeio provisionados em teto variável no convênio 01/2021, especificamente para o transporte em ambulância, UTI e adequação de fluxos P.S Infantil assegurando o acesso. Justifica-se a aplicação da emenda relacionada na composição de despesas do presente objeto, conforme pactuação estabelecida na própria indicação de emenda assegurando assim a assist",
+   "empenhado": 1000000.0,
+   "liquidado": 1000000.0,
+   "pago": 893249.0
   },
   {
    "ano": 2025,
@@ -11918,6 +11880,34 @@
    "historico": "REGISTRO DE PREÇOS VISANDO A AQUISIÇÃO DE PAPEL SULFITE A4, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS - PERÍODO 03 MESES.",
    "empenhado": 22383.0,
    "liquidado": 22383.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "9903-2025",
+   "esfera": "federal",
+   "fixo": "800",
+   "data": "30/09/2025",
+   "credor": "BENZER TECNOLOGIA LTDA",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "Registro de Preços para aquisição de câmaras de conservação para acondicionamento de vacinas nas Unidades Básicas de Saúde da Secretaria de Saúde de Cruzeiro. Para atender a Unidade Básica de Saúde Santa Cecília.",
+   "empenhado": 10150.0,
+   "liquidado": 10150.0,
+   "pago": 0.0
+  },
+  {
+   "ano": 2025,
+   "empenho": "9904-2025",
+   "esfera": "federal",
+   "fixo": "800",
+   "data": "30/09/2025",
+   "credor": "BENZER TECNOLOGIA LTDA",
+   "area": "Saúde",
+   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+   "historico": "Registro de Preços para aquisição de câmaras de conservação para acondicionamento de vacinas nas Unidades Básicas de Saúde da Secretaria de Saúde de Cruzeiro, para atender a Unidade Básica de Saúde 2º Retiro da Mantiqueira.",
+   "empenhado": 10150.0,
+   "liquidado": 10150.0,
    "pago": 0.0
   },
   {

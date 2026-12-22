@@ -1,8 +1,8 @@
 {
  "competencia": "12/2026",
  "fonte": "Portal da Transparência da Prefeitura — Recursos Humanos, servidores ativos",
- "total": 958,
- "temporarios": 24,
+ "total": 952,
+ "temporarios": 18,
  "tipos": [
   {
    "nome": "Professores efetivos",
@@ -13,8 +13,8 @@
   {
    "nome": "Técnicos em Desenvolvimento Escolar (TDE)",
    "efetivos": 131,
-   "temporarios": 12,
-   "total": 143
+   "temporarios": 8,
+   "total": 139
   },
   {
    "nome": "Limpeza, manutenção e vigilância",
@@ -73,8 +73,8 @@
   {
    "nome": "Professores temporários (contrato)",
    "efetivos": 0,
-   "temporarios": 12,
-   "total": 12
+   "temporarios": 10,
+   "total": 10
   },
   {
    "nome": "Motoristas",
@@ -86,8 +86,8 @@
  "escolas": [
   {
    "nome": "SECRETARIA MUNICIPAL DE EDUCACAO",
-   "total": 99,
-   "temporarios": 1,
+   "total": 98,
+   "temporarios": 0,
    "tipos": {
     "Limpeza, manutenção e vigilância": 4,
     "Outros": 3,
@@ -97,23 +97,21 @@
     "Cargos em comissão": 6,
     "Motoristas": 7,
     "Administrativo": 7,
-    "Técnicos em Desenvolvimento Escolar (TDE)": 1,
     "Merenda": 2,
     "Inspetores de alunos": 1
    }
   },
   {
    "nome": "EMEIEF PROF MARIA LEONOR COSTA",
-   "total": 61,
-   "temporarios": 2,
+   "total": 59,
+   "temporarios": 0,
    "tipos": {
     "Professores efetivos": 35,
     "Professores substitutos (concursados)": 5,
     "Administrativo": 4,
-    "Técnicos em Desenvolvimento Escolar (TDE)": 7,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 6,
     "Limpeza, manutenção e vigilância": 5,
-    "Inspetores de alunos": 4,
-    "Professores temporários (contrato)": 1
+    "Inspetores de alunos": 4
    }
   },
   {
@@ -131,21 +129,6 @@
    }
   },
   {
-   "nome": "EMEI PROF MARCINIO PEREIRA DE CASTRO",
-   "total": 43,
-   "temporarios": 3,
-   "tipos": {
-    "Professores substitutos (concursados)": 10,
-    "Professores efetivos": 17,
-    "Limpeza, manutenção e vigilância": 3,
-    "Técnicos em Desenvolvimento Escolar (TDE)": 7,
-    "Administrativo": 3,
-    "Inspetores de alunos": 1,
-    "Professores temporários (contrato)": 1,
-    "Merenda": 1
-   }
-  },
-  {
    "nome": "EMEI PADRE MAURILIO B TOMANIK",
    "total": 42,
    "temporarios": 0,
@@ -157,6 +140,20 @@
     "Inspetores de alunos": 2,
     "Outros": 1,
     "Administrativo": 2
+   }
+  },
+  {
+   "nome": "EMEI PROF MARCINIO PEREIRA DE CASTRO",
+   "total": 42,
+   "temporarios": 2,
+   "tipos": {
+    "Professores substitutos (concursados)": 10,
+    "Professores efetivos": 17,
+    "Limpeza, manutenção e vigilância": 3,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 7,
+    "Administrativo": 3,
+    "Inspetores de alunos": 1,
+    "Merenda": 1
    }
   },
   {
@@ -233,14 +230,14 @@
   },
   {
    "nome": "EMEIF Profº Antonio Vicente",
-   "total": 34,
-   "temporarios": 1,
+   "total": 33,
+   "temporarios": 0,
    "tipos": {
     "Limpeza, manutenção e vigilância": 4,
     "Professores efetivos": 23,
     "Inspetores de alunos": 3,
     "Administrativo": 2,
-    "Técnicos em Desenvolvimento Escolar (TDE)": 2
+    "Técnicos em Desenvolvimento Escolar (TDE)": 1
    }
   },
   {
@@ -353,18 +350,6 @@
    }
   },
   {
-   "nome": "CRECHE JAYRA DA CRUZ PAYAO PELEGRINI",
-   "total": 24,
-   "temporarios": 2,
-   "tipos": {
-    "Professores efetivos": 9,
-    "Técnicos em Desenvolvimento Escolar (TDE)": 7,
-    "Professores temporários (contrato)": 1,
-    "Merenda": 4,
-    "Administrativo": 3
-   }
-  },
-  {
    "nome": "Departamento Educação",
    "total": 24,
    "temporarios": 6,
@@ -377,6 +362,18 @@
     "Professores efetivos": 2,
     "Atendentes de creche": 1,
     "Outros": 1
+   }
+  },
+  {
+   "nome": "CRECHE JAYRA DA CRUZ PAYAO PELEGRINI",
+   "total": 23,
+   "temporarios": 1,
+   "tipos": {
+    "Professores efetivos": 9,
+    "Técnicos em Desenvolvimento Escolar (TDE)": 6,
+    "Professores temporários (contrato)": 1,
+    "Merenda": 4,
+    "Administrativo": 3
    }
   },
   {
@@ -666,18 +663,18 @@
    "total": 14
   },
   {
-   "cargo": "TECNICO EM DESENVOLVIMENTO ESCOLAR-TEMP",
-   "tipo": "Técnicos em Desenvolvimento Escolar (TDE)",
-   "efetivos": 0,
-   "temporarios": 12,
-   "total": 12
-  },
-  {
    "cargo": "PROFESSOR PEB I - TEMPORARIO",
    "tipo": "Professores temporários (contrato)",
    "efetivos": 0,
-   "temporarios": 11,
-   "total": 11
+   "temporarios": 10,
+   "total": 10
+  },
+  {
+   "cargo": "TECNICO EM DESENVOLVIMENTO ESCOLAR-TEMP",
+   "tipo": "Técnicos em Desenvolvimento Escolar (TDE)",
+   "efetivos": 0,
+   "temporarios": 8,
+   "total": 8
   },
   {
    "cargo": "PROFESSOR PEB II - GEOGRAFIA",
@@ -831,13 +828,6 @@
    "tipo": "Outros",
    "efetivos": 1,
    "temporarios": 0,
-   "total": 1
-  },
-  {
-   "cargo": "PROFESSOR PEB II - MATEMATICA - TEMP",
-   "tipo": "Professores temporários (contrato)",
-   "efetivos": 0,
-   "temporarios": 1,
    "total": 1
   },
   {
