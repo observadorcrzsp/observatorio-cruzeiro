@@ -1,0 +1,233 @@
+{
+ "fonte": "Tesouro Nacional, CAUC (Serviço Auxiliar de Informações para Transferências Voluntárias)",
+ "consulta": "https://cauc.tesouro.gov.br",
+ "data_pesquisa": "2026-12-22",
+ "coletado_em": "2026-12-22",
+ "itens": [
+  {
+   "codigo": "1.1",
+   "nome": "Tributos federais, INSS e dívida ativa da União",
+   "grupo": "certidao",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "!"
+  },
+  {
+   "codigo": "1.2",
+   "nome": "Pagamento de precatórios",
+   "grupo": "certidao",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "!"
+  },
+  {
+   "codigo": "1.3",
+   "nome": "FGTS",
+   "grupo": "certidao",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "13/01/27"
+  },
+  {
+   "codigo": "1.4",
+   "nome": "Empréstimos e financiamentos com a União",
+   "grupo": "certidao",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "22/12/26"
+  },
+  {
+   "codigo": "1.5",
+   "nome": "Regularidade com o governo federal (Cadin)",
+   "grupo": "certidao",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "!"
+  },
+  {
+   "codigo": "2.1.1",
+   "nome": "Prestação de contas de convênios (SIAFI)",
+   "grupo": "contas",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "22/12/26"
+  },
+  {
+   "codigo": "2.1.2",
+   "nome": "Prestação de contas de convênios (Transferegov)",
+   "grupo": "contas",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "22/12/26"
+  },
+  {
+   "codigo": "3.1.1",
+   "nome": "Publicação do Relatório de Gestão Fiscal",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "3.1.2",
+   "nome": "Envio do Relatório de Gestão Fiscal ao Tesouro",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "3.2.1",
+   "nome": "Publicação do Relatório da Execução Orçamentária",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "3.2.2",
+   "nome": "Envio do Relatório da Execução Orçamentária ao Tesouro",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "3.2.3",
+   "nome": "Envio dos dados da educação (Siope)",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "3.2.4",
+   "nome": "Envio dos dados da saúde (Siops)",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "3.3",
+   "nome": "Envio das contas anuais",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/04/27"
+  },
+  {
+   "codigo": "3.4.1",
+   "nome": "Matriz de saldos contábeis mensal",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "31/12/26"
+  },
+  {
+   "codigo": "3.4.2",
+   "nome": "Matriz de saldos contábeis de encerramento",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "31/03/27"
+  },
+  {
+   "codigo": "3.5",
+   "nome": "Cadastro da Dívida Pública",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "22/12/26"
+  },
+  {
+   "codigo": "3.6",
+   "nome": "Transparência das contas na internet",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "22/12/26"
+  },
+  {
+   "codigo": "3.7",
+   "nome": "Sistema único de contabilidade (Siafic)",
+   "grupo": "relatorios",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "22/12/26"
+  },
+  {
+   "codigo": "4.1",
+   "nome": "Cobrança de todos os tributos municipais",
+   "grupo": "outros",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/04/27"
+  },
+  {
+   "codigo": "4.2",
+   "nome": "Regularidade previdenciária",
+   "grupo": "certidao",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "25/02/27"
+  },
+  {
+   "codigo": "5.1",
+   "nome": "Mínimo de 25% em educação",
+   "grupo": "limites",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "5.2",
+   "nome": "Mínimo de 15% em saúde",
+   "grupo": "limites",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "22/12/26"
+  },
+  {
+   "codigo": "5.3",
+   "nome": "Limite de despesas com PPP",
+   "grupo": "limites",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "5.4",
+   "nome": "Limite de operações de crédito",
+   "grupo": "limites",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "5.5",
+   "nome": "Mínimo de 70% do FUNDEB para os profissionais da educação",
+   "grupo": "limites",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "5.6",
+   "nome": "Complementação da União ao FUNDEB em obras e equipamentos",
+   "grupo": "limites",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  },
+  {
+   "codigo": "5.7",
+   "nome": "50% do VAAT do FUNDEB na educação infantil",
+   "grupo": "limites",
+   "situacao": "pendente",
+   "validade": null,
+   "valor": "30/01/27"
+  }
+ ],
+ "mudancas": []
+}
