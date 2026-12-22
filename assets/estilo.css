@@ -291,7 +291,10 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 /* Cabeçalho em grupos: Órgãos · Temas · Acompanhamento */
 .nav-grupos{display:flex;flex-wrap:wrap;column-gap:34px;row-gap:10px;align-items:center}
 .nav-grupos .ng{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
-.nav-grupos .ng:nth-child(3){flex-basis:100%}
+.nav-grupos .ng{flex-basis:100%}
+.ng-breve::after{content:none!important}
+.ng-leg{font-size:11px;color:#B8B3AE;margin-left:4px}
+.card-breve{opacity:.55;pointer-events:none}
 .ng-rot{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:-4px}
 .ng-breve{color:#B8B3AE;font-weight:500;cursor:default}
 .ng-breve::after{content:" · em breve";font-size:11px}
@@ -553,3 +556,12 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 body{padding-bottom:64px}
 .dif-lei{color:#C2560C;font-weight:700}
 .em-docs{font-size:14px;margin:6px 0}.em-docs a{text-decoration:none}
+.h3-sub{font-size:13px;font-weight:500;color:var(--muted);margin-left:8px}
+.cards-temas{align-items:start}
+.card-breve{padding-top:16px;padding-bottom:16px}
+.card-breve .ico{width:36px;height:36px}
+.cards-temas{grid-template-columns:repeat(4,1fr)}
+.cards-temas>a.card{grid-row:span 2}
+@media (max-width:900px){.cards-temas{grid-template-columns:1fr 1fr}.cards-temas>a.card{grid-row:auto;grid-column:1/-1}}
+@media (max-width:520px){.cards-temas{grid-template-columns:1fr}}
+.cards-temas{align-items:stretch}

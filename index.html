@@ -25,8 +25,8 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <a class="marca" href="./"><img src="assets/icone.png" alt=""><span>Observatório Cidadão<br>de Cruzeiro</span></a>
 <nav aria-label="Principal" class="nav-grupos">
 <div class="ng"><span class="ng-rot">Órgãos</span><a href="prefeitura.html">Prefeitura</a><a href="saae.html">SAAE</a><a href="camara.html">Câmara</a><a href="esc.html">ESC</a><a href="santacasa.html">Santa Casa</a></div>
-<div class="ng"><span class="ng-rot">Temas</span><a href="orcamento.html">Orçamento</a><a href="educacao.html">Educação</a><a href="emendas.html">Emendas</a><a href="convenios.html">Convênios</a><span class="ng-breve" title="Em breve">Saúde</span><span class="ng-breve" title="Em breve">Obras</span></div>
-<div class="ng"><span class="ng-rot">Acompanhamento</span><a href="publicacoes.html">Publicações</a><a href="licitacoes.html">Licitações</a><a href="casos.html">Casos</a><a href="controle.html">MP e TCE</a><a href="agenda.html">Agenda</a><a class="btn" href="#observador">Seja um observador</a></div>
+<div class="ng"><span class="ng-rot">Temas</span><a href="educacao.html">Educação</a><span class="ng-breve" title="Em breve">Saúde</span><span class="ng-breve" title="Em breve">Obras</span><span class="ng-breve" title="Em breve">Saneamento</span><span class="ng-breve" title="Em breve">Turismo</span><span class="ng-breve" title="Em breve">Desenvolvimento Econômico</span><span class="ng-leg">em cinza: em breve</span></div>
+<div class="ng"><span class="ng-rot">Acompanhamento</span><a href="orcamento.html">Orçamento</a><a href="emendas.html">Emendas</a><a href="convenios.html">Convênios</a><a href="publicacoes.html">Publicações</a><a href="licitacoes.html">Licitações</a><a href="casos.html">Casos</a><a href="controle.html">MP e TCE</a><a href="agenda.html">Agenda</a><a class="btn" href="#observador">Seja um observador</a></div>
 </nav>
 </div>
 </header>
@@ -102,14 +102,8 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <span class="entrar">Entrar →</span>
 </a>
 </div>
-<h3 class="h3-cards">Temas</h3>
-<div class="cards cards-4">
-<a class="card" href="orcamento.html">
-<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M6 17V10"/><path d="M11 17V6"/><path d="M16 17v-4"/><path d="M21 17V8"/></svg></div>
-<div class="card-h"><strong>Orçamento</strong><span class="selo">No ar</span></div>
-<p>O que a lei previu e o que foi gasto de verdade, ano a ano, e de onde veio o dinheiro.</p>
-<span class="entrar">Entrar →</span>
-</a>
+<h3 class="h3-cards">Temas <small class="h3-sub">o que cada secretaria faz com o dinheiro</small></h3>
+<div class="cards cards-3 cards-temas">
 <a class="card" href="educacao.html">
 <div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></div>
 <div class="card-h"><strong>Educação</strong><span class="selo">No ar</span></div>
@@ -117,7 +111,35 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <div class="num"><b>FUNDEB</b><small>e tipos de compra</small></div>
 <span class="entrar">Entrar →</span>
 </a>
-
+<div class="card card-breve" aria-disabled="true">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div>
+<div class="card-h"><strong>Saúde</strong><span class="selo breve">Em breve</span></div>
+</div>
+<div class="card card-breve" aria-disabled="true">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg></div>
+<div class="card-h"><strong>Obras</strong><span class="selo breve">Em breve</span></div>
+</div>
+<div class="card card-breve" aria-disabled="true">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s-6 7-6 11a6 6 0 0 0 12 0c0-4-6-11-6-11z"/></svg></div>
+<div class="card-h"><strong>Saneamento</strong><span class="selo breve">Em breve</span></div>
+</div>
+<div class="card card-breve" aria-disabled="true">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div>
+<div class="card-h"><strong>Turismo</strong><span class="selo breve">Em breve</span></div>
+</div>
+<div class="card card-breve" aria-disabled="true">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
+<div class="card-h"><strong>Desenvolvimento Econômico</strong><span class="selo breve">Em breve</span></div>
+</div>
+</div>
+<h3 class="h3-cards">Acompanhamento</h3>
+<div class="cards cards-4">
+<a class="card" href="orcamento.html">
+<div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M6 17V10"/><path d="M11 17V6"/><path d="M16 17v-4"/><path d="M21 17V8"/></svg></div>
+<div class="card-h"><strong>Orçamento</strong><span class="selo">No ar</span></div>
+<p>O que a lei previu e o que foi gasto de verdade, ano a ano, e de onde veio o dinheiro.</p>
+<span class="entrar">Entrar →</span>
+</a>
 <a class="card" href="emendas.html">
 <div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
 <div class="card-h"><strong>Emendas</strong><span class="selo breve">Em construção</span></div>
@@ -130,9 +152,6 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <p>Convênios com o Estado e a União: valores, prazos e prestação de contas.</p>
 <span class="entrar">Entrar →</span>
 </a>
-</div>
-<h3 class="h3-cards">Acompanhamento</h3>
-<div class="cards cards-5">
 <a class="card" href="publicacoes.html">
 <div class="ico"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12l4 4v12H4z"/><path d="M8 10h8M8 14h8M8 18h5"/></svg></div>
 <div class="card-h"><strong>Publicações</strong><span class="selo">No ar</span></div>
