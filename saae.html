@@ -42,7 +42,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <a class="hero-logo" href="./" aria-label="Início"><img src="assets/icone.png" alt=""></a>
 </div>
 </section>
-<div class="faixa-cauc faixa-cauc-saae"><div class="wrap"><span class="fc-tit">Certidões (CNDs) do SAAE</span><span class="fc-txt">O SAAE tem CNPJ próprio (48.971.139/0001-09) e pode ser consultado no <a href="https://cauc.tesouro.gov.br" rel="noopener">CAUC do Tesouro</a> pelo CNPJ. Estamos preparando a atualização automática desta faixa. As certidões do município estão na <a href="prefeitura.html">página da Prefeitura</a>.</span></div></div>
+<div class="faixa-cauc" id="faixa-cauc-saae" data-cauc-orgao="saae" hidden><div class="wrap"></div></div>
 
 <main>
 <section class="wrap sec" id="regulacao" aria-labelledby="t-reg">
@@ -129,6 +129,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <p class="sub">Funcionários, contratos e fornecedores: Portal da Transparência do município, entidade SAAE (o SAAE passou a publicar ali a partir de 2025). Arrecadação, gastos e pagamentos das obras desde 2017: arquivos que o município entrega ao Tribunal de Contas do Estado (TCE-SP). Legislação: Lei Federal 11.445/2007, com as mudanças da Lei 14.026/2020. Projeto de lei: Câmara Municipal, processo 2285/2026.</p>
 </section>
 <script src="assets/saae.js?v=__V__"></script>
+<script src="assets/cauc.js?v=__V__"></script>
 </main>
 
 <footer>

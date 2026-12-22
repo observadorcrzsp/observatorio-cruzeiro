@@ -464,3 +464,5 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .cnd-sim{color:#1d5f12}.cnd-nao{color:#a3271f}
 .hero-social .social{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:#fff;color:var(--verde);font-weight:600;text-decoration:none;line-height:1}
 @media(max-width:760px){.ng-rot{flex-basis:auto!important;width:fit-content}}
+.fc-detalhes{margin:6px 0 10px;padding-left:20px;font-size:14px}
+.fc-detalhes li{margin:4px 0}
