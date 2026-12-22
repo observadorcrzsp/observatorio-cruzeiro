@@ -120,6 +120,10 @@
     });
     ['#em-busca', '#em-ano', '#em-autor', '#em-sit'].forEach(function (s) { $(s).addEventListener('input', function () { MOSTRA = 20; desenhar(); }); });
     $('#em-mais').addEventListener('click', function () { MOSTRA += 20; desenhar(); });
-    opcoes(); desenhar();
+    opcoes();
+    var u = new URLSearchParams(location.search);
+    if (u.get('autor')) { var a = semAcento(u.get('autor')); Array.from($('#em-autor').options).forEach(function (o) { if (a && semAcento(o.value).indexOf(a) >= 0) $('#em-autor').value = o.value; }); }
+    if (u.get('busca')) $('#em-busca').value = u.get('busca');
+    desenhar();
   });
 })();
