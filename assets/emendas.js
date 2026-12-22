@@ -79,9 +79,6 @@
       $('#em-lista').innerHTML = E.slice(0, MOSTRA).map(cartao).join('') || '<p>Nenhuma emenda com esses filtros.</p>';
       $('#em-mais').hidden = E.length <= MOSTRA; $('#em-mais').textContent = 'Ver mais (' + (E.length - MOSTRA) + ' restantes)';
     }
-    var S = D.empenhos_sem_emenda.filter(function (i) { return i.esfera === ESF && (!ano || String(i.ano) === ano); }).sort(function (a, b) { return b.ano - a.ano || b.empenhado - a.empenhado; });
-    $('#em-soltos').innerHTML = (ESF !== 'municipal' && S.length) ? '<details class="fc-detalhes"><summary>Outros ' + S.length + ' empenhos pagos com emendas ' + NOMES[ESF] + ' sem ligação a uma emenda específica nos arquivos do TCE (' + curto(S.reduce(function (a, i) { return a + i.empenhado; }, 0)) + ')</summary><ul class="lista-caixa">' +
-      S.map(function (i) { return linhaEmp(i).replace('<li><b>', '<li><b>' + i.ano + ' · '); }).join('') + '</ul></details>' : '';
   }
   function opcoes() {
     var anos = {}, autores = {};
