@@ -30,7 +30,7 @@
   Promise.all([j('dados/cauc.json').catch(function () { return null; }), j('dados/cauc-orgaos.json').catch(function () { return {}; })]).then(function (R) {
     var d = R[0], O = R[1];
     cards.forEach(function (c) {
-      var k = c.getAttribute('data-cnd'), destino = { prefeitura: 'prefeitura.html#faixa-cauc', saae: 'saae.html#faixa-cauc-saae' }[k];
+      var k = c.getAttribute('data-cnd'), destino = { prefeitura: 'prefeitura.html#faixa-cauc', saae: 'saae.html#faixa-cauc-saae', esc: O.esc && O.esc.pdf }[k];
       var itens = k === 'prefeitura' ? d && d.itens : O[k] && O[k].itens;
       if (!itens) { c.innerHTML = 'CNDs: <b>em breve</b>'; return; }
       var r = resumo(itens);
