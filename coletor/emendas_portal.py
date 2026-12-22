@@ -51,7 +51,7 @@ def reais(v):
 
 def sem_cpf(txt):
     txt = str(txt or "")
-    txt = re.sub(r"\d{3}\.?\d{3}\.?\d{3}-?\d{2}(?!\d)", "[CPF omitido]", txt)
+    txt = re.sub(r"(?<![\d.])\d{3}\.?\d{3}\.?\d{3}-?\d{2}(?![\d])", "[CPF omitido]", txt)
     return re.sub(r"\s+", " ", txt).strip()
 
 

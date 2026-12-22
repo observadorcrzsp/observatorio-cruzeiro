@@ -184,7 +184,7 @@ def main(pasta, mesclar=True):
                                       "data": g(x, "dt_emissao_despesa"),
                                       "credor": credor(g(x, "identificador_despesa"), g(x, "ds_despesa")),
                                       "area": g(x, "ds_funcao_governo").title(), "acao": g(x, "ds_acao"),
-                                      "historico": re.sub(r"\d{3}\.?\d{3}\.?\d{3}-?\d{2}", "[CPF omitido]", re.sub(r"\s+", " ", g(x, "historico_despesa")).strip())[:400],
+                                      "historico": re.sub(r"(?<![\d.])\d{3}\.?\d{3}\.?\d{3}-?\d{2}(?![\d])", "[CPF omitido]", re.sub(r"\s+", " ", g(x, "historico_despesa")).strip())[:400],
                                       "empenhado": 0.0, "liquidado": 0.0, "pago": 0.0}
                 tp = g(x, "tp_despesa")
                 v = num(g(x, "vl_despesa"))

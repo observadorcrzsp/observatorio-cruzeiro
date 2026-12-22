@@ -1,0 +1,18 @@
+{
+ "nota": "Emendas que não aparecem nos registros da Prefeitura (portal e TCE), incluídas pelo Observatório a partir de documento oficial. A fonte de cada uma está indicada.",
+ "emendas": [
+  {
+   "esfera": "federal",
+   "ano": 2025,
+   "numero": "202543460004",
+   "autor": "Delegado da Cunha",
+   "tipo": "Individual (Finalidade Definida) — aquisição direta (doação de bens)",
+   "area": "Segurança Pública",
+   "objeto": "Ação 21BM – Desenvolvimento de Políticas de Segurança Pública, Prevenção e Enfrentamento à Criminalidade (Ministério da Justiça e Segurança Pública)",
+   "beneficiario": "Município de Cruzeiro - 46.668.596/0001-01",
+   "indicado": 200000,
+   "fonte_doc": "Ofício nº 13/2025 do gabinete do Deputado Federal, de 28/05/2025, ao Prefeito de Cruzeiro",
+   "aviso": "Modalidade 90 – Aquisição Direta: o Ministério compra os itens e os doa ao Município. O dinheiro não passa pelo caixa da Prefeitura, por isso esta emenda não aparece no portal nem nos arquivos do TCE. O ofício diz que a indicação, por si só, não garante a disponibilidade do item. Para saber se os bens chegaram, é preciso o termo de doação e recebimento."
+  }
+ ]
+}
