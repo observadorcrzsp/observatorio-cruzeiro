@@ -525,3 +525,7 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .et-nd b{color:#888}
 .btn-mais{margin:8px 0 18px;background:#fff;border:1px solid #237A16;color:#237A16;border-radius:8px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer}
 .contagem{font-weight:600;margin:6px 0 10px}
+.cards-5{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+@media(max-width:1100px){.cards-5{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.cards-5{grid-template-columns:1fr}}
+.selo{white-space:nowrap}
