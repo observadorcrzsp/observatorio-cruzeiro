@@ -454,3 +454,13 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .ag-item:target{outline:3px solid #8AD4FF;outline-offset:4px;border-radius:10px}
 /* Menu: grifo azul nos nomes dos grupos */
 .ng-rot{background:#8AD4FF;color:#0f2e0b!important;padding:2px 7px;border-radius:3px}
+/* Página inicial: redes sob o ícone e CNDs nos cards */
+.hero-lado{display:flex;flex-direction:column;align-items:center;gap:14px}
+.hero-social{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;color:#fff;font-size:14px}
+.hero-social .social{background:#fff;border-color:#fff}
+@media(max-width:760px){.hero-icone{display:none}.hero-lado{align-items:flex-start}.hero-social{justify-content:flex-start}}
+.card-cnd{display:block;margin-top:8px;padding-top:8px;border-top:1px dashed var(--borda);font-size:13px;color:#3a3a3a}
+.card-cnd u{color:var(--verde);cursor:pointer}
+.cnd-sim{color:#1d5f12}.cnd-nao{color:#a3271f}
+.hero-social .social{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:#fff;color:var(--verde);font-weight:600;text-decoration:none;line-height:1}
+@media(max-width:760px){.ng-rot{flex-basis:auto!important;width:fit-content}}
