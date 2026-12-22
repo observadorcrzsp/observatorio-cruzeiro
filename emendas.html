@@ -42,7 +42,7 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </div>
 </section>
 <main>
-<section class="wrap sec"><div class="aviso-anos aviso-dev"><b>Prévia em construção.</b> Os dados vêm dos arquivos que a Prefeitura entrega ao Tribunal de Contas (2019 em diante). A etapa "indicada" (quando o parlamentar destinou o dinheiro) e as fotos do que foi entregue serão incluídas aos poucos.</div></section>
+<section class="wrap sec"><div class="aviso-anos aviso-dev"><b>Prévia em construção.</b> Os dados vêm do módulo de emendas do Portal da Transparência da Prefeitura (indicação, situação, beneficiário e empenhos) e dos arquivos que a Prefeitura entrega ao Tribunal de Contas (mês em que o dinheiro chegou). As fotos do que foi entregue serão incluídas aos poucos.</div></section>
 <section class="wrap sec" aria-labelledby="t-em">
 <h2 id="t-em">Emendas por esfera</h2>
 <div class="abas" role="tablist" aria-label="Esfera" id="abas-esf">
@@ -56,16 +56,17 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 <label>Buscar<input type="search" id="em-busca" placeholder="Parlamentar, número, entidade ou objeto"></label>
 <label>Ano<select id="em-ano"></select></label>
 <label>Autor<select id="em-autor"></select></label>
+<label>Situação<select id="em-sit"><option value="">Todas</option><option value="pendente">Com valor ainda não pago</option><option value="zero">Nada pago ainda</option></select></label>
 </div>
 <p class="contagem" id="em-qtd"></p>
 <div id="em-lista" class="ctrl-lista"></div>
 <button type="button" class="btn-mais" id="em-mais" hidden></button>
 <div id="em-soltos"></div>
 </section>
-<template id="explica-municipal"><p><b>Emendas impositivas dos vereadores.</b> Pela Lei Orgânica (art. 105-A, incluído pela Emenda nº 32/2021), cada vereador indica onde aplicar parte do orçamento, e a Prefeitura é obrigada a executar. Para 2026, a LDO (Lei 5.536/2025) reserva 1,20% da receita corrente líquida, com pelo menos metade para a saúde e mínimo de R$ 10 mil por emenda. Abaixo, os empenhos que a Prefeitura classificou na fonte de recursos "Emendas parlamentares individuais" (e, a partir de 2026, no código das emendas do Legislativo municipal). O histórico de muitos deles cita o vereador que indicou; use a busca com o nome.</p></template>
+<template id="explica-municipal"><p><b>Emendas impositivas dos vereadores.</b> Pela Lei Orgânica (art. 105-A, incluído pela Emenda nº 32/2021), cada vereador indica onde aplicar parte do orçamento, e a Prefeitura é obrigada a executar. Para 2026, a LDO (Lei 5.536/2025) reserva 1,20% da receita corrente líquida, com pelo menos metade para a saúde e mínimo de R$ 10 mil por emenda. Cada cartão é uma indicação de vereador, com o valor, o beneficiário e quanto já foi empenhado e pago.</p></template>
 <template id="explica-estadual"><p><b>Emendas de deputados estaduais (ALESP).</b> O Governo de SP repassa o dinheiro, quase sempre para a saúde (Fundo Estadual de Saúde). Cada cartão é uma emenda, com o número e o autor registrados pela Prefeitura.</p></template>
 <template id="explica-federal"><p><b>Emendas de deputados federais e senadores.</b> Individuais, de bancada e de comissão, pagas pelo Fundo Nacional de Saúde (FNS), pelo Fundo Nacional de Assistência Social (FNAS) ou por transferência especial, a chamada "emenda Pix", que vai direto para o caixa da Prefeitura.</p></template>
-<section class="wrap sec" id="fonte"><h2>De onde vêm os dados</h2><p>Receitas, despesas e restos a pagar que a Prefeitura informa ao Tribunal de Contas do Estado (sistema Audesp). O número e o autor de cada emenda são os registrados pela própria Prefeitura. O empenho só aparece ligado a uma emenda quando a Prefeitura informa essa ligação; os demais ficam na lista "outros empenhos". Pessoas físicas aparecem só como "Pessoa física".</p></section>
+<section class="wrap sec" id="fonte"><h2>De onde vêm os dados</h2><p><a href="https://pmcruzeiro.geosiap.net.br/portal-transparencia/emendas-parlamentares" rel="noopener">Módulo de emendas parlamentares do Portal da Transparência da Prefeitura</a>, atualizado todos os dias. Receitas, despesas e restos a pagar que a Prefeitura informa ao Tribunal de Contas do Estado (sistema Audesp). O número e o autor de cada emenda são os registrados pela própria Prefeitura. O empenho só aparece ligado a uma emenda quando a Prefeitura informa essa ligação; os demais ficam na lista "outros empenhos". Pessoas físicas aparecem só como "Pessoa física".</p></section>
 
 <script src="assets/emendas.js?v=__V__"></script>
 </main>

@@ -826,6 +826,11 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"ERRO CAUC: {e}", file=sys.stderr)
         try:
+            import emendas_portal
+            emendas_portal.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO emendas do portal: {e}", file=sys.stderr)
+        try:
             import contratos_resumo
             contratos_resumo.main()
         except Exception as e:  # noqa: BLE001

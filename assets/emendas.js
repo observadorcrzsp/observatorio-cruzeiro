@@ -17,74 +17,90 @@
       '<br><span>' + esc(i.historico || i.acao) + '</span></li>';
   }
   function cartao(e) {
-    var emp = e.empenhos || [], ve = emp.reduce(function (a, i) { return a + i.empenhado; }, 0), vp = emp.reduce(function (a, i) { return a + i.pago; }, 0);
-    var tit = (e.autor ? esc(e.autor) : '<span class="nd">Autor não informado no registro</span>') + (e.numero ? ' <small>· nº ' + esc(e.numero) + '</small>' : '');
-    return '<article class="em-card"><p class="ctrl-meta">' + esc(e.tipo) + (e.natureza ? ' · ' + esc(e.natureza) : '') + (e.destino ? ' · ' + esc(e.destino) : '') + '</p><h3>' + tit + '</h3>' +
+    var emp = e.empenhos || [], mun = e.esfera === 'municipal';
+    var tit = (e.autor ? esc(e.autor) : '<span class="nd">Autor não informado no registro</span>') + (e.numero ? ' <small>· nº ' + esc(e.numero) + (e.ano ? ' · ' + e.ano : '') + '</small>' : '');
+    var sit = e.situacao ? '<span class="selo ' + (/Finalizada/.test(e.situacao) ? '' : /Cancel/.test(e.situacao) ? 'selo-sem' : 'selo-atencao') + '">' + esc(e.situacao) + '</span>' : '';
+    var nPag = e.pago > 0.5, parcial = nPag && e.pago < e.empenhado * 0.98;
+    return '<article class="em-card"><p class="ctrl-meta">' + [e.tipo, e.area, e.natureza, e.destino].filter(Boolean).map(esc).join(' · ') + '</p><h3>' + tit + ' ' + sit + '</h3>' +
+      (e.objeto ? '<p class="em-obj"><b>' + esc(e.objeto) + '</b>' + (e.beneficiario ? '<br><small>Beneficiário: ' + esc(e.beneficiario) + '</small>' : '') + '</p>' : '') +
       '<div class="etapas">' +
-      etapa(null, '1. Indicada', '—', e.esfera === 'federal' ? 'dados federais em breve' : 'em breve') +
-      etapa(e.recebido > 0, '2. Chegou à Prefeitura', e.recebido > 0 ? curto(e.recebido) : 'não', e.primeiro_recebimento ? 'em ' + mesAno(e.primeiro_recebimento) + (e.recebimentos.length > 1 ? ' (' + e.recebimentos.length + ' parcelas)' : '') : '') +
-      etapa(emp.length ? true : null, '3. Empenhada', emp.length ? curto(ve) : '—', emp.length ? emp.length + (emp.length === 1 ? ' empenho' : ' empenhos') : 'nenhum empenho ligado a ela nos dados da Prefeitura') +
-      etapa(vp > 0 ? true : (emp.length ? false : null), '4. Paga', vp > 0 ? curto(vp) : (emp.length ? 'não' : '—'), '') +
+      etapa(e.indicado > 0 ? true : null, '1. Indicada', e.indicado > 0 ? curto(e.indicado) : '—', e.indicado > 0 ? (e.lei ? esc(e.lei) : (e.ano ? 'emenda de ' + e.ano : '')) : 'sem registro no portal') +
+      (mun ? etapa(null, '2. Recurso', 'do próprio orçamento', 'não há repasse de fora') :
+        etapa(e.recebido > 0.5 ? true : (e.indicado > 0 ? false : null), '2. Chegou à Prefeitura', e.recebido > 0.5 ? curto(e.recebido) : 'ainda não', e.primeiro_recebimento ? 'em ' + mesAno(e.primeiro_recebimento) + ((e.recebimentos || []).length > 1 ? ' (' + e.recebimentos.length + ' parcelas)' : '') : '')) +
+      etapa(e.empenhado > 0.5 ? true : (e.indicado > 0 || e.recebido > 0 ? false : null), '3. Empenhada', e.empenhado > 0.5 ? curto(e.empenhado) : 'ainda não', emp.length ? emp.length + (emp.length === 1 ? ' empenho' : ' empenhos') : '') +
+      etapa(nPag ? (parcial ? false : true) : (e.empenhado > 0.5 ? false : null), '4. Paga', nPag ? curto(e.pago) : (e.empenhado > 0.5 ? 'ainda não' : '—'), parcial ? 'falta pagar ' + curto(e.empenhado - e.pago) + ' do empenhado' : (e.visto_pago ? 'pagamento visto pelo Observatório em ' + e.visto_pago.split('-').reverse().join('/') : '')) +
       etapa(null, '5. Entregue', '?', '<a href="index.html#observador">mande uma foto</a>') +
       '</div>' + (emp.length ? '<details class="fc-detalhes"><summary>Ver os empenhos</summary><ul class="lista-caixa">' + emp.map(linhaEmp).join('') + '</ul></details>' : '') +
-      '<p class="nota-mini">Registro na Prefeitura: ' + esc(e.descricao) + (e.rendimentos > 1 ? ' · rendeu ' + brl.format(e.rendimentos) + ' parado na conta' : '') + '</p></article>';
+      (e.rendimentos > 1 ? '<p class="nota-mini">O dinheiro rendeu ' + brl.format(e.rendimentos) + ' parado na conta.</p>' : '') +
+      (e.fonte === 'tce' ? '<p class="nota-mini">Esta emenda está nos arquivos enviados ao TCE, mas não aparece no módulo de emendas do portal da Prefeitura. Registro: ' + esc(e.descricao) + '</p>' : '') + '</article>';
   }
   function resumo() {
-    var r = (D.resumo || {})[ESF] || {}, anos = Object.keys(r).sort().reverse();
-    if (!anos.length) return '';
-    return '<div class="tabela-box"><table class="tabela"><thead><tr><th>Ano</th>' + (ESF !== 'municipal' ? '<th class="r">Chegou à Prefeitura</th>' : '') + '<th class="r">Empenhado</th><th class="r">Pago</th></tr></thead><tbody>' +
-      anos.map(function (a) { var x = r[a]; return '<tr><td><b>' + a + '</b></td>' + (ESF !== 'municipal' ? '<td class="r">' + (x.recebido ? curto(x.recebido) : '—') + '</td>' : '') + '<td class="r">' + curto(x.empenhado) + '</td><td class="r">' + curto(x.pago) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+    var r = {};
+    D.lista.forEach(function (e) { if (e.esfera !== ESF || !e.ano) return; var x = r[e.ano] || (r[e.ano] = { n: 0, ind: 0, rec: 0, emp: 0, pg: 0 }); x.n++; x.ind += e.indicado || 0; x.rec += e.recebido || 0; x.emp += e.empenhado || 0; x.pg += e.pago || 0; });
+    var anos = Object.keys(r).sort().reverse(); if (!anos.length) return '';
+    var mun = ESF === 'municipal';
+    return '<div class="tabela-box"><table class="tabela"><thead><tr><th>Emendas de</th><th class="r">Quantas</th><th class="r">Indicado</th>' + (mun ? '' : '<th class="r">Chegou</th>') + '<th class="r">Empenhado</th><th class="r">Pago</th><th class="r">Falta pagar</th></tr></thead><tbody>' +
+      anos.map(function (a) { var x = r[a], falta = Math.max(0, x.ind - x.pg); return '<tr><td><b>' + a + '</b></td><td class="r">' + x.n + '</td><td class="r">' + curto(x.ind) + '</td>' + (mun ? '' : '<td class="r">' + curto(x.rec) + '</td>') + '<td class="r">' + curto(x.emp) + '</td><td class="r">' + curto(x.pg) + '</td><td class="r ' + (falta > 1 && +a < new Date().getFullYear() ? 'cel-atencao' : '') + '">' + curto(falta) + '</td></tr>'; }).join('') +
+      '</tbody></table></div><p class="nota-mini">"Falta pagar" = valor indicado menos o já pago, pelo portal da Prefeitura. Em laranja, anos anteriores com dinheiro ainda não pago.</p>';
   }
   function desenhar() {
     document.querySelectorAll('#abas-esf button').forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-esf') === ESF); });
     $('#em-explica').innerHTML = $('#explica-' + ESF).innerHTML;
     $('#em-resumo').innerHTML = resumo();
-    var q = semAcento($('#em-busca').value).trim(), ano = $('#em-ano').value, aut = $('#em-autor').value;
-    var cont = $('#em-lista');
-    if (ESF === 'municipal') {
-      $('#em-autor').parentNode.hidden = true;
-      var L = D.empenhos_sem_emenda.filter(function (i) { return i.esfera === 'municipal' && (!ano || String(i.ano) === ano) && (!q || semAcento(i.historico + ' ' + i.credor + ' ' + i.acao).indexOf(q) >= 0); })
-        .sort(function (a, b) { return b.ano - a.ano || b.empenhado - a.empenhado; });
-      $('#em-qtd').textContent = L.length + ' empenhos · ' + curto(L.reduce(function (a, i) { return a + i.empenhado; }, 0)) + ' empenhados';
-      cont.innerHTML = L.slice(0, MOSTRA).map(function (i) {
-        return '<article class="em-card"><p class="ctrl-meta">' + i.ano + ' · empenho ' + esc(i.empenho) + ' · ' + esc(i.area) + '</p><h3>' + esc(i.credor) + '</h3>' +
-          '<div class="etapas">' + etapa(null, '1. Indicada', '—', 'lista da LOA em breve') + etapa(true, '2. Empenhada', curto(i.empenhado), esc(i.data)) +
-          etapa(i.pago > 0 ? true : false, '3. Paga', i.pago > 0 ? curto(i.pago) : 'não', '') + etapa(null, '4. Entregue', '?', '<a href="index.html#observador">mande uma foto</a>') + '</div>' +
-          '<p>' + esc(i.historico || i.acao) + '</p></article>';
-      }).join('') || '<p>Nenhum empenho com esses filtros.</p>';
-      $('#em-mais').hidden = L.length <= MOSTRA; $('#em-mais').textContent = 'Ver mais (' + (L.length - MOSTRA) + ' restantes)';
-      $('#em-soltos').innerHTML = '';
-      return;
-    }
-    $('#em-autor').parentNode.hidden = false;
-    var E = D.emendas.filter(function (e) {
+    var q = semAcento($('#em-busca').value).trim(), ano = $('#em-ano').value, aut = $('#em-autor').value, sit = $('#em-sit').value;
+    var E = D.lista.filter(function (e) {
       if (e.esfera !== ESF) return false;
-      if (ano && (e.primeiro_recebimento || '').slice(0, 4) !== ano && !(e.empenhos || []).some(function (i) { return String(i.ano) === ano; })) return false;
+      if (ano && String(e.ano) !== ano) return false;
       if (aut && (e.autor || '(sem autor)') !== aut) return false;
-      if (q && semAcento([e.autor, e.numero, e.descricao, e.destino].join(' ') + (e.empenhos || []).map(function (i) { return i.historico + i.credor; }).join(' ')).indexOf(q) < 0) return false;
+      if (sit === 'pendente' && !(e.indicado > 0 && e.pago < e.indicado * 0.98)) return false;
+      if (sit === 'zero' && !(e.pago < 0.5)) return false;
+      if (q && semAcento([e.autor, e.numero, e.objeto, e.beneficiario, e.descricao, e.destino].join(' ') + (e.empenhos || []).map(function (i) { return i.historico + i.credor; }).join(' ')).indexOf(q) < 0) return false;
       return true;
     });
-    $('#em-qtd').textContent = E.length + (E.length === 1 ? ' emenda' : ' emendas') + ' · ' + curto(E.reduce(function (a, e) { return a + e.recebido; }, 0)) + ' recebidos';
-    cont.innerHTML = E.slice(0, MOSTRA).map(cartao).join('') || '<p>Nenhuma emenda com esses filtros.</p>';
+    var ind = E.reduce(function (a, e) { return a + (e.indicado || 0); }, 0), pg = E.reduce(function (a, e) { return a + (e.pago || 0); }, 0);
+    $('#em-qtd').textContent = E.length + (E.length === 1 ? ' emenda' : ' emendas') + ' · ' + curto(ind) + ' indicados · ' + curto(pg) + ' pagos';
+    $('#em-lista').innerHTML = E.slice(0, MOSTRA).map(cartao).join('') || '<p>Nenhuma emenda com esses filtros.</p>';
     $('#em-mais').hidden = E.length <= MOSTRA; $('#em-mais').textContent = 'Ver mais (' + (E.length - MOSTRA) + ' restantes)';
     var S = D.empenhos_sem_emenda.filter(function (i) { return i.esfera === ESF && (!ano || String(i.ano) === ano); }).sort(function (a, b) { return b.ano - a.ano || b.empenhado - a.empenhado; });
-    $('#em-soltos').innerHTML = S.length ? '<details class="fc-detalhes"><summary>Outros ' + S.length + ' empenhos pagos com emendas ' + NOMES[ESF] + ' que a Prefeitura não ligou a uma emenda específica (' + curto(S.reduce(function (a, i) { return a + i.empenhado; }, 0)) + ')</summary><ul class="lista-caixa">' +
+    $('#em-soltos').innerHTML = (ESF !== 'municipal' && S.length) ? '<details class="fc-detalhes"><summary>Outros ' + S.length + ' empenhos pagos com emendas ' + NOMES[ESF] + ' sem ligação a uma emenda específica nos arquivos do TCE (' + curto(S.reduce(function (a, i) { return a + i.empenhado; }, 0)) + ')</summary><ul class="lista-caixa">' +
       S.map(function (i) { return linhaEmp(i).replace('<li><b>', '<li><b>' + i.ano + ' · '); }).join('') + '</ul></details>' : '';
   }
   function opcoes() {
     var anos = {}, autores = {};
-    D.emendas.forEach(function (e) { if (e.esfera === ESF) { if (e.primeiro_recebimento) anos[e.primeiro_recebimento.slice(0, 4)] = 1; autores[e.autor || '(sem autor)'] = 1; } });
-    D.empenhos_sem_emenda.forEach(function (i) { if (i.esfera === ESF) anos[i.ano] = 1; });
+    D.lista.forEach(function (e) { if (e.esfera === ESF) { if (e.ano) anos[e.ano] = 1; autores[e.autor || '(sem autor)'] = 1; } });
     $('#em-ano').innerHTML = '<option value="">Todos</option>' + Object.keys(anos).sort().reverse().map(function (a) { return '<option>' + a + '</option>'; }).join('');
     $('#em-autor').innerHTML = '<option value="">Todos</option>' + Object.keys(autores).sort(function (a, b) { return a.localeCompare(b, 'pt'); }).map(function (a) { return '<option>' + esc(a) + '</option>'; }).join('');
   }
-  fetch('dados/emendas.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+  function dig(t) { return String(t || '').replace(/\D/g, ''); }
+  function titulo(n) { n = String(n || ''); if (n !== n.toUpperCase()) return n; return n.toLowerCase().replace(/(^|\s)(\S)/g, function (m, a, b) { return a + b.toUpperCase(); }).replace(/ (De|Da|Do|Dos|Das) /g, function (m) { return m.toLowerCase(); }); }
+  Promise.all([fetch('dados/emendas.json?' + Date.now()).then(function (r) { return r.json(); }),
+    fetch('dados/emendas-portal.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { emendas: [] }; }).catch(function () { return { emendas: [] }; })]).then(function (res) {
+    var d = res[0], P = res[1].emendas || [], porNum = {}, usados = {};
+    d.emendas.forEach(function (e) { if (e.numero) porNum[dig(e.numero)] = e; });
+    var lista = P.map(function (p) {
+      var t = p.esfera !== 'municipal' ? porNum[dig(p.numero)] : null; if (t) usados[t.id] = 1;
+      return { esfera: p.esfera, fonte: 'portal', ano: p.ano, numero: p.numero, autor: titulo(p.autor), tipo: p.tipo || (t && t.tipo), situacao: p.situacao,
+        indicado: p.indicado, objeto: p.objeto, beneficiario: p.beneficiario, area: p.area, lei: p.lei, prazo: p.prazo,
+        recebido: t ? t.recebido : p.repassado, recebimentos: t ? t.recebimentos : [], primeiro_recebimento: t ? t.primeiro_recebimento : null,
+        rendimentos: t ? t.rendimentos : p.rendimento, empenhado: p.empenhado, pago: p.pago, visto_pago: p.visto_pago,
+        empenhos: (p.empenhos || []).map(function (i) { return { data: i.data, credor: i.credor, historico: i.historico, empenhado: i.empenhado, pago: i.pago, empenho: i.empenho }; }),
+        destino: t ? t.destino : null, natureza: t ? t.natureza : null, descricao: t ? t.descricao : '' };
+    });
+    d.emendas.forEach(function (t) {
+      if (usados[t.id]) return;
+      var emp = t.empenhos || [];
+      lista.push({ esfera: t.esfera, fonte: 'tce', ano: t.primeiro_recebimento ? +t.primeiro_recebimento.slice(0, 4) : null, numero: t.numero, autor: t.autor, tipo: t.tipo,
+        indicado: 0, objeto: '', recebido: t.recebido, recebimentos: t.recebimentos, primeiro_recebimento: t.primeiro_recebimento, rendimentos: t.rendimentos,
+        empenhado: emp.reduce(function (a, i) { return a + i.empenhado; }, 0), pago: emp.reduce(function (a, i) { return a + i.pago; }, 0), empenhos: emp, destino: t.destino, natureza: t.natureza, descricao: t.descricao });
+    });
+    lista.sort(function (a, b) { return (b.ano || 0) - (a.ano || 0) || String(b.numero).localeCompare(String(a.numero)); });
+    d.lista = lista;
     D = d;
     var h = (location.hash || '').slice(1); if (NOMES[h]) ESF = h;
     document.querySelectorAll('#abas-esf button').forEach(function (b) {
       b.addEventListener('click', function () { ESF = b.getAttribute('data-esf'); MOSTRA = 20; history.replaceState(null, '', '#' + ESF); opcoes(); desenhar(); });
     });
-    ['#em-busca', '#em-ano', '#em-autor'].forEach(function (s) { $(s).addEventListener('input', function () { MOSTRA = 20; desenhar(); }); });
+    ['#em-busca', '#em-ano', '#em-autor', '#em-sit'].forEach(function (s) { $(s).addEventListener('input', function () { MOSTRA = 20; desenhar(); }); });
     $('#em-mais').addEventListener('click', function () { MOSTRA += 20; desenhar(); });
     opcoes(); desenhar();
   });
