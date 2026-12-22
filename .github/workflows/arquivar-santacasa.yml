@@ -1,0 +1,37 @@
+name: Guardar documentos da Santa Casa
+
+on:
+  push:
+    branches: [main]
+    paths: ["coletor/arquivar_santacasa.py", ".github/workflows/arquivar-santacasa.yml"]
+  schedule:
+    # Toda segunda às 6h40 (horário de Brasília)
+    - cron: "40 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arquivar-santacasa
+
+jobs:
+  arquivar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar e guardar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -u coletor/arquivar_santacasa.py
+      - name: Guardar a lista
+        if: always()
+        run: |
+          [ -f arquivo/santacasa/manifesto.json ] || exit 0
+          git config user.name "Robô do Observatório"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add arquivo/santacasa
+          git diff --cached --quiet && exit 0
+          git commit -m "Santa Casa: lista de documentos guardados ($(TZ=America/Sao_Paulo date +'%d/%m/%Y'))"
+          git pull --rebase && git push
