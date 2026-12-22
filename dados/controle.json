@@ -420,9 +420,9 @@
   {
    "periodo": "2021",
    "processo": "TC-2754/989/21",
-   "decisao": "Irregulares na sentença; decisão alterada em recurso",
-   "final": false,
-   "situacao": "Recurso julgado pela 2ª Câmara em 30/05/2023 (TC-21853/989/22). O Observatório ainda não leu o resultado do recurso.",
+   "decisao": "Irregulares na sentença; regulares com ressalvas em recurso",
+   "final": true,
+   "situacao": "Recurso TC-21853/989/22 julgado pela 2ª Câmara em 30/05/2023",
    "pontos": [
     {
      "n": "alerta",
@@ -438,7 +438,15 @@
     },
     {
      "n": "atencao",
-     "t": "O SAAE não apresentou defesa. Cópia enviada ao Ministério Público."
+     "t": "O SAAE não apresentou defesa na primeira instância."
+    },
+    {
+     "n": "ok",
+     "t": "No recurso, a 2ª Câmara mudou para regulares com ressalvas, considerando a pandemia, a cobrança parcial da dívida da Prefeitura (22,54% quitados) e as obras de ETE em andamento. O Ministério Público de Contas tinha opinado por manter a reprovação."
+    },
+    {
+     "n": "alerta",
+     "t": "Mesmo aprovando com ressalvas, o TCE mandou cópia ao Ministério Público Estadual pela criação de cargos em período proibido pela LC 173/2020."
     }
    ],
    "docs": [
@@ -447,8 +455,12 @@
      "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/890235.pdf"
     },
     {
-     "rotulo": "Recurso no TCE",
-     "url": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=21853/989/22&offset=0"
+     "rotulo": "Voto do recurso",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/918593.pdf"
+    },
+    {
+     "rotulo": "Acórdão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/918663.pdf"
     }
    ],
    "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=2754/989/21&offset=0"
