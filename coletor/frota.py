@@ -68,11 +68,11 @@ def veiculos():
         plaqueta, texto = (m.group(1), m.group(2)) if m else ("", desc)
         baixa = re.search(r"\(ITEM DESINCORPORADO EM ([\d/]+)\)?", texto)
         texto_limpo = re.sub(r"\s*\(ITEM DESINCORPORADO.*$", "", texto).strip()
-        placa = re.search(r"\b([A-Z]{3})-?(\d[A-Z0-9]\d{2})\b", texto_limpo.upper())
+        placa = next((m for m in re.finditer(r"\b([A-Z]{3})-?(\d[A-Z0-9]\d{2})\b", texto_limpo.upper()) if m.group(1) not in ("MOD", "FAB", "ANO", "EXP", "MPI", "CEP")), None)
         out.append({
             "plaqueta": plaqueta, "descricao": texto_limpo, "tipo": SUBTIPOS[st],
             "ambulancia": bool(re.search(r"AMBUL", st + " " + texto_limpo, re.I)),
-            "placa": (placa.group(1) + "-" + placa.group(2)) if placa else None,
+            "placa": (placa.group(1) + ("-" if placa.group(2).isdigit() else "") + placa.group(2)) if placa else None,
             "local": re.sub(r"\s+", " ", (x.get("localizacao") or "")).strip().title(),
             "aquisicao": x.get("data_aquisicao"), "valor": num((x.get("vl_aquisicao") or "").replace("R$", "").strip()) or None,
             "incorporacao": x.get("tipo_incorporacao"), "baixado_em": baixa.group(1) if baixa else None,

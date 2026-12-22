@@ -107,7 +107,7 @@
     });
     $('#fr-qtd').textContent = E.length + (E.length === 1 ? ' veículo' : ' veículos');
     $('#fr-lista').innerHTML = E.map(function (v) {
-      return '<tr><td>' + esc(v.descricao) + (v.baixado_em ? '<br><small class="cel-alerta">baixado em ' + esc(v.baixado_em) + '</small>' : '') + (v.incorporacao && v.incorporacao !== 'Aquisição' ? '<br><small>' + esc(v.incorporacao) + '</small>' : '') + '</td><td>' + esc(v.placa || '—') + '</td><td>' + esc(v.tipo) + '</td><td>' + esc(v.local) + '</td><td>' + esc(v.aquisicao === '20/07/2009' ? '20/07/2009*' : v.aquisicao) + '</td><td class="r">' + (v.valor ? brl(v.valor) : '—') + '</td></tr>';
+      return '<tr><td>' + esc(v.descricao) + (v.baixado_em ? '<br><small class="cel-alerta">baixado em ' + esc(v.baixado_em) + '</small>' : '') + (v.incorporacao && v.incorporacao !== 'Aquisição' ? '<br><small>' + esc(v.incorporacao) + '</small>' : '') + '</td><td class="nw">' + esc(v.placa || '—') + '</td><td class="nw">' + esc(v.tipo) + '</td><td>' + esc(v.local) + '</td><td class="nw">' + esc(v.aquisicao === '20/07/2009' ? '20/07/2009*' : v.aquisicao) + '</td><td class="r nw">' + (v.valor ? brl(v.valor) : '—') + '</td></tr>';
     }).join('');
   }
 })();
