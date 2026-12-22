@@ -18,7 +18,7 @@
   }
   function cartao(e) {
     var emp = e.empenhos || [], mun = e.esfera === 'municipal';
-    var tit = (e.autor ? esc(e.autor) : '<span class="nd">Autor não informado no registro</span>') + (e.numero ? ' <small>· nº ' + esc(e.numero) + (e.ano ? ' · ' + e.ano : '') + '</small>' : '');
+    var tit = (e.autor ? esc(e.autor) : '<span class="nd">Autor não informado no registro</span>') + (e.numero ? ' <small>· nº ' + esc(e.numero) + (mun && e.ano ? ' · indicada em ' + e.ano + (e.exercicio ? ', orçamento de ' + esc(e.exercicio) : '') : (e.ano ? ' · ' + e.ano : '')) + '</small>' : '');
     var sit = e.situacao ? '<span class="selo ' + (/Finalizada/.test(e.situacao) ? '' : /Cancel/.test(e.situacao) ? 'selo-sem' : 'selo-atencao') + '">' + esc(e.situacao) + '</span>' : '';
     var nPag = e.pago > 0.5, parcial = nPag && e.pago < e.empenhado * 0.98;
     return '<article class="em-card"><p class="ctrl-meta">' + [e.tipo, e.area, e.natureza, e.destino].filter(Boolean).map(esc).join(' · ') + '</p><h3>' + tit + ' ' + sit + '</h3>' +
@@ -39,9 +39,9 @@
     D.lista.forEach(function (e) { if (e.esfera !== ESF || !e.ano) return; var x = r[e.ano] || (r[e.ano] = { n: 0, ind: 0, rec: 0, emp: 0, pg: 0 }); x.n++; x.ind += e.indicado || 0; x.rec += e.recebido || 0; x.emp += e.empenhado || 0; x.pg += e.pago || 0; });
     var anos = Object.keys(r).sort().reverse(); if (!anos.length) return '';
     var mun = ESF === 'municipal';
-    return '<div class="tabela-box"><table class="tabela"><thead><tr><th>Emendas de</th><th class="r">Quantas</th><th class="r">Indicado</th>' + (mun ? '' : '<th class="r">Chegou</th>') + '<th class="r">Empenhado</th><th class="r">Pago</th><th class="r">Falta pagar</th></tr></thead><tbody>' +
-      anos.map(function (a) { var x = r[a], falta = Math.max(0, x.ind - x.pg); return '<tr><td><b>' + a + '</b></td><td class="r">' + x.n + '</td><td class="r">' + curto(x.ind) + '</td>' + (mun ? '' : '<td class="r">' + curto(x.rec) + '</td>') + '<td class="r">' + curto(x.emp) + '</td><td class="r">' + curto(x.pg) + '</td><td class="r ' + (falta > 1 && +a < new Date().getFullYear() ? 'cel-atencao' : '') + '">' + curto(falta) + '</td></tr>'; }).join('') +
-      '</tbody></table></div><p class="nota-mini">"Falta pagar" = valor indicado menos o já pago, pelo portal da Prefeitura. Em laranja, anos anteriores com dinheiro ainda não pago.</p>';
+    return '<div class="tabela-box"><table class="tabela"><thead><tr><th>' + (mun ? 'Indicadas em' : 'Emendas de') + '</th><th class="r">Quantas</th><th class="r">Indicado</th>' + (mun ? '' : '<th class="r">Chegou</th>') + '<th class="r">Empenhado</th><th class="r">Pago</th><th class="r">Falta pagar</th></tr></thead><tbody>' +
+      anos.map(function (a) { var x = r[a], falta = Math.max(0, x.ind - x.pg); return '<tr><td><b>' + a + '</b></td><td class="r">' + x.n + '</td><td class="r">' + curto(x.ind) + '</td>' + (mun ? '' : '<td class="r">' + curto(x.rec) + '</td>') + '<td class="r">' + curto(x.emp) + '</td><td class="r">' + curto(x.pg) + '</td><td class="r ' + (falta > 1 && (mun ? +a + 1 : +a) < new Date().getFullYear() ? 'cel-atencao' : '') + '">' + curto(falta) + '</td></tr>'; }).join('') +
+      '</tbody></table></div><p class="nota-mini">"Falta pagar" = valor indicado menos o já pago, pelo portal da Prefeitura. Em laranja, emendas de orçamentos já encerrados com dinheiro ainda não pago.</p>';
   }
   function desenhar() {
     document.querySelectorAll('#abas-esf button').forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-esf') === ESF); });
@@ -67,7 +67,7 @@
         var L = G[k], ano = k.split('|')[0], aut = k.split('|')[1];
         var ind = L.reduce(function (a, e) { return a + (e.indicado || 0); }, 0), emp = L.reduce(function (a, e) { return a + (e.empenhado || 0); }, 0), pg = L.reduce(function (a, e) { return a + (e.pago || 0); }, 0);
         var semPg = L.filter(function (e) { return e.pago < 0.5; }).length;
-        return '<details class="em-grupo"><summary><div class="eg-cab"><span class="ctrl-meta">Emendas de ' + ano + '</span><h3>' + esc(aut) + '</h3><span class="eg-n">' + L.length + (L.length === 1 ? ' indicação' : ' indicações') + (semPg ? ' · ' + semPg + ' sem nenhum pagamento' : '') + '</span></div>' +
+        return '<details class="em-grupo"><summary><div class="eg-cab"><span class="ctrl-meta">Indicadas em ' + ano + ' · orçamento de ' + (+ano + 1) + '</span><h3>' + esc(aut) + '</h3><span class="eg-n">' + L.length + (L.length === 1 ? ' indicação' : ' indicações') + (semPg ? ' · ' + semPg + ' sem nenhum pagamento' : '') + '</span></div>' +
           '<div class="etapas eg-et">' + etapa(true, 'Indicado', curto(ind), '') + etapa(emp > 0.5 ? true : false, 'Empenhado', curto(emp), '') + etapa(pg >= ind * 0.98 ? true : (pg > 0.5 ? false : false), 'Pago', curto(pg), ind - pg > 1 ? 'falta ' + curto(ind - pg) : '') + '</div>' +
           '<span class="eg-abrir">' + (L.length === 1 ? 'Ver a indicação' : 'Ver as ' + L.length + ' indicações') + '</span></summary>' + L.map(cartao).join('') + '</details>';
       }).join('') || '<p>Nenhuma emenda com esses filtros.</p>';
@@ -97,7 +97,8 @@
     d.emendas.forEach(function (e) { if (e.numero) porNum[dig(e.numero)] = e; });
     var lista = P.map(function (p) {
       var t = p.esfera !== 'municipal' ? porNum[dig(p.numero)] : null; if (t) usados[t.id] = 1;
-      return { esfera: p.esfera, fonte: 'portal', ano: p.ano, numero: p.numero, autor: titulo(p.autor), tipo: p.tipo || (t && t.tipo), situacao: p.situacao,
+      var mAno = p.esfera === 'municipal' && /^(\d{4})\./.exec(p.numero || '');
+      return { esfera: p.esfera, fonte: 'portal', ano: mAno ? +mAno[1] : p.ano, exercicio: p.exercicio, numero: p.numero, autor: titulo(p.autor), tipo: p.tipo || (t && t.tipo), situacao: p.situacao,
         indicado: p.indicado, objeto: p.objeto, beneficiario: p.beneficiario, area: p.area, lei: p.lei, prazo: p.prazo,
         recebido: t ? t.recebido : p.repassado, recebimentos: t ? t.recebimentos : [], primeiro_recebimento: t ? t.primeiro_recebimento : null,
         rendimentos: t ? t.rendimentos : p.rendimento, empenhado: p.empenhado, pago: p.pago, visto_pago: p.visto_pago, fotos: FOTOS[p.numero] || [],
