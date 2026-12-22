@@ -552,3 +552,4 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 @media (max-width:600px){.wa-fixo span{display:none}.wa-fixo{padding:12px}}
 body{padding-bottom:64px}
 .dif-lei{color:#C2560C;font-weight:700}
+.em-docs{font-size:14px;margin:6px 0}.em-docs a{text-decoration:none}

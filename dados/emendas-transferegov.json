@@ -1,0 +1,150 @@
+{
+ "fonte": "Transferegov — Transferências Especiais (dados abertos da União)",
+ "planos": {
+  "202230890001": {
+   "plano_acao": 18682,
+   "situacao": "Concluído",
+   "objeto": "Estruturação do CEAN (Centro de Recuperação Animal)",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Concluído",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.18682"
+    }
+   ]
+  },
+  "202315270009": {
+   "plano_acao": 34097,
+   "situacao": "Concluído",
+   "objeto": "Investimento em obras públicas",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Concluído",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.34097"
+    }
+   ]
+  },
+  "202341550003": {
+   "plano_acao": 38585,
+   "situacao": "Concluído",
+   "objeto": "Investimento em obras públicas",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Concluído",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.38585"
+    }
+   ]
+  },
+  "202341180001": {
+   "plano_acao": 38383,
+   "situacao": "Concluído",
+   "objeto": "Investimento em obras públicas",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Concluído",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.38383"
+    }
+   ]
+  },
+  "202337590003": {
+   "plano_acao": 36469,
+   "situacao": "Concluído",
+   "objeto": "Obras públicas, ensino fundamental, creche, pré-escola e CEAN",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Concluído",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.36469"
+    }
+   ]
+  },
+  "202443490014": {
+   "plano_acao": 65909,
+   "situacao": "Concluído",
+   "objeto": "Investimento em obras públicas (custeio)",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Concluído",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.65909"
+    }
+   ]
+  },
+  "202441550010": {
+   "plano_acao": 68355,
+   "situacao": "Concluído",
+   "objeto": "Investimento em obras públicas",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Concluído",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.68355"
+    }
+   ]
+  },
+  "202445120006": {
+   "plano_acao": 75341,
+   "situacao": "Concluído",
+   "objeto": "Investimento em obras públicas",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Concluído",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.75341"
+    }
+   ]
+  },
+  "202541550001": {
+   "plano_acao": 87058,
+   "situacao": "Aprovado (execução até 04/12/2028)",
+   "objeto": "Estruturação do ensino fundamental",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Aprovado (execução até 04/12/2028)",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.87058"
+    }
+   ]
+  },
+  "202545120005": {
+   "plano_acao": 85458,
+   "situacao": "Aprovado (execução até 22/10/2028)",
+   "objeto": "Estruturação do ensino fundamental",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Aprovado (execução até 22/10/2028)",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.85458"
+    }
+   ]
+  },
+  "202645120003": {
+   "plano_acao": 93444,
+   "situacao": "Aprovado (execução até 12/05/2027)",
+   "objeto": "Qualificação viária com revestimento asfáltico",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Aprovado (execução até 12/05/2027)",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.93444"
+    }
+   ]
+  },
+  "202641550002": {
+   "plano_acao": 93676,
+   "situacao": "Aprovado (execução até 22/06/2027)",
+   "objeto": "Aquisição de equipamento de climatização",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: Aprovado (execução até 22/06/2027)",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.93676"
+    }
+   ],
+   "aviso": "A emenda é de R$ 746.250,00. A Prefeitura recebeu R$ 673.119,66 em junho de 2026; os outros R$ 73.130,34 ainda estão como minuta no Transferegov."
+  },
+  "202640350003": {
+   "plano_acao": 96149,
+   "situacao": "Aprovado",
+   "objeto": "Atenção especializada — serviços em saúde",
+   "docs": [
+    {
+     "nome": "Plano de trabalho no Transferegov: aprovado",
+     "url": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_trabalho_especial?id_plano_acao=eq.96149"
+    }
+   ],
+   "aviso": "O portal da Prefeitura registra o valor como repassado, mas no Transferegov o pagamento desta emenda ainda aparece como minuta (empenho 2026NE008493, de 19/06/2026) e o TCE não registra a entrada do dinheiro até outubro de 2026."
+  }
+ }
+}

@@ -120,7 +120,8 @@ def main(anos=None):
                     "area": em.get("ds_funcao"), "lei": ("Lei %s/%s" % (em.get("nr_legislacao"), em.get("ano_legislacao"))) if em.get("nr_legislacao") else None,
                     "repassado": reais(vr.get("repassado")), "rendimento": reais(vr.get("rendimento")),
                     "empenhado": reais(vd.get("empenhado")), "liquidado": reais(vd.get("liquidado")), "pago": reais(vd.get("pago")),
-                    "empenhos": execu, "anexos": len(d.get("anexos") or []), "ocorrencias": d.get("ocorrencias") or [],
+                    "empenhos": execu, "anexos": [{"id": a.get("id_anexo"), "nome": (a.get("descricao") or "").strip(), "grupo": g}
+                               for g, lst in (d.get("anexos") or {}).items() for a in (lst or [])] if isinstance(d.get("anexos"), dict) else [], "ocorrencias": d.get("ocorrencias") or [],
                 })
             print(f"emendas portal {ano}/{esfera}: {len(r)}")
     if not lista:
