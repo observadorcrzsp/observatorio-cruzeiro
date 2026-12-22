@@ -223,8 +223,13 @@
     var comMod = contr.filter(function (c) { return c.sem_licitacao !== null && c.sem_licitacao !== undefined; }).length;
     var ncK = (notas && notas.contratos) || {};
     var estimado = contr.filter(function (c) { return ncK[c.id]; }).reduce(function (a, c) { return a + c.valor_total; }, 0);
+    var arr = d.receitas ? d.receitas.total : null, sal = arr != null ? arr - t.empenhado : null;
+    var ateP = d.ano >= new Date().getFullYear() ? ' (até agora)' : '';
+    $('#kpis-padrao').innerHTML =
+      '<div class="kpi"><b>' + (arr != null ? curto(arr) : '—') + '</b><span>arrecadado' + ateP + '</span><small>impostos da cidade e repasses da União e do Estado</small></div>' +
+      '<div class="kpi"><b>' + curto(t.empenhado) + '</b><span>gasto' + ateP + '</span><small>valor empenhado (reservado no orçamento) em ' + d.ano + '</small></div>' +
+      '<div class="kpi ' + (sal == null ? '' : sal < 0 ? 'kpi-saldo-neg' : 'kpi-saldo-pos') + '"><b>' + (sal == null ? '—' : (sal < 0 ? '−' : '+') + curto(Math.abs(sal))) + '</b><span>saldo</span><small>' + (sal == null ? 'sem dados de arrecadação neste ano' : sal < 0 ? 'gastou mais do que arrecadou' : 'arrecadou mais do que gastou') + '</small></div>';
     var kpis = [
-      { v: curto(t.empenhado), l: 'empenhados', s: 'reservados no orçamento em ' + d.ano },
       qual.pagamentos_completos ? { v: curto(t.pago), l: 'pagos', s: Math.round(100 * t.pago / t.empenhado) + '% do empenhado já saiu da conta' }
         : { v: '—', l: 'pagos', s: 'o portal não traz os pagamentos deste ano' },
       { v: num.format(contr.length), l: 'contratos assinados', s: 'somando ' + curto(somaContr) + (estimado ? ', dos quais ' + curto(estimado) + ' são valores estimados' : ' em valor registrado') },

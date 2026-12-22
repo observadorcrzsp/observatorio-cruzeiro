@@ -28,3 +28,22 @@
     var c = d.camara || {}, ano = Object.keys(c).filter(function (a) { return c[a].gasto > 0; }).sort().pop(); if (ano) por('camara', ano, c[ano].gasto, c[ano].ate_mes);
   }).catch(function () {});
 })();
+
+(function () {
+  var el = document.getElementById('kpis-padrao'); if (!el || !el.getAttribute('data-orgao')) return;
+  var k = el.getAttribute('data-orgao');
+  var MES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  function mi(v) { return 'R$ ' + (v / 1e6).toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' mi'; }
+  fetch('dados/orgaos-tce.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+    var o = d[k] || {}, anos = Object.keys(o).filter(function (a) { return o[a].gasto > 0; }).sort();
+    if (k === 'esc') anos = anos.filter(function (a) { return o[a].gasto > 1e6; });
+    var ano = anos.pop(); if (!ano) return;
+    var x = o[ano], ate = x.ate_mes && x.ate_mes < 12 ? ' (até ' + MES[x.ate_mes - 1] + ')' : '';
+    document.getElementById('res-ano').textContent = ano + (ate ? ' até ' + MES[x.ate_mes - 1] : '') + (k === 'esc' ? ' · último ano em funcionamento' : '');
+    var temArr = x.arrecadado > 0, sal = (x.arrecadado || 0) - x.gasto;
+    el.innerHTML =
+      '<div class="kpi"><b>' + (temArr ? mi(x.arrecadado) : '—') + '</b><span>arrecadado' + ate + '</span><small>' + (k === 'camara' ? 'a Câmara não arrecada: recebe repasse mensal da Prefeitura (duodécimo). Em breve aqui.' : 'receitas próprias e repasses') + '</small></div>' +
+      '<div class="kpi"><b>' + mi(x.gasto) + '</b><span>gasto' + ate + '</span><small>valor empenhado no ano</small></div>' +
+      '<div class="kpi ' + (!temArr ? '' : sal < 0 ? 'kpi-saldo-neg' : 'kpi-saldo-pos') + '"><b>' + (!temArr ? '—' : (sal < 0 ? '−' : '+') + mi(Math.abs(sal))) + '</b><span>saldo</span><small>' + (!temArr ? 'depende do repasse, em breve' : sal < 0 ? 'gastou mais do que arrecadou' : 'arrecadou mais do que gastou') + '</small></div>';
+  });
+})();

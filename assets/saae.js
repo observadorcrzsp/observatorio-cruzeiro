@@ -115,9 +115,11 @@
       var res = (a.arrecadado || 0) - a.gasto;
       var obrasAno = O.reduce(function (s, o) { return s + o.partes.reduce(function (t, p) { return t + ((p.pago_por_ano || {})[ano] || 0); }, 0); }, 0);
       var pesAno = P ? P.serie.filter(function (x) { return x.mes.slice(0, 4) === String(ano); }).pop() : null;
-      $('#kpis-saae').innerHTML =
+      $('#kpis-padrao').innerHTML =
         '<div class="kpi"><b>' + (a.arrecadado ? mi(a.arrecadado) : '—') + '</b><span>arrecadado' + ateTxt + '</span><small>contas de água, esgoto e lixo e outras receitas</small></div>' +
-        '<div class="kpi' + (!parcial && res < -5e5 ? ' kpi-alerta' : '') + '"><b>' + mi(a.gasto) + '</b><span>gasto' + ateTxt + '</span><small>' + (a.arrecadado ? (res < 0 ? 'gastou ' + mil(-res) + ' a mais do que arrecadou' : 'arrecadou ' + mil(res) + ' a mais do que gastou') : '') + '</small></div>' +
+        '<div class="kpi"><b>' + mi(a.gasto) + '</b><span>gasto' + ateTxt + '</span><small>valor empenhado no ano</small></div>' +
+        '<div class="kpi ' + (!a.arrecadado ? '' : res < 0 ? 'kpi-saldo-neg' : 'kpi-saldo-pos') + '"><b>' + (!a.arrecadado ? '—' : (res < 0 ? '−' : '+') + mi(Math.abs(res))) + '</b><span>saldo</span><small>' + (!a.arrecadado ? 'sem dados de arrecadação' : res < 0 ? 'gastou mais do que arrecadou' : 'arrecadou mais do que gastou') + '</small></div>';
+      $('#kpis-saae').innerHTML =
         '<div class="kpi"><b>' + mi(obrasAno) + '</b><span>pagos nas obras de esgoto' + ateTxt + '</span><small>' + mi(pagoObras) + ' desde 2021 · veja as obras abaixo</small></div>' +
         (pesAno ? '<div class="kpi"><b>' + pesAno.total + '</b><span>funcionários</span><small>em ' + mesAno(pesAno.mes + '-01') + '</small></div>' : '');
 
