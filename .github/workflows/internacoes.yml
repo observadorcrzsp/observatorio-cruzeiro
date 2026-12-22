@@ -1,0 +1,33 @@
+name: Internações (DataSUS)
+
+on:
+  push:
+    branches: [main]
+    paths: ["coletor/internacoes_sih.py", ".github/workflows/internacoes.yml"]
+  schedule:
+    # Dia 20 de cada mês
+    - cron: "10 7 20 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q numpy datasus-dbc
+      - run: python3 -u coletor/internacoes_sih.py
+      - name: Guardar
+        run: |
+          git config user.name "Robô do Observatório"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/internacoes.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Internações pelo SUS atualizadas (DataSUS)"
+          git pull --rebase && git push
