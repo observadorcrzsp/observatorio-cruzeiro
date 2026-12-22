@@ -1,0 +1,75 @@
+[
+ {
+  "data": "2026-12-22",
+  "tema": "Orçamento",
+  "titulo": "Cruzeiro gasta mais do que arrecada desde 2021",
+  "resumo": "Em 2025 a cidade gastou R$ 32,0 milhões a mais do que arrecadou. Em 2023 foram R$ 55,3 milhões. Até 2020 as contas ficavam perto do equilíbrio.",
+  "link": "orcamento.html#anos",
+  "destaque": true
+ },
+ {
+  "data": "2026-12-22",
+  "tema": "Orçamento",
+  "titulo": "Orçamento de 2027 prevê para a saúde menos do que já se gasta",
+  "resumo": "O projeto reserva R$ 129,9 milhões para a saúde no ano todo. Só de janeiro a outubro de 2026, a saúde já tinha gastado R$ 138,1 milhões.",
+  "link": "orcamento.html#resumo",
+  "destaque": true
+ },
+ {
+  "data": "2026-12-22",
+  "tema": "Orçamento",
+  "titulo": "Orçamento de 2026 já foi alterado em 25%",
+  "resumo": "A lei aprovada previa R$ 422,8 milhões. Até outubro, o autorizado já chegava a R$ 528,4 milhões, com 18 projetos de crédito adicional enviados à Câmara.",
+  "link": "orcamento.html#anos"
+ },
+ {
+  "data": "2026-12-22",
+  "tema": "Orçamento",
+  "titulo": "Emendas parlamentares saltaram de R$ 0,6 mi para R$ 14,5 mi por ano",
+  "resumo": "O dinheiro de emendas que chega à cidade cresceu desde 2018. Veja também os empréstimos recebidos ano a ano.",
+  "link": "orcamento.html#anos"
+ },
+ {
+  "data": "2026-12-22",
+  "tema": "Educação",
+  "titulo": "FUNDEB 2025: Cruzeiro aplicou 69,12%, abaixo do mínimo de 70%",
+  "resumo": "O Tribunal de Contas apontou que faltaram cerca de R$ 464 mil para a remuneração dos profissionais da educação.",
+  "link": "educacao.html#fundeb",
+  "destaque": true
+ },
+ {
+  "data": "2026-12-22",
+  "tema": "Prefeitura",
+  "titulo": "Cargos em comissão passaram de 101 para 189",
+  "resumo": "O sistema da Prefeitura mostra 78 assessores de secretário ocupados, contra 69 vagas criadas por lei.",
+  "link": "prefeitura.html#comissionados"
+ },
+ {
+  "data": "2026-12-22",
+  "tema": "MP e TCE",
+  "titulo": "Recomendações do Ministério Público e apontamentos do TCE",
+  "resumo": "Cinco recomendações do MP publicadas pela Prefeitura e os principais pontos do Tribunal de Contas desde 2018.",
+  "link": "controle.html"
+ },
+ {
+  "data": "2026-12-22",
+  "tema": "Educação",
+  "titulo": "Professores, escolas e alunos da rede municipal",
+  "resumo": "Alunos por turma e por professor em cada escola, professores temporários e efetivos, e a meta do novo PNE.",
+  "link": "educacao.html#pessoas"
+ },
+ {
+  "data": "2026-12-22",
+  "tema": "Casos",
+  "titulo": "Cesta de Natal dos servidores municipais (2026)",
+  "resumo": "O processo de compra analisado passo a passo, com os documentos oficiais.",
+  "link": "casos.html#cesta-de-natal-2026"
+ },
+ {
+  "data": "2026-12-21",
+  "tema": "Câmara",
+  "titulo": "Sessão que votou o orçamento de 2027 foi anunciada só no Instagram",
+  "resumo": "A sessão extraordinária de 21/12, às 16h, não constava na Ordem do Dia do site da Câmara.",
+  "link": "agenda.html"
+ }
+]

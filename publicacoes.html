@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Publicações · Observatório Cidadão de Cruzeiro</title>
+<meta name="description" content="Tudo o que o Observatório Cidadão de Cruzeiro publicou, do mais recente para o mais antigo.">
+<link rel="icon" type="image/png" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css?v=__V__">
+<script>
+/* Se o navegador mostrar uma versão guardada do site, recarrega com a nova. */
+(function(){var v='__V__';if(v.indexOf('__')===0)return;
+fetch('versao.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(n){n=n.trim();
+if(n&&n!==v&&sessionStorage.getItem('rec')!==n){try{sessionStorage.setItem('rec',n)}catch(e){}
+var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toString());}}).catch(function(){});})();
+</script>
+</head>
+<body>
+
+<header>
+<div class="wrap top">
+<a class="marca" href="./"><img src="assets/icone.png" alt=""><span>Observatório Cidadão<br>de Cruzeiro</span></a>
+<nav aria-label="Principal" class="nav-grupos">
+<div class="ng"><span class="ng-rot">Órgãos</span><a href="prefeitura.html">Prefeitura</a><a href="index.html#orgaos">SAAE</a><a href="index.html#orgaos">Câmara</a><a href="index.html#orgaos">ESC</a></div>
+<div class="ng"><span class="ng-rot">Temas</span><a href="orcamento.html">Orçamento</a><a href="educacao.html">Educação</a><span class="ng-breve" title="Em breve">Saúde</span><span class="ng-breve" title="Em breve">Obras</span></div>
+<div class="ng"><span class="ng-rot">Acompanhamento</span><a href="publicacoes.html" aria-current="page">Publicações</a><a href="licitacoes.html">Licitações</a><a href="casos.html">Casos</a><a href="controle.html">MP e TCE</a><a href="agenda.html">Agenda</a><a class="btn" href="index.html#observador">Seja um observador</a></div>
+</nav>
+</div>
+</header>
+
+<section class="hero hero-painel">
+<div class="wrap">
+<div class="hero-txt">
+<p class="eyebrow-claro">Publicações</p>
+<h1>O que o Observatório publicou</h1>
+<p>Cada achado novo entra aqui, do mais recente para o mais antigo, com link para a página onde estão os números completos e as fontes oficiais.</p>
+</div>
+<a class="hero-logo" href="./" aria-label="Início"><img src="assets/icone.png" alt=""></a>
+</div>
+</section>
+<main>
+<section class="wrap sec">
+<div class="filtros"><label>Tema<select id="filtro-tema"><option value="">Todos</option></select></label></div>
+<div id="lista-pub" class="pub-lista"></div>
+</section>
+<script src="assets/publicacoes.js?v=__V__"></script>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="col">
+<img src="assets/logo.png" alt="Observatório Cidadão de Cruzeiro">
+<span>Iniciativa cidadã independente. Sem vínculo com a Prefeitura nem com a Câmara.</span>
+</div>
+<div class="links">
+<a href="#fonte">Como fazemos</a>
+<a class="social" href="https://instagram.com/observatoriocruzeiro" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>@observatoriocruzeiro</span></a>
+</div>
+</div>
+</footer>
+
+</body>
+</html>
