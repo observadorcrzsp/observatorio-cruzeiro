@@ -10,7 +10,7 @@
     };
     var outrasPend = pend.filter(function (i) { return i.grupo !== 'certidao'; });
     el.querySelector('.wrap').innerHTML =
-      '<span class="fc-tit">Certidões do município hoje</span>' + certs.map(chip).join('') +
+      '<span class="fc-tit">Certidões (CNDs) do município hoje</span>' + certs.map(chip).join('') +
       (outrasPend.length ? outrasPend.map(chip).join('') : '') +
       '<details class="fc-det"><summary>' + (pend.length ? '<b class="fc-npend">' + pend.length + ' pendência' + (pend.length > 1 ? 's' : '') + '</b> de ' : 'Em dia em ') + ativos.length + ' requisitos · ver todos</summary>' +
       '<p class="nota-mini">Situação de Cruzeiro no CAUC, o cadastro do Tesouro Nacional que diz se o município pode receber convênios e transferências da União. Consulta de ' + dt(d.data_pesquisa || d.coletado_em) + ', atualizada sozinha em todo dia útil. Data = válido até; ✖ = pendente. Confira em <a href="' + d.consulta + '" rel="noopener">cauc.tesouro.gov.br</a>.</p>' +
