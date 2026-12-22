@@ -84,7 +84,7 @@
       (cur.ate_mes < 12 ? '<p class="nota-mini">* ' + cur.ano + ': até ' + MESES[cur.ate_mes - 1] + '.</p>' : '');
     $('#tab-saae-anos').innerHTML = H.slice().reverse().map(function (a) {
       var r = (a.arrecadado || 0) - a.gasto, fechado = a.ate_mes === 12;
-      return '<tr><td><b>' + a.ano + '</b>' + (fechado ? '' : '<br><small>até ' + MESES[a.ate_mes - 1] + '</small>') + '</td><td class="r">' + (a.arrecadado ? mi(a.arrecadado) : '—') + '</td><td class="r">' + mi(a.gasto) + '</td><td class="r ' + (fechado && r < -5e5 ? 'cel-alerta' : '') + '">' + (a.arrecadado ? (r < 0 ? '−' : '+') + mi(Math.abs(r)) : '—') + '</td></tr>';
+      return '<tr><td><b>' + a.ano + '</b>' + (fechado ? '' : '<br><small>até ' + MESES[a.ate_mes - 1] + '</small>') + '</td><td class="r">' + (a.arrecadado ? mi(a.arrecadado) : '—') + '</td><td class="r">' + mi(a.gasto) + '</td><td class="r ' + (a.arrecadado && r < 0 ? 'cel-alerta' : '') + '">' + (a.arrecadado ? (r < 0 ? '−' : '+') + mi(Math.abs(r)) : '—') + '</td></tr>';
     }).join('');
 
     // Seletor de ano (topo): vale para resumo, destino, funcionários, fornecedores e contratos
