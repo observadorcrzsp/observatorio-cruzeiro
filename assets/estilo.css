@@ -441,3 +441,16 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .fc-lista small{color:var(--muted)}
 @media(max-width:760px){.fc-lista{columns:1}}
 .faixa-cauc-saae .fc-txt{color:#3a3a3a;flex:1;min-width:260px}
+/* Agenda: calendário + lista do mês */
+.cal-duo{display:grid;grid-template-columns:auto minmax(260px,1fr);gap:24px;align-items:start}
+@media(max-width:900px){.cal-duo{grid-template-columns:1fr}}
+.cal-lado{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:14px 16px}
+.cal-lado h3{margin:0 0 8px}
+.cal-mes{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.cal-mes a{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:inherit;padding:6px;border-radius:8px}
+.cal-mes a:hover{background:#F3F1EE}
+.cal-mes b{min-width:30px;text-align:center;border-left:4px solid;padding-left:6px}
+.cal-mes small{color:var(--muted)}
+.ag-item:target{outline:3px solid #8AD4FF;outline-offset:4px;border-radius:10px}
+/* Menu: grifo azul nos nomes dos grupos */
+.ng-rot{background:#8AD4FF;color:#0f2e0b!important;padding:2px 7px;border-radius:3px}

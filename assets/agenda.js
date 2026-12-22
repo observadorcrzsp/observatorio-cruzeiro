@@ -11,7 +11,7 @@
   function dt(s) { var p = s.split('-'), d = new Date(+p[0], p[1] - 1, +p[2]); return DIAS[d.getDay()] + ', ' + (+p[2]) + ' de ' + MESES[p[1] - 1] + ' de ' + p[0]; }
   function cartao(e) {
     var c = COR[e.tipo] || '#6B6660';
-    return '<article class="ag-item"><div class="ag-data" style="border-color:' + c + '">' + (e.data ? '<b>' + (+e.data.slice(8)) + '</b><span>' + MESES[e.data.slice(5, 7) - 1].slice(0, 3) + '</span>' : '<b>?</b><span>a confirmar</span>') + '</div>' +
+    return '<article class="ag-item" id="ev-' + e._i + '"><div class="ag-data" style="border-color:' + c + '">' + (e.data ? '<b>' + (+e.data.slice(8)) + '</b><span>' + MESES[e.data.slice(5, 7) - 1].slice(0, 3) + '</span>' : '<b>?</b><span>a confirmar</span>') + '</div>' +
       '<div class="ag-txt"><p class="ag-tipo" style="color:' + c + '">' + esc(e.tipo) + ' · ' + esc(e.orgao || '') + '</p><h3>' + esc(e.titulo) + '</h3>' +
       '<p class="ag-quando">' + (e.data ? dt(e.data) : 'Data a confirmar') + (e.hora ? ', às ' + esc(e.hora) : '') + (e.prazo_legal ? ' (prazo final)' : '') + (e.local ? ' · ' + esc(e.local) : '') + '</p>' +
       (e.descricao ? '<p>' + esc(e.descricao) + '</p>' : '') +
@@ -19,8 +19,8 @@
   }
   function filtra(l) { return l.filter(function (e) { return !FILTRO || e.tipo === FILTRO; }); }
   function listas() {
-    var prox = filtra(EV.filter(function (e) { return !e.data || e.data >= HOJE; })).slice(0, 30);
-    var pass = filtra(EV.filter(function (e) { return e.data && e.data < HOJE; })).reverse().slice(0, 20);
+    var prox = filtra(EV.filter(function (e) { return !e.data || e.data >= HOJE; }));
+    var pass = filtra(EV.filter(function (e) { return e.data && e.data < HOJE; })).reverse();
     $('#lista-prox').innerHTML = prox.map(cartao).join('') || '<p class="sub">Nenhum evento previsto por enquanto.</p>';
     $('#lista-pass').innerHTML = pass.map(cartao).join('') || '<p class="sub">Ainda não há eventos registrados.</p>';
   }
@@ -37,6 +37,8 @@
       h += '<div class="cal-dia' + (k === HOJE ? ' hoje' : '') + '"><span>' + d + '</span>' + es.map(function (e) { return '<i title="' + esc(e.titulo) + '" style="background:' + (COR[e.tipo] || '#6B6660') + '"></i>'; }).join('') + '</div>';
     }
     $('#cal').innerHTML = h;
+    var doMes = filtra(EV.filter(function (e) { return e.data && e.data.slice(0, 7) === (mes.getFullYear() + '-' + ('0' + (mes.getMonth() + 1)).slice(-2)); }));
+    $('#cal-mes').innerHTML = doMes.map(function (e) { return '<li><a href="#ev-' + e._i + '"><b style="border-color:' + (COR[e.tipo] || '#6B6660') + '">' + (+e.data.slice(8)) + '</b><span>' + esc(e.titulo) + (e.hora ? ' <small>' + esc(e.hora) + '</small>' : '') + '</span></a></li>'; }).join('') || '<li class="sub">Nenhum evento neste mês.</li>';
   }
   $('#mes-ant').onclick = function () { mes.setMonth(mes.getMonth() - 1); cal(); };
   $('#mes-prox').onclick = function () { mes.setMonth(mes.getMonth() + 1); cal(); };
@@ -45,6 +47,7 @@
   $('#assinar').target = '_blank';
   $('#assinar-ajuda').innerHTML += ' No iPhone: <a href="' + url.replace(/^https:/, 'webcal:') + '">assinar pelo Calendário</a>.';
   fetch('dados/agenda.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+    (d.eventos || []).forEach(function (e, i) { e._i = i; });
     EV = d.eventos;
     var tipos = {}; EV.forEach(function (e) { tipos[e.tipo] = 1; });
     var f = $('#filtro-tipo');

@@ -51,7 +51,7 @@ ITENS = [
     ("5.6", "Complementação da União ao FUNDEB em obras e equipamentos", "limites"),
     ("5.7", "50% do VAAT do FUNDEB na educação infantil", "limites"),
 ]
-DATA = re.compile(r"(\d{2})/(\d{2})/(\d{4})")
+DATA = re.compile(r"(\d{2})/(\d{2})/(\d{4}|\d{2})\b")
 
 
 def _ler():
@@ -74,7 +74,7 @@ def main():
     for ln in linhas[:6]:
         m = DATA.search(" ".join(ln))
         if m:
-            data_pesquisa = f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+            data_pesquisa = f"{m.group(3) if len(m.group(3)) == 4 else '20' + m.group(3)}-{m.group(2)}-{m.group(1)}"
             break
     alvo = next((ln for ln in linhas if any(c.strip() == IBGE or c.strip() == IBGE[:6] for c in ln[:5])), None)
     if not alvo:
@@ -85,7 +85,8 @@ def main():
         v = (v or "").strip()
         m = DATA.search(v)
         if m:
-            sit, validade = "ok", f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+            ano = m.group(3) if len(m.group(3)) == 4 else "20" + m.group(3)
+            sit, validade = "ok", f"{ano}-{m.group(2)}-{m.group(1)}"
         elif "desabilit" in v.lower() or not v:
             sit, validade = "desabilitado", None
         else:

@@ -43,22 +43,25 @@ var u=new URL(location.href);u.searchParams.set('v',n);location.replace(u.toStri
 </section>
 
 <main>
-<section class="wrap sec" aria-labelledby="t-prox">
-<h2 id="t-prox">Próximos eventos</h2>
+<section class="wrap sec" aria-labelledby="t-cal">
+<h2 id="t-cal">Calendário</h2>
 <div class="agenda-acoes">
 <a class="btn" id="assinar" href="#">Adicionar ao meu calendário</a>
 <a class="btn btn-sec" href="dados/agenda.ics" download>Baixar arquivo (.ics)</a>
 </div>
 <p class="sub" id="assinar-ajuda">Ao adicionar, os eventos novos aparecem sozinhos no seu Google Agenda ou no calendário do celular.</p>
 <div class="filtros" role="group" aria-label="Filtrar por tipo" id="filtro-tipo"></div>
-<div id="lista-prox" class="ag-lista"></div>
-<div class="explica"><b>Câmara Municipal.</b> As sessões ordinárias acontecem às segundas-feiras, às 18h, na Câmara (Av. Major Novaes, 499, Centro), segundo o perfil oficial da Câmara no Instagram. A pauta de cada sessão (Ordem do Dia) entra aqui assim que a Câmara publica.</div>
+<div class="cal-duo">
+<div><div class="cal-nav"><button type="button" id="mes-ant" aria-label="Mês anterior">‹</button><b id="mes-nome"></b><button type="button" id="mes-prox" aria-label="Próximo mês">›</button></div>
+<div id="cal" class="cal"></div></div>
+<div class="cal-lado"><h3>Neste mês</h3><ul id="cal-mes" class="cal-mes"></ul><p class="nota-mini">Clique no evento para ver os detalhes.</p></div>
+</div>
 </section>
 
-<section class="wrap sec" aria-labelledby="t-cal">
-<h2 id="t-cal">Calendário</h2>
-<div class="cal-nav"><button type="button" id="mes-ant" aria-label="Mês anterior">‹</button><b id="mes-nome"></b><button type="button" id="mes-prox" aria-label="Próximo mês">›</button></div>
-<div id="cal" class="cal"></div>
+<section class="wrap sec" aria-labelledby="t-prox">
+<h2 id="t-prox">Próximos eventos</h2>
+<div id="lista-prox" class="ag-lista"></div>
+<div class="explica"><b>Câmara Municipal.</b> As sessões ordinárias acontecem às segundas-feiras, às 18h, na Câmara (Av. Major Novaes, 499, Centro), segundo o perfil oficial da Câmara no Instagram. A pauta de cada sessão (Ordem do Dia) entra aqui assim que a Câmara publica.</div>
 </section>
 
 <section class="wrap sec" aria-labelledby="t-pass">
