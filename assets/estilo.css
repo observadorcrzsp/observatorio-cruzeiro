@@ -512,3 +512,4 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 .cx-pos::before{background:#237A16}.cx-neg::before{background:#c0392b}
 .graf-caixa{overflow-x:auto}.graf-caixa svg{min-width:620px}
 .selo-atencao{background:#fff4ec;color:#b4501a;border:1px solid #f47230}
+.hero-lado .hero-icone{flex:none;width:100%;height:auto;aspect-ratio:auto}
