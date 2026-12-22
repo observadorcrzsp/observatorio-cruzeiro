@@ -1,0 +1,50 @@
+name: Atendimentos ambulatoriais (DataSUS)
+
+on:
+  push:
+    branches: [main]
+    paths: ["coletor/ambulatorio_sia.py", ".github/workflows/ambulatorio.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ano:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        ano: [2025, 2012, 2015, 2019, 2013, 2014, 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q numpy datasus-dbc
+      - run: python3 -u coletor/ambulatorio_sia.py ${{ matrix.ano }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ano-${{ matrix.ano }}
+          path: saida/
+  juntar:
+    needs: ano
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          path: saida
+      - run: python3 -c "print()" && pip install -q numpy && python3 coletor/ambulatorio_sia.py juntar
+      - run: |
+          git config user.name "Robô do Observatório"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/ambulatorio.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Atendimentos ambulatoriais da Santa Casa (DataSUS)"
+          git pull --rebase && git push

@@ -1,7 +1,7 @@
 /* Desempenho ano a ano: gráficos de linha da aba Santa Casa. */
 (function () {
   var caixa = document.getElementById('graficos-sc'); if (!caixa) return;
-  var VERDE = '#237A16', LAR = '#3B6FD4', ROSA = '#B0337A', SC = '2024691', VIZ = ['2087111', '2081512', '2083051'];
+  var VERDE = '#237A16', LAR = '#3B6FD4', ROSA = '#B0337A', OURO = '#C98500', SC = '2024691', VIZ = ['2087111', '2081512', '2083051'];
   var INTERV = 2015.75; // 1/10/2015
   // Pagos pela Prefeitura (TCE-SP), corrigidos pelo IPCA para preços de 2025. R$ milhões.
   var PAGO = { 2014: 27.76, 2015: 23.88, 2016: 23.89, 2017: 27.40, 2018: 29.87, 2019: 31.57, 2020: 44.15, 2021: 59.46, 2022: 56.72, 2023: 52.50, 2024: 57.07, 2025: 65.04 };
@@ -58,9 +58,9 @@
     var mi = function (v) { return 'R$ ' + br(v, 1) + ' mi'; }, pc = function (v) { return br(v, 1) + '%'; }, n = function (v) { return br(v, 0); };
     var F = Math.max(fim, 2025);
     var tot = function (k) { return serie(function (a) { return h(a, SC)[k]; }); };
-    grafico({ largo: 1, fim: F, t: 'Internados, transferidos e mortes', sub: 'Número de internações pelo SUS na Santa Casa em cada ano e como terminaram.', fmt: n, series: [
-      { n: 'Internados', cor: VERDE, p: tot('n') }, { n: 'Transferidos', cor: LAR, p: tot('transf'), dy: -6 }, { n: 'Mortes', cor: ROSA, p: tot('mortes'), dy: 17 }],
-      nota: '2021 foi o pior ano da pandemia. O número de mortes depende da idade e da gravidade de quem é internado: levando isso em conta, as mortes de 2025 ficaram dentro do esperado para o estado de São Paulo (cálculo do Observatório).' });
+    grafico({ largo: 1, fim: F, t: 'Internados, partos, transferidos e mortes', sub: 'Atendimentos com internação pelo SUS na Santa Casa, em número de internações por ano.', fmt: n, series: [
+      { n: 'Internados', cor: VERDE, p: tot('n') }, { n: 'Partos', cor: OURO, p: tot('partos'), dy: -9 }, { n: 'Transferidos', cor: LAR, p: tot('transf'), dy: 2 }, { n: 'Mortes', cor: ROSA, p: tot('mortes'), dy: 17 }],
+      nota: 'Partos, transferidos e mortes já estão dentro do total de internados. 2021 foi o pior ano da pandemia. O número de mortes depende da idade e da gravidade de quem é internado: levando isso em conta, as mortes de 2025 ficaram dentro do esperado para o estado de São Paulo (cálculo do Observatório).' });
     grafico({ fim: F, t: 'Quanto a Prefeitura pagou', sub: 'Em R$ milhões, com a inflação já descontada (preços de 2025).', fmt: mi, series: [{ n: 'Pago', cor: VERDE, p: pts(PAGO) }], nota: 'Inclui verba da União e do Estado. Dados do TCE-SP começam em 2014.' });
     grafico({ fim: F, t: 'Pacientes transferidos para outro hospital', sub: 'De cada 100 internados, quantos saíram por transferência.', fmt: pc, series: [
       { n: 'Santa Casa de Cruzeiro', cor: VERDE, p: serie(function (a) { return 100 * h(a, SC).transf / h(a, SC).n; }) },
@@ -68,7 +68,6 @@
       nota: 'Transferir pode ser o certo, quando falta especialista ou equipamento. O dado não traz o motivo.' });
     grafico({ fim: F, t: 'Moradores internados em outra cidade', sub: 'De cada 100 moradores de Cruzeiro internados pelo SUS em São Paulo, quantos foram para fora.', fmt: pc, series: [{ n: 'Fora de Cruzeiro', cor: VERDE, p: serie(function (a) { var m = d.anos[a].moradores_cruzeiro; return 100 - 100 * m.em_cruzeiro / m.internacoes; }) }] });
     grafico({ fim: F, t: 'Internações que passaram pela UTI', sub: 'De cada 100 internados na Santa Casa.', fmt: pc, series: [{ n: 'Com UTI', cor: VERDE, p: serie(function (a) { return 100 * h(a, SC).uti / h(a, SC).n; }) }] });
-    grafico({ fim: F, t: 'Partos pelo SUS', sub: 'Partos por ano na Santa Casa.', fmt: n, series: [{ n: 'Partos', cor: VERDE, p: serie(function (a) { return h(a, SC).partos; }) }], nota: 'O número de nascimentos vem caindo em todo o país.' });
     grafico({ fim: F, t: 'Dívidas e obrigações', sub: 'Em R$ milhões, no fim de cada ano, sem descontar a inflação.', fmt: mi, series: [{ n: 'Total', cor: VERDE, p: pts(DIVIDA) }], nota: 'Inclui valores reservados para possíveis perdas em processos: R$ 25,8 milhões em 2024. Os balanços publicados começam em 2017.' });
     grafico({ fim: F, t: 'Gasto com serviços de terceiros', sub: 'Em R$ milhões por ano, sem descontar a inflação. Inclui os médicos.', fmt: mi, series: [{ n: 'Serviços de terceiros', cor: VERDE, p: pts(TERC) }], nota: 'Os balanços publicados começam em 2017 e não dizem quem recebeu.' });
   }).catch(function () { caixa.innerHTML = '<p class="sub">Não foi possível carregar os gráficos agora.</p>'; });
