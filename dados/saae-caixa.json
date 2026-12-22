@@ -1,0 +1,13 @@
+{
+ "titulo": "Saldo financeiro do SAAE no fim de cada ano",
+ "nota": "Dinheiro disponível menos as contas a pagar no curto prazo (resultado financeiro do Balanço Patrimonial), segundo as decisões do Tribunal de Contas do Estado. Valores da época, sem correção pela inflação.",
+ "anos": [
+  {"ano": 2018, "valor": 10493896.03, "fonte": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/743600.pdf", "obs": "TCE: o SAAE não tinha dívida de longo prazo e tinha dinheiro para pagar todas as de curto prazo"},
+  {"ano": 2019, "valor": 10283587.62, "fonte": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/922234.pdf", "obs": "valor retificado pelo TCE"},
+  {"ano": 2020, "valor": 6662009.62, "fonte": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/922234.pdf", "obs": "R$ 1,05 mi gastos fora da finalidade do SAAE (frente de trabalho, Santa Casa, cemitério)"},
+  {"ano": 2021, "valor": null, "obs": "a decisão do TCE não traz o valor"},
+  {"ano": 2022, "valor": -2953661.30, "fonte": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/963258.pdf", "obs": "TCE: 'situação temerária de continuidade'"},
+  {"ano": 2023, "valor": -6950000, "calculado": true, "fonte": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20060615.html", "obs": "calculado pelos percentuais do TCE: déficit de 2022 aumentou 135,58% (sentença de 2023) e o de 2024 é 13,13% maior (sentença de 2024)"},
+  {"ano": 2024, "valor": -7860000, "fonte": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20155079.pdf", "obs": "TCE: passivo de curto prazo maior que o dinheiro disponível"}
+ ]
+}

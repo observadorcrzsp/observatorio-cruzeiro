@@ -295,5 +295,331 @@
     }
    ]
   }
+ ],
+ "tce_saae": [
+  {
+   "periodo": "2024",
+   "processo": "TC-2276/989/24",
+   "decisao": "Irregulares por dano ao erário",
+   "final": false,
+   "situacao": "Sentença de 17/11/2026; ainda cabe recurso",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Contas julgadas irregulares com base na alínea \"c\" do art. 33 da Lei Orgânica do TCE: dano ao erário por gestão ilegítima ou antieconômica."
+    },
+    {
+     "n": "alerta",
+     "t": "Só 3,5% do esgoto tratado e 62,31% de perda de água; o TCE estimou R$ 18,27 milhões que deixaram de ser arrecadados."
+    },
+    {
+     "n": "alerta",
+     "t": "ETE Central atrasada (76,5% e 70% executados nas duas etapas, contra 99% e 100% previstos). ETE Mata Atlântica abandonada, sem cerca nem placa, desde 2022."
+    },
+    {
+     "n": "alerta",
+     "t": "Resultado financeiro de −R$ 7,86 milhões: deve mais no curto prazo do que tem em caixa. Para cada R$ 1 de dívida de curto prazo, R$ 0,24 disponíveis."
+    },
+    {
+     "n": "alerta",
+     "t": "Diretores-gerais receberam acima do subsídio fixado em lei (R$ 7,5 mil e R$ 43,6 mil). O TCE não mandou devolver por não ver má-fé, mas determinou a correção."
+    },
+    {
+     "n": "atencao",
+     "t": "248 casos de mais de 40 horas extras por mês, alguns acima de 100 horas, com autorização verbal; 46% dos cargos efetivos vagos e serviços terceirizados no lugar."
+    },
+    {
+     "n": "atencao",
+     "t": "Portal da transparência do SAAE fora do ar na verificação do TCE (18/06/2025)."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Sentença",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20155079.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=2276/989/24&offset=0"
+  },
+  {
+   "periodo": "2023",
+   "processo": "TC-2369/989/23",
+   "decisao": "Irregulares",
+   "final": true,
+   "situacao": "Decisão definitiva (trânsito em julgado em 22/04/2026)",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "Perda de 60,69% da água tratada (era 50,58% em 2022) e menos de 5% do esgoto tratado."
+    },
+    {
+     "n": "alerta",
+     "t": "Esgoto despejado sem tratamento em cursos d’água, que o TCE classificou como crime ambiental (Lei 9.605/1998), com determinação de medidas urgentes."
+    },
+    {
+     "n": "alerta",
+     "t": "Para cada R$ 1 de dívida de curto prazo, R$ 0,05 em caixa. Dívida de curto prazo subiu 25%."
+    },
+    {
+     "n": "alerta",
+     "t": "Diretor-geral recebeu R$ 28.815,35 acima do subsídio fixado em lei; reincidência do apontado em 2022."
+    },
+    {
+     "n": "alerta",
+     "t": "Adiantamentos acima do limite legal de R$ 6 mil por ano (um servidor recebeu R$ 42,8 mil), usados para serviços recorrentes que deveriam ser licitados."
+    },
+    {
+     "n": "atencao",
+     "t": "Contrato de R$ 585 mil para leitura de hidrômetros enquanto 6 dos 10 cargos de leiturista estavam vagos; 224 casos de hora extra acima de 40h/mês."
+    },
+    {
+     "n": "atencao",
+     "t": "Cópia enviada à Promotoria de Justiça de Cruzeiro."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Sentença",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20060615.html"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=2369/989/23&offset=0"
+  },
+  {
+   "periodo": "2022",
+   "processo": "TC-2156/989/22",
+   "decisao": "Irregulares, com devolução de R$ 18.602,67",
+   "final": true,
+   "situacao": "Decisão definitiva (trânsito em julgado em 04/12/2024)",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "O TCE mandou devolver R$ 18.602,67 pagos a mais ao diretor-geral (reajuste e gratificações proibidos para cargo pago por subsídio)."
+    },
+    {
+     "n": "alerta",
+     "t": "ETE Mata Atlântica parada com 9,34% da obra executada."
+    },
+    {
+     "n": "alerta",
+     "t": "Orçamento com despesa de R$ 40,4 milhões para uma receita prevista de R$ 23,6 milhões. Déficit de R$ 3,89 milhões; o caixa virou −R$ 2,95 milhões. O TCE falou em \"situação temerária de continuidade\"."
+    },
+    {
+     "n": "atencao",
+     "t": "63% dos cargos efetivos vagos, com contratos de mão de obra terceirizada no lugar; horas extras acima do limite."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Sentença",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/963258.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=2156/989/22&offset=0"
+  },
+  {
+   "periodo": "2021",
+   "processo": "TC-2754/989/21",
+   "decisao": "Irregulares na sentença; decisão alterada em recurso",
+   "final": false,
+   "situacao": "Recurso julgado pela 2ª Câmara em 30/05/2023 (TC-21853/989/22). O Observatório ainda não leu o resultado do recurso.",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "3,02% do esgoto tratado e mais de 50% de perda de água. Das 7 ETEs, só 3 funcionavam, todas sem licença de operação."
+    },
+    {
+     "n": "alerta",
+     "t": "O SAAE assumiu a coleta de lixo por lei municipal sem receber o dinheiro: a Prefeitura devia R$ 2,67 milhões até fevereiro de 2022. O TCE chamou de \"utilização indevida de recursos da Autarquia pela Prefeitura\"."
+    },
+    {
+     "n": "alerta",
+     "t": "Déficit de R$ 3,32 milhões; cargos em comissão criados em período proibido pela LC 173/2020."
+    },
+    {
+     "n": "atencao",
+     "t": "O SAAE não apresentou defesa. Cópia enviada ao Ministério Público."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Sentença",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/890235.pdf"
+    },
+    {
+     "rotulo": "Recurso no TCE",
+     "url": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=21853/989/22&offset=0"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=2754/989/21&offset=0"
+  },
+  {
+   "periodo": "2020",
+   "processo": "TC-4267/989/20",
+   "decisao": "Irregulares na sentença; regulares com ressalvas em recurso",
+   "final": true,
+   "situacao": "Recurso TC-15569/989/23 (1ª Câmara); arquivado em 03/04/2024",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "R$ 1,05 milhão do SAAE gasto fora da sua finalidade: Frente de Trabalho (R$ 668 mil), reforma da ala masculina da Santa Casa (R$ 360 mil) e Cemitério Municipal (R$ 19 mil), estas duas \"por determinação do Prefeito\", segundo a sentença."
+    },
+    {
+     "n": "alerta",
+     "t": "Déficit de R$ 3,62 milhões (23,68% da receita). O caixa caiu de R$ 10,3 milhões para R$ 6,7 milhões."
+    },
+    {
+     "n": "ok",
+     "t": "No recurso, a Primeira Câmara mudou o julgamento para regulares com ressalvas."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Sentença",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/922234.pdf"
+    },
+    {
+     "rotulo": "Despacho de arquivamento",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/20012960.pdf"
+    },
+    {
+     "rotulo": "Recurso no TCE",
+     "url": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=15569/989/23&offset=0"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=4267/989/20&offset=0"
+  },
+  {
+   "periodo": "2019",
+   "processo": "TC-2753/989/19",
+   "decisao": "Irregulares",
+   "final": true,
+   "situacao": "Decisão definitiva: recurso negado pela 2ª Câmara em 26/07/2022",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "3% do esgoto tratado e nenhuma ação concreta contra a perda de água."
+    },
+    {
+     "n": "alerta",
+     "t": "Programa social \"Frente de Assistência ao Trabalhador\" pago pelo SAAE (R$ 358 mil): desvio de finalidade e uso da autarquia pela Prefeitura."
+    },
+    {
+     "n": "alerta",
+     "t": "Cargos em comissão com funções burocráticas e sem exigência de escolaridade; sem controle interno."
+    },
+    {
+     "n": "atencao",
+     "t": "Compra de terreno da Prefeitura por R$ 2,16 milhões para a ETE, decidida durante o ano, fora do planejamento. Cópia enviada ao Ministério Público."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Sentença",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/820981.pdf"
+    },
+    {
+     "rotulo": "Voto do recurso",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/885842.pdf"
+    },
+    {
+     "rotulo": "Acórdão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/887120.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=2753/989/19&offset=0"
+  },
+  {
+   "periodo": "2018",
+   "processo": "TC-2381/989/18",
+   "decisao": "Irregulares",
+   "final": true,
+   "situacao": "Decisão definitiva: recurso fora do prazo e ação de revisão não conhecida (26/05/2021)",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "0% do esgoto tratado; as 3 ETEs (Ecovale, Santa Cecília e Metalúrgicos) desativadas por falta de manutenção; bairros rurais recebendo água sem tratamento nem cloração."
+    },
+    {
+     "n": "alerta",
+     "t": "Licitação de garagem com as melhores propostas desclassificadas por exigência de norma revogada havia 5 anos: contrato 11% mais caro. Convite para consultoria das ETEs julgado irregular, com prejuízo ao erário."
+    },
+    {
+     "n": "ok",
+     "t": "Situação financeira confortável: superávit de R$ 3,14 milhões, R$ 10,49 milhões em caixa e, segundo o TCE, nenhuma dívida de longo prazo."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Sentença",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/743600.pdf"
+    },
+    {
+     "rotulo": "Acórdão da revisão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/829104.pdf"
+    },
+    {
+     "rotulo": "Voto da revisão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/823653.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=2381/989/18&offset=0"
+  },
+  {
+   "periodo": "2017",
+   "processo": "TC-1895/989/17",
+   "decisao": "Irregulares na sentença; regulares com ressalvas e séria advertência em recurso",
+   "final": true,
+   "situacao": "Recurso TC-14139/989/19 julgado em 06/04/2021",
+   "pontos": [
+    {
+     "n": "atencao",
+     "t": "Reformada porque os problemas de saneamento não tinham sido apontados nos anos em que as contas foram aprovadas. O TCE deu \"séria advertência\" para corrigir o tratamento de esgoto."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Voto do recurso",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/819980.pdf"
+    },
+    {
+     "rotulo": "Acórdão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/820131.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=1895/989/17&offset=0"
+  },
+  {
+   "periodo": "2016",
+   "processo": "TC-1145/989/16",
+   "decisao": "Irregulares na sentença; regulares com ressalvas e séria advertência em recurso",
+   "final": true,
+   "situacao": "Recurso TC-1682/989/20 julgado em 22/09/2020",
+   "pontos": [
+    {
+     "n": "alerta",
+     "t": "0% do esgoto tratado, 100% despejado no Rio Paraíba do Sul; perda de 66% da água tratada; rios explorados acima da vazão autorizada ou sem autorização."
+    },
+    {
+     "n": "atencao",
+     "t": "No recurso, o TCE relevou \"excepcionalmente\" e avisou que dali em diante esses problemas levariam à reprovação das contas."
+    }
+   ],
+   "docs": [
+    {
+     "rotulo": "Sentença",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/749725.pdf"
+    },
+    {
+     "rotulo": "Voto do recurso",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/797197.pdf"
+    },
+    {
+     "rotulo": "Acórdão",
+     "url": "https://jurisprudencia.tce.sp.gov.br/arqs_juri/pdf/797238.pdf"
+    }
+   ],
+   "consulta": "https://www.tce.sp.gov.br/jurisprudencia/exibir?proc=1145/989/16&offset=0"
+  }
  ]
 }

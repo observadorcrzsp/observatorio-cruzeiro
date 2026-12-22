@@ -47,6 +47,17 @@
           (p.sumiu_da_busca_em ? ' · <b>saiu do site em ' + dt(p.sumiu_da_busca_em) + '</b>' : '') + '</li>';
       }).join('') + '</ul>';
   }
+  function desenhaSAAE(T) {
+    var el = document.getElementById('tce-saae-lista'); if (!el) return;
+    el.innerHTML = T.map(function (a) {
+      var irr = /^Irregulares/.test(a.decisao), def = a.final && irr && !/recurso/.test(a.decisao);
+      return '<article class="ctrl ctrl-tce"><p class="ctrl-meta">' + esc(a.processo) + ' · ' + esc(a.situacao) + '</p>' +
+        '<h3>Contas de ' + esc(a.periodo) + ' <span class="selo ' + (def ? 'selo-sem' : irr ? 'selo-atencao' : 'selo') + '">' + esc(a.decisao) + '</span></h3><ul class="ctrl-pontos">' +
+        a.pontos.map(function (p) { return '<li class="cp-' + p.n + '">' + esc(p.t) + '</li>'; }).join('') + '</ul><p class="ctrl-links">' +
+        a.docs.map(function (d) { return '<a href="' + esc(d.url) + '" rel="noopener">' + esc(d.rotulo) + (/TCE/.test(d.rotulo) ? '' : ' (TCE)') + '</a>'; }).join(' · ') +
+        ' · <a href="' + esc(a.consulta) + '" rel="noopener">Consultar o processo no TCE</a></p></article>';
+    }).join('');
+  }
   function desenhaTCE(T) {
     $('#tce-lista').innerHTML = T.map(function (a) {
       return '<article class="ctrl ctrl-tce"><p class="ctrl-meta">' + esc(a.processo) + (a.parcial ? ' · <b>ano ainda em andamento</b>' : '') + '</p>' +
@@ -67,6 +78,6 @@
       $('#mp-tema').innerHTML += Object.keys(temas).sort().map(function (t) { return '<option>' + esc(t) + '</option>'; }).join('');
       $('#mp-tema').onchange = desenhaMP;
       $('#mp-qtd').textContent = MP.length + ' recomendações';
-      desenhaMP(); novosDoPortal(); desenhaTCE(d.tce);
+      desenhaMP(); novosDoPortal(); desenhaTCE(d.tce); desenhaSAAE(d.tce_saae || []);
     });
 })();

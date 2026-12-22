@@ -497,3 +497,18 @@ span.cel-alerta,span.cel-atencao{padding:0 5px;border-radius:4px}
 @media(max-width:700px){.kpis-padrao{grid-template-columns:1fr}}
 .kpi-saldo-neg{border:2px solid #f47230;background:#fff4ec}.kpi-saldo-neg b{color:#b4501a}
 .kpi-saldo-pos b{color:#237A16}
+.caixa-dest{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;background:#fff;border:2px solid #f47230;border-radius:12px;padding:20px 24px;margin:6px 0 14px}
+.caixa-dest>div{display:flex;flex-direction:column}
+.caixa-dest b{font-family:'Space Grotesk',sans-serif;font-size:clamp(34px,5vw,52px);line-height:1}
+.cd-pos{color:#237A16}.cd-neg{color:#b42318}
+.caixa-dest span{font-weight:600;color:#444}
+.cd-seta{font-size:44px;color:#f47230;font-weight:700}
+.graf-caixa{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:16px}
+.graf-caixa svg{width:100%;height:auto;display:block}
+.lista-caixa{padding-left:18px;font-size:14px}.lista-caixa li{margin:6px 0}
+.cx-leg{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:8px;font-weight:700;font-size:15px}
+.cx-pos{color:#237A16}.cx-neg{color:#b42318}
+.cx-pos::before,.cx-neg::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.cx-pos::before{background:#237A16}.cx-neg::before{background:#c0392b}
+.graf-caixa{overflow-x:auto}.graf-caixa svg{min-width:620px}
+.selo-atencao{background:#fff4ec;color:#b4501a;border:1px solid #f47230}
