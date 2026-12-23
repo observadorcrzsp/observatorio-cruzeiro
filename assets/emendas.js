@@ -22,23 +22,52 @@
     return 'rendeu +' + brl.format(e.rendimentos) + (pct ? ' (' + (pct < 0.01 ? 'menos de 0,01' : pct.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })) + '%)' : '');
   }
   function linhaEmp(i) {
-    return '<li><b>' + esc(i.data) + '</b> · ' + esc(i.credor) + ' · empenhado ' + brl.format(i.empenhado) + (i.pago ? ' · pago ' + brl.format(i.pago) : ' · <span class="tc-sem">ainda não pago no ano</span>') +
+    return '<li><b>' + esc(i.data) + '</b> · ' + esc(i.credor) + ' · empenhado ' + brl.format(i.empenhado) + (i.pago ? ' · pago ' + brl.format(i.pago) + quandoPago(i) : ' · <span class="tc-sem">ainda não pago no ano</span>') +
       '<br><span>' + esc(i.historico || i.acao) + '</span></li>';
+  }
+  // Datas do TCE por empenho ("nº-ano"): 1ª liquidação e cada pagamento. O portal da Prefeitura não informa quando pagou.
+  function iso(d) { d = String(d || ''); return /^\d{2}\/\d{2}\/\d{4}$/.test(d) ? d.split('/').reverse().join('-') : (/^\d{4}-\d{2}-\d{2}/.test(d) ? d.slice(0, 10) : ''); }
+  function br(d) { return d.split('-').reverse().join('/'); }
+  function pagsDe(i) {
+    var k = /-\d{4}$/.test(String(i.empenho)) ? String(i.empenho) : i.empenho + '-' + iso(i.data).slice(0, 4);
+    var x = (D.datas_empenhos || {})[k], p = (x && x.pagamentos) || [];
+    // "confere" = as datas do TCE somam o valor pago que o cartão mostra (o empenho não é dividido com outra emenda)
+    return { lista: p, confere: p.length > 0 && Math.abs(p.reduce(function (a, y) { return a + y.valor; }, 0) - (i.pago || 0)) <= 1 };
+  }
+  function quandoPago(i) {
+    var p = pagsDe(i), L = p.lista;
+    if (!L.length) return '';
+    if (!p.confere) return ' (1º pagamento do empenho em ' + br(L[0].data) + ')';
+    return L.length === 1 ? ' em ' + br(L[0].data) : ' em ' + L.length + ' pagamentos, de ' + br(L[0].data) + ' a ' + br(L[L.length - 1].data);
+  }
+  // Último pagamento da emenda; só vale quando as datas do TCE conferem com o valor pago em todos os empenhos pagos
+  function ultimoPagamento(e) {
+    var ult = '', ok = true;
+    (e.empenhos || []).forEach(function (i) {
+      if (!(i.pago > 0.5)) return;
+      var p = pagsDe(i);
+      if (!p.confere) ok = false;
+      p.lista.forEach(function (y) { if (y.data > ult) ult = y.data; });
+    });
+    return ok ? ult : '';
   }
   function duracao(n) { var a = Math.floor(n / 12), m = n % 12, t = []; if (a) t.push(a + (a === 1 ? ' ano' : ' anos')); if (m) t.push(m + (m === 1 ? ' mês' : ' meses')); return t.join(' e '); }
   function mesesEntre(a, b) { return (+b.slice(0, 4) - +a.slice(0, 4)) * 12 + (+b.slice(5, 7) - +a.slice(5, 7)); }
-  // Tempo parado: sem nada pago, conta da chegada até a última atualização; com pagamento, só se sabe a data do empenho (o TCE e o portal não informam a data do pagamento).
+  // Tempo em que o dinheiro rende na conta: enquanto sobra saldo, da chegada até a última atualização;
+  // depois de todo pago, da chegada até o último pagamento (data do TCE).
   function parado(e) {
     if (!e.primeiro_recebimento || !(e.recebido > 0.5)) return '';
-    if (!(e.pago > 0.5)) {
-      // Só afirma "sem pagamento" quando o portal da Prefeitura acompanha a emenda: nas que vêm só do TCE o empenho pode existir sem estar ligado a ela.
-      if (e.fonte !== 'portal' || /Finalizada|Cancel/.test(e.situacao || '')) return '';
-      var n = mesesEntre(e.primeiro_recebimento, D.atualizado || new Date().toISOString());
-      return n >= 1 ? 'há ' + duracao(n) + ' na conta, sem nenhum pagamento' : '';
+    var rende = e.rendimentos > 1;
+    if (e.pago >= e.recebido * 0.98) {
+      var u = ultimoPagamento(e), k = u ? mesesEntre(e.primeiro_recebimento, u) : 0;
+      return k >= 1 ? (rende ? 'rendeu por ' + duracao(k) : 'ficou ' + duracao(k) + ' na conta') : '';
     }
-    var datas = (e.empenhos || []).map(function (i) { return String(i.data || '').split('/').reverse().join('-'); }).filter(function (x) { return /^\d{4}-\d{2}/.test(x); }).sort();
-    var k = datas.length ? mesesEntre(e.primeiro_recebimento, datas[0]) : 0;
-    return k >= 1 ? duracao(k) + ' entre a chegada e o 1º empenho' : '';
+    // Sem nenhum pagamento, só afirma que o dinheiro segue na conta quando o portal da Prefeitura acompanha a emenda:
+    // nas que vêm só do TCE o empenho pode existir sem estar ligado a ela.
+    if (!(e.pago > 0.5) && e.fonte !== 'portal') return '';
+    if (/Finalizada|Cancel/.test(e.situacao || '')) return '';
+    var n = mesesEntre(e.primeiro_recebimento, D.atualizado || new Date().toISOString());
+    return n >= 1 ? (rende ? 'rendendo há ' : 'na conta há ') + duracao(n) : '';
   }
   function cartao(e) {
     var emp = e.empenhos || [], mun = e.esfera === 'municipal';

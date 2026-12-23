@@ -160,8 +160,22 @@ def main(pasta, mesclar=True):
                     k = "%d-%02d" % (ano, int(g(x, "mes_referencia") or 0))
                     e["recebimentos"][k] = e["recebimentos"].get(k, 0.0) + v
 
+    # Empenhos que o portal da Prefeitura liga a alguma emenda: as datas deles interessam mesmo quando o
+    # código de aplicação no TCE não é de emenda (o portal não informa a data do pagamento).
+    do_portal = set()
+    try:
+        with open(os.path.join(RAIZ, "dados", "emendas-portal.json"), encoding="utf-8") as fh:
+            for pe in json.load(fh).get("emendas", []):
+                for i in pe.get("empenhos") or []:
+                    m = re.search(r"(\d{4})$", str(i.get("data") or ""))
+                    if m and i.get("empenho"):
+                        do_portal.add("%s-%s" % (str(i["empenho"]).strip(), m.group(1)))
+    except Exception:  # noqa: BLE001
+        pass
+
     # Empenhos (despesas do ano), agregados por empenho
     gastos = {}
+    datas = {}  # "nº-ano" -> {"liquidado": 1ª data, "pagamentos": {data: valor}}
     for f in sorted(glob.glob(os.path.join(pasta, "despesas-cruzeiro-*.csv"))):
         ano = int(re.search(r"(\d{4})", os.path.basename(f)).group(1))
         with open(f, encoding="latin-1") as fh:
@@ -170,13 +184,23 @@ def main(pasta, mesclar=True):
                     continue
                 fx = fixo_cod(g(x, "ds_cd_aplicacao_fixo"))
                 fonte = g(x, "ds_fonte_recurso").upper()
+                emp = g(x, "nr_empenho").strip()
+                de_emenda = fx in FIXOS or "EMENDA" in fonte
+                # Cada linha do TCE é um movimento com a própria data: guarda a da liquidação e a de cada pagamento
+                if (de_emenda or emp in do_portal) and g(x, "tp_despesa") in ("Valor Liquidado", "Valor Pago"):
+                    dt = "-".join(reversed(g(x, "dt_emissao_despesa").strip().split("/")))
+                    if re.match(r"\d{4}-\d{2}-\d{2}$", dt):
+                        d = datas.setdefault(emp, {"liquidado": None, "pagamentos": {}})
+                        if g(x, "tp_despesa") == "Valor Pago":
+                            d["pagamentos"][dt] = d["pagamentos"].get(dt, 0.0) + num(g(x, "vl_despesa"))
+                        elif not d["liquidado"] or dt < d["liquidado"]:
+                            d["liquidado"] = dt
                 if fx in FIXOS:
                     esfera = FIXOS[fx][0]
                 elif "EMENDA" in fonte:
                     esfera = "municipal"  # recursos próprios: emendas impositivas dos vereadores
                 else:
                     continue
-                emp = g(x, "nr_empenho").strip()
                 k = (ano, emp)
                 it = gastos.get(k)
                 if not it:
@@ -199,11 +223,26 @@ def main(pasta, mesclar=True):
 
     # Ligação empenho -> emenda pelos restos a pagar (que trazem o código variável)
     liga = {}
+    anos_rp = set()
     for f in sorted(glob.glob(os.path.join(pasta, "cruzeiro-*.zip.csv"))):
+        anos_rp.add(int(re.search(r"(\d{4})", os.path.basename(f)).group(1)))
+        pagos_rp = {}  # por arquivo, para não somar duas vezes a mesma linha repetida em anos diferentes
         with open(f, encoding="latin-1") as fh:
             for x in csv.DictReader(fh, delimiter=";"):
                 fx = fixo_cod(g(x, "Cód. Aplicação - Fixo"))
                 var = g(x, "Cód. Aplicação - Variável")
+                # Pagamento de resto a pagar: é aqui que fica a data do que foi pago depois do ano do empenho
+                chave_e = "%s-%s" % (g(x, "Nr. Empenho").strip(), g(x, "Ano Empenho").strip())
+                if "PREFEITURA" in g(x, "Órgão").upper() and (fx in FIXOS or "EMENDA" in g(x, "Fonte de Recurso").upper() or chave_e in do_portal):
+                    v = (num(g(x, "Vl. Pago - RP Proc")) + num(g(x, "Vl. Pago - RP Não Proc"))
+                         - num(g(x, "Vl. Estorno Pago - RP Proc")) - num(g(x, "Vl. Estorno Pago - RP Não Proc")))
+                    dt = "-".join(reversed(g(x, "Dt. Referência").strip().split("/")))
+                    if abs(v) > 0.005 and re.match(r"\d{4}-\d{2}-\d{2}$", dt):
+                        pagos_rp[(chave_e, dt)] = pagos_rp.get((chave_e, dt), 0.0) + v
+                    if num(g(x, "Vl. Liquidado - RP Não Proc")) > 0.005 and re.match(r"\d{4}-\d{2}-\d{2}$", dt):
+                        d = datas.setdefault(chave_e, {"liquidado": None, "pagamentos": {}})
+                        if not d["liquidado"] or dt < d["liquidado"]:
+                            d["liquidado"] = dt
                 if fx not in FIXOS or not var or "NÃO CONTÉM" in var.upper():
                     continue
                 try:
@@ -212,9 +251,12 @@ def main(pasta, mesclar=True):
                     continue
                 emp = "%s-%d" % (g(x, "Nr. Empenho").strip(), ano_emp)
                 liga[(ano_emp, emp)] = (fx, re.sub(r"^\d+\s*-\s*", "", re.sub(r"\s+", " ", var)).strip())
+        for (chave_e, dt), v in pagos_rp.items():
+            datas.setdefault(chave_e, {"liquidado": None, "pagamentos": {}})["pagamentos"][dt] = v
 
     # Mescla com o arquivo anterior: o robô diário só baixa os dois últimos anos
     antigos_emp = []
+    datas_velhas = {}
     if mesclar and os.path.exists(DEST):
         try:
             velho = json.load(open(DEST, encoding="utf-8"))
@@ -242,6 +284,7 @@ def main(pasta, mesclar=True):
         for it in velho.get("empenhos_sem_emenda", []):
             if it["ano"] not in anos_desp:
                 antigos_emp.append(it)
+        datas_velhas = velho.get("datas_empenhos") or {}
 
     por_desc = {}
     for e in emendas.values():
@@ -290,9 +333,31 @@ def main(pasta, mesclar=True):
                 if isinstance(r[k], float):
                     r[k] = round(r[k], 2)
 
+    # Datas de liquidação e de pagamento por empenho.
+    # Do arquivo anterior fica só o que não foi relido agora: pagamento no ano do empenho vem das despesas
+    # daquele ano; pagamento em ano posterior vem dos restos a pagar do ano em que foi pago.
+    datas_out = {}
+    for k in set(datas_velhas) | set(datas):
+        m = re.search(r"-(\d{4})$", k)
+        if not m:
+            continue
+        ano_e = int(m.group(1))
+        velho_d, novo_d = datas_velhas.get(k) or {}, datas.get(k) or {"liquidado": None, "pagamentos": {}}
+        pg = {}
+        for x in velho_d.get("pagamentos") or []:
+            ano_p = int(x["data"][:4])
+            if (ano_p == ano_e and ano_e not in anos_desp) or (ano_p != ano_e and ano_p not in anos_rp):
+                pg[x["data"]] = x["valor"]
+        pg.update(novo_d["pagamentos"])
+        liq = min([d for d in (velho_d.get("liquidado"), novo_d["liquidado"]) if d] or [None], key=lambda d: d or "")
+        pg = [{"data": dt, "valor": round(v, 2)} for dt, v in sorted(pg.items()) if abs(v) > 0.005]
+        if liq or pg:
+            datas_out[k] = {"liquidado": liq, "pagamentos": pg}
+    datas_out = dict(sorted(datas_out.items()))
+
     out = {"atualizado": date.today().isoformat(),
            "fonte": "Arquivos de receitas, despesas e restos a pagar que a Prefeitura de Cruzeiro entrega ao TCE-SP (Audesp).",
-           "emendas": lista, "empenhos_sem_emenda": sem, "resumo": resumo}
+           "emendas": lista, "empenhos_sem_emenda": sem, "resumo": resumo, "datas_empenhos": datas_out}
     json.dump(out, open(DEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return out
 
