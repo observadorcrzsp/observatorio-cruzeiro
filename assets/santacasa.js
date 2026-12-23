@@ -62,9 +62,6 @@
     var mi = function (v) { return 'R$ ' + br(v, 1) + ' mi'; }, pc = function (v) { return br(v, 1) + '%'; }, n = function (v) { return br(v, 0); };
     var F = Math.max(fim, 2025);
     var tot = function (k) { return serie(function (a) { return h(a, SC)[k]; }); };
-    grafico({ largo: 1, fim: F, t: 'Partos, transferidos e mortes', sub: 'Internações pelo SUS na Santa Casa, por ano.', fmt: n, geral: { n: 'Internados', p: tot('n') }, series: [
-      { n: 'Partos', cor: OURO, p: tot('partos'), dy: -2 }, { n: 'Transferidos', cor: LAR, p: tot('transf'), dy: 0 }, { n: 'Mortes', cor: ROSA, p: tot('mortes'), dy: 17 }],
-      nota: 'Partos, transferidos e mortes fazem parte do total de internados. 2021 foi o pior ano da pandemia. O número de mortes depende da idade e da gravidade de quem é internado: levando isso em conta, as mortes de 2025 ficaram dentro do esperado para o estado de São Paulo (cálculo do Observatório).' });
     grafico({ fim: F, t: 'Quanto a Prefeitura pagou', sub: 'Em R$ milhões, com a inflação já descontada (preços de 2025).', fmt: mi, series: [{ n: 'Pago', cor: VERDE, p: pts(PAGO) }], nota: 'Inclui verba da União e do Estado. Dados do TCE-SP começam em 2014.' });
     grafico({ fim: F, t: 'Pacientes transferidos para outro hospital', sub: 'De cada 100 internados, quantos saíram por transferência.', fmt: pc, series: [
       { n: 'Santa Casa de Cruzeiro', cor: VERDE, p: serie(function (a) { return 100 * h(a, SC).transf / h(a, SC).n; }) },
