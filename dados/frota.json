@@ -1817,6 +1817,11 @@
      10624.42,
      11528.62
     ]
+   },
+   "samu": {
+    "total": 135332.9,
+    "combustivel": 14003.5,
+    "pecas_manutencao": 5662.46
    }
   },
   "2018": {
@@ -2119,6 +2124,11 @@
      978.0,
      1331.08
     ]
+   },
+   "samu": {
+    "total": 152754.23,
+    "combustivel": 10686.69,
+    "pecas_manutencao": 6248.0
    }
   },
   "2019": {
@@ -2448,6 +2458,11 @@
      24607.94,
      16440.01
     ]
+   },
+   "samu": {
+    "total": 179171.59,
+    "combustivel": 12580.95,
+    "pecas_manutencao": 31771.38
    }
   },
   "2020": {
@@ -2750,6 +2765,11 @@
      171.21,
      394.77
     ]
+   },
+   "samu": {
+    "total": 297420.62,
+    "combustivel": 12600.83,
+    "pecas_manutencao": 33712.22
    }
   },
   "2021": {
@@ -3071,6 +3091,11 @@
      1237.43,
      2248.23
     ]
+   },
+   "samu": {
+    "total": 339015.53,
+    "combustivel": 17265.33,
+    "pecas_manutencao": 40527.89
    }
   },
   "2022": {
@@ -3416,7 +3441,8 @@
      563.86,
      1432.44
     ]
-   }
+   },
+   "samu": null
   },
   "2023": {
    "ate_mes": 12,
@@ -3739,7 +3765,8 @@
      19719.22,
      22810.38
     ]
-   }
+   },
+   "samu": null
   },
   "2024": {
    "ate_mes": 12,
@@ -4052,7 +4079,8 @@
      17738.6,
      16066.74
     ]
-   }
+   },
+   "samu": null
   },
   "2025": {
    "ate_mes": 12,
@@ -4337,7 +4365,8 @@
      140033.48,
      105036.61
     ]
-   }
+   },
+   "samu": null
   },
   "2026": {
    "ate_mes": 10,
@@ -4613,6 +4642,11 @@
      0.0,
      0.0
     ]
+   },
+   "samu": {
+    "total": 1367688.44,
+    "combustivel": 45288.0,
+    "pecas_manutencao": 25909.48
    }
   }
  },
@@ -4954,5 +4988,152 @@
    "2026-10": 7.32,
    "2026-11": 7.29
   }
- }
+ },
+ "ambulancias_gastos": [
+  {
+   "chave": "EWW0J21",
+   "placas": [
+    "EWW-0921"
+   ],
+   "mencoes": 83,
+   "valor": 245010.46,
+   "de": "2019-04",
+   "ate": "2026-09",
+   "samu": false,
+   "trecho": "URO PARA VEÍCULO CAMINHONET/AMBULÂNCIA PLACA EWW 0921 PARA ATENDER A DEMANDA DO TRANSPORTE SANITÁRIO DE URGÊNCIAS"
+  },
+  {
+   "chave": "EBE9A46",
+   "placas": [
+    "EBE-9046"
+   ],
+   "mencoes": 81,
+   "valor": 269310.85,
+   "de": "2019-05",
+   "ate": "2026-08",
+   "samu": false,
+   "trecho": "EGURO PARA VEÍCULO ESPECIAL AMBULÂNCIA PLACA EBE9046 PARA ATENDER A DEMANDA DO TRANSPORTE SANITÁRIO. JUSTIFICATI"
+  },
+  {
+   "chave": "STN8B46",
+   "placas": [
+    "STN8B46"
+   ],
+   "mencoes": 18,
+   "valor": 43912.89,
+   "de": "2025-01",
+   "ate": "2026-08",
+   "samu": true,
+   "trecho": "PARA MANUTENÇÃO DO VEÍCULO AMBULÂNCIA MASTER STN 8B46 - SAMU"
+  },
+  {
+   "chave": "UDG4J92",
+   "placas": [
+    "UDG4J92"
+   ],
+   "mencoes": 5,
+   "valor": 7469.72,
+   "de": "2026-02",
+   "ate": "2026-08",
+   "samu": false,
+   "trecho": "USÃO DO VEICULO VAN MASTER ALTER L1A - PLACA UDG 4J92 - CHASSIS 93YF62S05TJ428968 - AMBULANCIA - CONFORME PARECE"
+  },
+  {
+   "chave": "EUQ1G91",
+   "placas": [
+    "EUQ1G91"
+   ],
+   "mencoes": 17,
+   "valor": 39726.89,
+   "de": "2022-07",
+   "ate": "2026-03",
+   "samu": true,
+   "trecho": "NIICIPAL DE CRUZEIRO PARA VEICULO VAN MASTER EUQ 1G91 - SAMU"
+  },
+  {
+   "chave": "GHF4D85",
+   "placas": [
+    "GHF4D85"
+   ],
+   "mencoes": 18,
+   "valor": 60562.74,
+   "de": "2023-02",
+   "ate": "2025-12",
+   "samu": false,
+   "trecho": "L DE CRUZEIRO.PARA VEICULO AMBULANCIA MASTER GHF 5D85"
+  },
+  {
+   "chave": "EJI5G20",
+   "placas": [
+    "EJI-5620"
+   ],
+   "mencoes": 51,
+   "valor": 74685.35,
+   "de": "2019-04",
+   "ate": "2025-07",
+   "samu": false,
+   "trecho": "/19 PARA VEÍCULO CAMINHONET/AMBULÂNCIA PLACA EJI 5620 PARA ATENDER A DEMANDA DO TRANSPORTE SANITÁRIO DE URGÊNCIAS"
+  },
+  {
+   "chave": "CQU8C23",
+   "placas": [
+    "CQU8C23"
+   ],
+   "mencoes": 14,
+   "valor": 31812.66,
+   "de": "2022-07",
+   "ate": "2024-11",
+   "samu": false,
+   "trecho": "ANUTENÇÃO DO VEICULO AMBULANCIA MASTER PLACA CQU8C23"
+  },
+  {
+   "chave": "EXL7D60",
+   "placas": [
+    "EXL-7360"
+   ],
+   "mencoes": 86,
+   "valor": 199644.82,
+   "de": "2019-10",
+   "ate": "2024-09",
+   "samu": false,
+   "trecho": "PARA MANUTENÇÃO DO VEICULO AMBULANCIA MASTER EXL 7360"
+  },
+  {
+   "chave": "GAC8E01",
+   "placas": [
+    "GAC-8401",
+    "GAC8E01"
+   ],
+   "mencoes": 63,
+   "valor": 95887.58,
+   "de": "2017-10",
+   "ate": "2023-03",
+   "samu": true,
+   "trecho": "SÃO DOS 15.000 KM DO VEICULO DO SAMU - PLACA GAC-8401"
+  },
+  {
+   "chave": "DKI5I20",
+   "placas": [
+    "DKI-5820"
+   ],
+   "mencoes": 41,
+   "valor": 61318.34,
+   "de": "2017-08",
+   "ate": "2023-03",
+   "samu": true,
+   "trecho": "ARA ATENDER A NECESSIDADES DO VEICULO MASTER DKI 5820 QUE SE ENCONTRA BASTANTE GASTO - VEICULO DO SAMU"
+  },
+  {
+   "chave": "GEM7H83",
+   "placas": [
+    "GEM-7783"
+   ],
+   "mencoes": 88,
+   "valor": 135326.48,
+   "de": "2017-08",
+   "ate": "2023-02",
+   "samu": true,
+   "trecho": "A MANUTENÇÃO DO VEICULO CITROEN JUMPER PLACA GEM-7783 DO SAMU"
+  }
+ ]
 }

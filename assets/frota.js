@@ -161,16 +161,27 @@
   }
 
   function ambulancias() {
-    var V = D.veiculos.filter(function (v) { return v.ambulancia; });
+    var A = D.ambulancias_gastos || [], V = D.veiculos.filter(function (v) { return v.ambulancia; });
+    function ma(x) { return x ? MES[+x.slice(5, 7)] + '/' + x.slice(0, 4) : '—'; }
+    var h = '<p>Das ambulâncias que aparecem nos gastos, só ' + V.length + ' estão no patrimônio publicado pela Prefeitura; as viaturas atuais do SAMU, por exemplo, <b>não estão</b>. Mas elas aparecem nos <b>gastos</b>: seguro, peças e oficina são empenhados citando a placa do veículo. Abaixo, as placas que os próprios empenhos da Prefeitura descrevem como ambulância ou como veículo do SAMU.</p>';
+    h += '<div class="tabela-box"><table class="tabela"><thead><tr><th>Placa</th><th>Como o empenho descreve o veículo</th><th class="nw">Citada de</th><th class="nw">até</th><th class="r">Empenhos</th><th class="r">Valor dos empenhos</th></tr></thead><tbody>' +
+      A.map(function (a) {
+        return '<tr><td class="nw"><b>' + a.placas.map(esc).join('<br><small>') + (a.placas.length > 1 ? '</small>' : '') + '</b>' + (a.samu ? '<br><span class="selo">SAMU</span>' : '') + '</td><td><small>"…' + esc(a.trecho.toLowerCase()) + '…"</small></td><td class="nw">' + ma(a.de) + '</td><td class="nw">' + ma(a.ate) + '</td><td class="r">' + a.mencoes + '</td><td class="r nw">' + brl(a.valor) + '</td></tr>';
+      }).join('') + '</tbody></table></div>';
+    h += '<p class="nota-fonte">Fonte: empenhos da Prefeitura entregues ao TCE-SP (2017 a ' + Object.keys(D.gastos).sort().pop() + '), procurando no texto do empenho a placa junto das palavras "ambulância" ou "SAMU". "Citada de/até" é o primeiro e o último empenho que menciona a placa: não é a data de compra nem de baixa. O valor soma os empenhos que citam a placa (seguro, peças, oficina); um mesmo empenho pode citar mais de uma placa. Placas antigas e no padrão Mercosul do mesmo veículo foram juntadas (ex.: GAC-8401 e GAC8E01), assim como erros de digitação evidentes. Um empenho pode chamar o mesmo veículo de "van" ou de "ambulância": a tabela mostra o texto como está.</p>';
+    var S = Object.keys(D.gastos).sort().filter(function (a) { return D.gastos[a].samu; });
+    if (S.length) {
+      h += '<h3 class="h3-painel">Quanto o SAMU gasta (ação orçamentária própria)</h3><p>A Prefeitura registra os gastos do SAMU numa ação orçamentária só dele em parte dos anos (de 2022 a 2025 eles ficaram misturados com outras ações da Saúde). O combustível das viaturas é comprado pela própria Prefeitura.</p><div class="tabela-box"><table class="tabela"><thead><tr><th>Ano</th><th class="r">Total empenhado</th><th class="r">Combustível</th><th class="r">Peças e oficina</th></tr></thead><tbody>' +
+        S.reverse().map(function (a) { var g = D.gastos[a], x = g.samu; return '<tr><td>' + a + (g.ate_mes < 12 ? ' <small>(até ' + MES[g.ate_mes] + ')</small>' : '') + '</td><td class="r">' + brl(x.total) + '</td><td class="r">' + brl(x.combustivel) + '</td><td class="r">' + brl(x.pecas_manutencao) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+    }
+    if (V.length) h += '<p>As ' + V.length + ' ambulâncias do patrimônio foram cadastradas na implantação do sistema (2009), sem data real de compra: ' + V.map(function (v) { return esc(v.placa || v.descricao); }).join(', ') + '.</p>';
+    h += '<div class="explica"><b>Para confirmar a frota do SAMU.</b> O cadastro oficial das unidades móveis é o CNES (Cadastro Nacional de Estabelecimentos de Saúde), do Ministério da Saúde: ele diz quais viaturas estão habilitadas como unidade de suporte básico (USB). A relação completa da frota da Saúde, com a situação de cada veículo, pode ser pedida à Prefeitura pela Lei de Acesso à Informação.</div>';
     var rem = [];
     Object.keys(D.gastos).sort().forEach(function (a) {
       (D.gastos[a].fornecedores['prefeitura|locacao'] || []).forEach(function (f) { if (/REMO[CÇ]/i.test(f[0])) rem.push([a, f[0], f[1]]); });
     });
-    var h = '<p>No patrimônio da Prefeitura há <b>' + V.length + ' ambulâncias</b> registradas' + (V.length ? ', todas cadastradas na data de implantação do sistema (20/07/2009), sem valor de compra' : '') + ':</p>';
-    h += '<ul class="lista-caixa">' + V.map(function (v) { return '<li><b>' + esc(v.descricao) + '</b>' + (v.placa ? ' · placa ' + esc(v.placa) : '') + ' · ' + esc(v.local) + (v.baixado_em ? ' · <span class="cel-alerta">baixada em ' + esc(v.baixado_em) + '</span>' : '') + '</li>'; }).join('') + '</ul>';
-    h += '<div class="explica"><b>E as ambulâncias do SAMU?</b> Elas não aparecem no patrimônio da Prefeitura publicado no portal. Viaturas do SAMU costumam chegar por doação do Ministério da Saúde ou ficar em nome de outro órgão (como o Fundo Municipal de Saúde ou um consórcio). Para conferir quais unidades móveis estão cadastradas em Cruzeiro, a fonte oficial é o CNES (Cadastro Nacional de Estabelecimentos de Saúde).</div>';
     if (rem.length) {
-      h += '<h3 class="h3-painel">Serviço de remoção contratado</h3><p>Além das próprias, a Prefeitura paga empresa para remoção de pacientes:</p><div class="tabela-box"><table class="tabela"><thead><tr><th>Ano</th><th>Empresa</th><th class="r">Pago</th></tr></thead><tbody>' +
+      h += '<h3 class="h3-painel">Ambulâncias alugadas</h3><p>A Prefeitura também paga empresa para locação de ambulâncias (tipo A e tipo B) e remoção de pacientes:</p><div class="tabela-box"><table class="tabela"><thead><tr><th>Ano</th><th>Empresa</th><th class="r">Pago</th></tr></thead><tbody>' +
         rem.reverse().map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + esc(r[1]) + '</td><td class="r">' + brl(r[2]) + '</td></tr>'; }).join('') + '</tbody></table></div>';
     }
     $('#fr-amb').innerHTML = h;

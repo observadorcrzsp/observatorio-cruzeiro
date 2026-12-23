@@ -41,6 +41,20 @@ CATEG = [
     ("locacao", "Aluguel de veículos e máquinas", lambda el, h: el[:8] in ("33903914", "33903912", "33903999") and re.search(r"LOCA[CÇ][AÃ]O DE VE[IÍ]CULO|LOCA[CÇ][AÃ]O DE (?:AUTO|CAMINH|[OÔ]NIBUS|VAN|AMBUL)|VE[IÍ]CULOS? LOCAD", h)),
     ("compra", "Compra de veículos", lambda el, h: el[:8] in ("44905248", "44905252") or (el.startswith("449052") and re.search(r"AQUISI[CÇ][AÃ]O DE VE[IÍ]CULO|VE[IÍ]CULO 0 ?KM|AMBUL[AÂ]NCIA", h))),
 ]
+PLACA = re.compile(r"\b([A-Z]{3})[- ]?(\d[A-Z0-9]\d{2})\b")
+NAO_PLACA = {"MOD", "FAB", "ANO", "LEI", "ART", "CEP", "SEI", "MPI"}
+# erros de digitação nos empenhos que claramente são a mesma placa
+ALIAS_PLACA = {"EJL5620": "EJI5620", "GHF5D85": "GHF4D85", "GHF4085": "GHF4D85", "EBE9047": "EBE9046", "EBE0921": "EWW0921",
+               "EWW0922": "EWW0921", "EJL2620": "EJI5620", "STN8D46": "STN8B46"}
+def mercosul(p):
+    """Placa antiga (AAA9999) vira a equivalente Mercosul (AAA9A99): o 5º caractere 0-9 passa a A-J."""
+    return p[:4] + chr(65 + int(p[4])) + p[5:] if p[4].isdigit() else p
+
+
+def fmt_placa(p):
+    return p[:3] + "-" + p[3:] if p[3:].isdigit() else p
+
+
 CPF = re.compile(r"(?<![\d.])\d{3}\.?\d{3}\.?\d{3}-?\d{2}(?![\d])")
 
 
@@ -120,18 +134,54 @@ def veiculos():
     return sorted(uni.values(), key=lambda v: (v["aquisicao"] or "")[-4:] + (v["aquisicao"] or "")[3:5], reverse=True)
 
 
-def gastos(pasta, anterior):
+def gastos(pasta, anterior, ambs):
     anos = sorted({int(m.group(1)) for n in os.listdir(pasta) for m in [re.match(r"despesas-cruzeiro-(\d{4})\.csv$", n)] if m})
     res = {int(k): v for k, v in (anterior or {}).items()}
     for ano in anos:
         tot = defaultdict(lambda: defaultdict(float))
         forn = defaultdict(lambda: defaultdict(float))
         mensal = defaultdict(lambda: [0.0] * 12)
+        samu = defaultdict(float)
         ate = 0
         with open(os.path.join(pasta, f"despesas-cruzeiro-{ano}.csv"), encoding="latin-1", newline="") as fh:
             for x in csv.DictReader(fh, delimiter=";"):
                 tp = x.get("tp_despesa")
                 org = ORGAOS.get((x.get("ds_orgao") or "").strip())
+                if tp == "Empenhado" and org == "prefeitura" and "SAMU" in (x.get("ds_acao") or "").upper():
+                    samu[(x.get("ds_elemento") or "")[:8]] += num(x.get("vl_despesa"))
+                if tp == "Empenhado" and org == "prefeitura":
+                    hh = (x.get("historico_despesa") or "").upper()
+                    ms = [m for m in PLACA.finditer(hh) if m.group(1) not in NAO_PLACA]
+                    for k, m in enumerate(ms):
+                        bruto = ALIAS_PLACA.get(m.group(1) + m.group(2), m.group(1) + m.group(2))
+                        pl = mercosul(bruto)
+                        # só o trecho que descreve ESTA placa: depois da placa anterior e antes da próxima
+                        ini = max(m.start() - 45, ms[k - 1].end() if k else 0)
+                        fim = min(m.end() + 60, ms[k + 1].start() if k + 1 < len(ms) else len(hh))
+                        ctx = hh[ini:fim]
+                        a = ambs[pl]
+                        a["n"] += 1
+                        a["formas"].add(bruto)
+                        a["v"] += num(x.get("vl_despesa"))
+                        d = x.get("dt_emissao_despesa") or ""
+                        ym = d[6:10] + "-" + d[3:5] if len(d) >= 10 else ""
+                        if ym:
+                            a["de"] = min(a["de"] or ym, ym)
+                            a["ate"] = max(a["ate"] or ym, ym)
+                        antes, depois = hh[ini:m.start()], hh[m.end():fim]
+                        # a palavra tem de descrever esta placa: sem vírgula ou " E " (outro veículo) entre ela e a placa
+                        def perto(pal):
+                            i = antes.rfind(pal)
+                            if i >= 0 and not re.search(r",| E ", antes[i:]):
+                                return True
+                            j = depois.find(pal)
+                            return j >= 0 and not re.search(r",| E ", depois[:j])
+                        if perto("AMBUL") or perto("REV AMB"):
+                            a["amb"] += 1
+                        if perto("SAMU"):
+                            a["samu"] += 1
+                        if (perto("AMBUL") or perto("SAMU")) and not a["ex"]:
+                            a["ex"] = re.sub(r"\s+", " ", ctx).strip(" .,-")
                 if not org or tp not in ("Valor Pago", "Valor Liquidado"):
                     continue
                 el = (x.get("ds_elemento") or "").strip()
@@ -165,7 +215,10 @@ def gastos(pasta, anterior):
                     # combustível: todos os postos (para o ranking de todos os anos) e o liquidado mês a mês
                     "postos": {o: [[n, round(v, 2)] for n, v in sorted(forn[(o, "combustivel")].items(), key=lambda t: -t[1])]
                                for o in tot if forn.get((o, "combustivel"))},
-                    "combustivel_mensal": {o: [round(v, 2) for v in m] for o, m in mensal.items()}}
+                    "combustivel_mensal": {o: [round(v, 2) for v in m] for o, m in mensal.items()},
+                    # empenhado na ação orçamentária do SAMU (só existe a partir de 2026)
+                    "samu": {"total": round(sum(samu.values()), 2), "combustivel": round(samu.get("33903001", 0), 2),
+                             "pecas_manutencao": round(samu.get("33903039", 0) + samu.get("33903919", 0), 2)} if samu else None}
     return {str(k): res[k] for k in sorted(res)}
 
 
@@ -189,7 +242,21 @@ def main(pasta=None):
         print(f"Frota (ANP): {e}", file=sys.stderr)
     if pasta:
         try:
-            out["gastos"] = gastos(pasta, ant.get("gastos"))
+            ambs = defaultdict(lambda: {"n": 0, "v": 0.0, "de": "", "ate": "", "amb": 0, "samu": 0, "ex": "", "formas": set()})
+            out["gastos"] = gastos(pasta, ant.get("gastos"), ambs)
+            novas = {p: a for p, a in ambs.items() if a["amb"] + a["samu"] > 0 and a["n"] >= 2}
+            velhas = {v["chave"]: v for v in (ant.get("ambulancias_gastos") or []) if v.get("chave")}
+            for p, a in novas.items():
+                v = velhas.get(p)
+                if v:  # os anos antigos só estão no arquivo anterior
+                    a["de"] = min(a["de"], v["de"]); a["ate"] = max(a["ate"], v["ate"])
+            for p, v in velhas.items():
+                if p not in novas:
+                    novas[p] = {"n": v["mencoes"], "v": v["valor"], "de": v["de"], "ate": v["ate"], "amb": 1, "samu": 1 if v["samu"] else 0, "ex": v["trecho"],
+                                "formas": set(x.replace("-", "") for x in v["placas"])}
+            out["ambulancias_gastos"] = sorted(({"chave": p, "placas": sorted(fmt_placa(f) for f in a["formas"]), "mencoes": a["n"], "valor": round(a["v"], 2),
+                                                 "de": a["de"], "ate": a["ate"], "samu": a["samu"] > 0, "trecho": a["ex"]} for p, a in novas.items()),
+                                               key=lambda r: r["ate"], reverse=True)
             print(f"Frota: gastos de {len(out['gastos'])} anos")
         except Exception as e:  # noqa: BLE001
             print(f"Frota (gastos): {e}", file=sys.stderr)
