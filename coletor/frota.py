@@ -13,8 +13,11 @@ import re
 import sys
 import urllib.parse
 import urllib.request
+import io
+import zipfile
+import xml.etree.ElementTree as ET
 from collections import defaultdict
-from datetime import date
+from datetime import date, timedelta
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SAIDA = os.path.join(RAIZ, "dados", "frota.json")
@@ -39,6 +42,37 @@ CATEG = [
     ("compra", "Compra de veículos", lambda el, h: el[:8] in ("44905248", "44905252") or (el.startswith("449052") and re.search(r"AQUISI[CÇ][AÃ]O DE VE[IÍ]CULO|VE[IÍ]CULO 0 ?KM|AMBUL[AÂ]NCIA", h))),
 ]
 CPF = re.compile(r"(?<![\d.])\d{3}\.?\d{3}\.?\d{3}-?\d{2}(?![\d])")
+
+
+ANP = ("https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/"
+       "precos-revenda-e-de-distribuicao-combustiveis/shlp/mensal/mensal-estados-desde-jan2013.xlsx")
+
+
+def precos_anp():
+    """Preço médio de revenda em SP (ANP), por mês: gasolina comum e diesel S10. Lê o .xlsx só com a biblioteca padrão."""
+    with urllib.request.urlopen(ANP, timeout=120) as r:
+        z = zipfile.ZipFile(io.BytesIO(r.read()))
+    ns = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
+    ss = [("".join(t.text or "" for t in si.iter("{%s}t" % ns["m"]))) for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall("m:si", ns)]
+    folha = sorted(n for n in z.namelist() if n.startswith("xl/worksheets/sheet"))[0]
+    out = defaultdict(dict)
+    for row in ET.fromstring(z.read(folha)).iter("{%s}row" % ns["m"]):
+        val = {}
+        for c in row.findall("m:c", ns):
+            col = re.match(r"[A-Z]+", c.get("r")).group(0)
+            v = c.find("m:v", ns)
+            if v is None:
+                continue
+            val[col] = ss[int(v.text)] if c.get("t") == "s" else v.text
+        if val.get("D") != "SAO PAULO" or val.get("B") not in ("GASOLINA COMUM", "OLEO DIESEL S10"):
+            continue
+        try:
+            d = date(1899, 12, 30) + timedelta(days=int(float(val["A"])))
+            out[val["B"]][d.strftime("%Y-%m")] = round(float(val["G"]), 3)
+        except (KeyError, ValueError):
+            continue
+    return {"fonte": "ANP — Levantamento de Preços de Combustíveis, preço médio de revenda no Estado de São Paulo",
+            "gasolina": dict(sorted(out["GASOLINA COMUM"].items())), "diesel_s10": dict(sorted(out["OLEO DIESEL S10"].items()))}
 
 
 def num(v):
@@ -147,6 +181,12 @@ def main(pasta=None):
         print(f"Frota: {len(out['veiculos'])} veículos no patrimônio")
     except Exception as e:  # noqa: BLE001
         print(f"Frota (patrimônio): {e}", file=sys.stderr)
+    out["precos"] = ant.get("precos") or {}
+    try:
+        out["precos"] = precos_anp()
+        print(f"Frota: preços ANP até {list(out['precos']['gasolina'])[-1]}")
+    except Exception as e:  # noqa: BLE001
+        print(f"Frota (ANP): {e}", file=sys.stderr)
     if pasta:
         try:
             out["gastos"] = gastos(pasta, ant.get("gastos"))

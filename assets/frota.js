@@ -64,59 +64,99 @@
     }).join('') + '</div>';
   }
 
-  // período de campanha (Lei 9.504/97, art. 36: propaganda a partir de 16/08; em 2020, adiada para 27/09 pela EC 107)
+  // período de campanha (Lei 9.504/97, art. 36: propaganda a partir de 16/08; em 2020, a partir de 27/09, EC 107/2020)
   var CAMP = { 2018: [8, 10], 2020: [9, 11], 2022: [8, 10], 2024: [8, 10], 2026: [8, 10] };
   var ELEI = { 2018: 'eleição geral (7/out)', 2020: 'eleição municipal (15/nov)', 2022: 'eleição geral (2/out)', 2024: 'eleição municipal (6/out)', 2026: 'eleição geral (4/out)' };
-  function camp(a, m) { var c = CAMP[a]; return c && m >= c[0] && m <= c[1]; }
-  function combustivel() {
+  var MARCA = false, UNID = 'reais', SERIE = [];
+  function camp(a, m) { var c = CAMP[a]; return MARCA && c && m >= c[0] && m <= c[1]; }
+  function preco(a, m) {
+    var k = a + '-' + (m < 10 ? '0' : '') + m, P = D.precos || {};
+    var g = (P.gasolina || {})[k], d = (P.diesel_s10 || {})[k];
+    return g && d ? (g + d) / 2 : (g || d || null);
+  }
+  function val(p) { if (UNID === 'reais') return p.v; var pr = preco(p.a, p.m); return pr ? p.v / pr : null; }
+  function fmt(v) { if (v == null) return '—'; return UNID === 'reais' ? curto(v) : (v >= 1000 ? Math.round(v / 1000) + ' mil L' : Math.round(v) + ' L'); }
+  // A nota do mês é entregue no 1º dia útil do mês seguinte: o valor liquidado no mês m é o consumo do mês m-1.
+  function montaSerie() {
     var anos = Object.keys(D.gastos).sort().filter(function (a) { return D.gastos[a].combustivel_mensal && D.gastos[a].combustivel_mensal.prefeitura; });
-    var pts = [];
+    SERIE = [];
     anos.forEach(function (a) {
       var g = D.gastos[a], m = g.combustivel_mensal.prefeitura;
-      for (var i = 0; i < (g.ate_mes || 12); i++) pts.push({ a: +a, m: i + 1, v: m[i] || 0 });
+      for (var i = 0; i < (g.ate_mes || 12); i++) {
+        var ca = +a, cm = i;            // mês de consumo = mês anterior ao da liquidação
+        if (cm === 0) { ca -= 1; cm = 12; }
+        if (ca < +anos[0]) continue;     // dez/2016 não entra
+        SERIE.push({ a: ca, m: cm, v: m[i] || 0 });
+      }
     });
-    var W = 1000, H = 260, pl = 54, pb = 28, pt = 18, n = pts.length;
+  }
+  function combustivel() {
+    montaSerie();
+    var ctl = '<div class="fr-ctl"><div class="abas" role="tablist" aria-label="Unidade" id="fr-unid"><button role="tab" data-u="reais" aria-selected="true">Em reais</button><button role="tab" data-u="litros" aria-selected="false">Em litros (aprox.)</button></div>' +
+      '<label class="fr-chk"><input type="checkbox" id="fr-marca"> Marcar os períodos de campanha eleitoral</label></div>';
+    $('#fr-linha').insertAdjacentHTML('beforebegin', ctl);
+    $('#fr-marca').addEventListener('change', function () { MARCA = this.checked; linha(); meses(); });
+    document.querySelectorAll('#fr-unid button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        UNID = b.getAttribute('data-u');
+        document.querySelectorAll('#fr-unid button').forEach(function (x) { x.setAttribute('aria-selected', x === b); });
+        linha(); meses();
+      });
+    });
+    var anos = {}; SERIE.forEach(function (p) { anos[p.a] = 1; });
+    var sel = $('#fr-cano');
+    sel.innerHTML = Object.keys(anos).sort().reverse().map(function (a) { return '<option value="' + a + '">' + a + (ELEI[a] ? ' — ' + ELEI[a] : '') + '</option>'; }).join('');
+    sel.addEventListener('change', meses);
+    linha(); meses();
+    // ranking
+    var lst = Object.keys(D.gastos).sort().filter(function (a) { return D.gastos[a].postos; });
+    var t = {};
+    lst.forEach(function (a) { (D.gastos[a].postos.prefeitura || []).forEach(function (f) { t[f[0]] = (t[f[0]] || 0) + f[1]; }); });
+    var R = Object.keys(t).map(function (k) { return [k, t[k]]; }).sort(function (a, b) { return b[1] - a[1]; });
+    var tot = R.reduce(function (s, r) { return s + r[1]; }, 0);
+    $('#fr-postos').innerHTML = '<div class="tabela-box"><table class="tabela"><thead><tr><th>#</th><th>Estabelecimento</th><th class="r">Pago ' + lst[0] + '–' + lst[lst.length - 1] + '</th><th class="r">% do total</th></tr></thead><tbody>' +
+      R.slice(0, 10).map(function (r, i) { return '<tr><td>' + (i + 1) + 'º</td><td>' + esc(r[0]) + '</td><td class="r">' + brl(r[1]) + '</td><td class="r">' + (r[1] / tot * 100).toFixed(1).replace('.', ',') + '%</td></tr>'; }).join('') +
+      '<tr><td></td><td><b>Total pago com combustível</b></td><td class="r"><b>' + brl(tot) + '</b></td><td></td></tr></tbody></table></div>';
+    $('#fr-nota-comb').innerHTML = '<b>Como ler.</b> O gráfico mostra quando a despesa foi reconhecida, não quando o veículo abasteceu. Como a nota de cada mês é entregue no primeiro dia útil do mês seguinte, cada valor aparece no mês anterior ao da liquidação. Quando a Prefeitura fica sem ata de registro de preços em vigor, os abastecimentos podem continuar e só ser reconhecidos depois que o novo contrato entra; isso produz meses quase zerados seguidos de picos. <b>Pico em um mês não indica, sozinho, uso irregular. Para saber, é preciso o registro de abastecimento por placa.</b>' +
+      '<br><b>Litros (aprox.):</b> o valor do mês dividido pela média dos preços da gasolina comum e do diesel S10 no Estado de São Paulo naquele mês (' + esc((D.precos || {}).fonte || 'ANP') + '). É uma estimativa: a Prefeitura compra os dois combustíveis em proporções que não estão no portal, e o preço pago pode ser diferente da média do Estado. Serve para descontar a alta do combustível ao comparar anos.' +
+      '<br>Fonte dos gastos: despesas da Prefeitura entregues ao TCE-SP, elemento "combustíveis e lubrificantes automotivos" (valor liquidado). Ranking: valor pago. Período de campanha: a propaganda eleitoral começa em 16 de agosto (Lei 9.504/1997, art. 36); em 2020, em 27 de setembro, com a eleição adiada para novembro (Emenda Constitucional 107/2020).';
+  }
+  function linha() {
+    var pts = SERIE.map(function (p) { return { a: p.a, m: p.m, v: val(p) }; }).filter(function (p) { return p.v != null; });
+    var W = 1000, H = 260, pl = 60, pb = 28, pt = 18, n = pts.length;
     var mx = Math.max.apply(null, pts.map(function (p) { return p.v; }));
-    var top = Math.ceil(mx / 50000) * 50000, bw = (W - pl - 8) / n;
+    var passo = UNID === 'reais' ? 50000 : 10000, top = Math.ceil(mx / passo) * passo, bw = (W - pl - 8) / n;
     var x = function (i) { return pl + i * bw; }, y = function (v) { return pt + (H - pt - pb) * (1 - v / top); };
     var g = '';
     pts.forEach(function (p, i) { if (camp(p.a, p.m)) g += '<rect x="' + x(i) + '" y="' + pt + '" width="' + bw + '" height="' + (H - pt - pb) + '" fill="#FBE3CF"/>'; });
-    for (var v = 0; v <= top; v += 50000) g += '<line x1="' + pl + '" x2="' + W + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="#E2DED9"/><text x="' + (pl - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end" font-size="12" fill="#6B6660">' + (v / 1000) + ' mil</text>';
+    for (var v = 0; v <= top; v += passo) g += '<line x1="' + pl + '" x2="' + W + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="#E2DED9"/><text x="' + (pl - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end" font-size="12" fill="#6B6660">' + (UNID === 'reais' ? (v / 1000) + ' mil' : (v / 1000) + ' mil L') + '</text>';
     pts.forEach(function (p, i) {
       if (p.m === 1) g += '<line x1="' + x(i) + '" x2="' + x(i) + '" y1="' + pt + '" y2="' + (H - pb) + '" stroke="#D6D1CB" stroke-dasharray="2 3"/><text x="' + (x(i) + 3) + '" y="' + (H - 8) + '" font-size="12" fill="#6B6660">' + p.a + '</text>';
-      g += '<rect x="' + (x(i) + 1) + '" y="' + y(p.v) + '" width="' + Math.max(bw - 2, 1) + '" height="' + (H - pb - y(p.v)) + '" rx="1.5" fill="' + (camp(p.a, p.m) ? '#C2560C' : '#9A938C') + '"><title>' + MES[p.m] + '/' + p.a + ': ' + brl(p.v) + (camp(p.a, p.m) ? ' — campanha eleitoral' : '') + '</title></rect>';
+      g += '<rect x="' + (x(i) + 1) + '" y="' + y(p.v) + '" width="' + Math.max(bw - 2, 1) + '" height="' + (H - pb - y(p.v)) + '" rx="1.5" fill="' + (camp(p.a, p.m) ? '#C2560C' : '#8C857E') + '"><title>' + MES[p.m] + '/' + p.a + ': ' + (UNID === 'reais' ? brl(p.v) : Math.round(p.v).toLocaleString('pt-BR') + ' litros (aprox.)') + '</title></rect>';
     });
-    $('#fr-linha').innerHTML = '<div class="graf-com"><svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" role="img" aria-label="Gasto mensal com combustível da Prefeitura, 2017 a 2026">' + g + '</svg></div>' +
-      '<p class="leg-linha"><span class="leg-q" style="background:#C2560C"></span>meses de campanha eleitoral <span class="leg-q" style="background:#9A938C;margin-left:14px"></span>demais meses</p>';
-    // seletor de ano
-    var sel = $('#fr-cano');
-    sel.innerHTML = anos.slice().reverse().map(function (a) { return '<option value="' + a + '">' + a + (ELEI[a] ? ' — ' + ELEI[a] : '') + '</option>'; }).join('');
-    sel.addEventListener('change', meses);
-    meses();
-    // ranking dos postos
-    var t = {};
-    anos.forEach(function (a) { (D.gastos[a].postos.prefeitura || []).forEach(function (f) { t[f[0]] = (t[f[0]] || 0) + f[1]; }); });
-    var R = Object.keys(t).map(function (k) { return [k, t[k]]; }).sort(function (a, b) { return b[1] - a[1]; });
-    var tot = R.reduce(function (s, r) { return s + r[1]; }, 0);
-    $('#fr-postos').innerHTML = '<div class="tabela-box"><table class="tabela"><thead><tr><th>#</th><th>Estabelecimento</th><th class="r">Pago ' + anos[0] + '–' + anos[anos.length - 1] + '</th><th class="r">% do total</th></tr></thead><tbody>' +
-      R.slice(0, 10).map(function (r, i) { return '<tr><td>' + (i + 1) + 'º</td><td>' + esc(r[0]) + '</td><td class="r">' + brl(r[1]) + '</td><td class="r">' + (r[1] / tot * 100).toFixed(1).replace('.', ',') + '%</td></tr>'; }).join('') +
-      '<tr><td></td><td><b>Total pago com combustível</b></td><td class="r"><b>' + brl(tot) + '</b></td><td></td></tr></tbody></table></div>';
-    $('#fr-nota-comb').innerHTML = 'Mês a mês: valor <b>liquidado</b> (quando a Prefeitura reconhece que recebeu o combustível), que fica mais perto do consumo do que a data do pagamento. Ranking: valor pago. Fonte: despesas da Prefeitura entregues ao TCE-SP, elemento "combustíveis e lubrificantes automotivos". Período de campanha: a propaganda eleitoral começa em 16 de agosto (Lei 9.504/1997, art. 36); em 2020 começou em 27 de setembro, com a eleição adiada para novembro (Emenda Constitucional 107/2020).';
+    $('#fr-linha').innerHTML = '<div class="graf-com"><svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" role="img" aria-label="Combustível da Prefeitura por mês de consumo, ' + (UNID === 'reais' ? 'em reais' : 'em litros aproximados') + '">' + g + '</svg></div>' +
+      (MARCA ? '<p class="leg-linha"><span class="leg-q" style="background:#C2560C"></span>meses de campanha eleitoral <span class="leg-q" style="background:#8C857E;margin-left:14px"></span>demais meses</p>' : '');
   }
   function meses() {
-    var a = $('#fr-cano').value, g = D.gastos[a], m = g.combustivel_mensal.prefeitura, ate = g.ate_mes || 12;
-    var outros = Object.keys(D.gastos).filter(function (k) { return k !== a && !ELEI[k] && D.gastos[k].combustivel_mensal && D.gastos[k].combustivel_mensal.prefeitura && D.gastos[k].ate_mes === 12; });
+    var a = +$('#fr-cano').value;
+    var doAno = {}; SERIE.forEach(function (p) { if (p.a === a) doAno[p.m] = val(p); });
+    var anosSemEleicao = {}; SERIE.forEach(function (p) { if (!CAMP[p.a] && p.a !== a) anosSemEleicao[p.a] = 1; });
+    var outros = Object.keys(anosSemEleicao).filter(function (k) { return SERIE.filter(function (p) { return p.a === +k; }).length === 12; });
     var media = [];
-    for (var i = 0; i < 12; i++) media.push(outros.length ? outros.reduce(function (s, k) { return s + (D.gastos[k].combustivel_mensal.prefeitura[i] || 0); }, 0) / outros.length : 0);
-    var mx = Math.max.apply(null, m.concat(media)) || 1;
-    var h = '<div class="fr-meses">';
-    for (i = 0; i < 12; i++) {
-      var v = i < ate ? m[i] : null, c = camp(+a, i + 1);
-      h += '<div class="fm' + (c ? ' fm-camp' : '') + '"><div class="fm-col"><i class="fm-med" style="bottom:' + (media[i] / mx * 100).toFixed(1) + '%" title="Média dos anos sem eleição: ' + brl(media[i]) + '"></i>' + (v != null ? '<b style="height:' + (v / mx * 100).toFixed(1) + '%" title="' + MES[i + 1] + '/' + a + ': ' + brl(v) + '"></b>' : '') + '</div><span class="fm-v">' + (v != null ? curto(v) : '—') + '</span><span class="fm-m">' + MES[i + 1] + '</span></div>';
+    for (var i = 1; i <= 12; i++) {
+      var vs = SERIE.filter(function (p) { return outros.indexOf(String(p.a)) >= 0 && p.m === i; }).map(val).filter(function (v) { return v != null; });
+      media.push(vs.length ? vs.reduce(function (s, v) { return s + v; }, 0) / vs.length : 0);
     }
-    var tot = m.slice(0, ate).reduce(function (s, x) { return s + x; }, 0);
-    h += '</div><p class="leg-linha"><span class="leg-q" style="background:#C2560C"></span>meses de campanha <span class="leg-q" style="background:#9A938C;margin-left:14px"></span>demais meses <span class="fm-leg-med"></span>média do mesmo mês nos anos sem eleição (' + outros.sort().join(', ') + ')</p>' +
-      '<p class="nota-fonte">Total de ' + a + (ate < 12 ? ' (até ' + MES[ate] + ')' : '') + ': <b>' + brl(tot) + '</b>.</p>';
+    var vals = Object.keys(doAno).map(function (k) { return doAno[k] || 0; });
+    var mx = Math.max.apply(null, vals.concat(media)) || 1;
+    var h = '<div class="fr-meses">';
+    for (i = 1; i <= 12; i++) {
+      var v = doAno[i], c = camp(a, i);
+      h += '<div class="fm' + (c ? ' fm-camp' : '') + '"><div class="fm-col"><i class="fm-med" style="bottom:' + (media[i - 1] / mx * 100).toFixed(1) + '%" title="Média dos anos sem eleição: ' + fmt(media[i - 1]) + '"></i>' + (v != null ? '<b style="height:' + (v / mx * 100).toFixed(1) + '%" title="' + MES[i] + '/' + a + ': ' + fmt(v) + '"></b>' : '') + '</div><span class="fm-v">' + fmt(v) + '</span><span class="fm-m">' + MES[i] + '</span></div>';
+    }
+    var tot = vals.reduce(function (s, x) { return s + x; }, 0), nm = vals.length;
+    h += '</div><p class="leg-linha">' + (MARCA ? '<span class="leg-q" style="background:#C2560C"></span>meses de campanha ' : '') + '<span class="leg-q" style="background:#8C857E;margin-left:' + (MARCA ? 14 : 0) + 'px"></span>mês de ' + a + ' <span class="fm-leg-med"></span>média do mesmo mês nos anos sem eleição (' + outros.sort().join(', ') + ')</p>' +
+      '<p class="nota-fonte">Total de ' + a + (nm < 12 ? ' (' + nm + ' meses com dado)' : '') + ': <b>' + (UNID === 'reais' ? brl(tot) : Math.round(tot).toLocaleString('pt-BR') + ' litros (aprox.)') + '</b>.</p>';
     $('#fr-meses').innerHTML = h;
   }
 
