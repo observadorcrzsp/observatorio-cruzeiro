@@ -42,7 +42,7 @@
   }
   function cartao(e) {
     var emp = e.empenhos || [], mun = e.esfera === 'municipal';
-    var tit = (e.autor ? esc(e.autor) : '<span class="nd">Autor não informado no registro</span>') + (e.numero ? ' <small>· nº ' + esc(e.numero) + (mun && e.ano ? ' · indicada em ' + e.ano + (e.exercicio ? ', orçamento de ' + esc(e.exercicio) : '') : (e.ano ? ' · ' + e.ano : '')) + '</small>' : '');
+    var tit = (e.autor ? esc(e.autor) : '<span class="nd">Autor não informado no registro</span>') + (e.numero ? ' <small>· nº ' + esc(e.numero) + (e.proposta ? ' (proposta ' + esc(e.proposta) + ' no TCE)' : '') + (mun && e.ano ? ' · indicada em ' + e.ano + (e.exercicio ? ', orçamento de ' + esc(e.exercicio) : '') : (e.ano ? ' · ' + e.ano : '')) + '</small>' : '');
     var sit = e.situacao ? '<span class="selo ' + (/Finalizada/.test(e.situacao) ? '' : /Cancel/.test(e.situacao) ? 'selo-sem' : 'selo-atencao') + '">' + esc(e.situacao) + '</span>' : '';
     var nPag = e.pago > 0.5, parcial = nPag && e.pago < e.empenhado * 0.98;
     return '<article class="em-card"><p class="ctrl-meta">' + [e.tipo, e.area, e.natureza, e.destino].filter(Boolean).map(esc).join(' · ') + '</p><h3>' + tit + ' ' + sit + '</h3>' +
@@ -91,7 +91,7 @@
       if (sit === 'pendente' && !(e.indicado > 0 && e.pago < e.indicado * 0.98)) return false;
       if (sit === 'zero' && !(e.pago < 0.5)) return false;
       if (sit === 'rendeu' && !(e.rendimentos > 1)) return false;
-      if (q && !(/^[\d.\s-]{6,}$/.test(q) && dig(e.numero).indexOf(dig(q)) >= 0) && semAcento([e.autor, e.numero, e.objeto, e.beneficiario, e.descricao, e.destino].join(' ') + (e.empenhos || []).map(function (i) { return i.historico + i.credor; }).join(' ')).indexOf(q) < 0) return false;
+      if (q && !(/^[\d.\s-]{6,}$/.test(q) && (dig(e.numero).indexOf(dig(q)) >= 0 || dig(e.proposta).indexOf(dig(q)) >= 0)) && semAcento([e.autor, e.numero, e.objeto, e.beneficiario, e.descricao, e.destino].join(' ') + (e.empenhos || []).map(function (i) { return i.historico + i.credor; }).join(' ')).indexOf(q) < 0) return false;
       return true;
     });
     E = ordenar(E, function (e) { return e.ano; }, function (e) { return e.indicado || e.recebido || 0; }, function (e) { return e.rendimentos || 0; });
@@ -142,7 +142,24 @@
         recebido: t ? t.recebido : p.repassado, recebimentos: t ? t.recebimentos : [], primeiro_recebimento: t ? t.primeiro_recebimento : null,
         rendimentos: t ? t.rendimentos : p.rendimento, docs: (Array.isArray(p.anexos) ? p.anexos : []).map(function (a) { return { nome: /^EMENDA VEREADOR/i.test(a.nome) ? 'Documento da emenda na Câmara (todas as indicações do vereador)' : a.nome, url: 'https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/emendas_parlamentares/anexo?id_anexo=' + a.id }; }), empenhado: p.empenhado, pago: p.pago, visto_pago: p.visto_pago, fotos: FOTOS[p.numero] || [],
         empenhos: (p.empenhos || []).map(function (i) { return { data: i.data, credor: i.credor, historico: i.historico, empenhado: i.empenhado, pago: i.pago, empenho: i.empenho }; }),
-        destino: t ? t.destino : null, natureza: t ? t.natureza : null, descricao: t ? t.descricao : '' };
+        destino: t ? t.destino : null, natureza: t ? t.natureza : null, descricao: t ? t.descricao : '', _t: !!t };
+    });
+    // 2ª passada: o TCE registra emendas do Fundo Nacional de Saúde pelo nº da proposta, e o portal pelo nº da emenda.
+    // Junta quando batem esfera, ano, valor (centavo a centavo) e autor (ou o tipo, nas de bancada e comissão).
+    function toks(a) { return semAcento(a).split(/[^a-z]+/).filter(function (w) { return w.length > 3; }); }
+    function coletiva(x) { var m = /bancada|comiss/.exec(semAcento(x || '')); return m ? m[0] : ''; }
+    d.emendas.forEach(function (t) {
+      if (usados[t.id] || !(t.recebido > 0.5) || !t.primeiro_recebimento) return;
+      var ano = +t.primeiro_recebimento.slice(0, 4), ct = coletiva(t.autor), tt = toks(t.autor);
+      var p = lista.filter(function (e) {
+        if (e.fonte !== 'portal' || e._t || e.esfera !== t.esfera || +e.ano !== ano || Math.abs((e.indicado || 0) - t.recebido) > 0.5) return false;
+        if (ct) return coletiva(e.tipo + ' ' + e.autor) === ct;
+        var te = toks(e.autor); return tt.some(function (w) { return te.indexOf(w) >= 0; });
+      })[0];
+      if (!p) return;
+      usados[t.id] = 1; p._t = true;
+      p.recebido = t.recebido; p.recebimentos = t.recebimentos; p.primeiro_recebimento = t.primeiro_recebimento; p.rendimentos = t.rendimentos;
+      p.destino = t.destino; p.natureza = t.natureza; p.descricao = t.descricao; p.proposta = t.numero;
     });
     d.emendas.forEach(function (t) {
       if (usados[t.id]) return;
