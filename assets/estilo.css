@@ -591,3 +591,4 @@ body{padding-bottom:64px}
 .fm-leg-med{display:inline-block;width:18px;border-top:2px dashed #1A1A1A;margin:0 6px 3px 14px;vertical-align:middle}
 @media (max-width:700px){.fm-v{font-size:9px}.fr-meses{gap:2px;padding:10px 4px}}
 .fr-ctl{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-bottom:10px}.fr-ctl .abas{margin-bottom:0}.fr-chk{display:flex;gap:8px;align-items:center;font-size:15px;cursor:pointer}.fr-chk input{width:18px;height:18px}
+.aviso-site{background:#FFF7E6;border-bottom:1px solid #F2D39B;font-size:14px;color:#5A4520}.aviso-site .wrap{padding-top:8px;padding-bottom:8px}.aviso-site a{color:#8A5A00;font-weight:600}
