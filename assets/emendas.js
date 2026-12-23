@@ -9,12 +9,36 @@
   var D, ESF = 'federal', MOSTRA = 20;
   var NOMES = { municipal: 'municipais', estadual: 'estaduais', federal: 'federais' };
 
-  function etapa(ok, rot, val, sub) {
-    return '<div class="et ' + (ok === true ? 'et-ok' : ok === false ? 'et-nao' : 'et-nd') + '"><span class="et-rot">' + rot + '</span><b>' + val + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</div>';
+  function etapa(ok, rot, val, sub, extra) {
+    return '<div class="et ' + (ok === true ? 'et-ok' : ok === false ? 'et-nao' : 'et-nd') + '"><span class="et-rot">' + rot + '</span><b>' + val + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + (extra || '') + '</div>';
+  }
+  function rendeu(e) {
+    var t = parado(e), r = '';
+    if (e.rendimentos > 1) r = rendimento(e);
+    return r || t ? '<small class="et-extra">' + (r ? '<span class="et-rend">' + r + '</span>' : '') + (t ? '<span>' + t + '</span>' : '') + '</small>' : '';
+  }
+  function rendimento(e) {
+    var pct = e.recebido > 0.5 ? e.rendimentos / e.recebido * 100 : 0;
+    return 'rendeu +' + brl.format(e.rendimentos) + (pct ? ' (' + (pct < 0.01 ? 'menos de 0,01' : pct.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })) + '%)' : '');
   }
   function linhaEmp(i) {
     return '<li><b>' + esc(i.data) + '</b> · ' + esc(i.credor) + ' · empenhado ' + brl.format(i.empenhado) + (i.pago ? ' · pago ' + brl.format(i.pago) : ' · <span class="tc-sem">ainda não pago no ano</span>') +
       '<br><span>' + esc(i.historico || i.acao) + '</span></li>';
+  }
+  function duracao(n) { var a = Math.floor(n / 12), m = n % 12, t = []; if (a) t.push(a + (a === 1 ? ' ano' : ' anos')); if (m) t.push(m + (m === 1 ? ' mês' : ' meses')); return t.join(' e '); }
+  function mesesEntre(a, b) { return (+b.slice(0, 4) - +a.slice(0, 4)) * 12 + (+b.slice(5, 7) - +a.slice(5, 7)); }
+  // Tempo parado: sem nada pago, conta da chegada até a última atualização; com pagamento, só se sabe a data do empenho (o TCE e o portal não informam a data do pagamento).
+  function parado(e) {
+    if (!e.primeiro_recebimento || !(e.recebido > 0.5)) return '';
+    if (!(e.pago > 0.5)) {
+      // Só afirma "sem pagamento" quando o portal da Prefeitura acompanha a emenda: nas que vêm só do TCE o empenho pode existir sem estar ligado a ela.
+      if (e.fonte !== 'portal' || /Finalizada|Cancel/.test(e.situacao || '')) return '';
+      var n = mesesEntre(e.primeiro_recebimento, D.atualizado || new Date().toISOString());
+      return n >= 1 ? 'há ' + duracao(n) + ' na conta, sem nenhum pagamento' : '';
+    }
+    var datas = (e.empenhos || []).map(function (i) { return String(i.data || '').split('/').reverse().join('-'); }).filter(function (x) { return /^\d{4}-\d{2}/.test(x); }).sort();
+    var k = datas.length ? mesesEntre(e.primeiro_recebimento, datas[0]) : 0;
+    return k >= 1 ? duracao(k) + ' entre a chegada e o 1º empenho' : '';
   }
   function cartao(e) {
     var emp = e.empenhos || [], mun = e.esfera === 'municipal';
@@ -28,23 +52,32 @@
       etapa(e.indicado > 0 ? true : null, '1. Indicada', e.indicado > 0 ? curto(e.indicado) : '—', e.indicado > 0 ? (e.lei ? esc(e.lei) : (e.ano ? 'emenda de ' + e.ano : '')) : 'sem registro no portal') +
       (e.doacao ? etapa(null, '2. Bens doados', '?', 'sem registro público') + etapa(null, '3. Empenhada', 'não se aplica', 'compra feita pelo Ministério') + etapa(null, '4. Paga', 'não se aplica', '') : (
       (mun ? etapa(null, '2. Recurso', 'do próprio orçamento', 'não há repasse de fora') :
-        etapa(e.recebido > 0.5 ? true : (e.indicado > 0 ? false : null), '2. Chegou à Prefeitura', e.recebido > 0.5 ? curto(e.recebido) : 'ainda não', e.primeiro_recebimento ? 'em ' + mesAno(e.primeiro_recebimento) + ((e.recebimentos || []).length > 1 ? ' (' + e.recebimentos.length + ' parcelas)' : '') : (e.recebido > 0.5 && e.fonte === 'portal' ? 'segundo o portal; o TCE ainda não registrou a entrada' : ''))) +
+        etapa(e.recebido > 0.5 ? true : (e.indicado > 0 ? false : null), '2. Chegou à Prefeitura', e.recebido > 0.5 ? curto(e.recebido) : 'ainda não', e.primeiro_recebimento ? 'em ' + mesAno(e.primeiro_recebimento) + ((e.recebimentos || []).length > 1 ? ' (' + e.recebimentos.length + ' parcelas)' : '') : (e.recebido > 0.5 && e.fonte === 'portal' ? 'segundo o portal; o TCE ainda não registrou a entrada' : ''), rendeu(e))) +
       etapa(e.empenhado > 0.5 ? true : (e.indicado > 0 || e.recebido > 0 ? false : null), '3. Empenhada', e.empenhado > 0.5 ? curto(e.empenhado) : 'ainda não', emp.length ? emp.length + (emp.length === 1 ? ' empenho' : ' empenhos') : '') +
       etapa(nPag ? (parcial ? false : true) : (e.empenhado > 0.5 ? false : null), '4. Paga', nPag ? curto(e.pago) : (e.empenhado > 0.5 ? 'ainda não' : '—'), parcial ? 'falta pagar ' + curto(e.empenhado - e.pago) + ' do empenhado' : (e.visto_pago ? 'pagamento visto pelo Observatório em ' + e.visto_pago.split('-').reverse().join('/') : '')))) +
       (e.fotos && e.fotos.length ? etapa(true, '5. Entregue', 'com foto', e.fotos.length + (e.fotos.length === 1 ? ' foto' : ' fotos')) : etapa(null, '5. Entregue', '?', '<a href="#fotos">mande uma foto</a>')) +
       '</div>' + (e.fotos && e.fotos.length ? '<div class="em-fotos">' + e.fotos.map(function (f) { return '<figure><a href="' + esc(f.arquivo) + '" rel="noopener"><img src="' + esc(f.arquivo) + '" alt="' + esc(f.legenda || 'Foto do objeto da emenda') + '" loading="lazy"></a><figcaption>' + esc(f.legenda || '') + (f.data ? ' · ' + esc(f.data) : '') + (f.enviada_por ? ' · enviada por ' + esc(f.enviada_por) : '') + '</figcaption></figure>'; }).join('') + '</div>' : '') + (emp.length ? '<details class="fc-detalhes"><summary>Ver os empenhos</summary><ul class="lista-caixa">' + emp.map(linhaEmp).join('') + '</ul></details>' : '') +
-      (e.rendimentos > 1 ? '<p class="nota-mini">O dinheiro rendeu ' + brl.format(e.rendimentos) + ' parado na conta.</p>' : '') +
       (e.aviso ? '<p class="em-aviso">' + esc(e.aviso) + (e.fonte_doc ? '<br><small>Fonte: ' + esc(e.fonte_doc) + '</small>' : '') + '</p>' : '') +
       (e.fonte === 'tce' ? '<p class="nota-mini">Esta emenda está nos arquivos enviados ao TCE, mas não aparece no módulo de emendas do portal da Prefeitura. Registro: ' + esc(e.descricao) + '</p>' : '') + '</article>';
   }
+  // Ordena por: recentes (padrão), antigos, valores (indicado; sem indicação, o que chegou) ou rendimentos.
+  function ordenar(L, ano, val, rend) {
+    var o = $('#em-ordem').value;
+    return L.slice().sort(function (a, b) {
+      if (o === 'antigos') return (ano(a) || 9999) - (ano(b) || 9999);
+      if (o === 'valores') return val(b) - val(a);
+      if (o === 'rendimentos') return rend(b) - rend(a);
+      return 0;
+    });
+  }
   function resumo() {
     var r = {};
-    D.lista.forEach(function (e) { if (e.esfera !== ESF || !e.ano) return; var x = r[e.ano] || (r[e.ano] = { n: 0, ind: 0, rec: 0, emp: 0, pg: 0 }); x.n++; x.ind += e.indicado || 0; x.rec += e.recebido || 0; x.emp += e.empenhado || 0; x.pg += e.pago || 0; });
+    D.lista.forEach(function (e) { if (e.esfera !== ESF || !e.ano) return; var x = r[e.ano] || (r[e.ano] = { n: 0, ind: 0, rec: 0, rend: 0, emp: 0, pg: 0 }); x.n++; x.rend += e.rendimentos || 0; x.ind += e.indicado || 0; x.rec += e.recebido || 0; x.emp += e.empenhado || 0; x.pg += e.pago || 0; });
     var anos = Object.keys(r).sort().reverse(); if (!anos.length) return '';
     var mun = ESF === 'municipal';
-    return '<div class="tabela-box"><table class="tabela"><thead><tr><th>' + (mun ? 'Indicadas em' : 'Emendas de') + '</th><th class="r">Quantas</th><th class="r">Indicado</th>' + (mun ? '' : '<th class="r">Chegou</th>') + '<th class="r">Empenhado</th><th class="r">Pago</th><th class="r">Falta pagar</th></tr></thead><tbody>' +
-      anos.map(function (a) { var x = r[a], falta = Math.max(0, x.ind - x.pg); return '<tr><td><b>' + a + '</b></td><td class="r">' + x.n + '</td><td class="r">' + curto(x.ind) + '</td>' + (mun ? '' : '<td class="r">' + curto(x.rec) + '</td>') + '<td class="r">' + curto(x.emp) + '</td><td class="r">' + curto(x.pg) + '</td><td class="r ' + (falta > 1 && (mun ? +a + 1 : +a) < new Date().getFullYear() ? 'cel-atencao' : '') + '">' + curto(falta) + '</td></tr>'; }).join('') +
-      '</tbody></table></div><p class="nota-mini">"Falta pagar" = valor indicado menos o já pago, pelo portal da Prefeitura. Em laranja, emendas de orçamentos já encerrados com dinheiro ainda não pago.</p>';
+    return '<div class="tabela-box"><table class="tabela"><thead><tr><th>' + (mun ? 'Indicadas em' : 'Emendas de') + '</th><th class="r">Quantas</th><th class="r">Indicado</th>' + (mun ? '' : '<th class="r">Chegou</th><th class="r">Rendeu</th>') + '<th class="r">Empenhado</th><th class="r">Pago</th><th class="r">Falta pagar</th></tr></thead><tbody>' +
+      anos.map(function (a) { var x = r[a], falta = Math.max(0, x.ind - x.pg); return '<tr><td><b>' + a + '</b></td><td class="r">' + x.n + '</td><td class="r">' + curto(x.ind) + '</td>' + (mun ? '' : '<td class="r">' + curto(x.rec) + '</td><td class="r">' + (x.rend >= 1 && x.rend < 1000 ? brl.format(x.rend) : curto(x.rend)) + '</td>') + '<td class="r">' + curto(x.emp) + '</td><td class="r">' + curto(x.pg) + '</td><td class="r ' + (falta > 1 && (mun ? +a + 1 : +a) < new Date().getFullYear() ? 'cel-atencao' : '') + '">' + curto(falta) + '</td></tr>'; }).join('') +
+      '</tbody></table></div><p class="nota-mini">"Falta pagar" = valor indicado menos o já pago, pelo portal da Prefeitura. Em laranja, emendas de orçamentos já encerrados com dinheiro ainda não pago.' + (mun ? '' : ' "Rendeu" = juros que o dinheiro da emenda ganhou aplicado na conta da Prefeitura enquanto não foi gasto. Esse valor continua reservado para a mesma emenda.') + '</p>';
   }
   function desenhar() {
     document.querySelectorAll('#abas-esf button').forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-esf') === ESF); });
@@ -57,15 +90,19 @@
       if (aut && (e.autor || '(sem autor)') !== aut) return false;
       if (sit === 'pendente' && !(e.indicado > 0 && e.pago < e.indicado * 0.98)) return false;
       if (sit === 'zero' && !(e.pago < 0.5)) return false;
+      if (sit === 'rendeu' && !(e.rendimentos > 1)) return false;
       if (q && !(/^[\d.\s-]{6,}$/.test(q) && dig(e.numero).indexOf(dig(q)) >= 0) && semAcento([e.autor, e.numero, e.objeto, e.beneficiario, e.descricao, e.destino].join(' ') + (e.empenhos || []).map(function (i) { return i.historico + i.credor; }).join(' ')).indexOf(q) < 0) return false;
       return true;
     });
-    var ind = E.reduce(function (a, e) { return a + (e.indicado || 0); }, 0), pg = E.reduce(function (a, e) { return a + (e.pago || 0); }, 0);
-    $('#em-qtd').textContent = E.length + (E.length === 1 ? ' emenda' : ' emendas') + ' · ' + curto(ind) + ' indicados · ' + curto(pg) + ' pagos';
+    E = ordenar(E, function (e) { return e.ano; }, function (e) { return e.indicado || e.recebido || 0; }, function (e) { return e.rendimentos || 0; });
+    var ind = E.reduce(function (a, e) { return a + (e.indicado || 0); }, 0), pg = E.reduce(function (a, e) { return a + (e.pago || 0); }, 0), rend = E.reduce(function (a, e) { return a + (e.rendimentos || 0); }, 0);
+    $('#em-qtd').textContent = E.length + (E.length === 1 ? ' emenda' : ' emendas') + ' · ' + curto(ind) + ' indicados · ' + curto(pg) + ' pagos' + (rend >= 1 ? ' · ' + (rend < 1000 ? brl.format(rend) : curto(rend)) + ' de rendimento' : '');
     if (ESF === 'municipal') {
       var G = {};
       E.forEach(function (e) { var k = e.ano + '|' + (e.autor || '(sem autor)'); (G[k] = G[k] || []).push(e); });
       var chaves = Object.keys(G).sort(function (a, b) { var A = a.split('|'), B = b.split('|'); return B[0] - A[0] || A[1].localeCompare(B[1], 'pt'); });
+      function somaG(c) { return function (k) { return G[k].reduce(function (a, e) { return a + (e[c] || 0); }, 0); }; }
+      chaves = ordenar(chaves, function (k) { return +k.split('|')[0]; }, somaG('indicado'), somaG('rendimentos'));
       $('#em-lista').innerHTML = chaves.slice(0, MOSTRA).map(function (k) {
         var L = G[k], ano = k.split('|')[0], aut = k.split('|')[1];
         var ind = L.reduce(function (a, e) { return a + (e.indicado || 0); }, 0), emp = L.reduce(function (a, e) { return a + (e.empenhado || 0); }, 0), pg = L.reduce(function (a, e) { return a + (e.pago || 0); }, 0);
@@ -134,7 +171,7 @@
     document.querySelectorAll('#abas-esf button').forEach(function (b) {
       b.addEventListener('click', function () { ESF = b.getAttribute('data-esf'); MOSTRA = 20; history.replaceState(null, '', '#' + ESF); opcoes(); desenhar(); });
     });
-    ['#em-busca', '#em-ano', '#em-autor', '#em-sit'].forEach(function (s) { $(s).addEventListener('input', function () { MOSTRA = 20; desenhar(); }); });
+    ['#em-busca', '#em-ano', '#em-autor', '#em-sit', '#em-ordem'].forEach(function (s) { $(s).addEventListener('input', function () { MOSTRA = 20; desenhar(); }); });
     $('#em-mais').addEventListener('click', function () { MOSTRA += 20; desenhar(); });
     opcoes();
     var u = new URLSearchParams(location.search);
