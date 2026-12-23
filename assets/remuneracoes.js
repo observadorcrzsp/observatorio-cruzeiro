@@ -31,13 +31,13 @@
           var sal = l.min === l.max ? brl(l.max) : brl(l.min) + ' a ' + brl(l.max);
           var lei = '';
           if (VL) {
-            var v = VL[l.funcao];
-            lei = '<td class="r">' + (v ? brl(v) + (l.min > v + 1 ? '<br><small class="dif-lei">+' + ((l.min / v - 1) * 100).toFixed(2).replace('.', ',') + '%</small>' : '') : '—') + '</td>';
+            var v = VL[l.funcao]; if (!v && LEI.regras) LEI.regras.some(function (r) { if (l.funcao.indexOf(r[0]) === 0) { v = r[1]; return true; } });
+            lei = '<td class="r">' + (v ? brl(v) + (org === 'prefeitura' && l.min > v + 1 ? '<br><small class="dif-lei">+' + ((l.min / v - 1) * 100).toFixed(2).replace('.', ',') + '%</small>' : '') : '—') + '</td>';
           }
           return '<tr><td>' + l.funcao + '</td><td>' + l.nivel + '</td><td class="r">' + l.qtd + '</td>' + lei + '<td class="r">' + sal + '</td><td class="r">' + brl(l.total) + '</td></tr>';
         }).join('') +
         '<tr><td><b>Total</b></td><td></td><td class="r"><b>' + C.qtd + '</b></td>' + (VL ? '<td></td>' : '') + '<td></td><td class="r"><b>' + brl(C.custo_mes) + '</b></td></tr></tbody></table></div>' +
-        (VL ? '<p class="nota-fonte"><b>Valor na lei:</b> ' + LEI.fonte + '. O Secretário não está nessa tabela: o valor do cargo vem de outra lei. Onde o valor pago é maior que o da lei, a diferença é a mesma para todos os cargos (8,87%), o que indica um reajuste geral posterior à lei; se houver lei de reajuste, ela explica a diferença.</p>' : '') +
+        (VL ? '<p class="nota-fonte"><b>Valor na lei:</b> ' + LEI.fonte + '. ' + (org === 'prefeitura' ? 'O Secretário não está nessa tabela: o valor do cargo vem de outra lei. Onde o valor pago é maior que o da lei, a diferença é a mesma para todos os cargos (8,87%), o que indica um reajuste geral posterior à lei; se houver lei de reajuste, ela explica a diferença.' : (LEI.quadro ? LEI.quadro.nota + ' ' : '') + 'O valor pago no mês pode ficar abaixo ou acima do valor da lei por faltas, férias, adicionais ou horas extras.') + '</p>' : '') +
         (LEI && LEI.estudo_impacto ? (function (E) {
           var certo = 0, linhas = E.linhas.map(function (x) {
             var c = x.valor ? x.valor * x.qtd : x.total_na_lei; certo += c;
