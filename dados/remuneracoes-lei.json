@@ -58,7 +58,7 @@
   }
  },
  "saae": {
-  "fonte": "Lei Municipal 5.504, de 06/06/2025 (reorganização do SAAE) — Anexo II (tabela de referências salariais); os valores são reajustados pela revisão geral anual (art. 47)",
+  "fonte": "Lei Municipal 5.504, de 06/06/2025 (reorganização do SAAE) — Anexo II (tabela de referências salariais), alterada pela Lei 5.630, de 12/08/2026; os valores são reajustados pela revisão geral anual (art. 47)",
   "valores": {
    "Diretor Presidente": 11636.56
   },
@@ -82,7 +82,7 @@
   ],
   "quadro": {
    "total": 25,
-   "nota": "A lei cria 25 cargos: Diretor Presidente, Chefe de Gabinete, 2 assessores do Gabinete, 4 diretores, 4 assessores de diretoria e 13 chefes de seção. Exige nível superior (em parte dos cargos, 'e/ou expertise na área') e reserva no mínimo 10% dos cargos em comissão para servidores efetivos (art. 41)."
+   "nota": "A Lei 5.504/2025 cria 25 cargos: Diretor Presidente, Chefe de Gabinete, 2 assessores do Gabinete, 4 diretores, 4 assessores de diretoria e 13 chefes de seção. A Lei 5.630/2026 extinguiu o Chefe de Seção de Auditoria e Controle e criou o Chefe de Seção de Tecnologia da Informação, sem mudar o total. Exige nível superior (em parte dos cargos, 'e/ou expertise na área') e reserva no mínimo 10% dos cargos em comissão para servidores efetivos (art. 41)."
   }
  }
 }
