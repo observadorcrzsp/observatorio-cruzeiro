@@ -851,6 +851,12 @@ def main():
             educacao_tce.atualizar([anos[0] - 1, anos[0]])
         except Exception as e:  # noqa: BLE001
             print(f"ERRO educação (TCE): {e}", file=sys.stderr)
+        try:
+            # Junta portal e TCE por emenda e confere um com o outro (depois das duas coletas)
+            import emendas_objeto
+            emendas_objeto.main()
+        except Exception as e:  # noqa: BLE001
+            print(f"ERRO emendas (objeto e conferência): {e}", file=sys.stderr)
         for chave, ent in ENTIDADES.items():
             for a_ in (anos[0] - 1, anos[0]):
                 try:

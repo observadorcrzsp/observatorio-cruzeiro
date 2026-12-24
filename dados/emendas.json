@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "fonte": "Arquivos de receitas, despesas e restos a pagar que a Prefeitura de Cruzeiro entrega ao TCE-SP (Audesp).",
  "emendas": [
   {
-   "id": "e61",
+   "id": "e85",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -13,7 +13,27 @@
    "destino": "FNS",
    "natureza": "Capital (investimento)",
    "recebido": 175256.0,
-   "rendimentos": 5770.22,
+   "rendimentos": {
+    "total": 5770.22,
+    "meses": [
+     {
+      "mes": "2026-07",
+      "valor": 1423.6
+     },
+     {
+      "mes": "2026-08",
+      "valor": 1480.33
+     },
+     {
+      "mes": "2026-09",
+      "valor": 1470.81
+     },
+     {
+      "mes": "2026-10",
+      "valor": 1395.48
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-07",
@@ -25,7 +45,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e62",
+   "id": "e86",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -35,7 +55,27 @@
    "destino": "FNS",
    "natureza": "Capital (investimento)",
    "recebido": 182566.0,
-   "rendimentos": 6011.1,
+   "rendimentos": {
+    "total": 6011.1,
+    "meses": [
+     {
+      "mes": "2026-07",
+      "valor": 1482.98
+     },
+     {
+      "mes": "2026-08",
+      "valor": 1542.07
+     },
+     {
+      "mes": "2026-09",
+      "valor": 1532.16
+     },
+     {
+      "mes": "2026-10",
+      "valor": 1453.89
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-07",
@@ -47,7 +87,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e63",
+   "id": "e87",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -57,7 +97,27 @@
    "destino": "FNS",
    "natureza": "Capital (investimento)",
    "recebido": 42141.0,
-   "rendimentos": 1287.97,
+   "rendimentos": {
+    "total": 1287.97,
+    "meses": [
+     {
+      "mes": "2026-07",
+      "valor": 342.31
+     },
+     {
+      "mes": "2026-08",
+      "valor": 355.95
+     },
+     {
+      "mes": "2026-09",
+      "valor": 353.66
+     },
+     {
+      "mes": "2026-10",
+      "valor": 236.05
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-07",
@@ -69,7 +129,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e45",
+   "id": "e69",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.32",
@@ -79,7 +139,31 @@
    "destino": null,
    "natureza": "Capital (investimento)",
    "recebido": 100000.0,
-   "rendimentos": 2672.98,
+   "rendimentos": {
+    "total": 2672.98,
+    "meses": [
+     {
+      "mes": "2026-06",
+      "valor": 242.71
+     },
+     {
+      "mes": "2026-07",
+      "valor": 937.6
+     },
+     {
+      "mes": "2026-08",
+      "valor": 847.75
+     },
+     {
+      "mes": "2026-09",
+      "valor": 613.69
+     },
+     {
+      "mes": "2026-10",
+      "valor": 31.23
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -91,7 +175,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e46",
+   "id": "e70",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.33",
@@ -101,7 +185,31 @@
    "destino": null,
    "natureza": "Capital (investimento)",
    "recebido": 200000.0,
-   "rendimentos": 7419.26,
+   "rendimentos": {
+    "total": 7419.26,
+    "meses": [
+     {
+      "mes": "2026-06",
+      "valor": 485.42
+     },
+     {
+      "mes": "2026-07",
+      "valor": 1875.2
+     },
+     {
+      "mes": "2026-08",
+      "valor": 1695.5
+     },
+     {
+      "mes": "2026-09",
+      "valor": 1684.6
+     },
+     {
+      "mes": "2026-10",
+      "valor": 1678.54
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -113,7 +221,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e47",
+   "id": "e71",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.34",
@@ -123,7 +231,10 @@
    "destino": null,
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -135,7 +246,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e48",
+   "id": "e72",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.35",
@@ -145,7 +256,31 @@
    "destino": null,
    "natureza": "Custeio",
    "recebido": 600000.0,
-   "rendimentos": 487.26,
+   "rendimentos": {
+    "total": 487.26,
+    "meses": [
+     {
+      "mes": "2026-06",
+      "valor": 484.34
+     },
+     {
+      "mes": "2026-07",
+      "valor": 0.79
+     },
+     {
+      "mes": "2026-08",
+      "valor": 0.71
+     },
+     {
+      "mes": "2026-09",
+      "valor": 0.71
+     },
+     {
+      "mes": "2026-10",
+      "valor": 0.71
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -157,7 +292,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e49",
+   "id": "e73",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -167,7 +302,27 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 150000.0,
-   "rendimentos": 5187.79,
+   "rendimentos": {
+    "total": 5187.79,
+    "meses": [
+     {
+      "mes": "2026-07",
+      "valor": 1402.99
+     },
+     {
+      "mes": "2026-08",
+      "valor": 1268.55
+     },
+     {
+      "mes": "2026-09",
+      "valor": 1260.39
+     },
+     {
+      "mes": "2026-10",
+      "valor": 1255.86
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -179,7 +334,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e50",
+   "id": "e74",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -189,7 +344,27 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 1000000.0,
-   "rendimentos": 10482.32,
+   "rendimentos": {
+    "total": 10482.32,
+    "meses": [
+     {
+      "mes": "2026-07",
+      "valor": 8485.63
+     },
+     {
+      "mes": "2026-08",
+      "valor": 1996.49
+     },
+     {
+      "mes": "2026-09",
+      "valor": 0.1
+     },
+     {
+      "mes": "2026-10",
+      "valor": 0.1
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -201,7 +376,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e51",
+   "id": "e75",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.07",
@@ -211,7 +386,10 @@
    "destino": null,
    "natureza": null,
    "recebido": 895500.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -223,7 +401,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e52",
+   "id": "e76",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.08",
@@ -233,7 +411,31 @@
    "destino": null,
    "natureza": null,
    "recebido": 673119.66,
-   "rendimentos": 26091.07,
+   "rendimentos": {
+    "total": 26091.07,
+    "meses": [
+     {
+      "mes": "2026-06",
+      "valor": 1522.8
+     },
+     {
+      "mes": "2026-07",
+      "valor": 7094.14
+     },
+     {
+      "mes": "2026-08",
+      "valor": 6435.96
+     },
+     {
+      "mes": "2026-09",
+      "valor": 6420.02
+     },
+     {
+      "mes": "2026-10",
+      "valor": 4618.15
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -245,7 +447,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e53",
+   "id": "e77",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.03",
@@ -255,7 +457,31 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 586.09,
+   "rendimentos": {
+    "total": 586.09,
+    "meses": [
+     {
+      "mes": "2026-06",
+      "valor": 80.69
+     },
+     {
+      "mes": "2026-07",
+      "valor": 491.11
+     },
+     {
+      "mes": "2026-08",
+      "valor": 4.79
+     },
+     {
+      "mes": "2026-09",
+      "valor": 4.76
+     },
+     {
+      "mes": "2026-10",
+      "valor": 4.74
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -268,7 +494,7 @@
    "coletiva": true
   },
   {
-   "id": "e54",
+   "id": "e78",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.04",
@@ -278,7 +504,31 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 163.57,
+   "rendimentos": {
+    "total": 163.57,
+    "meses": [
+     {
+      "mes": "2026-06",
+      "valor": 161.45
+     },
+     {
+      "mes": "2026-07",
+      "valor": 0.57
+     },
+     {
+      "mes": "2026-08",
+      "valor": 0.52
+     },
+     {
+      "mes": "2026-09",
+      "valor": 0.52
+     },
+     {
+      "mes": "2026-10",
+      "valor": 0.51
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -291,7 +541,7 @@
    "coletiva": true
   },
   {
-   "id": "e55",
+   "id": "e79",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.05",
@@ -301,7 +551,31 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 671535.0,
-   "rendimentos": 888.12,
+   "rendimentos": {
+    "total": 888.12,
+    "meses": [
+     {
+      "mes": "2026-06",
+      "valor": 542.08
+     },
+     {
+      "mes": "2026-07",
+      "valor": 324.38
+     },
+     {
+      "mes": "2026-08",
+      "valor": 7.26
+     },
+     {
+      "mes": "2026-09",
+      "valor": 7.22
+     },
+     {
+      "mes": "2026-10",
+      "valor": 7.18
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -314,7 +588,7 @@
    "coletiva": true
   },
   {
-   "id": "e56",
+   "id": "e80",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.06",
@@ -324,7 +598,31 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 580000.0,
-   "rendimentos": 477.24,
+   "rendimentos": {
+    "total": 477.24,
+    "meses": [
+     {
+      "mes": "2026-06",
+      "valor": 468.19
+     },
+     {
+      "mes": "2026-07",
+      "valor": 0.64
+     },
+     {
+      "mes": "2026-08",
+      "valor": 0.58
+     },
+     {
+      "mes": "2026-09",
+      "valor": 1.63
+     },
+     {
+      "mes": "2026-10",
+      "valor": 6.2
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -337,7 +635,7 @@
    "coletiva": true
   },
   {
-   "id": "e57",
+   "id": "e81",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.07",
@@ -347,7 +645,31 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 1069169.0,
-   "rendimentos": 864.18,
+   "rendimentos": {
+    "total": 864.18,
+    "meses": [
+     {
+      "mes": "2026-06",
+      "valor": 863.07
+     },
+     {
+      "mes": "2026-07",
+      "valor": 0.3
+     },
+     {
+      "mes": "2026-08",
+      "valor": 0.27
+     },
+     {
+      "mes": "2026-09",
+      "valor": 0.27
+     },
+     {
+      "mes": "2026-10",
+      "valor": 0.27
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -360,7 +682,7 @@
    "coletiva": true
   },
   {
-   "id": "e58",
+   "id": "e82",
    "esfera": "federal",
    "tipo": "Comissão",
    "codigo_aplicacao": "902.03",
@@ -370,7 +692,27 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 600000.0,
-   "rendimentos": 1507.84,
+   "rendimentos": {
+    "total": 1507.84,
+    "meses": [
+     {
+      "mes": "2026-07",
+      "valor": 1471.06
+     },
+     {
+      "mes": "2026-08",
+      "valor": 12.33
+     },
+     {
+      "mes": "2026-09",
+      "valor": 12.24
+     },
+     {
+      "mes": "2026-10",
+      "valor": 12.21
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -383,7 +725,7 @@
    "coletiva": true
   },
   {
-   "id": "e59",
+   "id": "e83",
    "esfera": "federal",
    "tipo": "Comissão",
    "codigo_aplicacao": "902.04",
@@ -393,7 +735,27 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 1800000.0,
-   "rendimentos": 10877.62,
+   "rendimentos": {
+    "total": 10877.62,
+    "meses": [
+     {
+      "mes": "2026-07",
+      "valor": 10417.23
+     },
+     {
+      "mes": "2026-08",
+      "valor": 154.31
+     },
+     {
+      "mes": "2026-09",
+      "valor": 153.32
+     },
+     {
+      "mes": "2026-10",
+      "valor": 152.76
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -406,7 +768,7 @@
    "coletiva": true
   },
   {
-   "id": "e60",
+   "id": "e84",
    "esfera": "federal",
    "tipo": "Comissão",
    "codigo_aplicacao": "902.05",
@@ -416,7 +778,27 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 3200000.0,
-   "rendimentos": 8175.81,
+   "rendimentos": {
+    "total": 8175.81,
+    "meses": [
+     {
+      "mes": "2026-07",
+      "valor": 7817.44
+     },
+     {
+      "mes": "2026-08",
+      "valor": 353.31
+     },
+     {
+      "mes": "2026-09",
+      "valor": 2.54
+     },
+     {
+      "mes": "2026-10",
+      "valor": 2.52
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-06",
@@ -429,7 +811,7 @@
    "coletiva": true
   },
   {
-   "id": "e38",
+   "id": "e62",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -439,7 +821,35 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 3040.44,
+   "rendimentos": {
+    "total": 3040.44,
+    "meses": [
+     {
+      "mes": "2026-05",
+      "valor": 746.51
+     },
+     {
+      "mes": "2026-06",
+      "valor": 870.92
+     },
+     {
+      "mes": "2026-07",
+      "valor": 950.46
+     },
+     {
+      "mes": "2026-08",
+      "valor": 423.25
+     },
+     {
+      "mes": "2026-09",
+      "valor": 24.7
+     },
+     {
+      "mes": "2026-10",
+      "valor": 24.6
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-05",
@@ -451,7 +861,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e39",
+   "id": "e63",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -461,7 +871,35 @@
    "destino": "FNAS",
    "natureza": "Capital (investimento)",
    "recebido": 200000.0,
-   "rendimentos": 4177.2,
+   "rendimentos": {
+    "total": 4177.2,
+    "meses": [
+     {
+      "mes": "2026-05",
+      "valor": 1326.73
+     },
+     {
+      "mes": "2026-06",
+      "valor": 1740.39
+     },
+     {
+      "mes": "2026-07",
+      "valor": 1008.21
+     },
+     {
+      "mes": "2026-08",
+      "valor": 34.14
+     },
+     {
+      "mes": "2026-09",
+      "valor": 33.93
+     },
+     {
+      "mes": "2026-10",
+      "valor": 33.8
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-05",
@@ -473,7 +911,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e40",
+   "id": "e64",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -483,7 +921,35 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 4822.47,
+   "rendimentos": {
+    "total": 4822.47,
+    "meses": [
+     {
+      "mes": "2026-05",
+      "valor": 746.51
+     },
+     {
+      "mes": "2026-06",
+      "valor": 870.92
+     },
+     {
+      "mes": "2026-07",
+      "valor": 950.46
+     },
+     {
+      "mes": "2026-08",
+      "valor": 859.37
+     },
+     {
+      "mes": "2026-09",
+      "valor": 853.85
+     },
+     {
+      "mes": "2026-10",
+      "valor": 541.36
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-05",
@@ -495,7 +961,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e41",
+   "id": "e65",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -505,7 +971,35 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 430.48,
+   "rendimentos": {
+    "total": 430.48,
+    "meses": [
+     {
+      "mes": "2026-05",
+      "valor": 164.88
+     },
+     {
+      "mes": "2026-06",
+      "valor": 251.21
+     },
+     {
+      "mes": "2026-07",
+      "valor": 3.89
+     },
+     {
+      "mes": "2026-08",
+      "valor": 3.52
+     },
+     {
+      "mes": "2026-09",
+      "valor": 3.5
+     },
+     {
+      "mes": "2026-10",
+      "valor": 3.48
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-05",
@@ -517,7 +1011,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e42",
+   "id": "e66",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -527,7 +1021,35 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 500000.0,
-   "rendimentos": 1076.21,
+   "rendimentos": {
+    "total": 1076.21,
+    "meses": [
+     {
+      "mes": "2026-05",
+      "valor": 412.19
+     },
+     {
+      "mes": "2026-06",
+      "valor": 628.04
+     },
+     {
+      "mes": "2026-07",
+      "valor": 9.73
+     },
+     {
+      "mes": "2026-08",
+      "valor": 8.8
+     },
+     {
+      "mes": "2026-09",
+      "valor": 8.74
+     },
+     {
+      "mes": "2026-10",
+      "valor": 8.71
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-05",
@@ -539,7 +1061,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e43",
+   "id": "e67",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -549,7 +1071,35 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 430.48,
+   "rendimentos": {
+    "total": 430.48,
+    "meses": [
+     {
+      "mes": "2026-05",
+      "valor": 164.88
+     },
+     {
+      "mes": "2026-06",
+      "valor": 251.21
+     },
+     {
+      "mes": "2026-07",
+      "valor": 3.89
+     },
+     {
+      "mes": "2026-08",
+      "valor": 3.52
+     },
+     {
+      "mes": "2026-09",
+      "valor": 3.5
+     },
+     {
+      "mes": "2026-10",
+      "valor": 3.48
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-05",
@@ -561,7 +1111,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e44",
+   "id": "e68",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -571,7 +1121,35 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 300000.0,
-   "rendimentos": 2403.26,
+   "rendimentos": {
+    "total": 2403.26,
+    "meses": [
+     {
+      "mes": "2026-05",
+      "valor": 247.32
+     },
+     {
+      "mes": "2026-06",
+      "valor": 2109.03
+     },
+     {
+      "mes": "2026-07",
+      "valor": 12.69
+     },
+     {
+      "mes": "2026-08",
+      "valor": 11.47
+     },
+     {
+      "mes": "2026-09",
+      "valor": 11.4
+     },
+     {
+      "mes": "2026-10",
+      "valor": 11.35
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-05",
@@ -583,7 +1161,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e36",
+   "id": "e60",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.29",
@@ -593,7 +1171,39 @@
    "destino": null,
    "natureza": "Capital (investimento)",
    "recebido": 50000.0,
-   "rendimentos": 2675.92,
+   "rendimentos": {
+    "total": 2675.92,
+    "meses": [
+     {
+      "mes": "2026-04",
+      "valor": 63.28
+     },
+     {
+      "mes": "2026-05",
+      "valor": 415.37
+     },
+     {
+      "mes": "2026-06",
+      "valor": 436.36
+     },
+     {
+      "mes": "2026-07",
+      "valor": 476.23
+     },
+     {
+      "mes": "2026-08",
+      "valor": 430.58
+     },
+     {
+      "mes": "2026-09",
+      "valor": 427.82
+     },
+     {
+      "mes": "2026-10",
+      "valor": 426.28
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2026-04",
@@ -605,7 +1215,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e28",
+   "id": "e52",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.26",
@@ -615,19 +1225,219 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Capital (investimento)",
    "recebido": 300000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-12",
      "valor": 300000.0
     }
    ],
-   "empenhos": [],
+   "empenhos": [
+    {
+     "ano": 2025,
+     "empenho": "14048-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "ALLIAGE S/A INDUSTRIAS MEDICO ODONTOLOGICA",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "REEMPENHO DO EMPENHO 11975/2025 - REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMENTOS ODONTOLOGICO PARA ESTRUTURAÇÃO DO CENTRO DE ESPECIALIDADE ODONTOLÓGICA DA SECRETARIA DE SAÚDE",
+     "empenhado": 81900.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14049-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "FERRINI COMERCIO E CONSULTORIA LTDA - ME",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "REEMPENHO DO EMPENHO 11976/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETRODOMESTICOS PARA A SECRETARIA MUNICIPAL DE SAÚDE. PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLOGICO.",
+     "empenhado": 2005.35,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14050-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "FABRICIO RODRIGUES PEREIRA",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "REEMPENHO DO EMPENHO 11977/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETRODOMESTICO PARA A SECRETARIA MUNICIPAL DE SAÚDE. PARA ATENDER A DEMANDA DO DEPARTYAMENTO ODONTOLOGICO.",
+     "empenhado": 2940.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14051-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "SUL MINAS FABRICA DE MOVEIS LTDA",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "REEMPENHO DO EMPENHO 11979/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE MOBILIARIO PARA ESTRUTURAÇÃO DA SECRETARIA MUNICIPAL DE SAÚDE - PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLÓGICO",
+     "empenhado": 9708.5,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14052-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "KLM LTDA ME",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "REEMPENHO DO EMPENHO 11981/2025 - REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMEWNTOS ODONTOLÓGICO PARA ESTRUTURAÇÃO DO CENTRO DE ESPECIALIDADES ODONTOLÓGICA DA SECRETARIA DE SAÚDE",
+     "empenhado": 10454.4,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14053-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "QUALITY ELETROMOVEIS LTDA",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "REEMPENHO DO EMPENHO 11982/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETROPORTATEIS, ELETRODOMESTICOS E ELETRODOMESTICOS PARA ATENDER DIVERSAS SECRETARIAS DO MUNICIPIO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS. PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLÓGICO",
+     "empenhado": 2200.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14054-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "FOX INDUSTRIA METALURGICA LTDA",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "REEMPENHO DO EMPENHO 11980/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE MOBILIARIOS PARA ESTRUTURAÇÃO DA SECRETARIA MUNICIPAL DE SAÚDE",
+     "empenhado": 3540.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14063-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "RS INSUMOS DE SAUDE LTDA",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+     "empenhado": 44940.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14064-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "ALLIAGE S/A INDUSTRIAS MEDICO ODONTOLOGICA",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+     "empenhado": 70200.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14065-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "DENTEMED EQUIPAMENTOS ODONTOLÓGICOS LTDA EPP",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+     "empenhado": 17500.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14066-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "SUL MINAS FABRICA DE MOVEIS LTDA",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+     "empenhado": 6725.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14067-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "SILVIO VIGIDO ME",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+     "empenhado": 18720.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14068-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "KLM LTDA ME",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+     "empenhado": 26361.4,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14069-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "GNATUS PRODUTOS MEDICOS E ODONTOLOGICOS LTDA",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
+     "empenhado": 1935.6,
+     "liquidado": 0.0,
+     "pago": 0.0
+    }
+   ],
    "primeiro_recebimento": "2025-12",
-   "gasto_pago": 0
+   "gasto_pago": 0.0
   },
   {
-   "id": "e29",
+   "id": "e53",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.27",
@@ -637,19 +1447,107 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-12",
      "valor": 200000.0
     }
    ],
-   "empenhos": [],
+   "empenhos": [
+    {
+     "ano": 2025,
+     "empenho": "14056-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Contratação de empresa especializada para execução de serviços de obra de readequação do sistema de climatização do ambiente interno do Centro de Especialidades Odontológicas (CEO), visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+     "empenhado": 58508.87,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14057-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Contratação de empresa especializada para execução de obra de finalização dos WCs do Centro de Especialidades Odontológicas (CEO), compreendendo a instalação de divisórias, portas e acabamentos, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+     "empenhado": 21187.08,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14058-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Contratação de empresa especializada para execução de obra na sala de arquivo do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, adequações elétricas, serviços de pintura e substituição de porta, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+     "empenhado": 14410.56,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14059-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Contratação de empresa especializada para execução de obra de reforma geral da sala de coordenação do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, serviços de pintura, adequações elétricas e instalação de porta, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+     "empenhado": 25381.93,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14060-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Contratação de empresa especializada para execução de obra de reforma geral da recepção do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, serviços de pintura, adequações elétricas e instalação de balcão, bem como a instalação de porta de correr, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+     "empenhado": 50703.82,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14061-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
+     "area": "Saúde",
+     "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
+     "historico": "Contratação de empresa especializada para execução de obra de finalização dos WCs do Centro de Especialidades Odontológicas (CEO), compreendendo a instalação de divisórias, portas e serviços de acabamentos, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
+     "empenhado": 15217.15,
+     "liquidado": 0.0,
+     "pago": 0.0
+    }
+   ],
    "primeiro_recebimento": "2025-12",
-   "gasto_pago": 0
+   "gasto_pago": 0.0
   },
   {
-   "id": "e30",
+   "id": "e54",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.28",
@@ -659,7 +1557,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 150000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-12",
@@ -671,7 +1572,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e31",
+   "id": "e55",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.26",
@@ -681,7 +1582,55 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 600000.0,
-   "rendimentos": 2818.16,
+   "rendimentos": {
+    "total": 2818.16,
+    "meses": [
+     {
+      "mes": "2025-12",
+      "valor": 2587.38
+     },
+     {
+      "mes": "2026-01",
+      "valor": 23.42
+     },
+     {
+      "mes": "2026-02",
+      "valor": 20.29
+     },
+     {
+      "mes": "2026-03",
+      "valor": 24.83
+     },
+     {
+      "mes": "2026-04",
+      "valor": 22.47
+     },
+     {
+      "mes": "2026-05",
+      "valor": 22.22
+     },
+     {
+      "mes": "2026-06",
+      "valor": 23.34
+     },
+     {
+      "mes": "2026-07",
+      "valor": 25.48
+     },
+     {
+      "mes": "2026-08",
+      "valor": 23.04
+     },
+     {
+      "mes": "2026-09",
+      "valor": 22.89
+     },
+     {
+      "mes": "2026-10",
+      "valor": 22.8
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-12",
@@ -693,7 +1642,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e32",
+   "id": "e56",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.27",
@@ -703,7 +1652,55 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 751.57,
+   "rendimentos": {
+    "total": 751.57,
+    "meses": [
+     {
+      "mes": "2025-12",
+      "valor": 690.02
+     },
+     {
+      "mes": "2026-01",
+      "valor": 6.25
+     },
+     {
+      "mes": "2026-02",
+      "valor": 5.41
+     },
+     {
+      "mes": "2026-03",
+      "valor": 6.62
+     },
+     {
+      "mes": "2026-04",
+      "valor": 6.0
+     },
+     {
+      "mes": "2026-05",
+      "valor": 5.92
+     },
+     {
+      "mes": "2026-06",
+      "valor": 6.23
+     },
+     {
+      "mes": "2026-07",
+      "valor": 6.79
+     },
+     {
+      "mes": "2026-08",
+      "valor": 6.15
+     },
+     {
+      "mes": "2026-09",
+      "valor": 6.1
+     },
+     {
+      "mes": "2026-10",
+      "valor": 6.08
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-12",
@@ -715,7 +1712,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e33",
+   "id": "e57",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.02",
@@ -725,7 +1722,55 @@
    "destino": null,
    "natureza": null,
    "recebido": 495000.0,
-   "rendimentos": 5534.46,
+   "rendimentos": {
+    "total": 5534.46,
+    "meses": [
+     {
+      "mes": "2025-12",
+      "valor": 1819.13
+     },
+     {
+      "mes": "2026-01",
+      "valor": 1971.59
+     },
+     {
+      "mes": "2026-02",
+      "valor": 1708.26
+     },
+     {
+      "mes": "2026-03",
+      "valor": 4.71
+     },
+     {
+      "mes": "2026-04",
+      "valor": 4.26
+     },
+     {
+      "mes": "2026-05",
+      "valor": 4.21
+     },
+     {
+      "mes": "2026-06",
+      "valor": 4.43
+     },
+     {
+      "mes": "2026-07",
+      "valor": 4.83
+     },
+     {
+      "mes": "2026-08",
+      "valor": 4.37
+     },
+     {
+      "mes": "2026-09",
+      "valor": 4.34
+     },
+     {
+      "mes": "2026-10",
+      "valor": 4.33
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-12",
@@ -737,7 +1782,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e34",
+   "id": "e58",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.01",
@@ -747,7 +1792,55 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 2000000.0,
-   "rendimentos": 1782.41,
+   "rendimentos": {
+    "total": 1782.41,
+    "meses": [
+     {
+      "mes": "2025-12",
+      "valor": 1718.34
+     },
+     {
+      "mes": "2026-01",
+      "valor": 6.5
+     },
+     {
+      "mes": "2026-02",
+      "valor": 5.63
+     },
+     {
+      "mes": "2026-03",
+      "valor": 6.9
+     },
+     {
+      "mes": "2026-04",
+      "valor": 6.24
+     },
+     {
+      "mes": "2026-05",
+      "valor": 6.16
+     },
+     {
+      "mes": "2026-06",
+      "valor": 6.49
+     },
+     {
+      "mes": "2026-07",
+      "valor": 7.07
+     },
+     {
+      "mes": "2026-08",
+      "valor": 6.4
+     },
+     {
+      "mes": "2026-09",
+      "valor": 6.35
+     },
+     {
+      "mes": "2026-10",
+      "valor": 6.33
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-12",
@@ -760,7 +1853,7 @@
    "coletiva": true
   },
   {
-   "id": "e35",
+   "id": "e59",
    "esfera": "federal",
    "tipo": "Bancada",
    "codigo_aplicacao": "900.02",
@@ -770,7 +1863,55 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 300000.0,
-   "rendimentos": 140.91,
+   "rendimentos": {
+    "total": 140.91,
+    "meses": [
+     {
+      "mes": "2025-12",
+      "valor": 129.37
+     },
+     {
+      "mes": "2026-01",
+      "valor": 1.17
+     },
+     {
+      "mes": "2026-02",
+      "valor": 1.02
+     },
+     {
+      "mes": "2026-03",
+      "valor": 1.24
+     },
+     {
+      "mes": "2026-04",
+      "valor": 1.12
+     },
+     {
+      "mes": "2026-05",
+      "valor": 1.11
+     },
+     {
+      "mes": "2026-06",
+      "valor": 1.17
+     },
+     {
+      "mes": "2026-07",
+      "valor": 1.28
+     },
+     {
+      "mes": "2026-08",
+      "valor": 1.15
+     },
+     {
+      "mes": "2026-09",
+      "valor": 1.14
+     },
+     {
+      "mes": "2026-10",
+      "valor": 1.14
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-12",
@@ -783,7 +1924,7 @@
    "coletiva": true
   },
   {
-   "id": "e27",
+   "id": "e51",
    "esfera": "federal",
    "tipo": "Individual — transferência especial (Pix)",
    "codigo_aplicacao": "802.01",
@@ -793,7 +1934,59 @@
    "destino": null,
    "natureza": null,
    "recebido": 831600.0,
-   "rendimentos": 22636.19,
+   "rendimentos": {
+    "total": 22636.19,
+    "meses": [
+     {
+      "mes": "2025-11",
+      "valor": 5727.5
+     },
+     {
+      "mes": "2025-12",
+      "valor": 0.88
+     },
+     {
+      "mes": "2026-01",
+      "valor": 39.68
+     },
+     {
+      "mes": "2026-02",
+      "valor": 0.01
+     },
+     {
+      "mes": "2026-03",
+      "valor": 1762.78
+     },
+     {
+      "mes": "2026-04",
+      "valor": 7095.73
+     },
+     {
+      "mes": "2026-05",
+      "valor": 7017.26
+     },
+     {
+      "mes": "2026-06",
+      "valor": 197.07
+     },
+     {
+      "mes": "2026-07",
+      "valor": 215.08
+     },
+     {
+      "mes": "2026-08",
+      "valor": 194.46
+     },
+     {
+      "mes": "2026-09",
+      "valor": 193.22
+     },
+     {
+      "mes": "2026-10",
+      "valor": 192.52
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-11",
@@ -805,7 +1998,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e19",
+   "id": "e43",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.21",
@@ -815,7 +2008,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 150000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-10",
@@ -827,7 +2023,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e20",
+   "id": "e44",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.22",
@@ -837,7 +2033,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 500000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-10",
@@ -849,7 +2048,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e21",
+   "id": "e45",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.23",
@@ -859,7 +2058,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-10",
@@ -871,7 +2073,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e22",
+   "id": "e46",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.24",
@@ -881,19 +2083,121 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 500000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-10",
      "valor": 500000.0
     }
    ],
-   "empenhos": [],
+   "empenhos": [
+    {
+     "ano": 2025,
+     "empenho": "11973-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "14/11/2025",
+     "credor": "EXPRESSO REALTUR TRANSPORTES LTDA.",
+     "area": "Saúde",
+     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+     "historico": "Registro de Preços para contratação de empresa especializada em locação de veículo de 07 lugares para atender a demanda de pacientes da Secretaria de Saúde, pelo período de 12 meses, conforme condições estabelecidas no instrumento convocatório e seus anexos.",
+     "empenhado": 148800.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "12136-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "19/11/2025",
+     "credor": "TRANSGUARÁ TRANSPORTE E LOCAÇÃO LTDA EPP",
+     "area": "Saúde",
+     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+     "historico": "Registro de Preços para contratação de empresa especializada em serviço de transporte para atender a demanda de pacientes da Secretaria de Saúde que fazem tratamento e/ou consultas nos hospitais de referência da região de Cruzeiro.",
+     "empenhado": 60760.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14031-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+     "area": "Saúde",
+     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Reinstalação do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de Recepção do Laboratório Municipal.",
+     "empenhado": 900.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14032-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+     "area": "Saúde",
+     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento SPRINGER ACJ 21.000 BTUs Mod ZCA215BB, Localizado na Sala de Triagem do Laboratório Municipal.",
+     "empenhado": 465.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14033-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+     "area": "Saúde",
+     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de HEMATOLOGIA do Laboratório Municipal.",
+     "empenhado": 455.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14034-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+     "area": "Saúde",
+     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de BIOQUIMICA do Laboratório Municipal.",
+     "empenhado": 455.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14035-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+     "area": "Saúde",
+     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento Totaline 12.000 BTUs Mod MQB125BB, Localizado na Sala de Administração do Laboratório Municipal.",
+     "empenhado": 455.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    }
+   ],
    "primeiro_recebimento": "2025-10",
-   "gasto_pago": 0
+   "gasto_pago": 0.0
   },
   {
-   "id": "e23",
+   "id": "e47",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.25",
@@ -903,19 +2207,37 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-10",
      "valor": 200000.0
     }
    ],
-   "empenhos": [],
+   "empenhos": [
+    {
+     "ano": 2025,
+     "empenho": "11972-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "14/11/2025",
+     "credor": "EXPRESSO REALTUR TRANSPORTES LTDA.",
+     "area": "Saúde",
+     "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
+     "historico": "Registro de preços para contratação de empresa especializada para prestação de serviço de transporte em veículos com no mínimo 05 lugares de pacientes que realizam consultas/tratamento em hospitais de referência de Cruzeiro, pelo período de 12 meses",
+     "empenhado": 108569.89,
+     "liquidado": 18346.64,
+     "pago": 0.0
+    }
+   ],
    "primeiro_recebimento": "2025-10",
-   "gasto_pago": 0
+   "gasto_pago": 0.0
   },
   {
-   "id": "e24",
+   "id": "e48",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.22",
@@ -925,7 +2247,63 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 570.91,
+   "rendimentos": {
+    "total": 570.91,
+    "meses": [
+     {
+      "mes": "2025-10",
+      "valor": 257.54
+     },
+     {
+      "mes": "2025-11",
+      "valor": 261.7
+     },
+     {
+      "mes": "2025-12",
+      "valor": 4.92
+     },
+     {
+      "mes": "2026-01",
+      "valor": 4.74
+     },
+     {
+      "mes": "2026-02",
+      "valor": 4.11
+     },
+     {
+      "mes": "2026-03",
+      "valor": 5.04
+     },
+     {
+      "mes": "2026-04",
+      "valor": 4.55
+     },
+     {
+      "mes": "2026-05",
+      "valor": 4.5
+     },
+     {
+      "mes": "2026-06",
+      "valor": 4.73
+     },
+     {
+      "mes": "2026-07",
+      "valor": 5.16
+     },
+     {
+      "mes": "2026-08",
+      "valor": 4.67
+     },
+     {
+      "mes": "2026-09",
+      "valor": 4.63
+     },
+     {
+      "mes": "2026-10",
+      "valor": 4.62
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-10",
@@ -937,7 +2315,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e25",
+   "id": "e49",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.25",
@@ -947,7 +2325,63 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 4834.97,
+   "rendimentos": {
+    "total": 4834.97,
+    "meses": [
+     {
+      "mes": "2025-10",
+      "valor": 1465.0
+     },
+     {
+      "mes": "2025-11",
+      "valor": 1650.46
+     },
+     {
+      "mes": "2025-12",
+      "valor": 1323.56
+     },
+     {
+      "mes": "2026-01",
+      "valor": 40.18
+     },
+     {
+      "mes": "2026-02",
+      "valor": 34.81
+     },
+     {
+      "mes": "2026-03",
+      "valor": 42.6
+     },
+     {
+      "mes": "2026-04",
+      "valor": 38.55
+     },
+     {
+      "mes": "2026-05",
+      "valor": 38.12
+     },
+     {
+      "mes": "2026-06",
+      "valor": 40.06
+     },
+     {
+      "mes": "2026-07",
+      "valor": 43.71
+     },
+     {
+      "mes": "2026-08",
+      "valor": 39.52
+     },
+     {
+      "mes": "2026-09",
+      "valor": 39.27
+     },
+     {
+      "mes": "2026-10",
+      "valor": 39.13
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-10",
@@ -959,7 +2393,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e26",
+   "id": "e50",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.28",
@@ -969,7 +2403,63 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 2511.54,
+   "rendimentos": {
+    "total": 2511.54,
+    "meses": [
+     {
+      "mes": "2025-10",
+      "valor": 732.5
+     },
+     {
+      "mes": "2025-11",
+      "valor": 825.23
+     },
+     {
+      "mes": "2025-12",
+      "valor": 748.14
+     },
+     {
+      "mes": "2026-01",
+      "valor": 20.87
+     },
+     {
+      "mes": "2026-02",
+      "valor": 18.08
+     },
+     {
+      "mes": "2026-03",
+      "valor": 22.13
+     },
+     {
+      "mes": "2026-04",
+      "valor": 20.03
+     },
+     {
+      "mes": "2026-05",
+      "valor": 19.8
+     },
+     {
+      "mes": "2026-06",
+      "valor": 20.81
+     },
+     {
+      "mes": "2026-07",
+      "valor": 22.7
+     },
+     {
+      "mes": "2026-08",
+      "valor": 20.53
+     },
+     {
+      "mes": "2026-09",
+      "valor": 20.4
+     },
+     {
+      "mes": "2026-10",
+      "valor": 20.32
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-10",
@@ -981,7 +2471,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e18",
+   "id": "e42",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.24",
@@ -991,7 +2481,67 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 500000.0,
-   "rendimentos": 240.56,
+   "rendimentos": {
+    "total": 240.56,
+    "meses": [
+     {
+      "mes": "2025-09",
+      "valor": 214.88
+     },
+     {
+      "mes": "2025-10",
+      "valor": 2.13
+     },
+     {
+      "mes": "2025-11",
+      "valor": 1.78
+     },
+     {
+      "mes": "2025-12",
+      "valor": 2.07
+     },
+     {
+      "mes": "2026-01",
+      "valor": 2.0
+     },
+     {
+      "mes": "2026-02",
+      "valor": 1.73
+     },
+     {
+      "mes": "2026-03",
+      "valor": 2.12
+     },
+     {
+      "mes": "2026-04",
+      "valor": 1.92
+     },
+     {
+      "mes": "2026-05",
+      "valor": 1.9
+     },
+     {
+      "mes": "2026-06",
+      "valor": 1.99
+     },
+     {
+      "mes": "2026-07",
+      "valor": 2.18
+     },
+     {
+      "mes": "2026-08",
+      "valor": 1.96
+     },
+     {
+      "mes": "2026-09",
+      "valor": 1.96
+     },
+     {
+      "mes": "2026-10",
+      "valor": 1.94
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-09",
@@ -1003,7 +2553,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e15",
+   "id": "e39",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.20",
@@ -1013,7 +2563,71 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 300000.0,
-   "rendimentos": 147.3,
+   "rendimentos": {
+    "total": 147.3,
+    "meses": [
+     {
+      "mes": "2025-08",
+      "valor": 130.34
+     },
+     {
+      "mes": "2025-09",
+      "valor": 1.23
+     },
+     {
+      "mes": "2025-10",
+      "valor": 1.31
+     },
+     {
+      "mes": "2025-11",
+      "valor": 1.09
+     },
+     {
+      "mes": "2025-12",
+      "valor": 1.26
+     },
+     {
+      "mes": "2026-01",
+      "valor": 1.23
+     },
+     {
+      "mes": "2026-02",
+      "valor": 1.06
+     },
+     {
+      "mes": "2026-03",
+      "valor": 1.3
+     },
+     {
+      "mes": "2026-04",
+      "valor": 1.17
+     },
+     {
+      "mes": "2026-05",
+      "valor": 1.16
+     },
+     {
+      "mes": "2026-06",
+      "valor": 1.22
+     },
+     {
+      "mes": "2026-07",
+      "valor": 1.33
+     },
+     {
+      "mes": "2026-08",
+      "valor": 1.21
+     },
+     {
+      "mes": "2026-09",
+      "valor": 1.2
+     },
+     {
+      "mes": "2026-10",
+      "valor": 1.19
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-08",
@@ -1025,7 +2639,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e16",
+   "id": "e40",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.21",
@@ -1035,7 +2649,71 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 3000000.0,
-   "rendimentos": 7196.92,
+   "rendimentos": {
+    "total": 7196.92,
+    "meses": [
+     {
+      "mes": "2025-08",
+      "valor": 7186.36
+     },
+     {
+      "mes": "2025-09",
+      "valor": 0.77
+     },
+     {
+      "mes": "2025-10",
+      "valor": 0.81
+     },
+     {
+      "mes": "2025-11",
+      "valor": 0.68
+     },
+     {
+      "mes": "2025-12",
+      "valor": 0.79
+     },
+     {
+      "mes": "2026-01",
+      "valor": 0.76
+     },
+     {
+      "mes": "2026-02",
+      "valor": 0.66
+     },
+     {
+      "mes": "2026-03",
+      "valor": 0.81
+     },
+     {
+      "mes": "2026-04",
+      "valor": 0.73
+     },
+     {
+      "mes": "2026-05",
+      "valor": 0.73
+     },
+     {
+      "mes": "2026-06",
+      "valor": 0.76
+     },
+     {
+      "mes": "2026-07",
+      "valor": 0.83
+     },
+     {
+      "mes": "2026-08",
+      "valor": 0.75
+     },
+     {
+      "mes": "2026-09",
+      "valor": 0.74
+     },
+     {
+      "mes": "2026-10",
+      "valor": 0.74
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-08",
@@ -1047,7 +2725,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e17",
+   "id": "e41",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -1057,7 +2735,71 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 500000.0,
-   "rendimentos": 1640.26,
+   "rendimentos": {
+    "total": 1640.26,
+    "meses": [
+     {
+      "mes": "2025-08",
+      "valor": 1505.08
+     },
+     {
+      "mes": "2025-09",
+      "valor": 4.79
+     },
+     {
+      "mes": "2025-10",
+      "valor": 5.06
+     },
+     {
+      "mes": "2025-11",
+      "valor": 4.22
+     },
+     {
+      "mes": "2025-12",
+      "valor": 9.27
+     },
+     {
+      "mes": "2026-01",
+      "valor": 11.35
+     },
+     {
+      "mes": "2026-02",
+      "valor": 9.84
+     },
+     {
+      "mes": "2026-03",
+      "valor": 12.03
+     },
+     {
+      "mes": "2026-04",
+      "valor": 10.89
+     },
+     {
+      "mes": "2026-05",
+      "valor": 10.77
+     },
+     {
+      "mes": "2026-06",
+      "valor": 11.31
+     },
+     {
+      "mes": "2026-07",
+      "valor": 12.35
+     },
+     {
+      "mes": "2026-08",
+      "valor": 11.16
+     },
+     {
+      "mes": "2026-09",
+      "valor": 11.09
+     },
+     {
+      "mes": "2026-10",
+      "valor": 11.05
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-08",
@@ -1069,7 +2811,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e11",
+   "id": "e35",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.16",
@@ -1079,7 +2821,75 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 1345.31,
+   "rendimentos": {
+    "total": 1345.31,
+    "meses": [
+     {
+      "mes": "2025-07",
+      "valor": 387.16
+     },
+     {
+      "mes": "2025-08",
+      "valor": 909.61
+     },
+     {
+      "mes": "2025-09",
+      "valor": 2.81
+     },
+     {
+      "mes": "2025-10",
+      "valor": 2.97
+     },
+     {
+      "mes": "2025-11",
+      "valor": 2.48
+     },
+     {
+      "mes": "2025-12",
+      "valor": 2.89
+     },
+     {
+      "mes": "2026-01",
+      "valor": 2.79
+     },
+     {
+      "mes": "2026-02",
+      "valor": 2.87
+     },
+     {
+      "mes": "2026-03",
+      "valor": 3.84
+     },
+     {
+      "mes": "2026-04",
+      "valor": 3.72
+     },
+     {
+      "mes": "2026-05",
+      "valor": 3.67
+     },
+     {
+      "mes": "2026-06",
+      "valor": 4.01
+     },
+     {
+      "mes": "2026-07",
+      "valor": 4.46
+     },
+     {
+      "mes": "2026-08",
+      "valor": 4.03
+     },
+     {
+      "mes": "2026-09",
+      "valor": 4.01
+     },
+     {
+      "mes": "2026-10",
+      "valor": 3.99
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-07",
@@ -1091,7 +2901,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e12",
+   "id": "e36",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.17",
@@ -1101,7 +2911,75 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 441.12,
+   "rendimentos": {
+    "total": 441.12,
+    "meses": [
+     {
+      "mes": "2025-07",
+      "valor": 343.92
+     },
+     {
+      "mes": "2025-08",
+      "valor": 46.4
+     },
+     {
+      "mes": "2025-09",
+      "valor": 3.71
+     },
+     {
+      "mes": "2025-10",
+      "valor": 3.9
+     },
+     {
+      "mes": "2025-11",
+      "valor": 3.26
+     },
+     {
+      "mes": "2025-12",
+      "valor": 3.8
+     },
+     {
+      "mes": "2026-01",
+      "valor": 3.67
+     },
+     {
+      "mes": "2026-02",
+      "valor": 3.17
+     },
+     {
+      "mes": "2026-03",
+      "valor": 3.89
+     },
+     {
+      "mes": "2026-04",
+      "valor": 3.52
+     },
+     {
+      "mes": "2026-05",
+      "valor": 3.47
+     },
+     {
+      "mes": "2026-06",
+      "valor": 3.66
+     },
+     {
+      "mes": "2026-07",
+      "valor": 3.99
+     },
+     {
+      "mes": "2026-08",
+      "valor": 3.6
+     },
+     {
+      "mes": "2026-09",
+      "valor": 3.59
+     },
+     {
+      "mes": "2026-10",
+      "valor": 3.57
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-07",
@@ -1113,7 +2991,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e13",
+   "id": "e37",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.18",
@@ -1123,7 +3001,75 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 1000000.0,
-   "rendimentos": 3424.05,
+   "rendimentos": {
+    "total": 3424.05,
+    "meses": [
+     {
+      "mes": "2025-07",
+      "valor": 3033.21
+     },
+     {
+      "mes": "2025-08",
+      "valor": 342.13
+     },
+     {
+      "mes": "2025-09",
+      "valor": 3.56
+     },
+     {
+      "mes": "2025-10",
+      "valor": 2.83
+     },
+     {
+      "mes": "2025-11",
+      "valor": 0.16
+     },
+     {
+      "mes": "2025-12",
+      "valor": 2.36
+     },
+     {
+      "mes": "2026-01",
+      "valor": 3.26
+     },
+     {
+      "mes": "2026-02",
+      "valor": 1.77
+     },
+     {
+      "mes": "2026-03",
+      "valor": 10.37
+     },
+     {
+      "mes": "2026-04",
+      "valor": 5.54
+     },
+     {
+      "mes": "2026-05",
+      "valor": 2.82
+     },
+     {
+      "mes": "2026-06",
+      "valor": 3.46
+     },
+     {
+      "mes": "2026-07",
+      "valor": 5.57
+     },
+     {
+      "mes": "2026-08",
+      "valor": 5.62
+     },
+     {
+      "mes": "2026-09",
+      "valor": 0.7
+     },
+     {
+      "mes": "2026-10",
+      "valor": 0.69
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-07",
@@ -1135,7 +3081,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e14",
+   "id": "e38",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.19",
@@ -1145,7 +3091,75 @@
    "destino": "FNS",
    "natureza": "Custeio",
    "recebido": 300000.0,
-   "rendimentos": 1281.68,
+   "rendimentos": {
+    "total": 1281.68,
+    "meses": [
+     {
+      "mes": "2025-07",
+      "valor": 963.03
+     },
+     {
+      "mes": "2025-08",
+      "valor": 258.71
+     },
+     {
+      "mes": "2025-09",
+      "valor": 2.11
+     },
+     {
+      "mes": "2025-10",
+      "valor": 2.21
+     },
+     {
+      "mes": "2025-11",
+      "valor": 1.86
+     },
+     {
+      "mes": "2025-12",
+      "valor": 2.15
+     },
+     {
+      "mes": "2026-01",
+      "valor": 2.09
+     },
+     {
+      "mes": "2026-02",
+      "valor": 1.8
+     },
+     {
+      "mes": "2026-03",
+      "valor": 25.7
+     },
+     {
+      "mes": "2026-04",
+      "valor": 3.05
+     },
+     {
+      "mes": "2026-05",
+      "valor": 3.01
+     },
+     {
+      "mes": "2026-06",
+      "valor": 3.17
+     },
+     {
+      "mes": "2026-07",
+      "valor": 3.46
+     },
+     {
+      "mes": "2026-08",
+      "valor": 3.13
+     },
+     {
+      "mes": "2026-09",
+      "valor": 3.11
+     },
+     {
+      "mes": "2026-10",
+      "valor": 3.09
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2025-07",
@@ -1157,7 +3171,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e6",
+   "id": "e30",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.15",
@@ -1167,19 +3181,51 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-06",
      "valor": 100000.0
     }
    ],
-   "empenhos": [],
+   "empenhos": [
+    {
+     "ano": 2025,
+     "empenho": "13270-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "15/12/2025",
+     "credor": "NET TELECOM INFORMÁTICA LTDA",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "REEMPENHO DO EMPENHO 12668/2025 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO CONTINUADOS DE TELECOMUNICAÇÕES NO PERÍODO SETEMBRO A DEZEMBRO/2025",
+     "empenhado": 74048.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14070-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "Justifica-se que o empenho seja realizado de forma global, tendo em vista a necessidade de atender todas as unidades vinculadas à Secretaria Municipal de Saúde, contemplando a realização de visitas técnicas periódicas para execução de manutenções corretivas e serviços de higienização dos aparelhos de ar-condicionado, em conformidade com o planejamento do PMOC, garantindo a adequada conservação dos",
+     "empenhado": 25912.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    }
+   ],
    "primeiro_recebimento": "2025-06",
-   "gasto_pago": 0
+   "gasto_pago": 0.0
   },
   {
-   "id": "e7",
+   "id": "e31",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.16",
@@ -1189,19 +3235,107 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 250000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-06",
      "valor": 250000.0
     }
    ],
-   "empenhos": [],
+   "empenhos": [
+    {
+     "ano": 2025,
+     "empenho": "12135-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "19/11/2025",
+     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+     "empenhado": 49560.0,
+     "liquidado": 15985.2,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "12137-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "19/11/2025",
+     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+     "empenhado": 12800.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "12138-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "19/11/2025",
+     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+     "empenhado": 104280.0,
+     "liquidado": 48403.3,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "12139-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "19/11/2025",
+     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+     "empenhado": 15040.0,
+     "liquidado": 4160.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14044-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+     "empenhado": 26070.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "14045-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "31/12/2025",
+     "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
+     "empenhado": 42000.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    }
+   ],
    "primeiro_recebimento": "2025-06",
-   "gasto_pago": 0
+   "gasto_pago": 0.0
   },
   {
-   "id": "e8",
+   "id": "e32",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.17",
@@ -1211,19 +3345,37 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-06",
      "valor": 100000.0
     }
    ],
-   "empenhos": [],
+   "empenhos": [
+    {
+     "ano": 2025,
+     "empenho": "12607-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "28/11/2025",
+     "credor": "NET TELECOM INFORMÁTICA LTDA",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "EMPENHO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO CONTINUADOS DE TELECOMUNICAÇÕES NO PERÍODO SETEMBRO A DEZEMBRO/2025",
+     "empenhado": 100000.0,
+     "liquidado": 0.0,
+     "pago": 0.0
+    }
+   ],
    "primeiro_recebimento": "2025-06",
-   "gasto_pago": 0
+   "gasto_pago": 0.0
   },
   {
-   "id": "e9",
+   "id": "e33",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.18",
@@ -1233,19 +3385,37 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 1000000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-06",
      "valor": 1000000.0
     }
    ],
-   "empenhos": [],
+   "empenhos": [
+    {
+     "ano": 2025,
+     "empenho": "6558-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "17/06/2025",
+     "credor": "SANTA CASA DE MISERICÓRDIA DE CRUZEIRO",
+     "area": "Saúde",
+     "acao": "ATENÇÃO ESPECIALIZADA - ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+     "historico": "Aplicação na composição de custos e despesas de custeio provisionados em teto variável no convênio 01/2021, especificamente para o transporte em ambulância, UTI e adequação de fluxos P.S Infantil assegurando o acesso. Justifica-se a aplicação da emenda relacionada na composição de despesas do presente objeto, conforme pactuação estabelecida na própria indicação de emenda assegurando assim a assist",
+     "empenhado": 1000000.0,
+     "liquidado": 1000000.0,
+     "pago": 893249.0
+    }
+   ],
    "primeiro_recebimento": "2025-06",
-   "gasto_pago": 0
+   "gasto_pago": 893249.0
   },
   {
-   "id": "e10",
+   "id": "e34",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.19",
@@ -1255,19 +3425,91 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 150000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2025-06",
      "valor": 150000.0
     }
    ],
-   "empenhos": [],
+   "empenhos": [
+    {
+     "ano": 2025,
+     "empenho": "10712-2025",
+     "esfera": "estadual",
+     "fixo": "801",
+     "data": "09/10/2025",
+     "credor": "SANTA CASA DE MISERICÓRDIA DE CRUZEIRO",
+     "area": "Saúde",
+     "acao": "ATENÇÃO ESPECIALIZADA - ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+     "historico": "Aplicação na composição de custos e despesas de custeio provisionados em teto variável no Convênio 01/2021, especificamente na prestação de serviços prioritariamente no atendimento a terapia renal substitutiva, em situação de urgência, não ambulatoriais, e que aguardam leito ambulatorial e/ou composição de custeio na prestação de serviços de remoção em ambulância UTI para unidade de referência. Te",
+     "empenhado": 150000.0,
+     "liquidado": 147487.5,
+     "pago": 104911.5
+    }
+   ],
    "primeiro_recebimento": "2025-06",
-   "gasto_pago": 0
+   "gasto_pago": 104911.5
   },
   {
-   "id": "e4",
+   "id": "e27",
+   "esfera": "federal",
+   "tipo": "Individual",
+   "codigo_aplicacao": "800.13",
+   "descricao": "Emenda Parlamentar nº 37170003 - Márcio Alvino - FNS - CAPITAL",
+   "numero": "37170003",
+   "autor": "Márcio Alvino",
+   "destino": "FNS",
+   "natureza": "Capital (investimento)",
+   "recebido": 199950.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
+   "recebimentos": [
+    {
+     "mes": "2024-12",
+     "valor": 199950.0
+    }
+   ],
+   "empenhos": [
+    {
+     "ano": 2025,
+     "empenho": "9903-2025",
+     "esfera": "federal",
+     "fixo": "800",
+     "data": "30/09/2025",
+     "credor": "BENZER TECNOLOGIA LTDA",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "Registro de Preços para aquisição de câmaras de conservação para acondicionamento de vacinas nas Unidades Básicas de Saúde da Secretaria de Saúde de Cruzeiro. Para atender a Unidade Básica de Saúde Santa Cecília.",
+     "empenhado": 10150.0,
+     "liquidado": 10150.0,
+     "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "9904-2025",
+     "esfera": "federal",
+     "fixo": "800",
+     "data": "30/09/2025",
+     "credor": "BENZER TECNOLOGIA LTDA",
+     "area": "Saúde",
+     "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
+     "historico": "Registro de Preços para aquisição de câmaras de conservação para acondicionamento de vacinas nas Unidades Básicas de Saúde da Secretaria de Saúde de Cruzeiro, para atender a Unidade Básica de Saúde 2º Retiro da Mantiqueira.",
+     "empenhado": 10150.0,
+     "liquidado": 10150.0,
+     "pago": 0.0
+    }
+   ],
+   "primeiro_recebimento": "2024-12",
+   "gasto_pago": 0.0
+  },
+  {
+   "id": "e28",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.14",
@@ -1277,7 +3519,103 @@
    "destino": null,
    "natureza": "Capital (investimento)",
    "recebido": 1000000.0,
-   "rendimentos": 952.43,
+   "rendimentos": {
+    "total": 2034.77,
+    "meses": [
+     {
+      "mes": "2024-12",
+      "valor": 1082.34
+     },
+     {
+      "mes": "2025-01",
+      "valor": 240.97
+     },
+     {
+      "mes": "2025-02",
+      "valor": 240.28
+     },
+     {
+      "mes": "2025-03",
+      "valor": 138.32
+     },
+     {
+      "mes": "2025-04",
+      "valor": 14.31
+     },
+     {
+      "mes": "2025-05",
+      "valor": 15.57
+     },
+     {
+      "mes": "2025-06",
+      "valor": 15.17
+     },
+     {
+      "mes": "2025-07",
+      "valor": 17.93
+     },
+     {
+      "mes": "2025-08",
+      "valor": 16.55
+     },
+     {
+      "mes": "2025-09",
+      "valor": 17.42
+     },
+     {
+      "mes": "2025-10",
+      "valor": 19.18
+     },
+     {
+      "mes": "2025-11",
+      "valor": 16.18
+     },
+     {
+      "mes": "2025-12",
+      "valor": 18.96
+     },
+     {
+      "mes": "2026-01",
+      "valor": 18.3
+     },
+     {
+      "mes": "2026-02",
+      "valor": 15.86
+     },
+     {
+      "mes": "2026-03",
+      "valor": 19.43
+     },
+     {
+      "mes": "2026-04",
+      "valor": 17.64
+     },
+     {
+      "mes": "2026-05",
+      "valor": 17.28
+     },
+     {
+      "mes": "2026-06",
+      "valor": 18.35
+     },
+     {
+      "mes": "2026-07",
+      "valor": 20.11
+     },
+     {
+      "mes": "2026-08",
+      "valor": 18.24
+     },
+     {
+      "mes": "2026-09",
+      "valor": 18.19
+     },
+     {
+      "mes": "2026-10",
+      "valor": 18.19
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2024-12",
@@ -1289,7 +3627,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e5",
+   "id": "e29",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.15",
@@ -1299,7 +3637,91 @@
    "destino": null,
    "natureza": "Capital (investimento)",
    "recebido": 760000.0,
-   "rendimentos": 10152.19,
+   "rendimentos": {
+    "total": 10152.19,
+    "meses": [
+     {
+      "mes": "2025-03",
+      "valor": 1199.16
+     },
+     {
+      "mes": "2025-04",
+      "valor": 488.19
+     },
+     {
+      "mes": "2025-05",
+      "valor": 531.28
+     },
+     {
+      "mes": "2025-06",
+      "valor": 517.74
+     },
+     {
+      "mes": "2025-07",
+      "valor": 612.0
+     },
+     {
+      "mes": "2025-08",
+      "valor": 564.94
+     },
+     {
+      "mes": "2025-09",
+      "valor": 594.31
+     },
+     {
+      "mes": "2025-10",
+      "valor": 654.63
+     },
+     {
+      "mes": "2025-11",
+      "valor": 552.13
+     },
+     {
+      "mes": "2025-12",
+      "valor": 287.0
+     },
+     {
+      "mes": "2026-01",
+      "valor": 149.81
+     },
+     {
+      "mes": "2026-02",
+      "valor": 387.65
+     },
+     {
+      "mes": "2026-03",
+      "valor": 475.39
+     },
+     {
+      "mes": "2026-04",
+      "valor": 431.51
+     },
+     {
+      "mes": "2026-05",
+      "valor": 426.2
+     },
+     {
+      "mes": "2026-06",
+      "valor": 449.99
+     },
+     {
+      "mes": "2026-07",
+      "valor": 493.07
+     },
+     {
+      "mes": "2026-08",
+      "valor": 447.11
+     },
+     {
+      "mes": "2026-09",
+      "valor": 445.09
+     },
+     {
+      "mes": "2026-10",
+      "valor": 444.99
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2024-12",
@@ -1334,57 +3756,27 @@
      "empenhado": 426262.98,
      "liquidado": 0.0,
      "pago": 0.0
+    },
+    {
+     "ano": 2025,
+     "empenho": "6429-2025",
+     "esfera": "federal",
+     "fixo": "800",
+     "data": "09/06/2025",
+     "credor": "Ourolux Comercial Ltda",
+     "area": "Urbanismo",
+     "acao": "INVESTIMENTO EM OBRAS PUBLICAS",
+     "historico": "TERMO ADITIVO DO CONTRATO Nº 60/2024",
+     "empenhado": 106565.57,
+     "liquidado": 106565.57,
+     "pago": 0.0
     }
    ],
    "primeiro_recebimento": "2024-12",
    "gasto_pago": 0.0
   },
   {
-   "id": "e64",
-   "esfera": "federal",
-   "tipo": "Individual",
-   "codigo_aplicacao": "800.13",
-   "descricao": "Emenda Parlamentar nº 37170003 - Márcio Alvino - FNS - CAPITAL",
-   "numero": "37170003",
-   "autor": "Márcio Alvino",
-   "destino": "FNS",
-   "natureza": "Capital (investimento)",
-   "recebido": 199950.0,
-   "rendimentos": 0.0,
-   "recebimentos": [
-    {
-     "mes": "2024-12",
-     "valor": 199950.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2024-12",
-   "gasto_pago": 0
-  },
-  {
-   "id": "e3",
-   "esfera": "federal",
-   "tipo": "Individual",
-   "codigo_aplicacao": "800.10",
-   "descricao": "Emenda parlamentar individual Especial - 202443490014 - Delegado Palumbo - CUSTEIO",
-   "numero": "202443490014",
-   "autor": "Delegado Palumbo",
-   "destino": null,
-   "natureza": "Custeio",
-   "recebido": 500000.0,
-   "rendimentos": 13183.05,
-   "recebimentos": [
-    {
-     "mes": "2024-07",
-     "valor": 500000.0
-    }
-   ],
-   "empenhos": [],
-   "primeiro_recebimento": "2024-07",
-   "gasto_pago": 0
-  },
-  {
-   "id": "e65",
+   "id": "e21",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.07",
@@ -1394,7 +3786,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 150000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2024-07",
@@ -1406,7 +3801,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e66",
+   "id": "e22",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.11",
@@ -1416,7 +3811,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2024-07",
@@ -1443,7 +3841,7 @@
    "gasto_pago": 0.0
   },
   {
-   "id": "e67",
+   "id": "e23",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.12",
@@ -1453,7 +3851,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2024-07",
@@ -1465,7 +3866,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e68",
+   "id": "e24",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.13",
@@ -1475,7 +3876,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 300000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2024-07",
@@ -1487,7 +3891,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e69",
+   "id": "e25",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.14",
@@ -1497,7 +3901,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 500000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2024-07",
@@ -1509,7 +3916,145 @@
    "gasto_pago": 0
   },
   {
-   "id": "e70",
+   "id": "e26",
+   "esfera": "federal",
+   "tipo": "Individual",
+   "codigo_aplicacao": "800.10",
+   "descricao": "Emenda parlamentar individual Especial - 202443490014 - Delegado Palumbo - CUSTEIO",
+   "numero": "202443490014",
+   "autor": "Delegado Palumbo",
+   "destino": null,
+   "natureza": "Custeio",
+   "recebido": 500000.0,
+   "rendimentos": {
+    "total": 13493.82,
+    "meses": [
+     {
+      "mes": "2024-07",
+      "valor": 213.13
+     },
+     {
+      "mes": "2024-08",
+      "valor": 59.46
+     },
+     {
+      "mes": "2024-09",
+      "valor": 17.68
+     },
+     {
+      "mes": "2024-10",
+      "valor": 6.09
+     },
+     {
+      "mes": "2024-11",
+      "valor": 5.24
+     },
+     {
+      "mes": "2024-12",
+      "valor": 9.17
+     },
+     {
+      "mes": "2025-01",
+      "valor": 17.78
+     },
+     {
+      "mes": "2025-02",
+      "valor": 17.75
+     },
+     {
+      "mes": "2025-03",
+      "valor": 17.47
+     },
+     {
+      "mes": "2025-04",
+      "valor": 19.5
+     },
+     {
+      "mes": "2025-05",
+      "valor": 21.24
+     },
+     {
+      "mes": "2025-06",
+      "valor": 20.67
+     },
+     {
+      "mes": "2025-07",
+      "valor": 24.46
+     },
+     {
+      "mes": "2025-08",
+      "valor": 22.59
+     },
+     {
+      "mes": "2025-09",
+      "valor": 23.74
+     },
+     {
+      "mes": "2025-10",
+      "valor": 26.16
+     },
+     {
+      "mes": "2025-11",
+      "valor": 22.06
+     },
+     {
+      "mes": "2025-12",
+      "valor": 25.85
+     },
+     {
+      "mes": "2026-01",
+      "valor": 24.94
+     },
+     {
+      "mes": "2026-02",
+      "valor": 21.64
+     },
+     {
+      "mes": "2026-03",
+      "valor": 26.5
+     },
+     {
+      "mes": "2026-04",
+      "valor": 608.84
+     },
+     {
+      "mes": "2026-05",
+      "valor": 1916.83
+     },
+     {
+      "mes": "2026-06",
+      "valor": 2035.32
+     },
+     {
+      "mes": "2026-07",
+      "valor": 2230.27
+     },
+     {
+      "mes": "2026-08",
+      "valor": 2023.36
+     },
+     {
+      "mes": "2026-09",
+      "valor": 2018.33
+     },
+     {
+      "mes": "2026-10",
+      "valor": 2017.75
+     }
+    ]
+   },
+   "recebimentos": [
+    {
+     "mes": "2024-07",
+     "valor": 500000.0
+    }
+   ],
+   "empenhos": [],
+   "primeiro_recebimento": "2024-07",
+   "gasto_pago": 0
+  },
+  {
+   "id": "e16",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.08",
@@ -1519,7 +4064,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 1000000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2024-05",
@@ -1531,7 +4079,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e71",
+   "id": "e17",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.09",
@@ -1541,7 +4089,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 150000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2024-05",
@@ -1553,7 +4104,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e72",
+   "id": "e18",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.10",
@@ -1563,7 +4114,10 @@
    "destino": "Fundo Estadual de Saúde",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2024-05",
@@ -1575,7 +4129,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e73",
+   "id": "e19",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.11",
@@ -1585,7 +4139,43 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 2149.88,
+    "meses": [
+     {
+      "mes": "2024-05",
+      "valor": 173.79
+     },
+     {
+      "mes": "2024-06",
+      "valor": 584.88
+     },
+     {
+      "mes": "2024-07",
+      "valor": 673.96
+     },
+     {
+      "mes": "2024-08",
+      "valor": 651.1
+     },
+     {
+      "mes": "2024-09",
+      "valor": 24.41
+     },
+     {
+      "mes": "2024-10",
+      "valor": 14.48
+     },
+     {
+      "mes": "2024-11",
+      "valor": 23.91
+     },
+     {
+      "mes": "2024-12",
+      "valor": 3.35
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2024-05",
@@ -1597,7 +4187,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e74",
+   "id": "e20",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.12",
@@ -1607,7 +4197,35 @@
    "destino": "FNAS",
    "natureza": "Custeio",
    "recebido": 100000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 1896.25,
+    "meses": [
+     {
+      "mes": "2024-05",
+      "valor": 173.79
+     },
+     {
+      "mes": "2024-06",
+      "valor": 584.88
+     },
+     {
+      "mes": "2024-07",
+      "valor": 673.96
+     },
+     {
+      "mes": "2024-08",
+      "valor": 447.53
+     },
+     {
+      "mes": "2024-10",
+      "valor": 13.06
+     },
+     {
+      "mes": "2024-12",
+      "valor": 3.03
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2024-05",
@@ -1619,7 +4237,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e2",
+   "id": "e15",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.06",
@@ -1629,7 +4247,15 @@
    "destino": null,
    "natureza": null,
    "recebido": 250000.0,
-   "rendimentos": 5.78,
+   "rendimentos": {
+    "total": 5.78,
+    "meses": [
+     {
+      "mes": "2025-01",
+      "valor": 5.78
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2024-04",
@@ -1641,7 +4267,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e75",
+   "id": "e12",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.05",
@@ -1651,7 +4277,10 @@
    "destino": null,
    "natureza": null,
    "recebido": 150000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2023-12",
@@ -1663,7 +4292,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e76",
+   "id": "e13",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.09",
@@ -1673,7 +4302,10 @@
    "destino": null,
    "natureza": null,
    "recebido": 200000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2023-12",
@@ -1700,7 +4332,7 @@
    "gasto_pago": 0.0
   },
   {
-   "id": "e77",
+   "id": "e14",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.23",
@@ -1710,7 +4342,10 @@
    "destino": null,
    "natureza": null,
    "recebido": 300000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2023-12",
@@ -1751,7 +4386,7 @@
    "gasto_pago": 0.0
   },
   {
-   "id": "e78",
+   "id": "e9",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.04",
@@ -1761,7 +4396,10 @@
    "destino": null,
    "natureza": "Capital (investimento)",
    "recebido": 100000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2023-09",
@@ -1773,7 +4411,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e79",
+   "id": "e10",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.03",
@@ -1783,7 +4421,10 @@
    "destino": null,
    "natureza": null,
    "recebido": 50000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2023-09",
@@ -1795,7 +4436,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e80",
+   "id": "e5",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.02",
@@ -1805,7 +4446,10 @@
    "destino": null,
    "natureza": "Custeio",
    "recebido": 200000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2023-08",
@@ -1817,7 +4461,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e81",
+   "id": "e6",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.03",
@@ -1827,7 +4471,10 @@
    "destino": null,
    "natureza": "Custeio",
    "recebido": 80000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2023-08",
@@ -1839,7 +4486,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e82",
+   "id": "e7",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.04",
@@ -1849,7 +4496,10 @@
    "destino": null,
    "natureza": null,
    "recebido": 3095497.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2023-08",
@@ -2020,7 +4670,7 @@
    "gasto_pago": 1080114.91
   },
   {
-   "id": "e83",
+   "id": "e8",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.05",
@@ -2030,7 +4680,10 @@
    "destino": null,
    "natureza": null,
    "recebido": 2000000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2023-08",
@@ -2141,7 +4794,7 @@
    "gasto_pago": 459657.4
   },
   {
-   "id": "e1",
+   "id": "e4",
    "esfera": "estadual",
    "tipo": "Individual",
    "codigo_aplicacao": "801.01",
@@ -2151,7 +4804,43 @@
    "destino": null,
    "natureza": null,
    "recebido": 1140000.0,
-   "rendimentos": 3.38,
+   "rendimentos": {
+    "total": 3797.57,
+    "meses": [
+     {
+      "mes": "2023-06",
+      "valor": 2154.87
+     },
+     {
+      "mes": "2023-07",
+      "valor": 1273.37
+     },
+     {
+      "mes": "2023-08",
+      "valor": 314.45
+     },
+     {
+      "mes": "2023-09",
+      "valor": 13.31
+     },
+     {
+      "mes": "2023-10",
+      "valor": 13.62
+     },
+     {
+      "mes": "2023-11",
+      "valor": 12.49
+     },
+     {
+      "mes": "2023-12",
+      "valor": 12.08
+     },
+     {
+      "mes": "2025-01",
+      "valor": 3.38
+     }
+    ]
+   },
    "recebimentos": [
     {
      "mes": "2023-06",
@@ -2163,7 +4852,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e84",
+   "id": "e3",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.02",
@@ -2173,7 +4862,10 @@
    "destino": null,
    "natureza": null,
    "recebido": 500000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2023-05",
@@ -2185,7 +4877,7 @@
    "gasto_pago": 0
   },
   {
-   "id": "e85",
+   "id": "e2",
    "esfera": "federal",
    "tipo": "Individual",
    "codigo_aplicacao": "800.31",
@@ -2195,7 +4887,10 @@
    "destino": null,
    "natureza": null,
    "recebido": 1650000.0,
-   "rendimentos": 0.0,
+   "rendimentos": {
+    "total": 0,
+    "meses": []
+   },
    "recebimentos": [
     {
      "mes": "2020-12",
@@ -7474,20 +10169,6 @@
   },
   {
    "ano": 2025,
-   "empenho": "10712-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "09/10/2025",
-   "credor": "SANTA CASA DE MISERICÓRDIA DE CRUZEIRO",
-   "area": "Saúde",
-   "acao": "ATENÇÃO ESPECIALIZADA - ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-   "historico": "Aplicação na composição de custos e despesas de custeio provisionados em teto variável no Convênio 01/2021, especificamente na prestação de serviços prioritariamente no atendimento a terapia renal substitutiva, em situação de urgência, não ambulatoriais, e que aguardam leito ambulatorial e/ou composição de custeio na prestação de serviços de remoção em ambulância UTI para unidade de referência. Te",
-   "empenhado": 150000.0,
-   "liquidado": 147487.5,
-   "pago": 104911.5
-  },
-  {
-   "ano": 2025,
    "empenho": "10720-2025",
    "esfera": "federal",
    "fixo": "800",
@@ -8048,34 +10729,6 @@
   },
   {
    "ano": 2025,
-   "empenho": "11972-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "14/11/2025",
-   "credor": "EXPRESSO REALTUR TRANSPORTES LTDA.",
-   "area": "Saúde",
-   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-   "historico": "Registro de preços para contratação de empresa especializada para prestação de serviço de transporte em veículos com no mínimo 05 lugares de pacientes que realizam consultas/tratamento em hospitais de referência de Cruzeiro, pelo período de 12 meses",
-   "empenhado": 108569.89,
-   "liquidado": 18346.64,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "11973-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "14/11/2025",
-   "credor": "EXPRESSO REALTUR TRANSPORTES LTDA.",
-   "area": "Saúde",
-   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-   "historico": "Registro de Preços para contratação de empresa especializada em locação de veículo de 07 lugares para atender a demanda de pacientes da Secretaria de Saúde, pelo período de 12 meses, conforme condições estabelecidas no instrumento convocatório e seus anexos.",
-   "empenhado": 148800.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
    "empenho": "11991-2025",
    "esfera": "municipal",
    "fixo": "110",
@@ -8114,76 +10767,6 @@
    "historico": "Aquisição de aparelho celular para o Serviço de Atendimento Móvel de Urgência (SAMU), considerando a necessidade de comunicação ágil e eficiente durante os atendimentos de urgência e emergência. O equipamento é fundamental para garantir a integração entre as equipes, o repasse de informações em tempo real e o suporte às demandas operacionais, assegurando maior eficiência no serviço prestado à popu",
    "empenhado": 1630.0,
    "liquidado": 1630.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "12135-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "19/11/2025",
-   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-   "empenhado": 49560.0,
-   "liquidado": 15985.2,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "12136-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "19/11/2025",
-   "credor": "TRANSGUARÁ TRANSPORTE E LOCAÇÃO LTDA EPP",
-   "area": "Saúde",
-   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-   "historico": "Registro de Preços para contratação de empresa especializada em serviço de transporte para atender a demanda de pacientes da Secretaria de Saúde que fazem tratamento e/ou consultas nos hospitais de referência da região de Cruzeiro.",
-   "empenhado": 60760.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "12137-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "19/11/2025",
-   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-   "empenhado": 12800.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "12138-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "19/11/2025",
-   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-   "empenhado": 104280.0,
-   "liquidado": 48403.3,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "12139-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "19/11/2025",
-   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-   "empenhado": 15040.0,
-   "liquidado": 4160.0,
    "pago": 0.0
   },
   {
@@ -8482,20 +11065,6 @@
   },
   {
    "ano": 2025,
-   "empenho": "12607-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "28/11/2025",
-   "credor": "NET TELECOM INFORMÁTICA LTDA",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "EMPENHO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO CONTINUADOS DE TELECOMUNICAÇÕES NO PERÍODO SETEMBRO A DEZEMBRO/2025",
-   "empenhado": 100000.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
    "empenho": "12803-2025",
    "esfera": "federal",
    "fixo": "800",
@@ -8743,20 +11312,6 @@
    "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE",
    "historico": "Registro de preços para contratação de empresa especializada na prestação de serviços de coffee break, conforme condições estabelecidas no instrumento convocatório e seus anexos Para o dia 19 de dezembro de 2025, às 13 h, no auditório da Secretária de Saúde. Av: Minas Gerais nº 500 - 2º Retiro da Mantiqueira - ARE",
    "empenhado": 375.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "13270-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "15/12/2025",
-   "credor": "NET TELECOM INFORMÁTICA LTDA",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "REEMPENHO DO EMPENHO 12668/2025 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO CONTINUADOS DE TELECOMUNICAÇÕES NO PERÍODO SETEMBRO A DEZEMBRO/2025",
-   "empenhado": 74048.0,
    "liquidado": 0.0,
    "pago": 0.0
   },
@@ -9434,76 +11989,6 @@
   },
   {
    "ano": 2025,
-   "empenho": "14031-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-   "area": "Saúde",
-   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Reinstalação do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de Recepção do Laboratório Municipal.",
-   "empenhado": 900.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14032-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-   "area": "Saúde",
-   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento SPRINGER ACJ 21.000 BTUs Mod ZCA215BB, Localizado na Sala de Triagem do Laboratório Municipal.",
-   "empenhado": 465.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14033-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-   "area": "Saúde",
-   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de HEMATOLOGIA do Laboratório Municipal.",
-   "empenhado": 455.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14034-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-   "area": "Saúde",
-   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento AGRATTO 12.000 BTUs Mod ICST12F-02, Localizado na Sala de BIOQUIMICA do Laboratório Municipal.",
-   "empenhado": 455.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14035-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-   "area": "Saúde",
-   "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTINA E CORRETIVA DE APARELHOS DE AR CONDICIONADO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS.Manutenção Preventiva e corretiva do Equipamento Totaline 12.000 BTUs Mod MQB125BB, Localizado na Sala de Administração do Laboratório Municipal.",
-   "empenhado": 455.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
    "empenho": "14037-2025",
    "esfera": "municipal",
    "fixo": "302",
@@ -9513,34 +11998,6 @@
    "acao": "ATENÇÃO ESPECIALIZADA - SERVIÇOS EM SAÚDE",
    "historico": "Em atendimento à emenda Impositiva do Vereador Carlos Alberto Ribeiro, solicita-se aquisição de pás adesivas compatíveis com o desfibrilador modelo Instramed Ion e tirantes para maca de resgate, justifica-se pela necessidade de reposição imediata de insumos essenciais para atendimentos de emergência. Trata-se de itens de uso único e indispensável à continuidade dos serviços de saúde.",
    "empenhado": 8407.5,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14044-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-   "empenhado": 26070.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14045-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "MPP CLINICA MEDICA E SERVIÇOS DE REMOÇÃO S/C LTDA",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE AMBULÂNCIA TIPO A e TIPO B PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS",
-   "empenhado": 42000.0,
    "liquidado": 0.0,
    "pago": 0.0
   },
@@ -9574,104 +12031,6 @@
   },
   {
    "ano": 2025,
-   "empenho": "14048-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "ALLIAGE S/A INDUSTRIAS MEDICO ODONTOLOGICA",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "REEMPENHO DO EMPENHO 11975/2025 - REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMENTOS ODONTOLOGICO PARA ESTRUTURAÇÃO DO CENTRO DE ESPECIALIDADE ODONTOLÓGICA DA SECRETARIA DE SAÚDE",
-   "empenhado": 81900.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14049-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "FERRINI COMERCIO E CONSULTORIA LTDA - ME",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "REEMPENHO DO EMPENHO 11976/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETRODOMESTICOS PARA A SECRETARIA MUNICIPAL DE SAÚDE. PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLOGICO.",
-   "empenhado": 2005.35,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14050-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "FABRICIO RODRIGUES PEREIRA",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "REEMPENHO DO EMPENHO 11977/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETRODOMESTICO PARA A SECRETARIA MUNICIPAL DE SAÚDE. PARA ATENDER A DEMANDA DO DEPARTYAMENTO ODONTOLOGICO.",
-   "empenhado": 2940.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14051-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "SUL MINAS FABRICA DE MOVEIS LTDA",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "REEMPENHO DO EMPENHO 11979/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE MOBILIARIO PARA ESTRUTURAÇÃO DA SECRETARIA MUNICIPAL DE SAÚDE - PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLÓGICO",
-   "empenhado": 9708.5,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14052-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "KLM LTDA ME",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "REEMPENHO DO EMPENHO 11981/2025 - REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMEWNTOS ODONTOLÓGICO PARA ESTRUTURAÇÃO DO CENTRO DE ESPECIALIDADES ODONTOLÓGICA DA SECRETARIA DE SAÚDE",
-   "empenhado": 10454.4,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14053-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "QUALITY ELETROMOVEIS LTDA",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "REEMPENHO DO EMPENHO 11982/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE ELETROPORTATEIS, ELETRODOMESTICOS E ELETRODOMESTICOS PARA ATENDER DIVERSAS SECRETARIAS DO MUNICIPIO, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS. PARA ATENDER A DEMANDA DO DEPARTAMENTO ODONTOLÓGICO",
-   "empenhado": 2200.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14054-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "FOX INDUSTRIA METALURGICA LTDA",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "REEMPENHO DO EMPENHO 11980/2025 - REGISTRO DE PREÇO VISANDO AQUISIÇÃO DE MOBILIARIOS PARA ESTRUTURAÇÃO DA SECRETARIA MUNICIPAL DE SAÚDE",
-   "empenhado": 3540.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
    "empenho": "14055-2025",
    "esfera": "federal",
    "fixo": "800",
@@ -9681,202 +12040,6 @@
    "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE",
    "historico": "REGISTRO DE PREÇOS VISANDO A AQUISIÇÃO DE MATERIAL DE EXPEDIENTE PARA DIVERSAS SECRETARIAS DA PREFEITURA MUNICIPAL DE CRUZEIRO",
    "empenhado": 7507.5,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14056-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Contratação de empresa especializada para execução de serviços de obra de readequação do sistema de climatização do ambiente interno do Centro de Especialidades Odontológicas (CEO), visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-   "empenhado": 58508.87,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14057-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Contratação de empresa especializada para execução de obra de finalização dos WCs do Centro de Especialidades Odontológicas (CEO), compreendendo a instalação de divisórias, portas e acabamentos, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-   "empenhado": 21187.08,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14058-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Contratação de empresa especializada para execução de obra na sala de arquivo do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, adequações elétricas, serviços de pintura e substituição de porta, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-   "empenhado": 14410.56,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14059-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Contratação de empresa especializada para execução de obra de reforma geral da sala de coordenação do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, serviços de pintura, adequações elétricas e instalação de porta, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-   "empenhado": 25381.93,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14060-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Contratação de empresa especializada para execução de obra de reforma geral da recepção do Centro de Especialidades Odontológicas (CEO), compreendendo a troca de piso, serviços de pintura, adequações elétricas e instalação de balcão, bem como a instalação de porta de correr, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-   "empenhado": 50703.82,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14061-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "MARCONDES LIMA ENGENHARIA EIRELI -EPP",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Contratação de empresa especializada para execução de obra de finalização dos WCs do Centro de Especialidades Odontológicas (CEO), compreendendo a instalação de divisórias, portas e serviços de acabamentos, visando atender às necessidades da Prefeitura Municipal de Cruzeiro.",
-   "empenhado": 15217.15,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14063-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "RS INSUMOS DE SAUDE LTDA",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-   "empenhado": 44940.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14064-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "ALLIAGE S/A INDUSTRIAS MEDICO ODONTOLOGICA",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-   "empenhado": 70200.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14065-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "DENTEMED EQUIPAMENTOS ODONTOLÓGICOS LTDA EPP",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-   "empenhado": 17500.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14066-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "SUL MINAS FABRICA DE MOVEIS LTDA",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-   "empenhado": 6725.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14067-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "SILVIO VIGIDO ME",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-   "empenhado": 18720.0,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14068-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "KLM LTDA ME",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-   "empenhado": 26361.4,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14069-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "GNATUS PRODUTOS MEDICOS E ODONTOLOGICOS LTDA",
-   "area": "Saúde",
-   "acao": "ATENÇÃO PRIMÁRIA EM SAÚDE - DESEMPENHO DA SAÚDE BUCAL",
-   "historico": "Aquisição de equiipamentos em atendimento a indicação de emenda parlamentar para aquisição de equipamentos, mobiliários e materiais permanentes odontológicos e/ou em conformidades objetivando a estruturação física e capacidade instalada da Saúde Bucal no município, incluindo predio central DOM/CEO e unidades de saúde.",
-   "empenhado": 1935.6,
-   "liquidado": 0.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "14070-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "31/12/2025",
-   "credor": "GIOVANNE LEITE DO NASCIMENTO 07721611784",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "Justifica-se que o empenho seja realizado de forma global, tendo em vista a necessidade de atender todas as unidades vinculadas à Secretaria Municipal de Saúde, contemplando a realização de visitas técnicas periódicas para execução de manutenções corretivas e serviços de higienização dos aparelhos de ar-condicionado, em conformidade com o planejamento do PMOC, garantindo a adequada conservação dos",
-   "empenhado": 25912.0,
    "liquidado": 0.0,
    "pago": 0.0
   },
@@ -10778,20 +12941,6 @@
   },
   {
    "ano": 2025,
-   "empenho": "6429-2025",
-   "esfera": "federal",
-   "fixo": "800",
-   "data": "09/06/2025",
-   "credor": "Ourolux Comercial Ltda",
-   "area": "Urbanismo",
-   "acao": "INVESTIMENTO EM OBRAS PUBLICAS",
-   "historico": "TERMO ADITIVO DO CONTRATO Nº 60/2024",
-   "empenhado": 106565.57,
-   "liquidado": 106565.57,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
    "empenho": "6463-2025",
    "esfera": "municipal",
    "fixo": "303",
@@ -10887,20 +13036,6 @@
    "empenhado": 17500.0,
    "liquidado": 17500.0,
    "pago": 17500.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "6558-2025",
-   "esfera": "estadual",
-   "fixo": "801",
-   "data": "17/06/2025",
-   "credor": "SANTA CASA DE MISERICÓRDIA DE CRUZEIRO",
-   "area": "Saúde",
-   "acao": "ATENÇÃO ESPECIALIZADA - ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-   "historico": "Aplicação na composição de custos e despesas de custeio provisionados em teto variável no convênio 01/2021, especificamente para o transporte em ambulância, UTI e adequação de fluxos P.S Infantil assegurando o acesso. Justifica-se a aplicação da emenda relacionada na composição de despesas do presente objeto, conforme pactuação estabelecida na própria indicação de emenda assegurando assim a assist",
-   "empenhado": 1000000.0,
-   "liquidado": 1000000.0,
-   "pago": 893249.0
   },
   {
    "ano": 2025,
@@ -11880,34 +14015,6 @@
    "historico": "REGISTRO DE PREÇOS VISANDO A AQUISIÇÃO DE PAPEL SULFITE A4, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS - PERÍODO 03 MESES.",
    "empenhado": 22383.0,
    "liquidado": 22383.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "9903-2025",
-   "esfera": "federal",
-   "fixo": "800",
-   "data": "30/09/2025",
-   "credor": "BENZER TECNOLOGIA LTDA",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "Registro de Preços para aquisição de câmaras de conservação para acondicionamento de vacinas nas Unidades Básicas de Saúde da Secretaria de Saúde de Cruzeiro. Para atender a Unidade Básica de Saúde Santa Cecília.",
-   "empenhado": 10150.0,
-   "liquidado": 10150.0,
-   "pago": 0.0
-  },
-  {
-   "ano": 2025,
-   "empenho": "9904-2025",
-   "esfera": "federal",
-   "fixo": "800",
-   "data": "30/09/2025",
-   "credor": "BENZER TECNOLOGIA LTDA",
-   "area": "Saúde",
-   "acao": "ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA EM SAÚDE",
-   "historico": "Registro de Preços para aquisição de câmaras de conservação para acondicionamento de vacinas nas Unidades Básicas de Saúde da Secretaria de Saúde de Cruzeiro, para atender a Unidade Básica de Saúde 2º Retiro da Mantiqueira.",
-   "empenhado": 10150.0,
-   "liquidado": 10150.0,
    "pago": 0.0
   },
   {

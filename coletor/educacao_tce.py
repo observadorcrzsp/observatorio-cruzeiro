@@ -345,6 +345,7 @@ def processar_ano(pasta, ano):
 
 
 TCE = "https://transparencia.tce.sp.gov.br/sites/default/files/csv/{tipo}-cruzeiro-{ano}.zip"
+TCE_RESTOS = "https://transparencia.tce.sp.gov.br/sites/default/files/dados/planilhas/restos/cruzeiro-{ano}.zip"
 
 
 def baixar(pasta, anos):
@@ -365,6 +366,17 @@ def baixar(pasta, anos):
             ok.append(ano)
         except Exception as e:  # noqa: BLE001
             print(f"TCE {ano}: {e}", file=sys.stderr)
+        # Restos a pagar: trazem a data do que foi pago depois do ano do empenho (conferência das emendas).
+        # Falha aqui não impede o resto: despesas e receitas já foram gravadas.
+        try:
+            req = urllib.request.Request(TCE_RESTOS.format(ano=ano), headers={"User-Agent": "ObservatorioCruzeiro/1.0"})
+            with urllib.request.urlopen(req, timeout=300) as r:
+                z = zipfile.ZipFile(io.BytesIO(r.read()))
+            nome = next(n for n in z.namelist() if n.lower().endswith(".csv"))
+            with open(os.path.join(pasta, f"cruzeiro-{ano}.zip.csv"), "wb") as fh:
+                fh.write(z.read(nome))
+        except Exception as e:  # noqa: BLE001
+            print(f"TCE restos a pagar {ano}: {e}", file=sys.stderr)
     return ok
 
 

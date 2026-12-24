@@ -8,6 +8,7 @@
   function semAcento(t) { return String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
   var D, ESF = 'federal', MOSTRA = 20;
   var NOMES = { municipal: 'municipais', estadual: 'estaduais', federal: 'federais' };
+  var CONF = typeof EmendasConf !== 'undefined' ? EmendasConf : null;   // assets/emendas-conferencia.js
 
   function etapa(ok, rot, val, sub, extra) {
     return '<div class="et ' + (ok === true ? 'et-ok' : ok === false ? 'et-nao' : 'et-nd') + '"><span class="et-rot">' + rot + '</span><b>' + val + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + (extra || '') + '</div>';
@@ -42,10 +43,11 @@
   }
   function cartao(e) {
     var emp = e.empenhos || [], mun = e.esfera === 'municipal';
-    var tit = (e.autor ? esc(e.autor) : '<span class="nd">Autor não informado no registro</span>') + (e.numero ? ' <small>· nº ' + esc(e.numero) + (e.proposta ? ' (proposta ' + esc(e.proposta) + ' no TCE)' : '') + (mun && e.ano ? ' · indicada em ' + e.ano + (e.exercicio ? ', orçamento de ' + esc(e.exercicio) : '') : (e.ano ? ' · ' + e.ano : '')) + '</small>' : '');
+    var tit = (e.autor ? esc(e.autor) : '<span class="nd">Autor não informado no registro</span>') + (e.numero ? ' <small>· nº ' + (e.detalhe ? '<a href="' + esc(e.detalhe) + '">' + esc(e.numero) + '</a>' : esc(e.numero)) + (e.proposta ? ' (proposta ' + esc(e.proposta) + ' no TCE)' : '') + (mun && e.ano ? ' · indicada em ' + e.ano + (e.exercicio ? ', orçamento de ' + esc(e.exercicio) : '') : (e.ano ? ' · ' + e.ano : '')) + '</small>' : '');
     var sit = e.situacao ? '<span class="selo ' + (/Finalizada/.test(e.situacao) ? '' : /Cancel/.test(e.situacao) ? 'selo-sem' : 'selo-atencao') + '">' + esc(e.situacao) + '</span>' : '';
     var nPag = e.pago > 0.5, parcial = nPag && e.pago < e.empenhado * 0.98;
-    return '<article class="em-card"><p class="ctrl-meta">' + [e.tipo, e.area, e.natureza, e.destino].filter(Boolean).map(esc).join(' · ') + '</p><h3>' + tit + ' ' + sit + '</h3>' +
+    var pix = e.pix ? ' <span class="selo selo-pix" title="Transferência especial: o dinheiro vai direto para a conta da Prefeitura, sem convênio">Emenda Pix</span>' : '';
+    return '<article class="em-card"><p class="ctrl-meta">' + [e.tipo, e.area, e.natureza, e.destino].filter(Boolean).map(esc).join(' · ') + '</p><h3>' + tit + ' ' + sit + pix + '</h3>' +
       (e.objeto ? '<p class="em-obj"><b>' + esc(e.objeto) + '</b>' + (e.beneficiario ? '<br><small>Beneficiário: ' + esc(e.beneficiario) + '</small>' : '') + '</p>' : '') +
       (e.docs && e.docs.length ? '<p class="em-docs">' + e.docs.map(function (x) { return '<a href="' + esc(x.url) + '" rel="noopener" target="_blank">📄 ' + esc(x.nome) + '</a>'; }).join('<br>') + '</p>' : '') +
       '<div class="etapas">' +
@@ -57,6 +59,8 @@
       etapa(nPag ? (parcial ? false : true) : (e.empenhado > 0.5 ? false : null), '4. Paga', nPag ? curto(e.pago) : (e.empenhado > 0.5 ? 'ainda não' : '—'), parcial ? 'falta pagar ' + curto(e.empenhado - e.pago) + ' do empenhado' : (e.visto_pago ? 'pagamento visto pelo Observatório em ' + e.visto_pago.split('-').reverse().join('/') : '')))) +
       (e.fotos && e.fotos.length ? etapa(true, '5. Entregue', 'com foto', e.fotos.length + (e.fotos.length === 1 ? ' foto' : ' fotos')) : etapa(null, '5. Entregue', '?', '<a href="#fotos">mande uma foto</a>')) +
       '</div>' + (e.fotos && e.fotos.length ? '<div class="em-fotos">' + e.fotos.map(function (f) { return '<figure><a href="' + esc(f.arquivo) + '" rel="noopener"><img src="' + esc(f.arquivo) + '" alt="' + esc(f.legenda || 'Foto do objeto da emenda') + '" loading="lazy"></a><figcaption>' + esc(f.legenda || '') + (f.data ? ' · ' + esc(f.data) : '') + (f.enviada_por ? ' · enviada por ' + esc(f.enviada_por) : '') + '</figcaption></figure>'; }).join('') + '</div>' : '') + (emp.length ? '<details class="fc-detalhes"><summary>Ver os empenhos</summary><ul class="lista-caixa">' + emp.map(linhaEmp).join('') + '</ul></details>' : '') +
+      (e.aviso_vinculo ? '<p class="em-aviso">' + esc(e.aviso_vinculo) + '</p>' : '') +
+      (e.detalhe ? '<p class="nota-mini"><a href="' + esc(e.detalhe) + '">Ver a emenda completa e a conferência com o TCE</a></p>' : '') +
       (e.aviso ? '<p class="em-aviso">' + esc(e.aviso) + (e.fonte_doc ? '<br><small>Fonte: ' + esc(e.fonte_doc) + '</small>' : '') + '</p>' : '') +
       (e.fonte === 'tce' ? '<p class="nota-mini">Esta emenda está nos arquivos enviados ao TCE, mas não aparece no módulo de emendas do portal da Prefeitura. Registro: ' + esc(e.descricao) + '</p>' : '') + '</article>';
   }
@@ -83,13 +87,15 @@
     document.querySelectorAll('#abas-esf button').forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-esf') === ESF); });
     $('#em-explica').innerHTML = $('#explica-' + ESF).innerHTML;
     $('#em-resumo').innerHTML = resumo();
-    var q = semAcento($('#em-busca').value).trim(), ano = $('#em-ano').value, aut = $('#em-autor').value, sit = $('#em-sit').value;
+    var q = semAcento($('#em-busca').value).trim(), ano = $('#em-ano').value, aut = $('#em-autor').value, sit = $('#em-sit').value, tipo = $('#em-tipo').value;
     var E = D.lista.filter(function (e) {
       if (e.esfera !== ESF) return false;
+      if (tipo === 'pix' && !e.pix) return false;
       if (ano && String(e.ano) !== ano) return false;
       if (aut && (e.autor || '(sem autor)') !== aut) return false;
       if (sit === 'pendente' && !(e.indicado > 0 && e.pago < e.indicado * 0.98)) return false;
       if (sit === 'zero' && !(e.pago < 0.5)) return false;
+      if (sit === 'diverge' && !(e.diverge && e.diverge.length)) return false;
       if (sit === 'rendeu' && !(e.rendimentos > 1)) return false;
       if (q && !(/^[\d.\s-]{6,}$/.test(q) && (dig(e.numero).indexOf(dig(q)) >= 0 || dig(e.proposta).indexOf(dig(q)) >= 0)) && semAcento([e.autor, e.numero, e.objeto, e.beneficiario, e.descricao, e.destino].join(' ') + (e.empenhos || []).map(function (i) { return i.historico + i.credor; }).join(' ')).indexOf(q) < 0) return false;
       return true;
@@ -122,6 +128,10 @@
     var anos = {}, autores = {};
     D.lista.forEach(function (e) { if (e.esfera === ESF) { if (e.ano) anos[e.ano] = 1; autores[e.autor || '(sem autor)'] = 1; } });
     $('#em-ano').innerHTML = '<option value="">Todos</option>' + Object.keys(anos).sort().reverse().map(function (a) { return '<option>' + a + '</option>'; }).join('');
+    // O filtro de tipo só aparece na esfera que tem Emenda Pix (transferência especial é federal).
+    var temPix = D.lista.some(function (e) { return e.esfera === ESF && e.pix; }), ft = $('#em-tipo');
+    if (!temPix) ft.value = '';
+    if (ft.parentNode) ft.parentNode.hidden = !temPix;
     $('#em-autor').innerHTML = '<option value="">Todos</option>' + Object.keys(autores).sort(function (a, b) { return a.localeCompare(b, 'pt'); }).map(function (a) { return '<option>' + esc(a) + '</option>'; }).join('');
   }
   function dig(t) { return String(t || '').replace(/\D/g, ''); }
@@ -130,20 +140,37 @@
     fetch('dados/emendas-portal.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { emendas: [] }; }).catch(function () { return { emendas: [] }; }),
     fetch('dados/emendas-fotos.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { fotos: {} }; }).catch(function () { return { fotos: {} }; }),
     fetch('dados/emendas-manuais.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { emendas: [] }; }).catch(function () { return { emendas: [] }; }),
-    fetch('dados/emendas-transferegov.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { planos: {} }; }).catch(function () { return { planos: {} }; })]).then(function (res) {
+    fetch('dados/emendas-transferegov.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : { planos: {} }; }).catch(function () { return { planos: {} }; }),
+    fetch('dados/emendas-resumo.json?' + Date.now()).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })]).then(function (res) {
     var FOTOS = (res[2] && res[2].fotos) || {};
     var d = res[0], P = res[1].emendas || [], porNum = {}, usados = {};
+    // O rendimento do TCE passou de número para { total, meses }: a página usa o total, nos dois formatos.
+    d.emendas.forEach(function (e) { if (e.rendimentos && typeof e.rendimentos === 'object') e.rendimentos = e.rendimentos.total || 0; });
     d.emendas.forEach(function (e) { if (e.numero) porNum[dig(e.numero)] = e; });
+    // Com o resumo do coletor (calculado sobre estes mesmos arquivos), é ele que diz qual emenda do TCE é par de qual
+    // emenda do portal, e traz a conferência e a classificação. Sem ele, a página junta pelo número, como antes, sem carimbo.
+    var R = CONF && CONF.resumoValido(res[5], d.atualizado, res[1].atualizado) ? res[5] : null;
+    var PAR = R ? CONF.parear(P, d.emendas, R) : null;
+    // Sem o resumo da mesma coleta não há conferência: a opção de valores divergentes sai do filtro.
+    var oDiv = PAR ? null : $('#em-sit option[value="diverge"]'); if (oDiv && oDiv.remove) oDiv.remove();
     var lista = P.map(function (p) {
-      var t = p.esfera !== 'municipal' ? porNum[dig(p.numero)] : null; if (t) usados[t.id] = 1;
+      var par = PAR ? PAR.porPortal[p.id] : null, r = par && par.resumo;
+      var t = PAR ? par.tce : (p.esfera !== 'municipal' ? porNum[dig(p.numero)] : null); if (t) usados[t.id] = 1;
+      var amb = r && r.vinculo_tce && r.vinculo_tce.situacao === 'ambiguo';
       var mAno = p.esfera === 'municipal' && /^(\d{4})\./.exec(p.numero || '');
       return { esfera: p.esfera, fonte: 'portal', ano: mAno ? +mAno[1] : p.ano, exercicio: p.exercicio, numero: p.numero, autor: titulo(p.autor), tipo: p.tipo || (t && t.tipo), situacao: p.situacao,
         indicado: p.indicado, objeto: p.objeto, beneficiario: p.beneficiario, area: p.area, lei: p.lei, prazo: p.prazo,
-        recebido: t ? t.recebido : p.repassado, recebimentos: t ? t.recebimentos : [], primeiro_recebimento: t ? t.primeiro_recebimento : null,
+        recebido: t ? t.recebido : p.repassado, recebimentos: t ? t.recebimentos : [], primeiro_recebimento: t ? t.primeiro_recebimento : (amb ? r.primeiro_recebimento : null),
+        proposta: r ? r.proposta_no_tce : null, pix: !!(r && r.pix), detalhe: r ? 'emenda.html?' + (r.numero ? 'n=' + encodeURIComponent(r.numero) : 'id=' + encodeURIComponent(r.id)) : '', diverge: r ? CONF.divergencias(r.conferencia) : [], aviso_vinculo: amb ? CONF.avisoVinculo(r.vinculo_tce, R.motivos) : '',
         rendimentos: t ? t.rendimentos : p.rendimento, docs: (Array.isArray(p.anexos) ? p.anexos : []).map(function (a) { return { nome: /^EMENDA VEREADOR/i.test(a.nome) ? 'Documento da emenda na Câmara (todas as indicações do vereador)' : a.nome, url: 'https://pmcruzeiro.geosiap.net.br/portal-transparencia/api/emendas_parlamentares/anexo?id_anexo=' + a.id }; }), empenhado: p.empenhado, pago: p.pago, visto_pago: p.visto_pago, fotos: FOTOS[p.numero] || [],
         empenhos: (p.empenhos || []).map(function (i) { return { data: i.data, credor: i.credor, historico: i.historico, empenhado: i.empenhado, pago: i.pago, empenho: i.empenho }; }),
-        destino: t ? t.destino : null, natureza: t ? t.natureza : null, descricao: t ? t.descricao : '', _t: !!t };
+        destino: t ? t.destino : null, natureza: t ? t.natureza : null, descricao: t ? t.descricao : '', _t: !!t || !!PAR };
     });
+    // Com o resumo, as propostas de um vínculo ambíguo não viram emendas "só no TCE": o dinheiro seria contado duas vezes.
+    if (PAR) {
+      d.emendas.forEach(function (t) { usados[t.id] = 1; });
+      PAR.soTce.forEach(function (x) { delete usados[x.tce.id]; });
+    }
     // 2ª passada: o TCE registra emendas do Fundo Nacional de Saúde pelo nº da proposta, e o portal pelo nº da emenda.
     // Junta quando batem esfera, ano, valor (centavo a centavo) e autor (ou o tipo, nas de bancada e comissão).
     function toks(a) { return semAcento(a).split(/[^a-z]+/).filter(function (w) { return w.length > 3; }); }
@@ -161,12 +188,15 @@
       p.recebido = t.recebido; p.recebimentos = t.recebimentos; p.primeiro_recebimento = t.primeiro_recebimento; p.rendimentos = t.rendimentos;
       p.destino = t.destino; p.natureza = t.natureza; p.descricao = t.descricao; p.proposta = t.numero;
     });
+    var resumoSoTce = {};
+    if (PAR) PAR.soTce.forEach(function (x) { resumoSoTce[x.tce.id] = x.resumo; });
     d.emendas.forEach(function (t) {
       if (usados[t.id]) return;
-      var emp = t.empenhos || [];
+      var emp = t.empenhos || [], rt = resumoSoTce[t.id] || null;
       lista.push({ esfera: t.esfera, fonte: 'tce', ano: t.primeiro_recebimento ? +t.primeiro_recebimento.slice(0, 4) : null, numero: t.numero, autor: t.autor, tipo: t.tipo,
         indicado: 0, objeto: '', recebido: t.recebido, recebimentos: t.recebimentos, primeiro_recebimento: t.primeiro_recebimento, rendimentos: t.rendimentos,
-        empenhado: emp.reduce(function (a, i) { return a + i.empenhado; }, 0), pago: emp.reduce(function (a, i) { return a + i.pago; }, 0), empenhos: emp, destino: t.destino, natureza: t.natureza, descricao: t.descricao });
+        empenhado: emp.reduce(function (a, i) { return a + i.empenhado; }, 0), pago: emp.reduce(function (a, i) { return a + i.pago; }, 0), empenhos: emp, destino: t.destino, natureza: t.natureza, descricao: t.descricao,
+        detalhe: rt ? 'emenda.html?' + (rt.numero ? 'n=' + encodeURIComponent(rt.numero) : 'id=' + encodeURIComponent(rt.id)) : '', diverge: [] });
     });
     ((res[3] && res[3].emendas) || []).forEach(function (m) {
       if (lista.some(function (e) { return dig(e.numero) === dig(m.numero); })) return;
@@ -188,12 +218,14 @@
     document.querySelectorAll('#abas-esf button').forEach(function (b) {
       b.addEventListener('click', function () { ESF = b.getAttribute('data-esf'); MOSTRA = 20; history.replaceState(null, '', '#' + ESF); opcoes(); desenhar(); });
     });
-    ['#em-busca', '#em-ano', '#em-autor', '#em-sit', '#em-ordem'].forEach(function (s) { $(s).addEventListener('input', function () { MOSTRA = 20; desenhar(); }); });
+    ['#em-busca', '#em-ano', '#em-autor', '#em-sit', '#em-tipo', '#em-ordem'].forEach(function (s) { $(s).addEventListener('input', function () { MOSTRA = 20; desenhar(); }); });
     $('#em-mais').addEventListener('click', function () { MOSTRA += 20; desenhar(); });
     opcoes();
     var u = new URLSearchParams(location.search);
     if (u.get('autor')) { var a = semAcento(u.get('autor')); Array.from($('#em-autor').options).forEach(function (o) { if (a && semAcento(o.value).indexOf(a) >= 0) $('#em-autor').value = o.value; }); }
     if (u.get('busca')) $('#em-busca').value = u.get('busca');
+    if (u.get('situacao') === 'diverge' && $('#em-sit option[value="diverge"]')) $('#em-sit').value = 'diverge';
+    if (u.get('tipo') === 'pix' && !$('#em-tipo').parentNode.hidden) $('#em-tipo').value = 'pix';
     desenhar();
   });
 })();
